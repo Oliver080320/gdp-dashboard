@@ -1,0 +1,123 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Cairns": "3"
+    },
+    {
+      "Gold Coast": "5"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "8"
+    }
+  ],
+  "quote_no": "TDU31473",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100004249",
+      "productname": "Private Transfer from Brisbane Airport to Gold Coast Hotel | Upto 06 PAX |",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536716",
+      "productname": "Gold Coast Classic Ballooning & Vineyard Breakfast Plus FREE Arro Jet",
+      "city": "Gold coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102537024",
+      "productname": "Surfers Paradise Hotel to Dreamworld (RETURN) -  6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100734897",
+      "productname": "2 Day Combo : Dreamworld + Skypoint",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100168033",
+      "productname": "Whale Watching Cruise (June-Nov)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102537033",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport  - 6 SEATER VAN",
+      "city": "Gold coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "100102961",
+      "productname": "Private Transfer from Cairns Airport to Hotel - VAN ( 4 - 7 PAX)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100446963",
+      "productname": "Sunlover - Moore Reef Full Day Tour with Transfers -  EX - CAIRNS CITY",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "100102963",
+      "productname": "Private Transfer from Cairns Hotel to Airport - VAN ( 4 - 7 PAX)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-06-01",
+      "checkout": "2025-06-05",
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-06-05",
+      "checkout": "2025-06-07",
+      "category": "Hotel",
+      "productid": "100894022",
+      "productname": "Mercure Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

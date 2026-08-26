@@ -1,0 +1,110 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Melbourne": "4"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU35975",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536795",
+      "productname": "Melbourne Airport to Melbourne City Hotel Minibus(Up to 11 pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102536551",
+      "productname": "Lunch at Indian Restaurant",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "No Transfers"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536806",
+      "productname": "Vehicle for 12 hours to Great Ocean Road Minibus ( Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "102536551",
+      "productname": "Lunch at Indian Restaurant",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536804",
+      "productname": "Vehicle for 12 hours Melbourne City tour & Phillip Island Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102543351",
+      "productname": "MCG Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "102536551",
+      "productname": "Lunch at Indian Restaurant",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536796",
+      "productname": "Melbourne City Hotel to Melbourne International Airport Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-08-01",
+      "checkout": "2026-08-07",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

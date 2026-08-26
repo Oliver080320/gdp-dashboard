@@ -1,0 +1,312 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Brisbane/Gold Coast": "1"
+    },
+    {
+      "Gold Coast": "3"
+    },
+    {
+      "Sydney": "4"
+    },
+    {
+      "Tangalooma Island": "1"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "5"
+    },
+    {
+      "New South Wales": "4"
+    }
+  ],
+  "quote_no": "TDU31542",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536313",
+      "productname": "Transfer from Hotel to Holt Street Wharf (24-28 Pax)",
+      "city": "Brisbane/Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100236951",
+      "productname": "Holt St Wharf to Tangalooma Island Resort Ferry Transfers",
+      "city": "Tangalooma Island",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "100176702",
+      "productname": "Desert Safari Tour with Sand Tobogganing",
+      "city": "Tangalooma Island",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102536552",
+      "productname": "Lunch at Indian Restaurant",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100236952",
+      "productname": "Tangalooma Island Resort to Holt St Wharf Ferry Transfers",
+      "city": "Tangalooma Island",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102536557",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536299",
+      "productname": "Gold Coast Hotel to Sea World return(24-28 Pax)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100092625",
+      "productname": "Sea World Admission (Ticket)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536312",
+      "productname": "Return transfer to Currumbin Wildlife Sanctury (24-28 Pax)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "100197432",
+      "productname": "Sea World - Maxi Meal",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100004304",
+      "productname": "Currumbin Wildlife Sanctuary -  General Admission Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "102536557",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536364",
+      "productname": "Coach for Surfers Hotel to Brisbane Airport(24-28 Pax)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536033",
+      "productname": "Private transfer from Airport to Hotel including City tour 10 hours (21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "102536550",
+      "productname": "Lunch at Indian Restaurant",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "102536555",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536287",
+      "productname": "Coach for 10 hours Sydney City Tour (25 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "101222888",
+      "productname": "Thunder Thrill Jetboating Ride - 30 Mins Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100004214",
+      "productname": "Cluster 4:4 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Restaurant",
+      "productid": "100004217",
+      "productname": "SkyFeast at Sydney Tower - Lunch (premium )",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102537166",
+      "productname": "Sydney Cricket Ground - 90-minute Private Group Guided Walking Tour",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536037",
+      "productname": "Show Boat dinner Transfers (21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102536622",
+      "productname": "SHOWBOAT DINNER CRUISE WITH 3-COURSE INDIAN SET MENU & SHOW",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536854",
+      "productname": "Coach for 12 hours for Blue Mountains(21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Restaurant",
+      "productid": "102536423",
+      "productname": "Lunch at Eats270 ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Restaurant",
+      "productid": "102536555",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536041",
+      "productname": "Coach for 4 hours for shopping including Airport transfer(21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-07-02",
+      "checkout": "2025-07-05",
+      "category": "Hotel",
+      "productid": "100107267",
+      "productname": "Holiday Inn Potts Point with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-07-05",
+      "checkout": "2025-07-07",
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

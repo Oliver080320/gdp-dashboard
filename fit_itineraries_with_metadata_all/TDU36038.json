@@ -1,0 +1,51 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Cairns": "1"
+    },
+    {
+      "Melbourne": "2"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "2"
+    },
+    {
+      "Queensland": "1"
+    }
+  ],
+  "quote_no": "TDU36038",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "101433313",
+      "productname": "Reef Magic - Outer Great Barrier Reef Day Cruise with Transfers - EX CAIRNS CITY",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102536722",
+      "productname": "Great Ocean Road Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100681272",
+      "productname": "Yarra Valley Grazing tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

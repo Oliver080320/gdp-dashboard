@@ -1,0 +1,80 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Auckland": "2"
+    },
+    {
+      "Queenstown": "3"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "3"
+    },
+    {
+      "Auckland": "2"
+    }
+  ],
+  "quote_no": "TDU32975",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547780",
+      "productname": "Auckland Airport to Auckland city - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102547781",
+      "productname": "Auckland city to Auckland Airport - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102548036",
+      "productname": "Queenstown Airport to Queenstown city - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548037",
+      "productname": "Queenstown city  to Queenstown Airport - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-02-14",
+      "checkout": "2026-02-16",
+      "category": "Hotel",
+      "productid": "101469825",
+      "productname": "Heritage Queenstown /  Copthorne Queenstown Lakeview or similar with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

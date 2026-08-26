@@ -1,0 +1,209 @@
+{
+  "days": "10",
+  "citys": [
+    {
+      "Cairns": "3"
+    },
+    {
+      "Gold Coast": "2"
+    },
+    {
+      "Melbourne": "3"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "5"
+    },
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "3"
+    }
+  ],
+  "quote_no": "TDU34811",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100004236",
+      "productname": "ROO Pass - Return Brisbane Airport Transfers with 2 Theme Park",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Day 1 - Arrival Transfers \r\nDay 2 - Movie World \r\nDay 3 - Sea World \r\nDay 4 - Departure Transfers"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102549503",
+      "productname": "Cairns Airport to Cairns Hotel - SEDAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100096406",
+      "productname": "FULL DAY GREEN ISLAND REEF CRUISE - FDBC PAK 4 CRUISE - Admission ticket only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102549504",
+      "productname": "Cairns Hotel to Cairns Airport - SEDAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "100100309",
+      "productname": "SIC - Transfer from Melbourne Airport to Melbourne CBD Hotel",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "102543351",
+      "productname": "MCG Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "102536722",
+      "productname": "Great Ocean Road Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "SIC",
+      "productid": "100100310",
+      "productname": "SIC - Transfer from CBD Hotel to Melbourne Airport",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100004216",
+      "productname": "Sydney Towe Eye - General Admission Ticket (Valid for one day only)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "100756231",
+      "productname": "Blue Mountains tour with Scenic Rides, Featherdale & Cruise",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-09-05",
+      "checkout": "2026-09-08",
+      "category": "Hotel",
+      "productid": "100377457",
+      "productname": "Voco Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-09-08",
+      "checkout": "2026-09-10",
+      "category": "Hotel",
+      "productid": "100123958",
+      "productname": "Pacific Hotel Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-09-10",
+      "checkout": "2026-09-12",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-09-12",
+      "checkout": "2026-09-15",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

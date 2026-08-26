@@ -1,0 +1,166 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Queenstown": "3"
+    },
+    {
+      "Rotorua": "1"
+    },
+    {
+      "Wellington": "2"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Otago": "3"
+    },
+    {
+      "Wellington": "2"
+    },
+    {
+      "Bay of Plenty": "1"
+    }
+  ],
+  "quote_no": "TDU33640",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548233",
+      "productname": "Auckland Airport to Auckland Hotel - 22 Seater coach",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102547745",
+      "productname": "Auckland 10 hour charter - (Sprinter 16 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Waitomo tour from Auckland"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102547745",
+      "productname": "Auckland 10 hour charter - (Sprinter 16 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Auckland to Wellington"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102546254",
+      "productname": "Private Transfer",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": "Coach for 8 Hours \r\n- Wellinton City Tour\r\n- Admission to Te papa"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100823995",
+      "productname": "Te Papa Highlights Tour (60 minutes) - Entry Ticket",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102546254",
+      "productname": "Private Transfer",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": "Wellingto Hotel to Wellington Airport"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548042",
+      "productname": "Queenstown Airport to Queenstown city - Sprinter 14-seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548047",
+      "productname": "Sprinter 14-seater 10 Hour South Island charter- Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102548123",
+      "productname": "Milford Sound Nature Cruise with Picnic lunch (no transfer)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548043",
+      "productname": "Queenstown city to Queenstown Airport - Sprinter 14-seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-02-07",
+      "checkout": "2026-02-09",
+      "category": "Hotel",
+      "productid": "100761500",
+      "productname": "VR Queen Street Hotel & Suites with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-02-09",
+      "checkout": "2026-02-11",
+      "category": "Hotel",
+      "productid": "101627644",
+      "productname": "Naumi Hotel Wellington with breakfast",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-02-11",
+      "checkout": "2026-02-13",
+      "category": "Hotel",
+      "productid": "101469825",
+      "productname": "Heritage Queenstown /  Copthorne Queenstown Lakeview or similar with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

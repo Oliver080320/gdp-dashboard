@@ -1,0 +1,63 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Melbourne": "4"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU33572",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536795",
+      "productname": "Melbourne Airport to Melbourne City Hotel Minibus(Up to 11 pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536787",
+      "productname": "Vehicle for 6 hours for Melbourne City tour VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "City Tour points :\r\nFederation Square, Fitzroy Gardens, St. Patrick's Cathedral, Royal Botanic Gargens, Shrine of Remembrance, Parliament House drive - past, Melbourne University drive - past. "
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102543351",
+      "productname": "MCG Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Checkin Time - 12:00 PM \r\nTour Time - 12:30 PM\r\n\r\nAddress: Brunton Ave, Richmond VIC 3002, Australia (gate 3 of Melbourne Cricket Ground)\r\n\r\nTour Duration - 75 mins\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102536722",
+      "productname": "Great Ocean Road Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pick up Time - 07:50 AM \r\nPick Up Location - Rendezvous Hotel Melbourne\r\n\r\nPlease be waiting outside the Hotel 10 mins before the Pickup Time !!\r\n----------------------------------------------\r\n***Tours Highlights***\r\n- Enjoy a complimentary morning tea at a beachside location on Victoria’s Surf Coast\r\n- Scenic journey – with photo stops – along the spectacular Great Ocean Road\r\n- See koalas in their natural habitat in the eucalyptus forests of the Kennett River township\r\n- Lunch break (own expense) in the charming coastal township of Apollo Bay\r\n- Guided walk through the Otway Ranges ancient cool temperate rainforest\r\n- View the iconic Twelve Apostles in the Port Campbell National Park\r\n- Visit Loch Ard Gorge & hear the story of the tragic shipwreck of 1878\r\n- View the collapsed Island Archway & the Razorback\r\n- Descend to beach level at Gibsons Steps to view 2 awesome limestone stacks\r\n----------------------------------------------\r\nIncluded :\r\nFriendly, informative driver/guide\r\nWell-maintained, high-quality vehicles\r\nMorning tea at a beachside location\r\nAll transfers in air-conditioned comfort\r\nAll entry fees and taxes\r\nAccess to our free translation app\r\nFree onboard Wi-Fi\r\n-----------------------------------------------\r\nWhat to bring :\r\nDress appropriately for all weather conditions\r\nSnacks and a refillable water bottle\r\nWarm weather: sunscreen and a hat\r\nWinter: warm clothes and layers as coastal winds can make conditions quite cold\r\nSwimming costume if you want to take a dip\r\n------------------------------------------------\r\nTour Duration - 10 - 12 Hours\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536801",
+      "productname": "Vehicle for 6 hours for Melbourne City tour Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Check out from hotel - Quick visit to Queen Victoria Market for souvenirs - drop at the airport"
+    }
+  ],
+  "hotels": []
+}

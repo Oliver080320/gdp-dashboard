@@ -1,0 +1,53 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Melbourne": "3"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "3"
+    }
+  ],
+  "quote_no": "TDU31103",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "47539065",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Melbourne",
+      "source": "Customised",
+      "comment": "Flora Indian Restaurant \r\n\r\nTime Slot - 07:30 PM\r\n\r\nMenu: 02 Veg & 01 Non-Veg, Dal, Rice, Indian Bread, Salad, Papad, Pickle, 01 Sweet.\r\n\r\nAddress: 238 Flinders St, Melbourne VIC 3000, Australia\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "47539067",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Melbourne",
+      "source": "Customised",
+      "comment": "Shearwater Reataurant\r\n\r\nTime Slot - 06:00 PM\r\n\r\nMenu: Burger Meal \r\n\r\nAddress: St Helens Rd, Summerlands VIC 3922, Australia"
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "47539068",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Melbourne",
+      "source": "Customised",
+      "comment": "GayLord Restaurant \r\n\r\nTime Slot - 08:30 PM\r\n\r\nMenu: 02 Veg & 01 Non-Veg, Dal, Rice, Indian Bread, Salad, Papad, Pickle, 01 Sweet.\r\n\r\nAddress: 33 Spencer St, Docklands VIC 3008, Australia\r\n"
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Ibis Melbourne hotel & Apartments",
+      "city": "Melbourne",
+      "checkin": "2025-03-27",
+      "checkout": "2025-03-30",
+      "source": "Self-Booked"
+    }
+  ]
+}

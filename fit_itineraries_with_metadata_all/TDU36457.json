@@ -1,0 +1,309 @@
+{
+  "days": "15",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Christchurch": "1"
+    },
+    {
+      "Franz Josef": "2"
+    },
+    {
+      "Lake Tekapo": "1"
+    },
+    {
+      "Queenstown": "5"
+    },
+    {
+      "Rotorua": "2"
+    },
+    {
+      "Wellington": "2"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "5"
+    },
+    {
+      "Auckland": "3"
+    },
+    {
+      "Bay of Plenty": "2"
+    },
+    {
+      "Wellington": "2"
+    },
+    {
+      "West Coast": "2"
+    },
+    {
+      "Canterbury": "1"
+    },
+    {
+      "New South Wales": "1"
+    },
+    {
+      "Western Australia": "1"
+    }
+  ],
+  "quote_no": "TDU36457",
+  "quotestage": "Created",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547776",
+      "productname": "Auckland Airport to Auckland city - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102547980",
+      "productname": "Waiheke Walk-up ferry return",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "102548077",
+      "productname": "Auckland - Central to Rotorua SIC - One way",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "101354189",
+      "productname": "Tarawera & Lakes Eco Tour (120min)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "101328850",
+      "productname": "Te Pō combo (Guided experience + Indigenous Evening Experience Guided Tour + Haka Dance + Hangi Dinner)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "SIC",
+      "productid": "102548104",
+      "productname": "Rotorua to Wellington SIC - One way",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100823995",
+      "productname": "Te Papa Highlights Tour (60 minutes) - Entry Ticket",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "47546263",
+      "productname": "Wellington Cable Car - Tickets",
+      "city": "Wellington",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102549618",
+      "productname": "Wellington Airport to Wellington Hotel - Sedan",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": "Wellington Hotel to Airport - Sedan"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548034",
+      "productname": "Queenstown Airport to Queenstown city - Sedan/SUV",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "SIC",
+      "productid": "100509237",
+      "productname": "GSZQNWHO Queenstown to Franz Josef",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "101385293",
+      "productname": "HLF5- Neve Discoverer",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "SIC",
+      "productid": "100509225",
+      "productname": "GSWHOZQN Franz Josef to Queenstown | SIC | O/W",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "101541862",
+      "productname": "Skyline Gondola (Ticket only)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "SIC",
+      "productid": "102547952",
+      "productname": "GLZQNTPO Queenstown-Mount Cook-Tekapo",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Attraction",
+      "productid": "102544708",
+      "productname": "Summit Experience (English)",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "SIC",
+      "productid": "102548106",
+      "productname": "Tekapo to to Queenstown SIC - One way",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": "Tekapo to Christchurch"
+    },
+    {
+      "day": "15",
+      "category": "Transfers",
+      "productid": "102548385",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - Sedan/SUV",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-09-12",
+      "checkout": "2026-09-14",
+      "category": "Hotel",
+      "productid": "100761500",
+      "productname": "VR Queen Street Hotel & Suites with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-09-14",
+      "checkout": "2026-09-16",
+      "category": "Hotel",
+      "productid": "102548846",
+      "productname": "Distinction Rotorua Hotel & Conference Centre with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-09-16",
+      "checkout": "2026-09-18",
+      "category": "Hotel",
+      "productid": "100729440",
+      "productname": "Novotel Wellington with Breakfast",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-09-18",
+      "checkout": "2026-09-19",
+      "category": "Hotel",
+      "productid": "102548631",
+      "productname": "Rendezvous Heritage Hotel Queenstown with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-09-19",
+      "checkout": "2026-09-21",
+      "category": "Hotel",
+      "productid": "102548921",
+      "productname": "Scenic Hotel Franz Josef Glacier with Breakfast",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-09-21",
+      "checkout": "2026-09-23",
+      "category": "Hotel",
+      "productid": "102548631",
+      "productname": "Rendezvous Heritage Hotel Queenstown with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-09-23",
+      "checkout": "2026-09-25",
+      "category": "Hotel",
+      "productid": "100960640",
+      "productname": "Peppers Bluewater Resort Lake Tekapo with Breakfast",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-09-25",
+      "checkout": "2026-09-26",
+      "category": "Hotel",
+      "productid": "101357096",
+      "productname": "Fable Christchurch Hotel with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

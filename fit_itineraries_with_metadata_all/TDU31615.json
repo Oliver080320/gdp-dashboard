@@ -1,0 +1,117 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU31615",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536795",
+      "productname": "Melbourne Airport to Melbourne City Hotel Minibus(Up to 11 pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536802",
+      "productname": "Vehicle for 8 hours for Melbourne City tour Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536802",
+      "productname": "Vehicle for 8 hours for Melbourne City tour Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536796",
+      "productname": "Melbourne City Hotel to Melbourne International Airport Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102440362",
+      "productname": "Private Transfer from Sydney Intl / Dom Airport to CBD Hotel - Minibus (Max 11 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536840",
+      "productname": "Minibus (up to 11 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536840",
+      "productname": "Minibus (up to 11 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102382186",
+      "productname": "Private Transfer from CBD Hotel to Sydney Intl / Dom Airport - Minibus (Max 11 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-06-08",
+      "checkout": "2025-06-11",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-06-11",
+      "checkout": "2025-06-14",
+      "category": "Hotel",
+      "productid": "100107267",
+      "productname": "Holiday Inn Potts Point with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

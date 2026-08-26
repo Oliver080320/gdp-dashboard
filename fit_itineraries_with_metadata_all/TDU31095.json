@@ -1,0 +1,169 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Cairns": "4"
+    },
+    {
+      "Melbourne": "2"
+    },
+    {
+      "Sydney": "5"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "5"
+    },
+    {
+      "Queensland": "4"
+    },
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU31095",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100099555",
+      "productname": "Private Transfer from Melbourne Airport to Melbourne CBD Hotel - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Day 2-5 Leisure"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "100099563",
+      "productname": "Private Transfer from Melbourne CBD Hotel to Melbourne Airport - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "100102961",
+      "productname": "Private Transfer from Cairns Airport to Hotel - VAN ( 4 - 7 PAX)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "100096423",
+      "productname": "FDBC PAK 4 with Transfers from Cairns - FULL DAY GREEN ISLAND REEF CRUISE (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "100096836",
+      "productname": "CKB or 484 - Classic Kuranda ex Cairns (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "100102963",
+      "productname": "Private Transfer from Cairns Hotel to Airport - VAN ( 4 - 7 PAX)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102286287",
+      "productname": "Private Transfer from Sydney Int Airport to Sydney CBD Hotel - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "101265963",
+      "productname": "Blue Mountain Experience - Full Day Tour (SIC)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102286289",
+      "productname": "Private Transfer from Sydney CBD Hotel to Sydney Airport - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100004213",
+      "productname": "Cluster 3:3 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-04-15",
+      "checkout": "2025-04-20",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-04-20",
+      "checkout": "2025-04-23",
+      "category": "Hotel",
+      "productid": "100123958",
+      "productname": "Pacific Hotel Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-04-23",
+      "checkout": "2025-04-26",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

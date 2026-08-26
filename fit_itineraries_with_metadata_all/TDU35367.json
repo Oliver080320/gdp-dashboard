@@ -1,0 +1,47 @@
+{
+  "days": "1",
+  "citys": [
+    {
+      "Auckland": "1"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "1"
+    }
+  ],
+  "quote_no": "TDU35367",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547776",
+      "productname": "Auckland Airport to Auckland city - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "102257136",
+      "productname": "Mercure Auckland with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    }
+  ]
+}

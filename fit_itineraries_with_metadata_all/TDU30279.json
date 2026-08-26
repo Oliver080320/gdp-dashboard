@@ -1,0 +1,264 @@
+{
+  "days": "17",
+  "citys": [
+    {
+      "Cairns": "4"
+    },
+    {
+      "Gold Coast": "4"
+    },
+    {
+      "Hobart": "3"
+    },
+    {
+      "Melbourne": "6"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "8"
+    },
+    {
+      "Victoria": "6"
+    },
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Tasmania": "3"
+    }
+  ],
+  "quote_no": "TDU30279",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100004356",
+      "productname": "Private Transfer from Melbourne Airport to Melbourne CBD Hotel - Sedan (Upto 02 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100004392",
+      "productname": "MCG Tour only",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "No Transfers - Kindly Make your own way Location - Gate 3, Olympic Stand Please be at the Stadium 10 minutes before your tour. Entry will be provided on showing the voucher. Please carry a print of the voucher - Voucher has been issued as a separate document"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100681248",
+      "productname": "GOR - Great Ocean Road Small Group Eco tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pick up Time - 07:10 AM \r\nPick up Location - Dockside Tower\r\n(Address: 538 Little Lonsdale Street Melbourne (next to All 4 U Café & Bar)\r\n\r\nYour Pick up location is 03 mins (190 m) walk from your hotel.\r\n\r\nPlease be waiting at the pick-up location 10 mins before your pick-up time !!\r\n\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100501271",
+      "productname": "PI - Phillip Island Penguin Parade Small Group Eco Tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pick up Time - 11:10 AM \r\nPick up Location - Dockside Tower\r\n\r\nYour Pick up location is 03 mins (190 m) walk from your hotel.\r\n\r\nPlease be waiting at the pick-up location 10 mins before your pick-up time !!"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "100099560",
+      "productname": "Private Transfer from Melbourne CBD Hotel to Melbourne Airport - Sedan (Upto 02 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "100102956",
+      "productname": "Private Transfer from Cairns Airport to Hotel - SUV (Upto 1-3 Pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100173085",
+      "productname": "STAR or 414 - Skyrail & Train ex. Cairns Only (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Pick up Time - 07:55 AM \r\nPick up Location - Nightmarket Bus Stop,54 Abott Street \r\n\r\nYour Pick up location is 05 mins (400 m) walk from your hotel.\r\n\r\nPlease be waiting at the pick-up location 10 mins before your pick-up time !!"
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100446963",
+      "productname": "Sunlover - Moore Reef Full Day Tour with Transfers -  EX - CAIRNS CITY",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Pick up Time - 08:40 AM\r\nPick up Location - Flynn By Crytstalbrook\r\n\r\nPlease be waiting outside the Hotel 10 mins before your pick-up time !!\r\n\r\nReturn Transfer \r\nReturn Time - 05:30 AM \r\nReturn Location - Flynn By Crytstalbrook\r\n"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "100102959",
+      "productname": "Private Transfer from Cairns Hotel to Airport - SUV (Upto 3 PAX)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "101869846",
+      "productname": "Private Transfer from Gold Coast Airport to Gold Coast Hotel (Max 2 Pax)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100004289",
+      "productname": "One Day Admission Ticket to SkyPoint Observation Deck",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "No Transfers - Please make your own way !!\r\n\r\nAddress: Level 77, q1 building/9 Hamilton Ave, Surfers Paradise QLD 4217, Australia\r\n\r\nPhone: +61 7 5582 2700"
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "100004302",
+      "productname": "Aquaduck Gold Coast - 1 Hour Tour Ticket (AQDGC)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Check inn time - 01:55 PM\r\nTime slot - 02:10 PM\r\n\r\nLOCATION: Aquaduck Office, Circle on Cavill Shopping Centre, Cavill Avenue, Surfers Paradise\r\n\r\nPlease reach the departure location at least 15 minutes prior the departure time\r\n\r\nNO Transfers - Kindly make your own way !!!"
+    },
+    {
+      "day": "10",
+      "category": "SIC",
+      "productid": "100101246",
+      "productname": "SIC - Return Transfer to Movie World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Pick up Time –  Between 09:05 (09:05 AM) and 09:25 (09:25 AM)\r\nPick up Location – Novotel Surfers Paradise Cnr of Surfers Paradise Blvd and Hanlan St Surfers Paradise\r\n\r\nDrop off Location – Movie World \r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!\r\n\r\n*Return Transfer*\r\n\r\nPlease coordinate with the coach Driver/Representative and confirm your return pick up at the time of drop at Theme park\r\n"
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100062480",
+      "productname": "Warner Bros. Movie World Admission Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Opening Hours - 10:00 AM - 05:00 PM\r\nAddress: Pacific Mwy, Oxenford QLD 4210, Australia\r\n\r\n\r\nENTERTAINMENT SCHEDULE:\r\n10:35 AM - Somewhere Over The Rainbow (Dorothy) at Main Street\r\n10:45 AM - Looney Tunes Dance Party at Main Street\r\n11:00 AM - Hollywood Stunt Driver 2 at Hollywood Stunt Driver 2 Arena\r\n11:55 AM - Shall We Dance at Main Street\r\n12:40 PM - The Good Citizens Awards at Main Street\r\n12:50 PM - Marilyn Live at Main Street at Main Street\r\n02:00 PM - Hollywood Stunt Driver 2 at Hollywood Stunt Driver 2 Arena\r\n02:50 PM - Wonder Woman Show at Main Street\r\n03:30 PM - Star Parade at Main Street\r\n\r\nPlease Note: Show schedules subject to change, delay or cancellation without notice due to inclement weather, maintenance or other operational requirements. Shows start when venues are full or performance begins."
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102281696",
+      "productname": "Private Transfer from Gold Coast Hotel to Brisbane Airport - Sedan (Upto 02 Pax)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "100004356",
+      "productname": "Private Transfer from Melbourne Airport to Melbourne CBD Hotel - Sedan (Upto 02 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Hobart Airport to CBD Hotel "
+    },
+    {
+      "day": "13",
+      "category": "Tour",
+      "productid": "100544251",
+      "productname": "Tasman Island Cruises - Full Day Tour with Port Arthur Historic Site",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": "Checkin Time - 07:15 AM \r\nDeparture Time - 07:30 AM\r\nDeparture Location - Pennicott Wilderness Journeys Hobart Booking Centre\r\n\r\nYour Departure Location is 12 mins 850m walk from your Hotel !!! \r\n\r\nNo Transfers - Kindly Make Your Own Way !!\r\n\r\n***Getting There***\r\nOur Pennicott Wilderness Journeys Hobart Booking Centre is situated on Franklin Wharf, next to the Constitution Dock Lifting Bridge on Hobart's waterfront (click here for a map). This is a short walk or taxi ride from most Hobart CBD hotels.\r\n\r\nPlease note we don't have any car parking available - the nearest all-day parking is the Evans Street Car Park which is a 10 minute walk from our booking centre. For details about parking visit www.pennicottjourneys.com.au/hobart-parking.\r\n\r\n***Important Information***\r\n- The Full Day Tour includes morning tea and lunch at a local restaurant on the Tasman Peninsula.\r\n- Make sure you dress warmly for the cruise - warm jackets, scarves, beanies and gloves are recommended.\r\n- Bring along your camera to capture those awe-inspiring moments."
+    },
+    {
+      "day": "14",
+      "category": "Tour",
+      "productid": "100544247",
+      "productname": "Bruny Island Cruises - Full Day Tour from Hobart",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": "Check in - 07:30 AM\r\nDeparture Time - 07:45 AM\r\n\r\nPlease meet at our Pennicott Wilderness Journeys Hobart Booking Centre\r\n\r\nYour Departure location is 12 min (800 m) Walk from your hotel !!\r\n\r\nNo Transfers - Kindly make your own way !!!\r\n\r\n***Getting There***\r\nOur Pennicott Wilderness Journeys Hobart Booking Centre is situated on Franklin Wharf, next to the Constitution Dock Lifting Bridge on Hobart's waterfront . This is a short walk or taxi ride from most Hobart CBD hotels.\r\n\r\nPlease note we don't have any car parking available - the nearest all-day parking is the Evans Street Car Park which is a 10 minute walk from our booking centre. For details about parking visit www.pennicottjourneys.com.au/hobart-parking.\r\n\r\n***Important Information***\r\n\r\n- The Full Day Tour includes morning tea and lunch at our beachfront restaurant in Adventure Bay.\r\n\r\n- Make sure you dress warmly for the cruise - warm jackets, scarves, beanies and gloves are recommended.\r\n\r\n- Bring along your camera to capture those awe-inspiring moments."
+    },
+    {
+      "day": "15",
+      "category": "Tour",
+      "productid": "100546036",
+      "productname": "Tours Tasmania - Mt. Field, Mt. Wellington & Wildlife",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": "Pick-up time - 07:10 AM \r\nPick up location - Ibis Styles Hobart\r\n\r\nPlease be waiting outside the hotel 10 min prior to the pickup time\r\n\r\nDrop off Detail: around 5:30pm\r\n=====================================================================\r\nImportant Tour Information for the guests:\r\n\r\n-Please make sure you bring a large refillable water bottle, comfortable shoes for walking, warm clothing, rain jackets if required, and hat/sunscreen in the summer months.\r\n-This tour includes a visit to the summit of Kunanyi/Mt. Wellington. This is 1291m above Hobart. It is often 10 degrees cooler at the summit, please bring a warm jacket with you today.\r\n-Food / drinks /snacks are not included in this day tour.\r\n-You will have an opportunity to stop enroute to the National Park to purchase lunch/snacks to take along with you for your tour day. This stop is in a regional town at a local Bakery. The selection includes sandwiches, rolls, wraps etc. If you have special dietary requirements or prefer other choices, you may wish to come prepared with your own food of choice. Lunch will be in a picnic area at Mt Field National Park."
+    },
+    {
+      "day": "17",
+      "category": "Transfers",
+      "productid": "100099560",
+      "productname": "Private Transfer from Melbourne CBD Hotel to Melbourne Airport - Sedan (Upto 02 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "CBD Hotel to Hobart Airport "
+    },
+    {
+      "day": "17",
+      "category": "Transfers",
+      "productid": "102286167",
+      "productname": "Private Transfer from Sydney CBD Hotel to Sydney Airport - Sedan (Upto 02 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "18",
+      "category": "Tour",
+      "productid": "101265963",
+      "productname": "Blue Mountain Experience - Full Day Tour (SIC)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Pick up Time - 08:00 AM \r\nPick up Location - Furama Darling Harbour \r\n\r\nYour Pick up location is 13 mins (4.6km) drive from your hotel.\r\n\r\nPlease be waiting at the pick-up location 10 mins before your pick-up time !!"
+    },
+    {
+      "day": "19",
+      "category": "Tour",
+      "productid": "100019154",
+      "productname": "Big Bus Discover - 24 hour Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "CITY TOUR (RED ROUTE) \r\nStop No. 12 Address:- Central Station\r\nDistance - 185m\r\nFrequency - every 30–45 minutes\r\nFirst bus -09:00\r\nLast bus -17:25\r\n\r\nCITY TOUR (RED ROUTE) \r\nStop No. 13 Address:- Power House Museum\r\nDistance - 401m\r\nFrequency -every 30–45 minutes\r\nFirst bus -09:05\r\nLast bus -17:30\r\n\r\nBONDI BEACHES AND BAYS ( BLUE ROUTE) \r\nStop no. 24 Address:-Central Station\r\nDistance - 185m\r\nFrequency -every 30–45 minutes\r\nFirst bus - 09:30\r\nLast bus - 16:00\r\n\r\n\r\nFind a Bus Stop:\r\nhttps://www.bigbustours.com/en/sydney/find-a-bus-stop-sydney\r\n"
+    },
+    {
+      "day": "19",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Visit any TWO attractions in the Sydney Cluster. One visit at each attraction.\r\n\r\nNo Transfers - Kindly make your own way !!!\r\n\r\nMadame Tussauds Sydney\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Sea Life Aquarium\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Wildlife Zoo\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Tower Eye\r\nAddress: Westfield Sydney, Level 5/108 Market St, Sydney NSW 2000, Australia\r\n"
+    },
+    {
+      "day": "20",
+      "category": "Transfers",
+      "productid": "102286167",
+      "productname": "Private Transfer from Sydney CBD Hotel to Sydney Airport - Sedan (Upto 02 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

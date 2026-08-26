@@ -1,0 +1,45 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Queenstown": "3"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "3"
+    }
+  ],
+  "quote_no": "TDU32399",
+  "quotestage": "Rejected After Confrmation QA completed",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548034",
+      "productname": "Queenstown Airport to Queenstown city - Sedan/SUV",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Airport arrivals transfers include monitoring of arriving flight and \"Meet & Assist\" service - driver waits with client(s) name board."
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548034",
+      "productname": "Queenstown Airport to Queenstown city - Sedan/SUV",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "@ 12PM Sofitel Queenstown Transfer to Rosewood Matakauri"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548034",
+      "productname": "Queenstown Airport to Queenstown city - Sedan/SUV",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Rosewood Matakauri to Queenstown Transfer"
+    }
+  ],
+  "hotels": []
+}

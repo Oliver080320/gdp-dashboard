@@ -1,0 +1,284 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Christchurch": "2"
+    },
+    {
+      "Queenstown": "5"
+    },
+    {
+      "Rotorua": "4"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "5"
+    },
+    {
+      "Bay of Plenty": "4"
+    },
+    {
+      "Auckland": "3"
+    },
+    {
+      "Western Australia": "2"
+    }
+  ],
+  "quote_no": "TDU34907",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47545049",
+      "productname": "Auckland Airport to Auckland CBD Hotel Minibus (11-Seater)",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102547740",
+      "productname": "Auckland 8 hour charter - (Van max 10 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Auckland City tour and Admission to Sky tower Observation Deck"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102547748",
+      "productname": "Auckland 12 hour charter - (Van max 10 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Auckland to Rotorua via Waitomo and Hobbiton"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101433452",
+      "productname": "Hobbiton Movie Set Tour - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547756",
+      "productname": "Rotorua 10 hour charter - (Van max 10 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Te puia and Farm Tour from Rotorua"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102547976",
+      "productname": "Agrodome Farm Tour",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102547752",
+      "productname": "Rotorua 8 hour charter - (Van max 10 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Day trip to Taupo and Admission to Family Pool"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102547808",
+      "productname": "Polynesian spa -Family Pools",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102547710",
+      "productname": "ROT AIRPORT - ROTO CBD (Van max 10 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548038",
+      "productname": "Queenstown Airport to Queenstown city - VAN 8-seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548046",
+      "productname": "VAN 8-seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "gondola with 3 Luge rides anbd Jet boationg from Queenstown"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "102536532",
+      "productname": "60 MINUTE JET BOAT RIDE",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102548046",
+      "productname": "VAN 8-seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Full Day Milford Sound Cruise - 12 Hrs"
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "101814423",
+      "productname": "Gem of the Sound cruise + Picnic Lunch (No transfers)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102548046",
+      "productname": "VAN 8-seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Day trip to Arrowtown and Glenorchy from Queenstown"
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102548046",
+      "productname": "VAN 8-seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Queenstown to Christchurch via Lake Tekapo"
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102548396",
+      "productname": "VAN 8-seater 10 Hour South Island charter - Christchurch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Christchurch City tour and Admission to International antartic Centre"
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102548391",
+      "productname": "Christchurch city/Hotel to Christchurch Airport - VAN 8-seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-03-02",
+      "checkout": "2026-03-04",
+      "category": "Hotel",
+      "productid": "100761500",
+      "productname": "VR Queen Street Hotel & Suites with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-04",
+      "checkout": "2026-03-07",
+      "category": "Hotel",
+      "productid": "101578408",
+      "productname": "Distinction Rotorua Hotel / Rydges Rotorua or similar with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-07",
+      "checkout": "2026-03-11",
+      "category": "Hotel",
+      "productid": "101469825",
+      "productname": "Heritage Queenstown /  Copthorne Queenstown Lakeview or similar with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-11",
+      "checkout": "2026-03-13",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

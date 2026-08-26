@@ -1,0 +1,93 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Gold Coast": "3"
+    },
+    {
+      "Melbourne": "2"
+    },
+    {
+      "Sydney": "2"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "3"
+    },
+    {
+      "New South Wales": "2"
+    },
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU35276",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536787",
+      "productname": "Vehicle for 6 hours for Melbourne City tour VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102171278",
+      "productname": "Car Hire - Melbourne",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Code ACRISS : PVAR\r\nClass : premium, van, automatic, a/c\r\nExample : kia carnival\r\n\r\nStation information\r\n\r\nPick-Up :\r\n19/05/2026 - 09:00\r\n\r\nMELBOURNE CITY\r\n89 FRANKLIN STREET\r\n3000 MELBOURNE,Australia\r\nContact: +61 (03) 86330000\r\n08:00 - 17:00\r\n\r\nReturn :\r\n21/05/2026 - 09:00\r\n\r\nMELBOURNE AIRPORT\r\nTERMINAL BUILDINGS\r\n3045 MELBOURNE,Australia\r\nContact: +61 (03) 92416800\r\n06:00 - 23:59\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 25 years old to rent selected vehicle\r\nTax 10.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\nPremium protection package. Excess amount : 825. AUD. Excess amount 58.61 AUD\r\nWindscreen, lights and tyres cover\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nUnlimited mileage\r\n\r\nTo be paid locally upon arrival :\r\n\r\nOne way 50.00 AUD for rental\r\nAdministration fee 1.75 AUD for rental\r\nAirport Surcharge 4.14 AUD for rental\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 30.75 AUD for rental\r\nRoad Side Assistance 12.30 AUD for rental"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47545604",
+      "productname": "Car Hire - Gold Coast",
+      "city": "Gold Coast",
+      "source": "Customised",
+      "comment": "Code ACRISS : PVAR\r\nClass : premium, van, automatic, a/c\r\nExample : kia carnival\r\n\r\nStation information\r\n\r\nPick-Up :\r\n21/05/2026 - 09:00\r\n\r\nGOLD COAST AIRPORT\r\nTERMINAL BUILDING\r\n4225 GOLD COAST,Australia\r\nContact: +61 (07) 55693370\r\n07:00 - 22:30\r\n\r\nReturn :\r\n24/05/2026 - 09:00\r\n\r\nGOLD COAST AIRPORT\r\nTERMINAL BUILDING\r\n4225 GOLD COAST,Australia\r\nContact: +61 (07) 55693370\r\n07:00 - 22:30\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 25 years old to rent selected vehicle\r\nTax 10.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\nPremium protection package. Excess amount : 825. AUD. Excess amount 117.19 AUD\r\nWindscreen, lights and tyres cover\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\nRoad Side Assistance 40.57 AUD for rental"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100062480",
+      "productname": "Warner Bros. Movie World Admission Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "102536641",
+      "productname": "Currumbin Wildlife Sanctuary - GENERAL ADMISSION",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "102537105",
+      "productname": "Blue Mountain Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102536827",
+      "productname": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

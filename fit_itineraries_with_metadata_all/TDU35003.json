@@ -1,0 +1,209 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Sydney": "5"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "5"
+    }
+  ],
+  "quote_no": "TDU35003",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536033",
+      "productname": "Private transfer from Airport to Hotel including City tour 10 hours (21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Guide",
+      "productid": "102536544",
+      "productname": "Guide for the day",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102536546",
+      "productname": "Water Bottle per person * 2",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536854",
+      "productname": "Coach for 12 hours for Blue Mountains(21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Guide",
+      "productid": "102536544",
+      "productname": "Guide for the day",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "102536546",
+      "productname": "Water Bottle per person * 2",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536028",
+      "productname": "Coach for 12 hours for Port Stephen(21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Guide",
+      "productid": "102536544",
+      "productname": "Guide for the day",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100107850",
+      "productname": "DD4WL - 1 hr Sandboarding & 1.5 hr Dolphin Discover Cruise & Lunch",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "102536546",
+      "productname": "Water Bottle per person * 2",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536027",
+      "productname": "Coach for 12 hours for Hunter Valley(21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100575497",
+      "productname": "Tulloch Wines - Mystery Wine Tasting Experience with Local Cheese and Charcuterie",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Restaurant",
+      "productid": "102536546",
+      "productname": "Water Bottle per person * 2",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Restaurant",
+      "productid": "102536540",
+      "productname": "Asia/Western/Chinese 2 Course Lunch",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102544971",
+      "productname": "Sydney Value Twilight Cruise",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536032",
+      "productname": "Coach for Sydney Hotel to Airport(21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Restaurant",
+      "productid": "102536546",
+      "productname": "Water Bottle per person * 2",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-03-30",
+      "checkout": "2026-04-04",
+      "category": "Hotel",
+      "productid": "102548564",
+      "productname": "Ibis Styles Sydney Central with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    }
+  ]
+}

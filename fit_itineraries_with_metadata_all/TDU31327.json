@@ -1,0 +1,40 @@
+{
+  "days": "0",
+  "citys": [],
+  "states": [],
+  "quote_no": "TDU31327",
+  "quotestage": "Auto Rejected",
+  "products": [],
+  "hotels": [
+    {
+      "checkin": "2025-05-25",
+      "checkout": "2025-05-28",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-05-28",
+      "checkout": "2025-05-31",
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-05-31",
+      "checkout": "2025-06-03",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

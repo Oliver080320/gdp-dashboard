@@ -1,0 +1,178 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Gold Coast": "2"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "4"
+    },
+    {
+      "Queensland": "2"
+    }
+  ],
+  "quote_no": "TDU33894",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536810",
+      "productname": "Sedan (up to 2 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536622",
+      "productname": "SHOWBOAT DINNER CRUISE WITH 3-COURSE INDIAN SET MENU & SHOW",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102537105",
+      "productname": "Blue Mountain Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536811",
+      "productname": "Sedan (up to 2 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47543847",
+      "productname": "Self Drive Car - Gold Coast",
+      "city": "Gold Coast",
+      "source": "Customised",
+      "comment": "Car : Cupra formentor\r\n\r\nStation information\r\n\r\nPick-Up :\r\n18/12/2025 - 09:00\r\n\r\nGOLD COAST AIRPORT\r\nTERMINAL BUILDING\r\n4225 GOLD COAST,Australia\r\nContact: +61 (07) 55693370\r\n07:00 - 22:30\r\n\r\nReturn :\r\n21/12/2025 - 09:00\r\n\r\nGOLD COAST AIRPORT\r\nTERMINAL BUILDING\r\n4225 GOLD COAST,Australia\r\nContact: +61 (07) 55693370\r\n07:00 - 22:30\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 25 years old to rent selected vehicle\r\nTax 10.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\nTo be paid to the Tour Operator :\r\nWindscreen, lights and tyres cover\r\nPremium protection package. Excess amount : 0.01 AUD\r\nMedium protection package. Excess amount : 0.01 AUD\r\nBasic protection package. Excess amount : 0.01 AUD\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\nRoad Side Assistance 39.59 AUD for rental\r\n\r\n\r\n"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536753",
+      "productname": "Melbourne Airport to Melbourne City Hotel Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100004088",
+      "productname": "Melbourne Skydeck - General Admission (Entry ticket)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102536722",
+      "productname": "Great Ocean Road Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "102536725",
+      "productname": "Phillip Island Penguin Parade Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536754",
+      "productname": "Melbourne City Hotel to Melbourne Airport Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-12-15",
+      "checkout": "2025-12-18",
+      "category": "Hotel",
+      "productid": "100536754",
+      "productname": "Hilton Sydney with breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-18",
+      "checkout": "2025-12-21",
+      "category": "Hotel",
+      "productid": "100108232",
+      "productname": "Hilton Surfers Paradise Hotel & Residences with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-21",
+      "checkout": "2025-12-24",
+      "category": "Hotel",
+      "productid": "100866465",
+      "productname": "Oakwood Premier Melbourne with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

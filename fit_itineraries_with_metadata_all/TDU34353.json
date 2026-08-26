@@ -1,0 +1,264 @@
+{
+  "days": "11",
+  "citys": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Paihia": "2"
+    },
+    {
+      "Queenstown": "6"
+    },
+    {
+      "Rotorua": "2"
+    },
+    {
+      "Wanaka": "1"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "7"
+    },
+    {
+      "Auckland": "4"
+    },
+    {
+      "Bay of Plenty": "2"
+    },
+    {
+      "Northland": "2"
+    }
+  ],
+  "quote_no": "TDU34353",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547790",
+      "productname": " Auckland 10 hour private charter - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Auckland-Paihia Full Day - Private transfer"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102547743",
+      "productname": "Auckland 10 hour charter - (Van max 4 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Paihia Full Day - Private transfer"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100728030",
+      "productname": "Fullers GreatSights - Hole in the Rock Dolphin Cruise Ticket",
+      "city": "Paihia",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "100989709",
+      "productname": "PVT Trasfer Bay of Island (Paihia)- Auckland - Max 6-10 Pax",
+      "city": "Paihia",
+      "source": "TDU",
+      "comment": "Paihia-Auckland Full Day - Private transfer"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "47544404",
+      "productname": "Wētā Workshop Unleashed Tour",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "  Explore 3 movie projects imagined by our crew and discover how we bring big screen concepts to life\r\n\r\n  Step into our creative world and discover our workshop process as if mid-production\r\n\r\n  Journey through our favourite genres—fantasy, sci-fi and horror—inspired by a career working on incredible blockbusters\r\n\r\n  Play, touch and marvel with tonnes of mind-bending practical effects as movie magic comes to life before your eyes\r\n\r\n  Meet out-of-this-world creatures, robots and dinosaurs, larger-than-life characters and galactic spacecraft"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547698",
+      "productname": "AUCKLAND CBD TO ROTORUA CBD (Van max 4 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102547755",
+      "productname": "Rotorua 10 hour charter - (Van max 4 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Rotorua Sightseeing Full Day - Private transfer"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100815941",
+      "productname": "Te Ra + Haka (Guided Tour & Cultural performance) Day Time",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102547975",
+      "productname": "Agrodome Farm Show",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102547808",
+      "productname": "Polynesian spa -Family Pools",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102547696",
+      "productname": "ROT AIRPORT - ROTO CBD (Van max 4 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548036",
+      "productname": "Queenstown Airport to Queenstown city - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102548045",
+      "productname": "VAN 4 seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Queenstown-Milford Sound-Queenstown Full Day - Private transfer"
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102547867",
+      "productname": "Air Milford - One way fly back",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102548045",
+      "productname": "VAN 4 seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Queenstown Sightseeing Full Day - Private Transfer"
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "102544648",
+      "productname": "Hydro Attack Individual Shark Ride",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102548045",
+      "productname": "VAN 4 seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Queenstown-Wanaka-Queenstown Full Day - Private transfer"
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100734833",
+      "productname": "Puzzling World | Entry Tickets - illusion Room+ The Great Maze",
+      "city": "Wanaka",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "47544402",
+      "productname": "Farm Experience Ticket",
+      "city": "Wanaka",
+      "source": "Customised",
+      "comment": "Our self-guided tours are a great way to explore the farm, discover our lavender production, play garden games and meet our resident animals... all while taking in the delightful floral fragrances. Have fun with the countless photo opportunities and take in the colourful seasonal vistas"
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102548045",
+      "productname": "VAN 4 seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Queenstown Sightseeing Full Day - Private Transfer"
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "102548157",
+      "productname": "Real NZ - TSS Earnslaw Cruise",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102548037",
+      "productname": "Queenstown city  to Queenstown Airport - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Queenstown Hotel to Queenstown Airport - Transfer"
+    }
+  ],
+  "hotels": []
+}

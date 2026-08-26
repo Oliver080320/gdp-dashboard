@@ -1,0 +1,179 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Christchurch": "3"
+    },
+    {
+      "Franz Josef": "2"
+    },
+    {
+      "Queenstown": "3"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "3"
+    },
+    {
+      "Western Australia": "3"
+    },
+    {
+      "West Coast": "2"
+    }
+  ],
+  "quote_no": "TDU35225",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548386",
+      "productname": "Christchurch Airport to Christchurch city/Hotel - VAN 4 Seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102548387",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - VAN 4 Seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100728689",
+      "productname": "Kiwirailways - TranzAlpine Train : Scenic Train Christchurch - Greymouth",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "100960260",
+      "productname": "South Island Coach - Disposal",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": "Private transfer from Greymouth to Franz josef"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "100960260",
+      "productname": "South Island Coach - Disposal",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": "Private Transfer from Franz josef to Queenstown"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102548045",
+      "productname": "VAN 4 seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Full Day Milford Sound Cruise - 12 Hrs"
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "101814423",
+      "productname": "Gem of the Sound cruise + Picnic Lunch (No transfers)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548045",
+      "productname": "VAN 4 seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Full Day Queenstown Sightseeings"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102536532",
+      "productname": "60 MINUTE JET BOAT RIDE",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548045",
+      "productname": "VAN 4 seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Private Transfer from Queenstown to Christchurch via Lake Tekapo"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548387",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - VAN 4 Seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-05-04",
+      "checkout": "2026-05-05",
+      "category": "Hotel",
+      "productid": "101357096",
+      "productname": "Fable Christchurch Hotel with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-05-05",
+      "checkout": "2026-05-06",
+      "category": "Hotel",
+      "productid": "102548228",
+      "productname": "Scenic Hotel Franz Josef Glacier",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-05-06",
+      "checkout": "2026-05-09",
+      "category": "Hotel",
+      "productid": "100943818",
+      "productname": "Hilton Queenstown Resort & Spa with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-05-09",
+      "checkout": "2026-05-10",
+      "category": "Hotel",
+      "productid": "101357096",
+      "productname": "Fable Christchurch Hotel with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

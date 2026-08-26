@@ -1,0 +1,177 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Hamilton Island": "1"
+    },
+    {
+      "Melbourne": "5"
+    },
+    {
+      "Sydney": "6"
+    },
+    {
+      "Whitsundays": "1"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "6"
+    },
+    {
+      "Victoria": "5"
+    },
+    {
+      "Queensland": "2"
+    }
+  ],
+  "quote_no": "TDU36018",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536767",
+      "productname": "Melbourne Airport to Melbourne City Hotel SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536771",
+      "productname": "Vehicle for 4 hours for Melbourne City tour SUV (up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536776",
+      "productname": "Vehicle for 12 hours to Melbourne City tour & Phillip Island SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102537169",
+      "productname": "Moonlit Sanctuary - ADMISSION",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100107207",
+      "productname": "Penguin Parade - Underground Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536773",
+      "productname": "Vehicle for 6 hours for Melbourne City tour SUV (up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536778",
+      "productname": "Vehicle for 12 hours to Great Ocean Road SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536768",
+      "productname": "Melbourne City Hotel to Melbourne Airport SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536818",
+      "productname": "SUV (up to 3 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102536702",
+      "productname": "Sydney Opera House - 1 HOUR MOBILITY ACCESS TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536822",
+      "productname": "SUV (up to 3 pax) Sydney City Tour (Up to 4 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536819",
+      "productname": "SUV (up to 3 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "102000277",
+      "productname": "Great Barrier Reef - Full Day",
+      "city": "Whitsundays",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "47546098",
+      "productname": "Journey to the Heart",
+      "city": "Hamilton Island ",
+      "source": "Customised",
+      "comment": "Example Itineray\r\nReturn scenic helicopter flight over Whitehaven Beach, Hill Inlet, Whitsunday Island, Hook Island and Heart Reef\r\nExclusive use of the Heart Reef Pontoon with a select few guests\r\nGlass bottom boat tour of Heart Reef\r\nAll snorkelling equipment\r\nChampagne and water\r\nComplimentary hotel transfers (selected hotels only)"
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102536818",
+      "productname": "SUV (up to 3 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102536819",
+      "productname": "SUV (up to 3 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

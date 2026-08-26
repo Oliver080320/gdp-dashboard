@@ -1,0 +1,230 @@
+{
+  "days": "11",
+  "citys": [
+    {
+      "Cairns": "3"
+    },
+    {
+      "Melbourne": "3"
+    },
+    {
+      "Sydney": "6"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "6"
+    },
+    {
+      "Queensland": "3"
+    },
+    {
+      "Victoria": "3"
+    }
+  ],
+  "quote_no": "TDU36028",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47546204",
+      "productname": "Car Hire - Melbourne",
+      "city": "Melbourne",
+      "source": "Customised",
+      "comment": "Code ACRISS : PVAR\r\nClass : premium, van, automatic, a/c\r\nExample : Kia carnival or Similar\r\n\r\nStation information\r\n\r\nPick-Up :\r\n05/07/2026 - 10:00\r\n\r\nMELBOURNE AIRPORT\r\nTERMINAL BUILDINGS\r\n3045 MELBOURNE,Australia\r\nContact: +61 (03) 92416800\r\n06:00 - 23:59\r\n\r\nReturn :\r\n08/07/2026 - 07:00\r\n\r\nMELBOURNE AIRPORT\r\nTERMINAL BUILDINGS\r\n3045 MELBOURNE,Australia\r\nContact: +61 (03) 92416800\r\n06:00 - 23:59\r\n\r\nRate conditions : (1)\r\nDriver must be at least 25 years old to rent selected vehicle\r\nTax 10.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\nPremium protection package. Excess amount : 825. AUD. Excess amount 117.19 AUD\r\nWindscreen, lights and tyres cover\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 106.74 AUD for rental\r\nRoad Side Assistance 40.57 AUD for rental\r\ninsurance.PREMPLUS 351.79 AUD for rental. Excess amount : 957.00 AUD"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102549138",
+      "productname": "Phillip Island Nature Parks - Penguins Premium",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "*UPDATE FOR 06 JULY 2026*\r\n\r\n*Phillip Island Nature Parks - Penguins Premium*\r\n\r\n*Confirmation Number: #1299681*\r\n\r\nTime: 16:30 PM\r\n\r\n\r\nAddress: 2115 Phillip Island Rd, Cowes VIC 3922, Australia\r\nPhone: +61 35952 2038\r\n\r\n\r\n2 x Adults (16+ yrs)\r\n1 x Child (12-15yrs)\r\n\r\n\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100543919",
+      "productname": "Koala Conservation Reserve : Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "*UPDATE FOR 06 JULY 2026*\r\n\r\n*Koala Conservation Reserve: Entry Ticket*\r\n*Confirmed: #1299691*\r\n\r\nSupplier Call: +61 359512800\r\n\r\nLocation:1810 Phillip Island Rd, Rhyll VIC 3923\r\n\r\nOpening Hours: 10 AM to 5 PM \r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102536719",
+      "productname": "12 Apostles London Bridge (45 km 16 minutes)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102549692",
+      "productname": "Private Transfer from Cairns Airport to Alamanda Palm Cove by Lancemore VAN (up to 6 pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102549693",
+      "productname": "Private Transfer from Reef Fleet Terminal to Alamanda Palm Cove by Lancemore VAN (up to 6 pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100096749",
+      "productname": "Sunlover Reef Cruises  - 10 Mins Scenic Heli + Moore Reef (No Transfers)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Check-in Requirements:\r\nCheck-in & collection of boarding passes required 08:45 -09:45 at the Sunlover Cruises desk inside the Reef Terminal at Cairns Marina.\r\nBoarding shall be denied without presentation of Sunlover Cruises issued pass.\r\nPassengers failing to check-in by 09:45 may miss final boarding.\r\n"
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100096746",
+      "productname": "Sunlover - Introductory Scuba Dive",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102549693",
+      "productname": "Private Transfer from Reef Fleet Terminal to Alamanda Palm Cove by Lancemore VAN (up to 6 pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102549692",
+      "productname": "Private Transfer from Cairns Airport to Alamanda Palm Cove by Lancemore VAN (up to 6 pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102549695",
+      "productname": "Private Transfer from Sydney Airport to Blue Mountain Hotel - VAN (up to 6 pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102549697",
+      "productname": "Private Trasfer from Blue Mountain to Scenic World - Point to point VAN (up to 6 pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Located at 1 Violet Street, Katoomba\r\n\r\nBy car\r\nWe are 90-minutes by car (around 100km) from the centre of Sydney (the M4 motorway and the Great Western Highway).\r\n\r\nPark in our free multi-storey car park. Please note that the maximum clearance is 2m.\r\n\r\n\r\nFor an adventure like nowhere else, experience Scenic World at your own pace. From the world's steepest railway to the iconic Scenic Skyway and Cableway, from sandstone cliff tops to lush rainforest, explore it all with an Unlimited Discovery Pass. Leave to explore the National Park and come back in.\r\n\r\nEpic rides, endless nature.\r\nDescend into the Jamison Valley on the world's steepest railway.\r\nWander along boardwalks through an ancient rainforest.\r\nTravel between the clifftops for one-of-a-kind views of the Three Sisters and Katoomba Falls.\r\nThen do it all again - your pass gives you unlimited rides before we close.\r\nExplore at your own pace - leave and come back on the same day!"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102549697",
+      "productname": "Private Trasfer from Blue Mountain to Scenic World - Point to point VAN (up to 6 pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102549698",
+      "productname": "Private Transfer from Blue Mountain to Sydney City VAN (up to 6 pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "47546205",
+      "productname": "Car Hire - Sydney",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": "Code ACRISS : PVAR\r\nClass : premium, van, automatic, a/c\r\nExample : kia carnival or Similar\r\n\r\nStation information\r\n\r\nPick-Up :\r\n14/07/2026 - 09:00\r\n\r\nSYDNEY CITY\r\nPULLMAN HOTEL / 26-36 COLLEGE ST\r\n2010 SYDNEY,Australia\r\nContact: +61 (02) 82559050\r\nEmail: scott.birchall@europcar.com\r\n08:00 - 17:00\r\n\r\nReturn :\r\n17/07/2026 - 06:00\r\n\r\nSYDNEY AIRPORT\r\nALL TERMINAL BUILDINGS\r\n2020 SYDNEY,Australia\r\nContact: +61 (02) 92079400\r\n06:00 - 23:00\r\n\r\nRate conditions : (1)\r\nDriver must be at least 25 years old to rent selected vehicle\r\nTax 10.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\nPremium protection package. Excess amount : 825. AUD. Excess amount 117.19 AUD\r\nWindscreen, lights and tyres cover\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nUnlimited mileage\r\n\r\nTo be paid locally upon arrival :\r\n\r\nOne way 50.00 AUD for rental\r\nAdministration fee 1.75 AUD for rental\r\nAirport Surcharge 4.14 AUD for rental\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 92.22 AUD for rental\r\nRoad Side Assistance 35.05 AUD for rental\r\ninsurance.PREMPLUS 303.95 AUD for rental. Excess amount : 957.00 AUD"
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "102549536",
+      "productname": "Whale Watching - 2.5hr Discovery Cruise from Darling Harbour",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Confirmation Number: #359333157\r\n--- --- ---\r\n\r\nduration: 2.5 Hours\r\ncancellation_summary: 48 hours for non NRMA members and 24 hours for NRMA members\r\nmeeting_point: Check in at Fantasea Cruising, Aquarium Wharf Darling Harbour\r\npricing:  \r\ndescription: Experience the annual humpback whale migration on a 2.5hr Fantasea whale watching cruise departing from Sydney Harbour. After leaving the harbour, the vessel travels along the coastline where whales are commonly sighted during the migration season.\r\n\r\n Our experienced crew provide informative commentary about humpback whale behaviour, migration patterns and the surrounding marine environment.\r\n\r\nThe vessel offers both indoor seating and outdoor viewing areas, allowing guests to comfortably enjoy the experience while watching for whales, dolphins and other marine wildlife.\r\nhighlights: - Depart from Darling Harbour Aquarium Wharf \r\n- Spacious viewing areas for whale watching \r\n- Informative commentary throughout the cruise\r\n- Comfortable indoor and outdoor seating \r\n- Opportunity to observe whales during their migration\r\ncheck_in_details: Please check in at least 15 minutes prior to departure.\r\nspecial_requirements: Children must be accompanied by an adult at all times."
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "102539469",
+      "productname": "Bondi Surf Lesson",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Tour",
+      "productid": "101344985",
+      "productname": "Sydney Highlights- 15 Minutes",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "*UPDATE FOR 16 JULY 2026*\r\n\r\n*Sydney Highlights- 15 Minutes*\r\n*Confirmed:360614567*\r\n\r\nCheck-In Time: 09:30 AM \r\n\r\nDeparture Time: 10:00 AM\r\n\r\nSydney Seaplanes: +61 293882802\r\n\r\n\r\nLocation: Sydney Seaplanes\r\nRose Bay, New South Wales 2029\r\n"
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Grand Hyatt Melbourne",
+      "city": "Melbourne",
+      "checkin": "2026-07-05",
+      "checkout": "2026-07-08",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Alamanda Palm Cove by Lancemore | Palm Cove (Cairns)",
+      "city": "Cairns",
+      "checkin": "2026-07-08",
+      "checkout": "2026-07-11",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Echoes Boutique Hotel",
+      "city": "Sydney",
+      "checkin": "2026-07-11",
+      "checkout": "2026-07-13",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Hilton Sydney | Sydney",
+      "city": "Sydney",
+      "checkin": "2026-07-13",
+      "checkout": "2026-07-17",
+      "source": "Self-Booked"
+    }
+  ]
+}

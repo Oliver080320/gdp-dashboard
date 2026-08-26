@@ -1,0 +1,235 @@
+{
+  "days": "10",
+  "citys": [
+    {
+      "Brisbane": "1"
+    },
+    {
+      "Gold Coast": "3"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Queensland": "4"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU36744",
+  "quotestage": "Created",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536781",
+      "productname": "Melbourne Airport to Melbourne City Hotel VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47546376",
+      "productname": "Car Hire - Melbourne ",
+      "city": "Melbourne",
+      "source": "Customised",
+      "comment": "Code ACRISS : FFBR\r\nClass : fullsize,suv,4wd,auto,a/c\r\nExample : ford everest or Similar \r\n\r\nStation information\r\n\r\nPick-Up :\r\n31/08/2026 - 09:00\r\n\r\nMELBOURNE CITY\r\n89 FRANKLIN STREET\r\n3000 MELBOURNE,Australia\r\nContact: +61 (03) 86330000\r\n08:00 - 17:00\r\n\r\nReturn :\r\n01/09/2026 - 09:00\r\n\r\nMELBOURNE CITY\r\n89 FRANKLIN STREET\r\n3000 MELBOURNE,Australia\r\nContact: +61 (03) 86330000\r\n08:00 - 17:00\r\n\r\nPremium protection package. Excess amount : 1100. AUD. Excess amount 84.17 AUD\r\nWindscreen, lights and tyres cover\r\nMedium protection package. Excess amount : 1100.00 AUD\r\nBasic protection package. Excess amount : 1100.00 AUD\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival:\r\n\r\ninsurance.SNOW-COV 30.75 AUD for rental\r\nRoad Side Assistance 12.30 AUD for rental\r\ninsurance.PREMPLUS 97.14 AUD for rental\r\nUnsealed Road Cover: Allows the use of all wheel drive vehicles to be driven on gazetted roads. 24.60 AUD for rental\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536790",
+      "productname": "Vehicle for 12 hours Melbourne City tour & Phillip Island Van (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102543351",
+      "productname": "MCG Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536782",
+      "productname": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537032",
+      "productname": "Brisbane Airport to Surfers Paradise Hotel -  6 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102537022",
+      "productname": "Surfers Paradise Hotel to Movie world (RETURN) -  6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102537021",
+      "productname": "Surfers Paradise Hotel to Seaworld (RETURN) -  6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102537033",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport  - 6 SEATER VAN",
+      "city": "Gold coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536826",
+      "productname": "VAN (up to 6 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536832",
+      "productname": "VAN (up to 6 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536828",
+      "productname": "VAN (up to 6 pax) Sydney Showboat return ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "102536622",
+      "productname": "SHOWBOAT DINNER CRUISE WITH 3-COURSE INDIAN SET MENU & SHOW",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102537105",
+      "productname": "Blue Mountain Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102536827",
+      "productname": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-08-30",
+      "checkout": "2026-09-03",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-09-03",
+      "checkout": "2026-09-07",
+      "category": "Hotel",
+      "productid": "100377457",
+      "productname": "Voco Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-09-07",
+      "checkout": "2026-09-10",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

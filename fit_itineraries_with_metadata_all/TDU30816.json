@@ -1,0 +1,78 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Gold Coast": "2"
+    },
+    {
+      "Melbourne": "4"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "4"
+    },
+    {
+      "Queensland": "2"
+    }
+  ],
+  "quote_no": "TDU30816",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100004236",
+      "productname": "ROO Pass - Return Brisbane Airport Transfers with 2 Theme Park",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "SIC",
+      "productid": "100100310",
+      "productname": "SIC - Transfer from CBD Hotel to Melbourne Airport",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "101836189",
+      "productname": "Melbourne Magic: City Discovery + Penguin Parade Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100681248",
+      "productname": "GOR - Great Ocean Road Small Group Eco tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "100100310",
+      "productname": "SIC - Transfer from CBD Hotel to Melbourne Airport",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

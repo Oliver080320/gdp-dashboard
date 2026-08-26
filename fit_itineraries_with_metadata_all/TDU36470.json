@@ -1,0 +1,129 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Brisbane": "1"
+    },
+    {
+      "Gold Coast": "3"
+    },
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "4"
+    },
+    {
+      "New South Wales": "3"
+    }
+  ],
+  "quote_no": "TDU36470",
+  "quotestage": "Created",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537010",
+      "productname": "Brisbane Airport to Surfers Paradise Hotel - SEDAN ",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "100101246",
+      "productname": "SIC - Return Transfer to Movie World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "100004254",
+      "productname": "SIC - Return Transfer to Sea World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537011",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport - SEDAN ",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536810",
+      "productname": "Sedan (up to 2 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536811",
+      "productname": "Sedan (up to 2 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2027-01-01",
+      "checkout": "2027-01-04",
+      "category": "Hotel",
+      "productid": "102548580",
+      "productname": "Hilton Surfers Paradise with Breakfast",
+      "city": "Gold coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2027-01-04",
+      "checkout": "2027-01-06",
+      "category": "Hotel",
+      "productid": "102548549",
+      "productname": "Hilton Sydney with breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

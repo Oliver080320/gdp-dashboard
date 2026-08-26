@@ -1,0 +1,130 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Melbourne": "1"
+    },
+    {
+      "Sydney": "1"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "1"
+    },
+    {
+      "Victoria": "1"
+    }
+  ],
+  "quote_no": "TDU30107",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100004155",
+      "productname": "Sydney Cricket Ground",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100004190",
+      "productname": "Oz Jet Boating Sydney Thrill Ride- 30 Mins Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100004176",
+      "productname": "Bridge Climb - Ultimate Day Climb - 3 hours 30mins",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100004088",
+      "productname": "Melbourne Skydeck - General Admission (Entry ticket)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100004088",
+      "productname": "Melbourne Skydeck - General Admission (Entry ticket)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100087509",
+      "productname": "Sir Stamford at Circular Quay with breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100087509",
+      "productname": "Sir Stamford at Circular Quay with breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100087509",
+      "productname": "Sir Stamford at Circular Quay with breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100087509",
+      "productname": "Sir Stamford at Circular Quay with breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100087509",
+      "productname": "Sir Stamford at Circular Quay with breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100087509",
+      "productname": "Sir Stamford at Circular Quay with breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    }
+  ]
+}

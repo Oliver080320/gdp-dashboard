@@ -1,0 +1,219 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Christchurch": "3"
+    },
+    {
+      "Lake Tekapo": "1"
+    },
+    {
+      "Mount Cook": "1"
+    },
+    {
+      "Queenstown": "3"
+    },
+    {
+      "Rotorua": "4"
+    }
+  ],
+  "states": [
+    {
+      "Bay of Plenty": "4"
+    },
+    {
+      "Auckland": "3"
+    },
+    {
+      "Otago": "3"
+    },
+    {
+      "Western Australia": "3"
+    },
+    {
+      "Canterbury": "1"
+    },
+    {
+      "New South Wales": "1"
+    }
+  ],
+  "quote_no": "TDU34601",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547780",
+      "productname": "Auckland Airport to Auckland city - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47545852",
+      "productname": "Car Hire - Auckland",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "Code ACRISS : PFAR\r\nClass : premium , suv, automatic\r\nExample : ford everest\r\n\r\nStation information\r\n\r\nPick-Up :\r\n21/05/2026 - 09:00\r\n\r\nAUCKLAND CITY\r\n73 SHORTLAND STREET\r\n1010 AUCKLAND,New Zealand\r\nContact: +64 (09) 3795080\r\n08:00 - 16:00\r\n\r\nReturn :\r\n24/05/2026 - 17:00\r\n\r\nAUCKLAND AIRPORT\r\nAUCKLAND INTERNATIONAL TERMINAL\r\n2150 AUCKLAND,New Zealand\r\nContact: +64 (09) 2750066\r\n00:00 - 02:00\r\n06:00 - 23:59\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 25 years old to rent selected vehicle\r\nTax 15.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\nPremium protection package. Excess amount : 862. NZD. Excess amount 146.79 NZD\r\nWindscreen, lights and tyres cover\r\nOne way\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 32.20 NZD for rental\r\nRoad Side Assistance 52.90 NZD for rental"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101780824",
+      "productname": "Redwood - Nightlights (Fast Pass)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Ticket valid for one entry for your booked date and time.\r\nPlease note that the booking is confirmed for 8:40 PM, as the last entry time for the Redwood Nightlights is 9:00 PM that day.\r\nWe advise arriving 10-15 mins before your booked time to allow for car parking, finding the Fast Pass check-in etc.\r\nCheck in will only be allowed 5 mins before your booked time slot.\r\nTreewalk will endeavour to have guests on the walk within 20 mins of their booked time. However, this is not guaranteed, as there are factors outside of our control that may affect the number of guests on to the walk.\r\nIf you require a stroller, please be aware that this might slow down your entry onto the walk as we have a limited number of strollers available and these are first come, first served for all Treewalk ticket holders requiring one.\r\nGet directions: https://7h8vfvd6.r.us-west-2.awstrack.me/L0/https:%2F%2Fwww.google.com%2Fmaps%2Fsearch%2F%3Fapi=1%26query=Redwoods%2520Treewalk,%25201%2520Long%2520Mile%2520Road%2FT%C4%ABtokorangi%2520Drive%2520(access%2520off%2520Tarawera%2520Road),%2520Whakarewarewa,%2520Rotorua%25203010,%2520New%2520Zealand/1/0101019e3f5b832f-6a815744-7b67-4e13-b715-98d77806defd-000000/gmUS81v3oJDDrp129TgHpi33PXc=474\r\n\r\nRef - 105818595"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "101433452",
+      "productname": "Hobbiton Movie Set Tour - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Check-in: 12:20 pm\r\nTour Details: 12:40 pm Hobbiton Movie Set Signature Tour\r\nBooking Reference | Agent Reference: 3481789 | TDU34601\r\nDate: Friday 22nd May 2026\r\nPax: 4 x Adults"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102544702",
+      "productname": "Agrodome Farm Experience",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Friday, May 22, 2026 9:30 AM\r\nStarts 09:30 Friday, 22 May 2026\r\nAddress 141 Western Road, Ngongotahā, Rotorua Bay of Plenty 3010 New Zealand\r\n\r\nSpecial Requirements\r\nRejected booking fields\r\nFirst Name: ARULMO ZH\r\nLast Name: TAMILMAN l \r\nFirst Name: MUGILAN \r\nLast Name: ARULM0ZHI\r\nFirst Name: THILAGAVATHI\r\nLast Name: NAMBI\r\nFirst Name: AKILAN \r\nLast Name: ARULM0ZHI \r\nSpecial Requirements: \r\n\r\nHIJQDF7TMQ-CJ-UUE"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "101178633",
+      "productname": "Skyline Rotorua - Gondola & 3 Luge",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Address\r\n178 Fairy Springs Road, Rotorua Bay of Plenty 3015 New Zealand"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101378393",
+      "productname": "Ultimate Canopy Tour",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "*UPDATE FOR 23 MAY 2026*\r\n\r\n*Ultimate Canopy Tour*\r\nConfirmed:174598\r\n\r\nCheck-in Time: 09:45 AM\r\n\r\nTour Time: 10:00 AM\r\n\r\nDuration: 3 Hours\r\n\r\nAll experiences start at our base: 147 Fairy Springs Road, Rotorua\r\n\r\nSupplier Call: +6473431001\r\n\r\nPlease complete your Health and Safety form found HERE https://checkin.ibisnz.com/PreArrival?system=canopyt&nxID=HIK6GD5VKI-3Q-MCQ\r\nYour booking is for: 4x Adult\r\nIf you are differently abled or have a medical condition that may affect your experience, please contact us prior to your tour.\r\n\r\nAs the organiser, please make sure yourself and all participants are aware of the risk involved with this experience and the restrictions. These can be found on our website here https://book.canopytours.co.nz/safety.\r\nIt is a requirement to wear covered in shoes.\r\nIt is a requirement to wear all safety equipment supplied by Rotorua Canopy Tours including; full body harness and helmet.\r\nAll participants need to be able to:\r\n- Raise both knees to hip height to land comfortably and safely on platforms.\r\n- Walk on an uneven trail with tree roots, small inclines and declines, and soft ground for up to an hour in length in case we needed to evacuate the forest.\r\n- Walk up six flights of stairs comfortably to complete and enjoy all features on the experience.\r\nWeather\r\nWe operate in almost all-weather conditions. It is incredible in the rain so don't worry if rain is expected when you're flying!\r\nHigh winds and gusts can affect tours and the presence of thunder and lightning near the forest. Rotorua Canopy Tours reserves the right to cancel any tour due to weather conditions, hazard identification, and events beyond our control that will interfere with the safe operation of the business.\r\nIf the weather conditions cause a change to your tour time, we will contact you as soon as possible. We will offer you these options: delay your departure if the weather looks to improve, re-book for another date, put your credit on a voucher to enjoy any other time, or give you a full refund.\r\nPhotos & Videos\r\nYou are welcome to bring mobile phones, small cameras, and Go Pros on the experience to capture your own footage. Customer photos taken on tour will be provided to guests free of charge. Guides will take pictures to the best of their ability. As many factors can affect photo quality, including lighting and weather conditions, which can be challenging, we cannot guarantee the quality of these images.\r\nRotorua Canopy Tours reserves the right to use any recording and images for promotional purposes without reward. Rotorua Canopy Tours may use photos of customers for promotional purposes.\r\n\r\nWe require all guests to complete the above Health and Safety form before the Tour. Please share this email with other participants coming with you to complete their Health and Safety form too. It is important all guests are aware of the risks and hazards of our experience.\r\n\r\n\r\nVoucher reference: Turtle Down Under1 (TDU34601)"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "*UPDATE FOR 23 MAY 2026*\r\n\r\n*Te Ra Guided Experience Ticket*\r\n\r\n*Confirmed:1228482*\r\n\r\nCheckIn Time: 20 Hemo Road, Whakarewarewa, Rotorua 3010, New Zealand\r\n\r\nConfirmed:1228482\r\n\r\nSupplier Call: +64 7348 9047\r\n\r\nShared Te Rā Tour Time: 14:00pm\r\n\r\n"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102547810",
+      "productname": "Polynesian spa - Lake View Private Pool",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "*Polynesian spa - Lake View Private Pool*\r\n\r\n*Confirmed:126872i/ B# 287717*\r\n\r\nCHeckIn Location:1000 Hinemoa Street, Lakeside, Rotorua 3010, New Zealand\r\n\r\nSupplier Call: +6473481328\r\n\r\n\r\nB# 287717 Lake View Private Pool\r\n\r\n23 May 2026 5:45 PM\r\n\r\n1x 2 Adults (Choose 1 Unit for minimum 2 Adults), 2x Lake View Extra adult-Max 4 extra Adults"
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "*UPDATE FOR 24 MAY 2026*\r\n\r\n\r\n*Waitomo GlowWorm Caves - Admission Ticket*\r\n*Confirmed: 4132707*\r\n\r\nPlease arrive 30 mins prior to departure at 39 Waitomo Village Road, Waitomo Caves. \r\n \r\nBy receiving this confirmation, you are agreeing to our terms and conditions as below: \r\nhttps://www.waitomo.com/terms-and-conditions. \r\n\r\nSupplier Call: +6478788228 \r\n\r\nChecking Location: 39 Waitomo Village Road, Waitomo "
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548038",
+      "productname": "Queenstown Airport to Queenstown city - VAN 8-seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "102547828",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch return Glenorchy Air (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "*UPDATE FOR 25 MAY 2026*\r\n\r\nMilford Sound Nature Coach and Cruise with Picnic Lunch return GlenOrchy Air (Ex Queenstown)\r\n*Confirmed: 1282842*\r\n\r\n\r\nACCOMMODATION / PICKUP TIME\r\n\r\nHoliday Inn Express Queenstown [W/USBS] at 7:05 AM\r\n\r\nPICK-UP DETAILS\r\n\r\nMake your way to the Upper Stanley Street Bus Stop, where you will be collected by your Southern Discoveries coach. Please be ready at the bus stop 10 minutes before your pickup time listed above.\r\n\r\nSupplier: +64 3441 1137\r\n\r\nvegetarian picnic lunch\r\n\r\n"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "47545853",
+      "productname": "Car Hire - Queenstown ",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": "Code ACRISS : PFAR\r\nClass : premium , suv, automatic\r\nExample : ford everest\r\n\r\nStation information\r\n\r\nPick-Up :\r\n26/05/2026 - 09:00\r\n\r\nQUEENSTOWN AIRPORT\r\nTERMINAL BUILDING\r\n9349 QUEENSTOWN,New Zealand\r\nContact: +64 (03) 4425887\r\n08:00 - 21:30\r\n\r\nReturn :\r\n30/05/2026 - 18:00\r\n\r\nCHRISTCHURCH AIRPORT\r\nCHRISTCHURCH INTERNATIONAL TERMINAL\r\n1225 CHRISTCHURCH,New Zealand\r\nContact: +64 (03) 3579202\r\n00:00 - 01:30\r\n07:00 - 23:59\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 25 years old to rent selected vehicle\r\nTax 15.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\nPremium protection package. Excess amount : 862. NZD. Excess amount 183.48 NZD\r\nWindscreen, lights and tyres cover\r\nOne way\r\nUnlimited mileage\r\n\r\nTo be paid locally upon arrival :\r\n\r\nPremium Station Surcharge (example: Airport station) (free of charge)\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 40.25 NZD for rental\r\nRoad Side Assistance 66.13 NZD for rental"
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "102549628",
+      "productname": "Alpine Stargazing Experience-Lake Tekapo",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": "*UPDATE FOR 26 MAY 2026*\r\n\r\n*Alpine Stargazing Experience-Lake Tekapo*\r\n*Confirmed: RK5C1CP*\r\n\r\n*Pickup Time: 08:15 PM*\r\n\r\nCheck-In Location: Kiwi Treasures (Lake Tekapo\r\nInformation Centre), 12 Rapuwai\r\nLane, Lake Tekapo 7999, New\r\nZealand\r\n\r\nPlease remember to dress to the seasonal conditions, our tours operate in an alpine environment and the weather can\r\nchange quickly, you will want to wear or bring with you:\r\nGloves\r\nBeanie Hat\r\nWarm coat / jacket\r\nLong Pants (No shorts)\r\nFlat comfortable closed-toe shoes & warm socks\r\nWarm down jackets are available to use whilst you are on the tour, please note these are only available in adult sizes,\r\nchildren will need to come appropriately dressed.\r\n\r\nSupplier Call: +64 27900 0335\r\n\r\n\r\n"
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "101385155",
+      "productname": "HCL5 -Alpine Vista",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": "Please ensure you are at Glentanner Park (Adjacent to the Glentanner Park Centre) 30 minutes before your scheduled departure time and give us a call 1 hour before your scheduled flight time to check the weather with us.\r\n\r\nPlease meet us at: The Helicopter Line, Mount Cook\r\nGlentanner Park, South Island 7999\r\n\r\nCheck In closes 30 minutes prior to departure time.\r\n\r\nPlease call us for a weather check 1 hour prior to your flight departure to confirm the flight status on 0064 3 435 1801.\r\n\r\nThis is a reminder for the Scenic Flight that you have booked with us tomorrow.\r\n\r\nAny arrival later than your check-in time, your flight will automatically be cancelled. Should you fail to check-in on time, or notify us of changes less than 24-hours prior to departure, your credit card will be debited with the total amount of the booked activity.\r\n\r\nPlease call us if you foresee that you will be late for your check-in. Our staff will assist in rescheduling your flight for a later time or day pending availability.\r\n\r\nA reminder that the following items are prohibited: Any form of bag or satchel, power bank, gloves, caps, scarves, loose items, gimbals, selfie sticks, iPads, drones & dangerous goods. Please ensure these items are left behind, or, they can be stored securely in our office. Make sure you are wearing appropriate footwear, all shoes must be enclosed.\r\n\r\nFor any queries, call us on 03 435 1801 or come see us in office directly.\r\n\r\nImportant Information:\r\n- Ensure you have contacted our Mount Cook office before 5.00pm the day before your scheduled departure to reconfirm booking details and flight status. (International 0064 3 435 1801 or NZ toll free with a NZ sim 0800 650 651)\r\n- To avoid disappointment please let us know if a passenger's weight changes from time of booking. If your actual weight at check in is 15kg (33lb) or greater than your declared weight, you may need to be rescheduled and would be subject to flight availability.\r\n- Get in touch with us if your contact details have changed or need updating from time of booking.\r\n- Double check your check in time to make sure you don’t miss us.\r\n- This flights departs from the Glentanner Airport.\r\n\r\nPlease note you may have to start travelling before the weather check. The Glentanner Airport is approx. 1.5 hours drive from Tekapo, 1 hour from Twizel and 30 minutes from the Aoraki Mount Cook Village.\r\n\r\nWhat to bring:\r\n- Warm clothing - jacket.\r\n- Comfortable and sturdy shoes.\r\n- Sunglasses and sunscreen.\r\n- Phone and camera (please make sure large cameras are on a strap).\r\n\r\nWhat to leave behind:\r\n- Bags.\r\n- Selfie sticks and I-pads are not permitted on our aircraft.\r\n- Loose clothing and scarves.\r\n- Dangerous goods.\r\n\r\nPlease leave these items locked in your car. We have a small space behind our desk you can leave items however all items are left at owner’s own risk.\r\n\r\nWe encourage you to read our risk disclosure, safety information and cancellation policy’s here\r\nhttps://www.helicopter.co.nz/terms-and-conditions\r\n\r\nAll flights require a minimum number of passengers for departures. Bookings may be accepted for numbers less than the required minimum number on the basis that bookings will be coordinated to achieve minimum numbers. All flights are subject to weather conditions and may be rescheduled or cancelled.\r\n\r\nContact details:\r\n+64 3 435 1801\r\nmountcook@helicopter.co.nz\r\nhttps://www.helicopter.co.nz/\r\n\r\nDeparting Airport : GLENTANNER PARK\r\nRisk Disclosure: Yes\r\nDo you have your own car?: Yes - Self Drive\r\nCountry of Origin: Other"
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102546568",
+      "productname": "Evening Penguin Tour",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Booking #349599332\nEvening Penguin Tour\nThursday, 28 May 2026\n4 Adults\nARULMO ZH TAMILMAN l\nContact Name\noperations@turtledownunder.com.au\nEmail\n9841042012\nPhone\nView full info » https://fareharbor.com/embeds/book/pohatu/items/262666/booking/2ce45090-37b5-467c-b488-77210192303b/?language=en-au\n\nConfirmation Number: #349599332\n\nduration: 3 hours\nmin_age: 2\ngroup_size: Maximum 12 per guide\ndescription: Pōhatu is the largest Australasian Little Penguin colony on mainland New Zealand.\n\nThis is a wonderful option for people who wish to take part in our monitoring program and learn more, in-depth, about our conservation efforts. This gives you great insight into the life of a penguin and an opportunity to see the birds up close.\n\nFirst, you will set off with a walk around the colony to monitor nesting sites and make sure that our little penguins are doing well. Then, you will have the opportunity to spot some undisturbed from our hides, socializing on the water with our binoculars and our telescope, and at dusk a likelihood of some returning to shore. We depart before it gets too dark and leave it for the penguins to do their thing without us in their way.\nwhat_is_included: - 4WD transportation from Akaroa by 4WD minibus to and from Pōhatu bay on some of Banks Peninsula back country roads,\n- Welcome by rare sheep breeds that can be hand-fed,\n- A conservation walk and talk within the penguin habitat,\n- Monitoring of penguin nesting homes to check on the colony,\n- With camouflage gear and through binoculars and scope, watch penguin(s) in the middle of the bay, preening, resting and socializing,\n- A likelihood of some birds coming ashore just under the hides as it gets darker\nwhat_to_bring: - Good walking shoes or boots with good grip soles that can cope with a bit of mud in wet conditions.\nThe track can be demanding for some and can be slippery in wet conditions. We do our best to have a well formed track in good condition as far as the viewing hides that most people can cope with.\n- Bring warm clothing (some additional camouflage clothing will be provided).\n- Binoculars. Although we provide some, you might want to bring your own as we might not have one per person.\nfaqs: - How many penguins will I be able to see?\nIf we operate Evening Penguin Tours it is because there are penguins in the area, so you will be guaranteed to at least see them in their nesting sites. During the breeding season, there is a very high chance of seeing penguins coming ashore. \n- When is the best time to see penguins?\nThe best time for penguin viewing is the breeding season from the end of August to December. You can see moulting adults in January and February, but starting the end of February through early April, we do NOT have penguins. There are also some windows of excellent viewing opportunities from mid-April to September when the birds return periodically from the sea.\nPlease get in touch if you would like to find out what is happening in the colony or visit the table mentioned above.\n \n- I know that the Evening Penguin Safari departure time depends on sunset, but what is the approximate departure time?\nTypically, we depart 2.5 hours before sunset. This will vary depending on the time of year. See below for departure time ranges."
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "102280377",
+      "productname": "Hanmer Springs - Private Thermal Pools - 30 Minutes",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "The International Antarctic Centre is open from 9am till 4:30pm, your arrival can be anytime between our opening hours. We do recommend allowing 2 – 3 hours to experience everything and therefore advise arriving no later than 2:30pm.\n\nReservation Number: 41532\nActivity: General Admission\nDate: Saturday, May 30, 2026 at 12:00 PM\n\nInternational Antarctic Centre\n38 Orchard Road, Christchurch Airport\nChristchurch 8053\n03 357 0519\nhttps://www.iceberg.co.nz/\nreservations@iceberg.co.nz\n\nNumber of Passengers: 4 adults, 0 children\n\nPassenger Details:\nARULMO ZH TAMILMAN l +91 9841042012\nMUGILAN ARULM0ZHI +91 9841042012\nTHILAGAVATHI NAMBI +91 9841042012\nAKILAN ARULM0ZHI +91 9841042012\n\nOPTIONS: 4x Adult \nIncludes Storm Experience, Penguin Rescue, 4D Theatre, Antarctic Gallery, HD Theatre & Hägglunds Field Trip.\nPlease allow for 2-3 hours to explore the entire centre"
+    }
+  ],
+  "hotels": []
+}

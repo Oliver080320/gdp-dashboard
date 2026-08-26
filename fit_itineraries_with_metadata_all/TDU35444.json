@@ -1,0 +1,284 @@
+{
+  "days": "10",
+  "citys": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Christchurch": "3"
+    },
+    {
+      "Franz Josef": "2"
+    },
+    {
+      "Queenstown": "2"
+    },
+    {
+      "Rotorua": "3"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Bay of Plenty": "3"
+    },
+    {
+      "Western Australia": "3"
+    },
+    {
+      "Otago": "2"
+    },
+    {
+      "West Coast": "2"
+    }
+  ],
+  "quote_no": "TDU35444",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548126",
+      "productname": "Auckland Airport to Auckland CBD Hotel Minibus (11-Seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102547744",
+      "productname": "Auckland 10 hour charter - (Van max 10 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Auckland City tour and Admission to SKy Tower Observation Deck"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102547756",
+      "productname": "Rotorua 10 hour charter - (Van max 10 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Te Po Combo and Farm Show from Rotorua"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101328850",
+      "productname": "Te Pō combo (Guided experience + Indigenous Evening Experience Guided Tour + Haka Dance + Hangi Dinner)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102547975",
+      "productname": "Agrodome Farm Show",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547756",
+      "productname": "Rotorua 10 hour charter - (Van max 10 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Rotorua to Auckland + Sky Tower Observation Deck and All blcak experience"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "47545638",
+      "productname": "All Blacks Experience - English Tour",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "Please allow 1 to 1.5 hours for your visit, and arrive 15 mins before your departure time to allow for check in and collect your interactive wristband.\r\n\r\nYour time at the All Blacks Experience will connect you to Aotearoa through our unique Maori culture and the spirit of our iconic teams, the All Blacks and Black Ferns. Hear from legends of the game, feel the energy in the changing sheds, and confront the formidable Haka, where you’ll experience the spine-tingling power of their performances."
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548127",
+      "productname": "Auckland CBD Hotel to Auckland Airport Minibus (11-Seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548392",
+      "productname": "Christchurch Airport to Christchurch city/Hotel - Sprinter 14-seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548393",
+      "productname": "Christchurch city/Hotel to Christchurch Airport - Sprinter 14-seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Christchurch Hotel to Christchurch Train station"
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100728689",
+      "productname": "Kiwirailways - TranzAlpine Train : Scenic Train Christchurch - Greymouth",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "100960260",
+      "productname": "South Island Coach - Disposal",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": "Private Transfer from Greymouth to Franz josef"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "100960260",
+      "productname": "South Island Coach - Disposal",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": "Private Transfer from Franz josef to Queenstown"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "101385288",
+      "productname": "HLF4 -Twin Glacier",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "101359749",
+      "productname": "Coach & Cruise Tour- dep. Queenstown (includes picnic lunch)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102548047",
+      "productname": "Sprinter 14-seater 10 Hour South Island charter- Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Queenstown to Christchurch via Tekapo"
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102548393",
+      "productname": "Christchurch city/Hotel to Christchurch Airport - Sprinter 14-seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-05-18",
+      "checkout": "2026-05-19",
+      "category": "Hotel",
+      "productid": "100753969",
+      "productname": "Crowne Plaza Auckland  with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-05-19",
+      "checkout": "2026-05-21",
+      "category": "Hotel",
+      "productid": "100813351",
+      "productname": "Distinction Rotorua Hotel & Conference Centre with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-05-21",
+      "checkout": "2026-05-22",
+      "category": "Hotel",
+      "productid": "100753969",
+      "productname": "Crowne Plaza Auckland  with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-05-22",
+      "checkout": "2026-05-23",
+      "category": "Hotel",
+      "productid": "101518793",
+      "productname": "Distinction Christchurch Hotel with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-05-23",
+      "checkout": "2026-05-24",
+      "category": "Hotel",
+      "productid": "102548228",
+      "productname": "Scenic Hotel Franz Josef Glacier",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-05-24",
+      "checkout": "2026-05-27",
+      "category": "Hotel",
+      "productid": "100813769",
+      "productname": "Copthorne Hotel and Resort Queenstown Lakefront with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-05-27",
+      "checkout": "2026-05-28",
+      "category": "Hotel",
+      "productid": "101518793",
+      "productname": "Distinction Christchurch Hotel with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

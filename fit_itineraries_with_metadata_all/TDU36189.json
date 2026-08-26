@@ -1,0 +1,210 @@
+{
+  "days": "10",
+  "citys": [
+    {
+      "Christchurch": "3"
+    },
+    {
+      "Franz Josef": "2"
+    },
+    {
+      "Greymouth": "1"
+    },
+    {
+      "Queenstown": "5"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "5"
+    },
+    {
+      "West Coast": "3"
+    },
+    {
+      "Western Australia": "3"
+    }
+  ],
+  "quote_no": "TDU36189",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548036",
+      "productname": "Queenstown Airport to Queenstown city - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102548045",
+      "productname": "VAN 4 seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Queenstown to Te Anau via Arrowtown "
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102548045",
+      "productname": "VAN 4 seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Te Anau pickup & Drop off to Queenstown"
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102548123",
+      "productname": "Milford Sound Nature Cruise with Picnic lunch (no transfer)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "SIC",
+      "productid": "100509237",
+      "productname": "GSZQNWHO Queenstown to Franz Josef",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "101385293",
+      "productname": "HLF5- Neve Discoverer",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "100509231",
+      "productname": "GSWHOGRM Franz Josef to Greymouth",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100735725",
+      "productname": "Kiwirailways - TranzAlpine Train Ticket : Scenic Train Greymouth - Christchurch",
+      "city": "Greymouth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102548386",
+      "productname": "Christchurch Airport to Christchurch city/Hotel - VAN 4 Seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Christchurch Station to Hotel "
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "101566033",
+      "productname": "City Sightseeing - Morning tour inc International Antarctic  Centre with Hagglund (SIC)",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Minimum 04 pax required to confirm"
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "100509152",
+      "productname": "GS300C Mount Cook Day Tour: Christchurch to Christchurch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102548387",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - VAN 4 Seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-09-05",
+      "checkout": "2026-09-07",
+      "category": "Hotel",
+      "productid": "102548631",
+      "productname": "Rendezvous Heritage Hotel Queenstown with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-09-07",
+      "checkout": "2026-09-08",
+      "category": "Hotel",
+      "productid": "100947688",
+      "productname": "Kingsgate Hotel Te Anau with Breakfast",
+      "city": "Te Anau",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-09-08",
+      "checkout": "2026-09-09",
+      "category": "Hotel",
+      "productid": "102548631",
+      "productname": "Rendezvous Heritage Hotel Queenstown with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-09-09",
+      "checkout": "2026-09-11",
+      "category": "Hotel",
+      "productid": "102548921",
+      "productname": "Scenic Hotel Franz Josef Glacier with Breakfast",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-09-11",
+      "checkout": "2026-09-14",
+      "category": "Hotel",
+      "productid": "101357096",
+      "productname": "Fable Christchurch Hotel with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

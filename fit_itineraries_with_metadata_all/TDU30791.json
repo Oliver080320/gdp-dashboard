@@ -1,0 +1,290 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Cairns": "4"
+    },
+    {
+      "Gold Coast": "4"
+    },
+    {
+      "Melbourne": "3"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "8"
+    },
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "3"
+    }
+  ],
+  "quote_no": "TDU30791",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100099555",
+      "productname": "Private Transfer from Melbourne Airport to Melbourne CBD Hotel - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "100681264",
+      "productname": "CITY -  Melbourne City Discovery Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100004392",
+      "productname": "MCG Tour only",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100004088",
+      "productname": "Melbourne Skydeck - General Admission (Entry ticket)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "100189733",
+      "productname": "Phillip Island 10 Hours - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100543905",
+      "productname": "Maru Koala and Animal Park - COMBINED : ALL DAY PASS ENTRY TICKET",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100728627",
+      "productname": "Phillip Island Chocolate Factory - Admission",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "100099565",
+      "productname": "Private Transfer from Melbourne CBD Hotel to Melbourne Airport - Minibus (Upto 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102286289",
+      "productname": "Private Transfer from Sydney CBD Hotel to Sydney Airport - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "101265963",
+      "productname": "Blue Mountain Experience - Full Day Tour (SIC)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100019154",
+      "productname": "Big Bus Discover - 24 hour Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100004148",
+      "productname": "Sydney Opera House Tour - 1 hour Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102286287",
+      "productname": "Private Transfer from Sydney Int Airport to Sydney CBD Hotel - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "100102961",
+      "productname": "Private Transfer from Cairns Airport to Hotel - VAN ( 4 - 7 PAX)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "100665170",
+      "productname": "Sunlover - Moore Reef Full Day Tour Ex Fitzroy Island",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "100096836",
+      "productname": "CKB or 484 - Classic Kuranda ex Cairns (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "SIC",
+      "productid": "100096960",
+      "productname": "SIC - Cairns Hotel to Cairns Airport",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "100004249",
+      "productname": "Private Transfer from Brisbane Airport to Gold Coast Hotel | Upto 06 PAX |",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "SIC",
+      "productid": "100101246",
+      "productname": "SIC - Return Transfer to Movie World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100019145",
+      "productname": "Best of Both Worlds Packages (Movie + Sea World)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "SIC",
+      "productid": "100004254",
+      "productname": "SIC - Return Transfer to Sea World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "100416635",
+      "productname": "Private Transfer from Gold Coast Hotel to Gold Coast Airport | Upto 06 PAX |",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-02-13",
+      "checkout": "2025-02-17",
+      "category": "Hotel",
+      "productid": "101107199",
+      "productname": "Ibis Styles Sydney Central with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-02-28",
+      "checkout": "2025-03-03",
+      "category": "Hotel",
+      "productid": "100894022",
+      "productname": "Mercure Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-03-05",
+      "checkout": "2025-03-08",
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-03-12",
+      "checkout": "2025-03-16",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

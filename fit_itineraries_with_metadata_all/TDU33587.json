@@ -1,0 +1,103 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Cairns": "2"
+    },
+    {
+      "Gold Coast": "2"
+    },
+    {
+      "Melbourne": "2"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "4"
+    },
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU33587",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536767",
+      "productname": "Melbourne Airport to Melbourne City Hotel SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536768",
+      "productname": "Melbourne City Hotel to Melbourne Airport SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536926",
+      "productname": "Exemplar (1-3 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536926",
+      "productname": "Exemplar (1-3 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102537017",
+      "productname": "Gold coast Airport to Surfers Paradise Hotel - 6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102537018",
+      "productname": "Surfers Paradise Hotel to Gold coast Airport - 6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Travellodge hotel Melbourne Docklands",
+      "city": "Melbourne",
+      "checkin": "2025-10-27",
+      "checkout": "2025-10-30",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Rydges esplanade resort cairns",
+      "city": "Cairns",
+      "checkin": "2025-10-30",
+      "checkout": "2025-11-02",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Novotel surfers paradise",
+      "city": "Gold Coast",
+      "checkin": "2025-11-02",
+      "checkout": "2025-11-07",
+      "source": "Self-Booked"
+    }
+  ]
+}

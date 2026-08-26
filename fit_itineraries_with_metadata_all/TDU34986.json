@@ -1,0 +1,249 @@
+{
+  "days": "14",
+  "citys": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Christchurch": "2"
+    },
+    {
+      "Mount Cook": "2"
+    },
+    {
+      "Queenstown": "5"
+    },
+    {
+      "Rotorua": "2"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "5"
+    },
+    {
+      "Auckland": "4"
+    },
+    {
+      "Canterbury": "3"
+    },
+    {
+      "Bay of Plenty": "2"
+    },
+    {
+      "Western Australia": "2"
+    }
+  ],
+  "quote_no": "TDU34986",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547780",
+      "productname": "Auckland Airport to Auckland city - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "102547884",
+      "productname": "BB1 Auckland City Revealed",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102536539",
+      "productname": "Auckland Museum - entry ticket",
+      "city": "auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102547985",
+      "productname": "Waiheke Eastern Explorer + Walkup ferry",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100509104",
+      "productname": "GS11HW: Hobbiton & Waitomo Experience (Auckland to Rotorua)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102544856",
+      "productname": "The Hell's Gate Mud Bath & Spas",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102547696",
+      "productname": "ROT AIRPORT - ROTO CBD (Van max 4 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548036",
+      "productname": "Queenstown Airport to Queenstown city - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "101359749",
+      "productname": "Coach & Cruise Tour- dep. Queenstown (includes picnic lunch)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "101541862",
+      "productname": "Skyline Gondola (Ticket only)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "102548476",
+      "productname": "NZONE SKYDIVE 15,000ft",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100898368",
+      "productname": "Gibbston Valley Wines - Winery Tour with Transport",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "102548477",
+      "productname": "KAWARAU BRIDGE BUNGY",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "SIC",
+      "productid": "102547911",
+      "productname": "Queenstown to Mt Cook (one way) Tour",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "47545504",
+      "productname": "Indoor Guided Star Show Galactic Journey",
+      "city": "Mount Cook",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "101385155",
+      "productname": "HCL5 -Alpine Vista",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "101075617",
+      "productname": "GLACIER EXPLORER  - Mount Cook",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "SIC",
+      "productid": "102547946",
+      "productname": "GL72 Mount Cook-Tekapo-Christchurch",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Tour",
+      "productid": "100792256",
+      "productname": "LT08A -  Kaikoura Whale Watch including lunch - SIC",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Transfers",
+      "productid": "102548387",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - VAN 4 Seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

@@ -1,0 +1,158 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Christchurch": "1"
+    },
+    {
+      "Franz Josef": "1"
+    },
+    {
+      "Queenstown": "3"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Otago": "3"
+    },
+    {
+      "West Coast": "1"
+    },
+    {
+      "Western Australia": "1"
+    }
+  ],
+  "quote_no": "TDU34127",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548034",
+      "productname": "Queenstown Airport to Queenstown city - Sedan/SUV",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "100509237",
+      "productname": "GSZQNWHO Queenstown to Franz Josef",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "SIC",
+      "productid": "102548467",
+      "productname": "Franz Josef to Christchurch",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548385",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - Sedan/SUV",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102547776",
+      "productname": "Auckland Airport to Auckland city - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "102547927",
+      "productname": "24RED Explorer Bus 24-hour Hop On/Hop Off Pass ",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102547777",
+      "productname": "Auckland city to Auckland Airport -Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-01-27",
+      "checkout": "2026-01-29",
+      "category": "Hotel",
+      "productid": "101469825",
+      "productname": "Heritage Queenstown /  Copthorne Queenstown Lakeview or similar with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-01-29",
+      "checkout": "2026-01-30",
+      "category": "Hotel",
+      "productid": "102548228",
+      "productname": "Scenic Hotel Franz Josef Glacier",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-01-30",
+      "checkout": "2026-01-31",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-01-31",
+      "checkout": "2026-02-02",
+      "category": "Hotel",
+      "productid": "100761500",
+      "productname": "VR Queen Street Hotel & Suites with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

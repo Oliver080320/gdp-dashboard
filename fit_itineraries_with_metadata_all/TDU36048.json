@@ -1,0 +1,56 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Queenstown": "3"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "3"
+    }
+  ],
+  "quote_no": "TDU36048",
+  "quotestage": "Created",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548036",
+      "productname": "Queenstown Airport to Queenstown city - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102548037",
+      "productname": "Queenstown city  to Queenstown Airport - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-10-24",
+      "checkout": "2026-10-27",
+      "category": "Hotel",
+      "productid": "102548631",
+      "productname": "Rendezvous Heritage Hotel Queenstown with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

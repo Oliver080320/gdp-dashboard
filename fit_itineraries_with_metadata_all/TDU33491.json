@@ -1,0 +1,261 @@
+{
+  "days": "16",
+  "citys": [
+    {
+      "Cairns": "4"
+    },
+    {
+      "Hobart": "4"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "4"
+    },
+    {
+      "Whitsundays": "2"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "6"
+    },
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Tasmania": "4"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU33491",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536781",
+      "productname": "Melbourne Airport to Melbourne City Hotel VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536722",
+      "productname": "Great Ocean Road Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102536725",
+      "productname": "Phillip Island Penguin Parade Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536782",
+      "productname": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102537248",
+      "productname": "Whitsunday Islands & Whitehaven Beach - AM or PM",
+      "city": "Whitsundays",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "102000564",
+      "productname": "Whitehaven & Hill Inlet Chill & Grill - Full Day",
+      "city": "Whitsundays",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "47543507",
+      "productname": "Hobart Airport to Hobart Hotel - VAN (Upto 6 Pax)",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "100172066",
+      "productname": "Tours Tasmania - Wineglass Bay & Freycinet National Park",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "100172067",
+      "productname": "Tours Tasmania - Port Arthur, Richmond & Tasman Peninsula",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "47543509",
+      "productname": "Hobart Hotel to Hobart Airport - VAN (Upto 6 Pax)",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536936",
+      "productname": "Exemplar (4-7 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "102537361",
+      "productname": "Classic Kuranda Ex Cairns CKB",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "12",
+      "category": "Tour",
+      "productid": "100096406",
+      "productname": "FULL DAY GREEN ISLAND REEF CRUISE - FDBC PAK 4 CRUISE - Admission ticket only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102536936",
+      "productname": "Exemplar (4-7 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102536826",
+      "productname": "VAN (up to 6 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Attraction",
+      "productid": "100004214",
+      "productname": "Cluster 4:4 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "15",
+      "category": "Tour",
+      "productid": "102537105",
+      "productname": "Blue Mountain Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "16",
+      "category": "Transfers",
+      "productid": "102536827",
+      "productname": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-12-18",
+      "checkout": "2025-12-21",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-21",
+      "checkout": "2025-12-24",
+      "category": "Hotel",
+      "productid": "100727517",
+      "productname": "Reef View Hotel - Garden View Room",
+      "city": "Hamilton Island",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-24",
+      "checkout": "2025-12-27",
+      "category": "Hotel",
+      "productid": "100679280",
+      "productname": "Hotel Grand Chancellor Hobart with Breakfast",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": "STANDARD CITY SIDE KING\r\n"
+    },
+    {
+      "checkin": "2025-12-27",
+      "checkout": "2025-12-30",
+      "category": "Hotel",
+      "productid": "100123958",
+      "productname": "Pacific Hotel Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-30",
+      "checkout": "2026-01-02",
+      "category": "Hotel",
+      "productid": "100107261",
+      "productname": "Novotel Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

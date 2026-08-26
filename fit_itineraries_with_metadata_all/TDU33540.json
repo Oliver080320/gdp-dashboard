@@ -1,0 +1,203 @@
+{
+  "days": "8",
+  "citys": [
+    {
+      "Auckland": "1"
+    },
+    {
+      "Christchurch": "2"
+    },
+    {
+      "Queenstown": "3"
+    },
+    {
+      "Rotorua": "3"
+    }
+  ],
+  "states": [
+    {
+      "Bay of Plenty": "3"
+    },
+    {
+      "Otago": "3"
+    },
+    {
+      "Western Australia": "2"
+    },
+    {
+      "Auckland": "1"
+    }
+  ],
+  "quote_no": "TDU33540",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47543569",
+      "productname": "Car Hire – North Island",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "Day 1 Pick-Up => Auckland Airport 09:00\r\nDay 4 Return => Rotorua Airport 14:00\r\nVehicle Type => PVAR – Kia Carnival 8 seater or similar\r\nDriver’s age => 26+\r\n\r\n****************************************************************************\r\n\r\nPortal rate based on 16-19/Mar 2026 => 884.40 NZD + 10% buffer = 972.84 NZD"
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101032931",
+      "productname": "Waimangu Volcanic Valley Self-Guided Walk",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102544702",
+      "productname": "Agrodome Farm Experience",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101780824",
+      "productname": "Redwood - Nightlights (Fast Pass)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "101433452",
+      "productname": "Hobbiton Movie Set Tour - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47543570",
+      "productname": "Car Hire – South Island",
+      "city": "Christchurch",
+      "source": "Customised",
+      "comment": "Day 4 Pick-Up => Queenstown Airport 20:00\r\nDay 9 Return => Christchurch Airport 20:00\r\nVehicle Type => PVAR – Kia Carnival 8 seater or similar\r\nDriver’s age => 26+\r\n\r\n\r\n****************************************************************************\r\n\r\nPortal rate based on 19-24/Mar 2026 => 1105.50 NZD + 10% Buffer = 1216.05 NZD"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100898367",
+      "productname": "Gibbston Valley Winery Tour - Self  Drive",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102548123",
+      "productname": "Milford Sound Nature Cruise with Picnic lunch (no transfer)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "101378157",
+      "productname": "Punting on the Avon (30 mins / Shared basis))",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-03-16",
+      "checkout": "2026-03-17",
+      "category": "Hotel",
+      "productid": "100761500",
+      "productname": "VR Queen Street Hotel & Suites with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-17",
+      "checkout": "2026-03-19",
+      "category": "Hotel",
+      "productid": "100813351",
+      "productname": "Distinction Rotorua Hotel & Conference Centre with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-19",
+      "checkout": "2026-03-23",
+      "category": "Hotel",
+      "productid": "101469825",
+      "productname": "Heritage Queenstown /  Copthorne Queenstown Lakeview or similar with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-23",
+      "checkout": "2026-03-24",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

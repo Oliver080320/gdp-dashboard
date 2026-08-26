@@ -1,0 +1,160 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Cairns": "3"
+    },
+    {
+      "Melbourne": "3"
+    },
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "3"
+    },
+    {
+      "Queensland": "3"
+    },
+    {
+      "Victoria": "3"
+    }
+  ],
+  "quote_no": "TDU32643",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "102536961",
+      "productname": "Exemplar SIC Cairns City to Cairns Airport",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100096406",
+      "productname": "FULL DAY GREEN ISLAND REEF CRUISE - FDBC PAK 4 CRUISE - Admission ticket only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "SIC",
+      "productid": "102536961",
+      "productname": "Exemplar SIC Cairns City to Cairns Airport",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "SIC",
+      "productid": "100100309",
+      "productname": "SIC - Transfer from Melbourne Airport to Melbourne CBD Hotel",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102536732",
+      "productname": "Melbourne Magic: City Discovery + Penguin Parade Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "100100310",
+      "productname": "SIC - Transfer from CBD Hotel to Melbourne Airport",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-01-26",
+      "checkout": "2026-01-28",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-01-28",
+      "checkout": "2026-01-30",
+      "category": "Hotel",
+      "productid": "100123958",
+      "productname": "Pacific Hotel Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-01-30",
+      "checkout": "2026-02-02",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

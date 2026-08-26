@@ -1,0 +1,174 @@
+{
+  "days": "11",
+  "citys": [
+    {
+      "Auckland": "1"
+    },
+    {
+      "Christchurch": "1"
+    },
+    {
+      "Kaikoura": "1"
+    },
+    {
+      "Lake Tekapo": "1"
+    },
+    {
+      "Mount Cook": "1"
+    },
+    {
+      "Queenstown": "3"
+    },
+    {
+      "Rotorua": "3"
+    }
+  ],
+  "states": [
+    {
+      "Bay of Plenty": "3"
+    },
+    {
+      "Canterbury": "3"
+    },
+    {
+      "Otago": "3"
+    },
+    {
+      "Auckland": "1"
+    },
+    {
+      "Western Australia": "1"
+    }
+  ],
+  "quote_no": "TDU32601",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101433452",
+      "productname": "Hobbiton Movie Set Tour - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102547810",
+      "productname": "Polynesian spa - Lake View Private Pool",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100815941",
+      "productname": "Te Ra + Haka (Guided Tour & Cultural performance) Day Time",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101780824",
+      "productname": "Redwood - Nightlights (Fast Pass)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "102548123",
+      "productname": "Milford Sound Nature Cruise with Picnic lunch (no transfer)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "101094339",
+      "productname": "TSS Earnslaw with Walter Peak Farm and BBQ Lunch",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Attraction",
+      "productid": "101385146",
+      "productname": "HLC4 - Mount Cook- Mt.Cook & The Glaciers",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Tour",
+      "productid": "102543439",
+      "productname": "Tekapo Stargazing and Hot Pools",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "17",
+      "category": "Attraction",
+      "productid": "100797379",
+      "productname": "Whale Watch Kaikoura - Ocean Cabin",
+      "city": "Kaikoura",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "18",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

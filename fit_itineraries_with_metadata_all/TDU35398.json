@@ -1,0 +1,36 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Melbourne": "2"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU35398",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "102548787",
+      "productname": "Rochford Winery - Wine Tasting",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "ETA: 02:30 PM\r\n\r\nName :  Risho Mankovi\r\nDate: 28th Mar 2026\r\nPax Count: 04\r\nService: Rochford Wine Tasting"
+    },
+    {
+      "day": "43",
+      "category": "Attraction",
+      "productid": "102543351",
+      "productname": "MCG Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "We have booked these 4 adults on the 11.15am as our 11.00am tour was fully booked."
+    }
+  ],
+  "hotels": []
+}

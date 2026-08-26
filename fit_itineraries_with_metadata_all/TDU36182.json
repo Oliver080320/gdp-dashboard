@@ -1,0 +1,228 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Auckland": "2"
+    },
+    {
+      "Christchurch": "2"
+    },
+    {
+      "Franz Josef": "1"
+    },
+    {
+      "Queenstown": "3"
+    },
+    {
+      "Rotorua": "3"
+    }
+  ],
+  "states": [
+    {
+      "Bay of Plenty": "3"
+    },
+    {
+      "Otago": "3"
+    },
+    {
+      "Auckland": "2"
+    },
+    {
+      "Western Australia": "2"
+    },
+    {
+      "West Coast": "1"
+    }
+  ],
+  "quote_no": "TDU36182",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547776",
+      "productname": "Auckland Airport to Auckland city - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102547788",
+      "productname": "Auckland 10 hour private charter - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Transfer/flight to Rotorua + Hobbiton experience"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101433452",
+      "productname": "Hobbiton Movie Set Tour - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102547754",
+      "productname": "Rotorua 10 hour charter - (Sedan 2 pax)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Rotorua geothermal & Glowworm tour"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547682",
+      "productname": "ROT AIRPORT - ROTO CBD (Sedan 2 pax)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102548034",
+      "productname": "Queenstown Airport to Queenstown city - Sedan/SUV",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548044",
+      "productname": "Sedan/SUV 10 Hour South Island charter - Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Milford Sound cruise experience - 12 Hrs"
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "102548123",
+      "productname": "Milford Sound Nature Cruise with Picnic lunch (no transfer)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548044",
+      "productname": "Sedan/SUV 10 Hour South Island charter - Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Queenstown to Franz josef"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102549635",
+      "productname": "Private Transfer from Franz Josef to Christchurch-VAN ",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102548394",
+      "productname": "Sedan/SUV 10 Hour South Island charter - Christchurch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Christchurch orientation + Leisure evening"
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102548385",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - Sedan/SUV",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-09-15",
+      "checkout": "2026-09-16",
+      "category": "Hotel",
+      "productid": "100761500",
+      "productname": "VR Queen Street Hotel & Suites with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-09-16",
+      "checkout": "2026-09-18",
+      "category": "Hotel",
+      "productid": "102548846",
+      "productname": "Distinction Rotorua Hotel & Conference Centre with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-09-18",
+      "checkout": "2026-09-21",
+      "category": "Hotel",
+      "productid": "102548631",
+      "productname": "Rendezvous Heritage Hotel Queenstown with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-09-21",
+      "checkout": "2026-09-22",
+      "category": "Hotel",
+      "productid": "102548921",
+      "productname": "Scenic Hotel Franz Josef Glacier with Breakfast",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-09-22",
+      "checkout": "2026-09-24",
+      "category": "Hotel",
+      "productid": "101357096",
+      "productname": "Fable Christchurch Hotel with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

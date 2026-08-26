@@ -1,0 +1,295 @@
+{
+  "days": "14",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Christchurch": "4"
+    },
+    {
+      "Lake Tekapo": "1"
+    },
+    {
+      "Queenstown": "4"
+    },
+    {
+      "Rotorua": "3"
+    },
+    {
+      "Wanaka": "1"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "5"
+    },
+    {
+      "Western Australia": "4"
+    },
+    {
+      "Auckland": "3"
+    },
+    {
+      "Bay of Plenty": "3"
+    },
+    {
+      "New South Wales": "2"
+    }
+  ],
+  "quote_no": "TDU33244",
+  "quotestage": "Rejected After Confrmation QA pending",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548384",
+      "productname": "Christchurch Airport to Christchurch city/Hotel - Sedan/SUV",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101862072",
+      "productname": "Tram & Punting on the Avon combo",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "101565893",
+      "productname": "LT01C- Akaroa Day tour Incl Harbour Cruise",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "SIC",
+      "productid": "102548084",
+      "productname": "Christchurch to Tekapo SIC - One way",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Service IC9557\r\n\r\nDeparts\r\nChristchurch at 8:30am\r\nLocation - Outside Bus Interchange on Lichfield Street, near Colombo Street\r\n\r\nYour Departure Location is 10 mins (700m) walk from your Hotel !!!\r\n\r\nPlease be waiting at your Departure Location 10 mins prior your Departure Time !!!\r\n\r\nArrives\r\nTekapo at 12:05pm\r\nLocation - Outside Dark Sky Building, 1 Motuariki \r\n\r\nNo Transfers - Kindly make your own way to your Accomodation !!!\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100870581",
+      "productname": "Tekapo Springs - STAR GAZING TOUR  (No Transfer)",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": "Check In Time - 10:15 PM\r\nTime Slot - 10:45 PM \r\n\r\nSoak in the Stars Stargazing Tour - English commentary\r\n2x Premium Plus Adult\r\n======================================================\r\nWhat to wear:\r\n\r\nWarm shoes or boots.\r\nLayers of warm clothing (temperatures can drop to below zero throughout most of the year)\r\n\r\nWhat to bring:\r\n\r\nSwimwear (towels and bath robes are provided)\r\nWater bottle\r\nSandals/flip flops for the walk from the changing rooms to the hotpools.\r\n\r\nWhere to go:\r\n\r\nYou can find us at Tekapo Springs, located at the end of Lakeside Drive, look for the red lights.\r\nPlease park in the lower car park and follow the pathway up to the reception desk.\r\nIf you require the use of our disabled parking bays or have any mobility concerns, please contact our team before the start of your tour so we can direct and assist you.\r\n\r\n"
+    },
+    {
+      "day": "5",
+      "category": "SIC",
+      "productid": "47543380",
+      "productname": "Tekapo to Wanaka - SIC",
+      "city": "Lake Tekapo",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "100509226",
+      "productname": "GSWKAZQN Wanaka to Queenstown",
+      "city": "Wanaka",
+      "source": "TDU",
+      "comment": "Service GS9827\r\n\r\nDeparts\r\nWanaka at 2:40pm\r\nLocation - Lakefront Carpark, next to Public Toilets 100 Ardmore St.\r\n\r\nYour Departure Location is 04 mins (2.5km) drive from your Hotel !!!\r\n\r\nPlease be waiting at your Departure Location 10 mins prior your Departure Time !!!\r\n\r\nArrives \r\nQueenstown at 4:30pm\r\nLocation - Athol St in the middle of the carpark (all-day parking is NOT available at this carpark)\r\n\r\nNo Transfers - Kindly make your own way to your Accomodation  !!!"
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "101359749",
+      "productname": "Coach & Cruise Tour- dep. Queenstown (includes picnic lunch)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "102547769",
+      "productname": "Gondola & Dinner & 3 Luge",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Dinner Time - 09:15 PM\r\nAddress - 53 Brecon Street, Queenstown\r\n\r\nOperating Hours -\r\nGondola - 09:30 AM to 09:00 PM\r\nLuge - 10:00 AM to 07:00 PM\r\n\r\nGondola: The closing time above indicates latest time guests can board the Gondola allowing 1 hour at the top before returning back down.\r\n\r\nLuge: The closing time above indicates the latest time guests can begin their last run of the day.\r\n\r\nLuge tickets must be collected at least 1 hour before Luge tracks close. Please advise guests to ensure they have sufficient time to complete all activities within the same day of visit.\r\n\r\nNo Transfers - Kindly make your own way!!\r\n\r\n\r\n"
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Check In Time - 12:00 PM\r\nTour Time - 12:30 PM\r\nAddress - 3 Arthurs Point Road (Kindly Make your own way)\r\n\r\nLife Jackets are supplied and are mandatory on the jet boat.\r\nWarm clothing (jackets, beanies and gloves) essential in the winter, and a warm layer recommended during the summer and shoulder months. If you do have a Go Pro or similar-style camera, we allow head-mounted cameras only.\r\n\r\n\r\nThe only way to experience our Canyons, see their beauty and feel their power, is to come on a journey with us, the world’s most exciting jet boat ride. A unique combination of beauty and power, it’s an experience like no other, blending pristine natural landscape with wall to wall canyon action from start to finish!\r\n\r\nProudly owned by Ngāi Tahu, the Māori people of this land, our connection to the Kimiākau (Shotover River) goes back centuries. As the home of our tīpuna (ancestors), this place is part of us. Only we have access to the spectacular Shotover Canyons and no one knows this area like we do!\r\n\r\nNo Transfers - Kindly make your own way !!!\r\n"
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100898368",
+      "productname": "Gibbston Valley Wines - Winery Tour with Transport",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "PIckup time - 02:30 PM\r\nPickup location -Please meet at the Camp Street bus stop in the centre of Queenstown, opposite Ziptrek Ecotours\r\n\r\nYour pickup location is 12 min 900 m walk from your hotel !!\r\n\r\nPlease be waiting at your pickup location 10 mins prior to your pickup time !!\r\n\r\nPreferred Return Bus Times - 17:00 Return Bus"
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102548035",
+      "productname": "Queenstown city  to Queenstown Airport - Sedan/SUV",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102547682",
+      "productname": "ROT AIRPORT - ROTO CBD (Sedan 2 pax)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Attraction",
+      "productid": "100815941",
+      "productname": "Te Ra + Haka (Guided Tour & Cultural performance) Day Time",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Te Ra Time: 12:00 PM\r\nHaka Time: 01:30 PM\r\n\r\n"
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102547682",
+      "productname": "ROT AIRPORT - ROTO CBD (Sedan 2 pax)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102547682",
+      "productname": "ROT AIRPORT - ROTO CBD (Sedan 2 pax)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "12",
+      "category": "Attraction",
+      "productid": "101780824",
+      "productname": "Redwood - Nightlights (Fast Pass)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Check In time - 08:30 PM\r\nCheck In location - Address: 1 Long Mile Road/Tītokorangi Drive, Whakarewarewa, Rotorua, 3010\r\nTime Slot - 09:00 PM\r\n\r\nNo Transfers - Make your own way!!\r\n=====================================================\r\n- Arrival outside of the booked time slot will void priority entry, and entry will default to General Admission.\r\n- Please proceed to the Fast Pass queue outside Treewalk upon arrival. Do not join the General Admission queue.\r\n- Additionally, please allocate extra time for parking during peak periods such as summer, school and public holidays, and weekends.\r\n\r\n- Treewalk will endeavour to have guests on the walk within 20-minutes of their booked time. However, this is not guaranteed, as there are factors outside of Treewalk’s control that may affect the number of guests on to the walk\r\n\r\nRedwoods Nightlights™ is one of New Zealand’s top design led tourism experiences that features 34 exquisite lanterns designed by world-renowned designer and sustainability champion David Trubridge. Floating between 9-20 metres above the forest floor, this award-winning, eco-tourism walk is 700 metres long, spans across 28 suspension bridges and 27 platforms and takes about 40 minutes to complete. Perfect for those looking for things to do in Rotorua at night"
+    },
+    {
+      "day": "14",
+      "category": "Tour",
+      "productid": "100509125",
+      "productname": "GS48S Hobbiton Movie Set Tour (Rotorua to Auckland)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Summer Opening hours (October - April)\r\nMonday – Thursday 9.30am – 8pm (last entry 7.30pm)\r\nFriday – Sunday 9.30am – 10pm (last entry 9.30pm)\r\n\r\nSky Tower will be closing at 8pm (last entry 7.30pm) on Saturday 29 June for the Matariki Night Yoga in the Sky.\r\nPlease be advised that the Sky Tower may be closed from time to time due to adverse weather conditions.\r\n\r\nAddress: Victoria Street West, Auckland CBD, Auckland 1010, New Zealand\r\n"
+    },
+    {
+      "day": "15",
+      "category": "Attraction",
+      "productid": "102547986",
+      "productname": "Waiheke Wine & Dine",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "16",
+      "category": "Transfers",
+      "productid": "102547777",
+      "productname": "Auckland city to Auckland Airport -Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-12-05",
+      "checkout": "2025-12-08",
+      "category": "Hotel",
+      "productid": "101518793",
+      "productname": "Distinction Christchurch Hotel with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2025-12-08",
+      "checkout": "2025-12-09",
+      "category": "Hotel",
+      "productid": "100960640",
+      "productname": "Peppers Bluewater Resort Lake Tekapo with Breakfast",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": "Deluxe Lake View room"
+    },
+    {
+      "checkin": "2025-12-09",
+      "checkout": "2025-12-11",
+      "category": "Hotel",
+      "productid": "100734796",
+      "productname": "Edgewater Hotel - Lake Wanaka, New Zealand  with Breakfast",
+      "city": "Wanaka",
+      "source": "TDU",
+      "comment": "suite room with breakfast"
+    },
+    {
+      "checkin": "2025-12-11",
+      "checkout": "2025-12-15",
+      "category": "Hotel",
+      "productid": "101057968",
+      "productname": "QT Queenstown with breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2025-12-15",
+      "checkout": "2025-12-18",
+      "category": "Hotel",
+      "productid": "102548213",
+      "productname": "Pullman Rotorua with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2025-12-18",
+      "checkout": "2025-12-20",
+      "category": "Hotel",
+      "productid": "101885945",
+      "productname": "Fable Auckland, MGallery with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "days": "11",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Christchurch": "1"
+    },
+    {
+      "Mount Cook": "1"
+    },
+    {
+      "Picton": "1"
+    },
+    {
+      "Queenstown": "3"
+    },
+    {
+      "Rotorua": "1"
+    },
+    {
+      "Wellington": "3"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Otago": "3"
+    },
+    {
+      "Wellington": "3"
+    },
+    {
+      "Western Australia": "2"
+    },
+    {
+      "Bay of Plenty": "1"
+    },
+    {
+      "Canterbury": "1"
+    }
+  ],
+  "quote_no": "TDU33408",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47543410",
+      "productname": "Car Hire - Auckland",
+      "city": "Wellington",
+      "source": "Customised",
+      "comment": "Compact (Group D) CDAR\r\n(D) Kia Stonic or similar \r\n\r\n\r\nPick-up Location  (City, State, Airport Code or US Zip Code)\r\nAuckland Airport\r\nPickup Date & Time:\r\n04/05/2026  \r\n09:00\r\n\r\nReturn Location  (City, State, Airport Code or US Zip Code)\r\nWellington Inter Island Ferry Terminal \r\nReturn Date & Time:\r\n12/05/2026  \r\n12:30\r\n\r\nIncluded\r\nLocation Fee\r\nTotal Sales Tax\r\nMaximum Damage Waiver\r\nUnlimited Kilometers Included"
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102547985",
+      "productname": "Waiheke Eastern Explorer + Walkup ferry",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102536539",
+      "productname": "Auckland Museum - entry ticket",
+      "city": "auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100815941",
+      "productname": "Te Ra + Haka (Guided Tour & Cultural performance) Day Time",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "101360768",
+      "productname": "The National Kiwi Hatchery | National Kiwi Hatchery 45 minute guided",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100898542",
+      "productname": "Thermal Park & Lady Knox Geyser - Wai O Tapu - (Ticket)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100823995",
+      "productname": "Te Papa Highlights Tour (60 minutes) - Entry Ticket",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "SIC",
+      "productid": "100735885",
+      "productname": "Interislanders Ferry from Wellington - Picton| O/W",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "47543411",
+      "productname": "Car Hire - Picton",
+      "city": "Picton",
+      "source": "Customised",
+      "comment": "Compact (Group D) CDAR\r\n(D) Kia Stonic or similar\r\n\r\nPick-up Location  (City, State, Airport Code or US Zip Code)\r\nPicton Ferry Terminal\r\nPickup Date & Time:\r\n12/05/2026  \r\n11:30\r\n\r\nReturn Location  (City, State, Airport Code or US Zip Code)\r\nQueenstown Airport \r\nReturn Date & Time:\r\n20/05/2026  \r\n09:00\r\n\r\nIncluded\r\nLocation Fee\r\nTotal Sales Tax\r\nMaximum Damage Waiver\r\nUnlimited Kilometers Included"
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "101378157",
+      "productname": "Punting on the Avon (30 mins / Shared basis))",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Attraction",
+      "productid": "100866439",
+      "productname": "Tasman Glacier Heli hike - Mount cook",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Attraction",
+      "productid": "101541862",
+      "productname": "Skyline Gondola (Ticket only)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "15",
+      "category": "Tour",
+      "productid": "102548123",
+      "productname": "Milford Sound Nature Cruise with Picnic lunch (no transfer)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "16",
+      "category": "Attraction",
+      "productid": "100898367",
+      "productname": "Gibbston Valley Winery Tour - Self  Drive",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

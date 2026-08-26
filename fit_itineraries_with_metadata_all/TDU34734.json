@@ -1,0 +1,201 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Auckland": "2"
+    },
+    {
+      "Christchurch": "3"
+    },
+    {
+      "Franz Josef": "1"
+    },
+    {
+      "Greymouth": "1"
+    },
+    {
+      "Lake Tekapo": "1"
+    },
+    {
+      "Paihia": "1"
+    },
+    {
+      "Queenstown": "2"
+    },
+    {
+      "Rotorua": "2"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "3"
+    },
+    {
+      "Auckland": "2"
+    },
+    {
+      "Bay of Plenty": "2"
+    },
+    {
+      "Otago": "2"
+    },
+    {
+      "West Coast": "2"
+    },
+    {
+      "New South Wales": "1"
+    },
+    {
+      "Northland": "1"
+    }
+  ],
+  "quote_no": "TDU34734",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47544838",
+      "productname": "Car Hire - Auckland ",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "Fullsize Van 8 Seat (Group K) FVAR\r\n(K) Kia Carnival or similar\r\n\r\nPick-up Location  (City, State, Airport Code or US Zip Code)\r\nAuckland Airport\r\nPickup Date & Time:\r\n02/05/2026  \r\n23:30\r\n\r\nReturn Location  (City, State, Airport Code or US Zip Code)\r\nRotorua Airport \r\nReturn Date & Time:\r\n08/05/2026  \r\n09:00\r\n\r\nIncluded\r\nLocation Fee\r\nTotal Sales Tax\r\nMaximum Damage Waiver\r\nUnlimited Kilometers Included"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100728030",
+      "productname": "Fullers GreatSights - Hole in the Rock Dolphin Cruise Ticket",
+      "city": "Paihia",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "101433452",
+      "productname": "Hobbiton Movie Set Tour - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548388",
+      "productname": "Christchurch Airport to Christchurch city/Hotel - Sprinter 8 seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102548389",
+      "productname": "Christchurch city/Hotel to Christchurch Airport - Sprinter 8-seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100728689",
+      "productname": "Kiwirailways - TranzAlpine Train : Scenic Train Christchurch - Greymouth",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "47544839",
+      "productname": "Car Hire - Greymouth",
+      "city": "Greymouth",
+      "source": "Customised",
+      "comment": "Fullsize Van 8 Seat (Group K) FVAR\r\n(K) Kia Carnival or similar\r\n\r\nPick-up Location  (City, State, Airport Code or US Zip Code)\r\nGreymouth Railway Station\r\nPickup Date & Time:\r\n09/05/2026  \r\n13:00\r\n\r\nReturn Location  (City, State, Airport Code or US Zip Code)\r\nChristchurch Airport \r\nReturn Date & Time:\r\n17/05/2026  \r\n07:00\r\n\r\nIncluded\r\nTotal Sales Tax\r\nMaximum Damage Waiver\r\nUnlimited Kilometers Included"
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "101385293",
+      "productname": "HLF5- Neve Discoverer",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "102536532",
+      "productname": "60 MINUTE JET BOAT RIDE",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Tour",
+      "productid": "101814423",
+      "productname": "Gem of the Sound cruise + Picnic Lunch (No transfers)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Attraction",
+      "productid": "100870581",
+      "productname": "Tekapo Springs - STAR GAZING TOUR  (No Transfer)",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "15",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

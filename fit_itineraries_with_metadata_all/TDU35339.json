@@ -1,0 +1,129 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Cairns": "4"
+    },
+    {
+      "Melbourne": "3"
+    },
+    {
+      "Sydney": "2"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "4"
+    },
+    {
+      "Victoria": "3"
+    },
+    {
+      "New South Wales": "2"
+    }
+  ],
+  "quote_no": "TDU35339",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102544923",
+      "productname": "Vehicle for 12hrs Puffing billy & Phillip Island SUV (up to 3 pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "102537169",
+      "productname": "Moonlit Sanctuary - ADMISSION",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100726044",
+      "productname": "Rayners Orchard Signature Experience: 1 Hour Tractor Fruit Tasting Adventure",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536722",
+      "productname": "Great Ocean Road Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536768",
+      "productname": "Melbourne City Hotel to Melbourne Airport SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536926",
+      "productname": "Exemplar (1-3 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100096406",
+      "productname": "FULL DAY GREEN ISLAND REEF CRUISE - FDBC PAK 4 CRUISE - Admission ticket only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "102537361",
+      "productname": "Classic Kuranda Ex Cairns CKB",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536926",
+      "productname": "Exemplar (1-3 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536818",
+      "productname": "SUV (up to 3 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536819",
+      "productname": "SUV (up to 3 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

@@ -1,0 +1,258 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Christchurch": "2"
+    },
+    {
+      "Franz Josef": "1"
+    },
+    {
+      "Greymouth": "1"
+    },
+    {
+      "Queenstown": "3"
+    },
+    {
+      "Rotorua": "2"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Otago": "3"
+    },
+    {
+      "Bay of Plenty": "2"
+    },
+    {
+      "West Coast": "2"
+    },
+    {
+      "Western Australia": "2"
+    }
+  ],
+  "quote_no": "TDU36543",
+  "quotestage": "Requote",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547780",
+      "productname": "Auckland Airport to Auckland city - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Arrive Auckland at 18:25"
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "102548077",
+      "productname": "Auckland - Central to Rotorua SIC - One way",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102547975",
+      "productname": "Agrodome Farm Show",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "- No Transfers"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101620899",
+      "productname": "Te Pō (Indigenous Evening Experience Haka Dance + Hangi Dinner)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Complimentary shuttle transfers may be available for guests booked on Te Pō or the Te Pō Combo, if staying at selected Rotorua accommodation. Pick-up times vary by location and experience and are subject to confirmation. \r\n\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100509130",
+      "productname": "GS47AN Waitomo Glowworm Express (Rotorua to Auckland)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47546324",
+      "productname": "Vehicle in Auckland for 4 Hrs",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "Sky tower + Auckland Musuem + Airport Drop \r\nFlight to catch at 19:20 hrs."
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102536539",
+      "productname": "Auckland Museum - entry ticket",
+      "city": "auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102548038",
+      "productname": "Queenstown Airport to Queenstown city - VAN 8-seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Arrive Queenstown at 21:15 hrs"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "101541862",
+      "productname": "Skyline Gondola (Ticket only)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "47546325",
+      "productname": "Tiime Tripper",
+      "city": "Queenstown ",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "SIC",
+      "productid": "100509237",
+      "productname": "GSZQNWHO Queenstown to Franz Josef",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "100509231",
+      "productname": "GSWHOGRM Franz Josef to Greymouth",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100735725",
+      "productname": "Kiwirailways - TranzAlpine Train Ticket : Scenic Train Greymouth - Christchurch",
+      "city": "Greymouth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102549676",
+      "productname": "Christchurch Train station to Christchurch city/Hotel - VAN 4 Seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "101269262",
+      "productname": "Christchurch Tram All-Day Pass",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548387",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - VAN 4 Seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Flight at 18:20 hrs"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-11-13",
+      "checkout": "2026-11-14",
+      "category": "Hotel",
+      "productid": "100761500",
+      "productname": "VR Queen Street Hotel & Suites with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-11-14",
+      "checkout": "2026-11-15",
+      "category": "Hotel",
+      "productid": "102548846",
+      "productname": "Distinction Rotorua Hotel & Conference Centre with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-11-15",
+      "checkout": "2026-11-17",
+      "category": "Hotel",
+      "productid": "102548631",
+      "productname": "Rendezvous Heritage Hotel Queenstown with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-11-17",
+      "checkout": "2026-11-18",
+      "category": "Hotel",
+      "productid": "102548921",
+      "productname": "Scenic Hotel Franz Josef Glacier with Breakfast",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-11-18",
+      "checkout": "2026-11-19",
+      "category": "Hotel",
+      "productid": "101357096",
+      "productname": "Fable Christchurch Hotel with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

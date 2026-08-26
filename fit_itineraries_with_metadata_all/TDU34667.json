@@ -1,0 +1,126 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Christchurch": "2"
+    },
+    {
+      "Queenstown": "4"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "4"
+    },
+    {
+      "Western Australia": "2"
+    }
+  ],
+  "quote_no": "TDU34667",
+  "quotestage": "Created",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548046",
+      "productname": "VAN 8-seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "101541862",
+      "productname": "Skyline Gondola (Ticket only)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102548046",
+      "productname": "VAN 8-seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102548047",
+      "productname": "Sprinter 14-seater 10 Hour South Island charter- Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548397",
+      "productname": "Sprinter 8-seater 10 Hour South Island charter - Christchurch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101269262",
+      "productname": "Christchurch Tram All-Day Pass",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548389",
+      "productname": "Christchurch city/Hotel to Christchurch Airport - Sprinter 8-seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2027-01-26",
+      "checkout": "2027-01-29",
+      "category": "Hotel",
+      "productid": "100867482",
+      "productname": "Heritage Queenstown with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2027-01-29",
+      "checkout": "2027-02-01",
+      "category": "Hotel",
+      "productid": "102548854",
+      "productname": "Distinction Christchurch Hotel with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

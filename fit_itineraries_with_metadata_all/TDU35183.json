@@ -1,0 +1,324 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Melbourne": "3"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "3"
+    }
+  ],
+  "quote_no": "TDU35183",
+  "quotestage": "Created",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536033",
+      "productname": "Private transfer from Airport to Hotel including City tour 10 hours (21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Guide",
+      "productid": "102536544",
+      "productname": "Guide for the day",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102536546",
+      "productname": "Water Bottle per person * 2",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102536540",
+      "productname": "Asia/Western/Chinese 2 Course Lunch",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102536542",
+      "productname": "Asia/Western/Chinese 2 Course Dinner",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536024",
+      "productname": "Coach for 10 hours for Blue Mountains(21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Guide",
+      "productid": "102536544",
+      "productname": "Guide for the day",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "102536546",
+      "productname": "Water Bottle per person * 2",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "102536423",
+      "productname": "Lunch at Eats270 ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "102536542",
+      "productname": "Asia/Western/Chinese 2 Course Dinner",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536027",
+      "productname": "Coach for 12 hours for Hunter Valley(21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Guide",
+      "productid": "102536544",
+      "productname": "Guide for the day",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "102536546",
+      "productname": "Water Bottle per person * 2",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "102536540",
+      "productname": "Asia/Western/Chinese 2 Course Lunch",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100575486",
+      "productname": "Tulloch Wines - Wine Tasting paired with Local Handmade Chocolates",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "102536542",
+      "productname": "Asia/Western/Chinese 2 Course Dinner",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536032",
+      "productname": "Coach for Sydney Hotel to Airport(21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Restaurant",
+      "productid": "102536546",
+      "productname": "Water Bottle per person * 2",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536138",
+      "productname": "Airport to Hotel Including City tour 10 hours(21-25 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Guide",
+      "productid": "102536545",
+      "productname": "Guide for the day",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Restaurant",
+      "productid": "102536541",
+      "productname": "Asia/Western/Chinese 2 Course Lunch",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Restaurant",
+      "productid": "102536543",
+      "productname": "Asia/Western/Chinese 2 Course Dinner",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536124",
+      "productname": "Coach for 10 hours to Sovereign Hill (21-25 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Guide",
+      "productid": "102536545",
+      "productname": "Guide for the day",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100759853",
+      "productname": "Sovereign Hill - General Admission",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Restaurant",
+      "productid": "102536541",
+      "productname": "Asia/Western/Chinese 2 Course Lunch",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Restaurant",
+      "productid": "102536543",
+      "productname": "Asia/Western/Chinese 2 Course Dinner",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536282",
+      "productname": "Melbourne Hotel to Airport Transfer(21-25 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "47545348",
+      "productname": "FOC for TM",
+      "city": "Melbourne",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-08-29",
+      "checkout": "2026-09-01",
+      "category": "Hotel",
+      "productid": "100107267",
+      "productname": "Holiday Inn Potts Point with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-09-01",
+      "checkout": "2026-09-03",
+      "category": "Hotel",
+      "productid": "100751534",
+      "productname": "Oaks on Market with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

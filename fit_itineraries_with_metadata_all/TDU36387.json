@@ -1,0 +1,45 @@
+{
+  "days": "1",
+  "citys": [
+    {
+      "Sydney": "1"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "1"
+    }
+  ],
+  "quote_no": "TDU36387",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "CITY TOUR (RED ROUTE)\r\nStop No. 08 Address: Central Station\r\nDistance - 357m\r\nFrequency - Every 25–30 minutes\r\nFirst bus - 09:46\r\nLast bus - 16:46\r\n\r\nCITY TOUR (RED ROUTE)\r\nStop No. 11 Address:- Chinatown\r\nDistance - 590m\r\nFrequency - Every 25-30 minutes\r\nFirst bus - 10:02\r\nLast bus - 16:02\r\n\r\nBONDI BEACHES AND BAYS ( BLUE ROUTE)\r\nStop no. 1 Address:- Queen Victoria Building\r\nDistance - 1.23km\r\nFrequency - Every 30-45 minutes\r\nFirst bus - 09:40\r\nLast bus - 16:15\r\n\r\n\r\nFind a Bus Stop:\r\nhttps://www.bigbustours.com/en/sydney/find-a-bus-stop-sydney"
+    }
+  ],
+  "hotels": []
+}

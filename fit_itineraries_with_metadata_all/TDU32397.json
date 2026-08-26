@@ -1,0 +1,111 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Gold Coast": "2"
+    },
+    {
+      "Melbourne": "2"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Queensland": "2"
+    },
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU32397",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536826",
+      "productname": "VAN (up to 6 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536826",
+      "productname": "VAN (up to 6 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536828",
+      "productname": "VAN (up to 6 pax) Sydney Showboat return ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Address: Bennelong Point, Sydney NSW 2000, Australia\r\n\r\nMeeting Point  - Please Go to the Counter  at the Welcome Centre located on the Lower Concourse at least 15 minutes prior to the tour departure time.\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536827",
+      "productname": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537017",
+      "productname": "Gold coast Airport to Surfers Paradise Hotel - 6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102537018",
+      "productname": "Surfers Paradise Hotel to Gold coast Airport - 6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102171278",
+      "productname": "Car Hire - Melbourne",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100107207",
+      "productname": "Penguin Parade - Underground Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Penguin Premium\r\n\r\nApporx Penguin Arrival Time - 05:45 PM - 06:00 PM\r\n\r\nAddress: 1019 Ventnor Rd, Summerlands VIC 3922, Australia\r\n\r\n\r\n"
+    }
+  ],
+  "hotels": []
+}

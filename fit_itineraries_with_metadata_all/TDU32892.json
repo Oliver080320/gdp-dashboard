@@ -1,0 +1,47 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Melbourne": "2"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU32892",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100100309",
+      "productname": "SIC - Transfer from Melbourne Airport to Melbourne CBD Hotel",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "SIC",
+      "productid": "100100310",
+      "productname": "SIC - Transfer from CBD Hotel to Melbourne Airport",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-03-16",
+      "checkout": "2026-03-19",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

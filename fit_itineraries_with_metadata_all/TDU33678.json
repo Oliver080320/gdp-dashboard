@@ -1,0 +1,321 @@
+{
+  "days": "17",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Christchurch": "2"
+    },
+    {
+      "Lake Tekapo": "2"
+    },
+    {
+      "Queenstown": "5"
+    },
+    {
+      "Rotorua": "4"
+    },
+    {
+      "Te Anau": "1"
+    },
+    {
+      "Wellington": "3"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "5"
+    },
+    {
+      "Bay of Plenty": "4"
+    },
+    {
+      "Auckland": "3"
+    },
+    {
+      "New South Wales": "3"
+    },
+    {
+      "Wellington": "3"
+    },
+    {
+      "Western Australia": "2"
+    }
+  ],
+  "quote_no": "TDU33678",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547776",
+      "productname": "Auckland Airport to Auckland city - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102547738",
+      "productname": "Auckland 8 hour charter - (Sedan 2 pax)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102547788",
+      "productname": "Auckland 10 hour private charter - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Auckland to Tauranga"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547754",
+      "productname": "Rotorua 10 hour charter - (Sedan 2 pax)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Tauranga to Rotorua"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102547754",
+      "productname": "Rotorua 10 hour charter - (Sedan 2 pax)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Waitomo from Rotorua"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102547810",
+      "productname": "Polynesian spa - Lake View Private Pool",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102547754",
+      "productname": "Rotorua 10 hour charter - (Sedan 2 pax)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Hobbiton and Te puia from Rotorua"
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "101433452",
+      "productname": "Hobbiton Movie Set Tour - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102547682",
+      "productname": "ROT AIRPORT - ROTO CBD (Sedan 2 pax)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102546254",
+      "productname": "Private Transfer",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": "Wellington Airport to Wellington Hotel"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102546254",
+      "productname": "Private Transfer",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": "Wellington City tour and Admission to Te papa "
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100823995",
+      "productname": "Te Papa Highlights Tour (60 minutes) - Entry Ticket",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102546254",
+      "productname": "Private Transfer",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": "Wellington Hotel to Wellington Ferry Terminal"
+    },
+    {
+      "day": "9",
+      "category": "SIC",
+      "productid": "100735885",
+      "productname": "Interislanders Ferry from Wellington - Picton| O/W",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102548394",
+      "productname": "Sedan/SUV 10 Hour South Island charter - Christchurch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Picton to Christchurch"
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102548394",
+      "productname": "Sedan/SUV 10 Hour South Island charter - Christchurch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Christchurch to Tekapo"
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "101546561",
+      "productname": "South Island Coach - Disposal",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": "Tekapo Sightseeings and Star Gazing"
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100870581",
+      "productname": "Tekapo Springs - STAR GAZING TOUR  (No Transfer)",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "101546561",
+      "productname": "South Island Coach - Disposal",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": "Tekapo to Queenstown"
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102548044",
+      "productname": "Sedan/SUV 10 Hour South Island charter - Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Queenstown Sightseeing and Gonolda Ride"
+    },
+    {
+      "day": "13",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Transfers",
+      "productid": "102548044",
+      "productname": "Sedan/SUV 10 Hour South Island charter - Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Tour",
+      "productid": "102548123",
+      "productname": "Milford Sound Nature Cruise with Picnic lunch (no transfer)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "15",
+      "category": "Transfers",
+      "productid": "102548044",
+      "productname": "Sedan/SUV 10 Hour South Island charter - Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Queenstown to Te anau"
+    },
+    {
+      "day": "16",
+      "category": "Transfers",
+      "productid": "102548044",
+      "productname": "Sedan/SUV 10 Hour South Island charter - Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Te anau Sightseeing + Glowworm Tour"
+    },
+    {
+      "day": "16",
+      "category": "Attraction",
+      "productid": "47543666",
+      "productname": "Te Anau Glowworm Caves - Admission Ticket",
+      "city": "Te Anau",
+      "source": "Customised",
+      "comment": "What’s included\r\nScenic cruise across Lake Te Anau\r\nGuided tour of the caves by path and by small boat\r\nComplimentary tea and coffee\r\n\r\nDeparture Location\r\nTrips to the Glowworm Caves depart from the RealNZ Visitor Centre, 85 Lakefront Drive, Te Anau.\r\n\r\nWhat to bring\r\nNon-slip shoes/boots, waterproof jacket, warm sweater/fleece jacket (It’s always cold in the cave 8 - 12ºC), sunscreen/ sunglasses, insect repellent, camera and personal medication (including for asthma and allergies).\r\n\r\nImportant Information\r\nPlease note that photography and video filming are NOT permitted inside the cave, to enhance the visibility of the glowworms for all our guests.\r\nThere is significant bending required at the cave entrance and steps are involved throughout the experience, so it may not be suitable for everyone.\r\nThis experience involves a section where all guests must be silent for some time, within the spectacular glowworm cavern! Please consider this experience may not be suitable for younger guests."
+    },
+    {
+      "day": "17",
+      "category": "Transfers",
+      "productid": "102548044",
+      "productname": "Sedan/SUV 10 Hour South Island charter - Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Te anau Hotel to Queenstown Airport"
+    }
+  ],
+  "hotels": []
+}

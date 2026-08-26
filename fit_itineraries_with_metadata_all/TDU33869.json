@@ -1,0 +1,30 @@
+{
+  "days": "0",
+  "citys": [],
+  "states": [],
+  "quote_no": "TDU33869",
+  "quotestage": "Rejected After Confrmation QA pending",
+  "products": [],
+  "hotels": [
+    {
+      "checkin": "2026-01-10",
+      "checkout": "2026-01-13",
+      "category": "Hotel",
+      "productid": "101102917",
+      "productname": "Swissotel Sydney with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Swiss Advantage King room with Breakfast"
+    },
+    {
+      "checkin": "2026-01-24",
+      "checkout": "2026-01-29",
+      "category": "Hotel",
+      "productid": "101102917",
+      "productname": "Swissotel Sydney with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Swiss Advantage King room with Breakfast"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Cairns": "3"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Queensland": "3"
+    }
+  ],
+  "quote_no": "TDU34008",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536818",
+      "productname": "SUV (up to 3 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536823",
+      "productname": "SUV (up to 3 pax) Sydney City Tour (Up to 6 hrs )",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "102536561",
+      "productname": "SkyFeast at Sydney Tower - Buffet Lunch / Unlimited Soft drink",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536825",
+      "productname": "SUV (up to 3 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536819",
+      "productname": "SUV (up to 3 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102544927",
+      "productname": "Exemplar Van (4–7-seater) 8-hour charter",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Pick up from Airport - Kuranda Tour - Drop at the Hotel\r\n\r\nPlease note : To do this tour guest has to reach Cairns befor 10am.\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100096776",
+      "productname": "One Way Skyrail Experience (No Transfers) OWSKY",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102537147",
+      "productname": "Package A - Pamagirri Aboriginal Experience, Army Duck Rainforest Tour, Koala & Wildlife Park",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100096406",
+      "productname": "FULL DAY GREEN ISLAND REEF CRUISE - FDBC PAK 4 CRUISE - Admission ticket only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536926",
+      "productname": "Exemplar (1-3 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-02-21",
+      "checkout": "2026-02-24",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-02-24",
+      "checkout": "2026-02-26",
+      "category": "Hotel",
+      "productid": "100123923",
+      "productname": "Pullman Reef Casino with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

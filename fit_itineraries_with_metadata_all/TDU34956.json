@@ -1,0 +1,78 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Hamilton Island": "1"
+    },
+    {
+      "Melbourne": "1"
+    },
+    {
+      "Port Douglas": "1"
+    },
+    {
+      "Sydney": "1"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "2"
+    },
+    {
+      "New South Wales": "1"
+    },
+    {
+      "Victoria": "1"
+    }
+  ],
+  "quote_no": "TDU34956",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102537197",
+      "productname": "Captain cook - Starlight Dinner",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102537204",
+      "productname": "Captain cook - Add on:  Guranteed window seat",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100172280",
+      "productname": "Hamilton Island Air - Reefworld Fly / Cruise OR Cruise / Fly",
+      "city": "Hamilton Island",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "101872128",
+      "productname": "QUICKSILVER OUTER REEF CRUISE",
+      "city": "Port Douglas",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536764",
+      "productname": "Vehicle for 12 hours to Great Ocean Road Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

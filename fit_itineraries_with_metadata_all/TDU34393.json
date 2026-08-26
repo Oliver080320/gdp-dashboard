@@ -1,0 +1,162 @@
+{
+  "days": "8",
+  "citys": [
+    {
+      "Brisbane": "4"
+    },
+    {
+      "Melbourne": "5"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "5"
+    },
+    {
+      "Queensland": "4"
+    }
+  ],
+  "quote_no": "TDU34393",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536753",
+      "productname": "Melbourne Airport to Melbourne City Hotel Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536788",
+      "productname": "Vehicle for 6 hours for Melbourne City tour Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102543351",
+      "productname": "MCG Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536764",
+      "productname": "Vehicle for 12 hours to Great Ocean Road Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536763",
+      "productname": "Vehicle for 10 hours to Phillip Island Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536754",
+      "productname": "Melbourne City Hotel to Melbourne Airport Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102537010",
+      "productname": "Brisbane Airport to Surfers Paradise Hotel - SEDAN ",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "47544455",
+      "productname": "Brisbane City Tour 06 Hours (Sedan)",
+      "city": "Brisbane",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "47544456",
+      "productname": "General Admission Tickets",
+      "city": "Brisbane",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "47544457",
+      "productname": "Brisbane City Tour 06 Hours (Sedan)",
+      "city": "Brisbane",
+      "source": "Customised",
+      "comment": "Maleny Botanic Gardens & Bird World\r\nGarden access\r\nFarm Friends\r\nAviary visit\r\nMt Coot-tha Summit Lookout\r\nBrisbane Botanic Gardens Mt Coot-tha"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "47544458",
+      "productname": "Brisbane City Tour 06 Hours (Sedan)",
+      "city": "Brisbane",
+      "source": "Customised",
+      "comment": "White Ridge Farm\r\n\r\nGentle animal interaction"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102537009",
+      "productname": "Brisbane Hotel to Brisbane Airport - SEDAN ",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-05-04",
+      "checkout": "2026-05-08",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-05-08",
+      "checkout": "2026-05-11",
+      "category": "Hotel",
+      "productid": "100248380",
+      "productname": "Hotel Grand Chancellor Brisbane with Breakfast",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

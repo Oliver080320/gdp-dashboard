@@ -1,0 +1,45 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "3"
+    }
+  ],
+  "quote_no": "TDU31963",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47541244",
+      "productname": "SUV - Starting at Sydney Hotel (Around Hilton Sydney) to Hunter Valley",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47541245",
+      "productname": "SUV - Starting at The Station Hunter Valley for a day, ending at The Lane Retreat Hunter Valley",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47541246",
+      "productname": "SUV - Starting at The Lane Retreat Hunter Valley for a day, ending at Hilton Sydney All of it coun",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

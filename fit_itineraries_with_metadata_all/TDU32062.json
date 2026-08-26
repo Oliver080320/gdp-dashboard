@@ -1,0 +1,54 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Gold Coast": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "4"
+    }
+  ],
+  "quote_no": "TDU32062",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100004237",
+      "productname": "ROO Pass - Return Brisbane Airport Transfers with 3 Theme Park",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101834935",
+      "productname": "3 Day Dreamworld + WhiteWater World + SkyPoint",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100004316",
+      "productname": "Southern Cross Tours (SIC) - Springbrook, Natural Bridge & Purlingbrook Falls - 5 Hours",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

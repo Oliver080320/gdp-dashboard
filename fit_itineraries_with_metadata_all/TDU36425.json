@@ -1,0 +1,141 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Gold Coast": "4"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Queensland": "4"
+    }
+  ],
+  "quote_no": "TDU36425",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536834",
+      "productname": "Minibus (up to 11 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536840",
+      "productname": "Minibus (up to 11 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536841",
+      "productname": "Minibus (up to 11 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536835",
+      "productname": "Minibus (up to 11 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537061",
+      "productname": "Gold coast Airport to Surfers Paradise Hotel - 14 SEATER MINI BUS",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102537044",
+      "productname": "Surfers Paradise Hotel to Movie world (RETURN) - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102537043",
+      "productname": "Surfers Paradise Hotel to Seaworld (RETURN) - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102537062",
+      "productname": " Surfers Paradise Hotel to Gold coast Airport - 14 SEATER MINI BUS",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

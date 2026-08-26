@@ -1,0 +1,141 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Cairns": "2"
+    },
+    {
+      "Gold Coast": "2"
+    },
+    {
+      "Melbourne": "2"
+    },
+    {
+      "Sydney": "2"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "4"
+    },
+    {
+      "New South Wales": "2"
+    },
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU36256",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536781",
+      "productname": "Melbourne Airport to Melbourne City Hotel VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536782",
+      "productname": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102549507",
+      "productname": "Cairns Airport to Cairns Hotel - VAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102549508",
+      "productname": "Cairns Hotel to Cairns Airport - VAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102537018",
+      "productname": "Surfers Paradise Hotel to Gold coast Airport - 6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536826",
+      "productname": "VAN (up to 6 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102536827",
+      "productname": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102537017",
+      "productname": "Gold coast Airport to Surfers Paradise Hotel - 6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Collins House Apartments by CLLIX",
+      "city": "Melbourne",
+      "checkin": "2026-07-15",
+      "checkout": "2026-07-18",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Belle Escapes 73 Rydges Plaza Esplanade with Ocean & City Views",
+      "city": "Carins",
+      "checkin": "2026-07-18",
+      "checkout": "2026-07-22",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Meriton Suites World Tower",
+      "city": "Sydney",
+      "checkin": "2026-07-24",
+      "checkout": "2026-07-27",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Mercure Kangaroo Island Lodge",
+      "city": "Kangaroo Island",
+      "checkin": "2026-07-27",
+      "checkout": "2026-07-28",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Peppers Waymouth Adelaide",
+      "city": "Adelaide",
+      "checkin": "2026-07-28",
+      "checkout": "2026-07-29",
+      "source": "Self-Booked"
+    }
+  ]
+}

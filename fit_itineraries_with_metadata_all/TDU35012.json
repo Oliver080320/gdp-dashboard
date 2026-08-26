@@ -1,0 +1,240 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Paihia": "2"
+    },
+    {
+      "Queenstown": "5"
+    },
+    {
+      "Rotorua": "2"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "5"
+    },
+    {
+      "Auckland": "4"
+    },
+    {
+      "Bay of Plenty": "2"
+    },
+    {
+      "Northland": "2"
+    }
+  ],
+  "quote_no": "TDU35012",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47545174",
+      "productname": "Private Transfer from Auckland Airport to Auckland CBD Hotel - 11 seater",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102547744",
+      "productname": "Auckland 10 hour charter - (Van max 10 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "SKY TOWER + WALK\r\nKELLYTARTONS\r\nCITY TOUR OF AUCKLAND AND BEACH"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102548488",
+      "productname": "SKYWALK",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101378289",
+      "productname": "SEA LIFE Kelly Tarlton's Aquarium",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "102547903",
+      "productname": "Auckland to Paihia via West Coast (one-way)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100728030",
+      "productname": "Fullers GreatSights - Hole in the Rock Dolphin Cruise Ticket",
+      "city": "Paihia",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "SIC",
+      "productid": "47545173",
+      "productname": "Paihia (Bay of Islands) to Auckland - Central",
+      "city": "Paihia",
+      "source": "Customised",
+      "comment": "07:45 am Maritime Building, Adjacent Wharf\r\n\r\n11 Mins Walk from Scenic Hotel\r\n \r\n\r\n12:00 pm Sky City Bus Terminal, 102 Hobson St, Auckland\r\n\r\n20 Mins Walk and 5 mins Drive from Mercure Auckland"
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100509104",
+      "productname": "GS11HW: Hobbiton & Waitomo Experience (Auckland to Rotorua)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "102544856",
+      "productname": "The Hell's Gate Mud Bath & Spas",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102547710",
+      "productname": "ROT AIRPORT - ROTO CBD (Van max 10 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102548038",
+      "productname": "Queenstown Airport to Queenstown city - VAN 8-seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "101385298",
+      "productname": "HLQ4- Queenstown Panorama",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "102548480",
+      "productname": "NEVIS SWING",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102548039",
+      "productname": "Queenstown city to Queenstown Airport - VAN 8-seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-05-10",
+      "checkout": "2026-05-12",
+      "category": "Hotel",
+      "productid": "102257136",
+      "productname": "Mercure Auckland with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-05-12",
+      "checkout": "2026-05-14",
+      "category": "Hotel",
+      "productid": "100735594",
+      "productname": "Scenic Hotel Bay of Islands with breakfast",
+      "city": "Paihia",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-05-14",
+      "checkout": "2026-05-15",
+      "category": "Hotel",
+      "productid": "102257136",
+      "productname": "Mercure Auckland with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-05-15",
+      "checkout": "2026-05-17",
+      "category": "Hotel",
+      "productid": "100813351",
+      "productname": "Distinction Rotorua Hotel & Conference Centre with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-05-17",
+      "checkout": "2026-05-22",
+      "category": "Hotel",
+      "productid": "100867482",
+      "productname": "Heritage Queenstown with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

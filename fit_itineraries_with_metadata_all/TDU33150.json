@@ -1,0 +1,156 @@
+{
+  "days": "10",
+  "citys": [
+    {
+      "Auckland": "5"
+    },
+    {
+      "Queenstown": "5"
+    },
+    {
+      "Rotorua": "1"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "5"
+    },
+    {
+      "Otago": "5"
+    },
+    {
+      "Bay of Plenty": "1"
+    }
+  ],
+  "quote_no": "TDU33150",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547778",
+      "productname": "Auckland Airport to Auckland city - SUV",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100509103",
+      "productname": "GS2S Auckland City Sights Afternoon Tour and Sky Tower",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101378289",
+      "productname": "SEA LIFE Kelly Tarlton's Aquarium",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102547980",
+      "productname": "Waiheke Walk-up ferry return",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100509104",
+      "productname": "GS11HW: Hobbiton & Waitomo Experience (Auckland to Rotorua)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102544702",
+      "productname": "Agrodome Farm Experience",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102547711",
+      "productname": "AUCKLAND INT AIRPORT to ROTOTRUA CBD (Van max 10 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Rotorua to AKL airport "
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548036",
+      "productname": "Queenstown Airport to Queenstown city - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "102548022",
+      "productname": "Queenstown Highlights Tour SIC - QHT ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "102547773",
+      "productname": "Gondola, Dinner & Stargazing",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102548037",
+      "productname": "Queenstown city  to Queenstown Airport - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

@@ -1,0 +1,89 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Sydney": "2"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "2"
+    }
+  ],
+  "quote_no": "TDU34722",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536833",
+      "productname": "VAN (up to 6 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Time Slot - 12:00 PM\r\n\r\nAddress: Violet St &, Cliff Dr, Katoomba NSW 2780, Australia\r\n\r\n\r\n"
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100107710",
+      "productname": "Featherdale Wildlife Park - General Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Opening Hours - 09:00 AM - 05:00 PM\r\n\r\nAddress: 217 Kildare Rd, Doonside NSW 2767, Australia\r\n"
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "102537120",
+      "productname": "BridgeClimb Sydney SUMMIT (3 hrs) -  Twilight ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Check in time: 07:30 PM\r\nTime Slot: 07:55 PM\r\n\r\nAdress - 3 Cumberland Street, THE ROCKS NSW 2000\r\n\r\nContact Number - +61 2 8274 7773"
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47544893",
+      "productname": "One way Innercity Transfers - VAN ",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536831",
+      "productname": "VAN (up to 6 pax) Sydney City Tour (Up to 6 hrs )",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Checkin Time - 12:30 PM\r\nTour Time - 01:00 PM\r\n\r\nAddress: Bennelong Point, Sydney NSW 2000, Australia\r\n\r\nMeeting Point  - Please Go to the Counter  at the Welcome Centre located on the Lower Concourse at least 15 minutes prior to the tour departure time.\r\n"
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "HOTEL Marriot Autograph Collection , Pier 1 , Sydney Harbour ",
+      "city": "Sydney",
+      "checkin": "2026-01-24",
+      "checkout": "2026-01-26",
+      "source": "Self-Booked"
+    }
+  ]
+}

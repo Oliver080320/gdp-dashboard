@@ -1,0 +1,126 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Melbourne": "3"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "3"
+    }
+  ],
+  "quote_no": "TDU32185",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102537105",
+      "productname": "Blue Mountain Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102536983",
+      "productname": "AEA - AM Panoramic Sydney Sights (A115 / AHDSS)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102536622",
+      "productname": "SHOWBOAT DINNER CRUISE WITH 3-COURSE INDIAN SET MENU & SHOW",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "SIC",
+      "productid": "100100309",
+      "productname": "SIC - Transfer from Melbourne Airport to Melbourne CBD Hotel",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "102536732",
+      "productname": "Melbourne Magic: City Discovery + Penguin Parade Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "100100310",
+      "productname": "SIC - Transfer from CBD Hotel to Melbourne Airport",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-08-19",
+      "checkout": "2025-08-22",
+      "category": "Hotel",
+      "productid": "101107199",
+      "productname": "Ibis Styles Sydney Central with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "checkin": "2025-08-22",
+      "checkout": "2025-08-24",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    }
+  ]
+}

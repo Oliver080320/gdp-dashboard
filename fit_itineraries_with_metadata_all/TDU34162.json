@@ -1,0 +1,170 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Christchurch": "3"
+    },
+    {
+      "Franz Josef": "2"
+    },
+    {
+      "Queenstown": "3"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "3"
+    },
+    {
+      "Western Australia": "3"
+    },
+    {
+      "West Coast": "2"
+    }
+  ],
+  "quote_no": "TDU34162",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548385",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - Sedan/SUV",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102548384",
+      "productname": "Christchurch Airport to Christchurch city/Hotel - Sedan/SUV",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Christchurch Hotel to Christchurch train Station"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100728689",
+      "productname": "Kiwirailways - TranzAlpine Train : Scenic Train Christchurch - Greymouth",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "100960260",
+      "productname": "South Island Coach - Disposal",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": "Greymouth to Franz Josef"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "101019386",
+      "productname": "PVT Transfer - Franz Josef- Queenstown - O/W - Max 2 Pax",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548044",
+      "productname": "Sedan/SUV 10 Hour South Island charter - Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548044",
+      "productname": "Sedan/SUV 10 Hour South Island charter - Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Queenstown to Christchurch via Lake Tekapo"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548385",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - Sedan/SUV",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-01-05",
+      "checkout": "2026-01-06",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-01-06",
+      "checkout": "2026-01-07",
+      "category": "Hotel",
+      "productid": "102548228",
+      "productname": "Scenic Hotel Franz Josef Glacier",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-01-07",
+      "checkout": "2026-01-10",
+      "category": "Hotel",
+      "productid": "101469825",
+      "productname": "Heritage Queenstown /  Copthorne Queenstown Lakeview or similar with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-01-10",
+      "checkout": "2026-01-11",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

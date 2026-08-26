@@ -1,0 +1,114 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Brisbane": "1"
+    },
+    {
+      "Cairns": "4"
+    },
+    {
+      "Gold Coast": "2"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "7"
+    }
+  ],
+  "quote_no": "TDU33971",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537010",
+      "productname": "Brisbane Airport to Surfers Paradise Hotel - SEDAN ",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "100004254",
+      "productname": "SIC - Return Transfer to Sea World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100092625",
+      "productname": "Sea World Admission (Ticket)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537003",
+      "productname": "Surfers Paradise Hotel to Currumbin wildlife Sanctuary  (RETURN) - SEDAN ",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102536641",
+      "productname": "Currumbin Wildlife Sanctuary - GENERAL ADMISSION",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537011",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport - SEDAN ",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536916",
+      "productname": "Exemplar (1-2 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100096423",
+      "productname": "FDBC PAK 4 with Transfers from Cairns - FULL DAY GREEN ISLAND REEF CRUISE (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "102537375",
+      "productname": "STAR Ex. Cairns Only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536916",
+      "productname": "Exemplar (1-2 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

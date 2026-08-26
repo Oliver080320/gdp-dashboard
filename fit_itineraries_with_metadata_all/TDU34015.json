@@ -1,0 +1,81 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Auckland": "5"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "5"
+    }
+  ],
+  "quote_no": "TDU34015",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47543978",
+      "productname": "Auckland Airport to Auckland CBD Hotel Minibus (12-Seater)",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "AIRPORT TRANSFERS ONLY "
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47544121",
+      "productname": "Auckland 06 hour charter - (12 Seater)",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "Coach for Shopping and movie "
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47543979",
+      "productname": "Auckland 10 hour charter - (12 Seater)",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "AUCKLAND CITY TOUR - Including Admission Ticket to Sky Tower & Visit Piha Beach and Mt Eden"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Summer Opening hours (October - April)\r\nMonday – Thursday 9.30am – 8pm (last entry 7.30pm)\r\nFriday – Sunday 9.30am – 10pm (last entry 9.30pm)\r\n\r\nSky Tower will be closing at 8pm (last entry 7.30pm) on Saturday 29 June for the Matariki Night Yoga in the Sky.\r\nPlease be advised that the Sky Tower may be closed from time to time due to adverse weather conditions.\r\n\r\nAddress: Victoria Street West, Auckland CBD, Auckland 1010, New Zealand"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47543981",
+      "productname": "Auckland CBD Hotel to Auckland Airport - (12-Seater)",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "AIRPORT TRANSFERS ONLY "
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "47544116",
+      "productname": "Auckland Airport to Auckland CBD Hotel Minibus (12-Seater) ",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "AIRPORT TRANSFERS ONLY "
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "47544117",
+      "productname": "Auckland CBD Hotel to Auckland Airport - (12-Seater)",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "AIRPORT TRANSFERS ONLY "
+    }
+  ],
+  "hotels": []
+}

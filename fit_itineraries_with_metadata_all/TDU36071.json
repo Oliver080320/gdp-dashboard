@@ -1,0 +1,44 @@
+{
+  "days": "1",
+  "citys": [
+    {
+      "Gold Coast": "1"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "1"
+    }
+  ],
+  "quote_no": "TDU36071",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100101246",
+      "productname": "SIC - Return Transfer to Movie World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Pickup Time - Between 09:05 (09:05 AM) and 09:25 (09:25 AM)\r\nPickup Location - Novotel Surfers Paradise Cnr of Surfers Paradise Blvd and Hanlan St Surfers Paradise\r\nDrop off Location - Movie World \r\n\r\nPlease be ready and waiting at the pickup location for the entirety of your pickup window 10 mins prior your Pickup Time !!!\r\n----------------------------------\r\nRETURN TRANSFER\r\nPlease coordinate with the coach Driver/Representative and confirm your return pick up at the time of drop at Theme park\r\n"
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100062480",
+      "productname": "Warner Bros. Movie World Admission Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Opening Hours - 10:00 AM - 05:00 PM\r\nAddress: Entertainment Rd, Oxenford QLD 4210, Australia\r\n\r\nENTERTAINMENT SCHEDULE:\r\n10:35 AM - Somewhere Over The Rainbow (Dorothy) at Main Street\r\n10:45 AM - Looney Tunes Dance Party at Main Street\r\n11:00 AM - Hollywood Stunt Driver 2 at Hollywood Stunt Driver 2 Arena\r\n11:55 AM - Shall We Dance at Main Street\r\n12:40 PM - The Good Citizens Awards at Main Street\r\n12:50 PM - Marilyn Live at Main Street at Main Street\r\n02:00 PM - Hollywood Stunt Driver 2 at Hollywood Stunt Driver 2 Arena\r\n02:50 PM - Wonder Woman Show at Main Street\r\n03:30 PM - Star Parade at Main Street"
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Novotel Surfers Paradise",
+      "city": "Gold Coast",
+      "checkin": "2026-06-17",
+      "checkout": "2026-06-18",
+      "source": "Self-Booked"
+    }
+  ]
+}

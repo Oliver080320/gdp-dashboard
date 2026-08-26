@@ -1,0 +1,201 @@
+{
+  "days": "10",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Christchurch": "3"
+    },
+    {
+      "Franz Josef": "1"
+    },
+    {
+      "Greymouth": "1"
+    },
+    {
+      "Queenstown": "3"
+    },
+    {
+      "Rotorua": "1"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Otago": "3"
+    },
+    {
+      "Bay of Plenty": "1"
+    }
+  ],
+  "quote_no": "TDU32836",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548126",
+      "productname": "Auckland Airport to Auckland CBD Hotel Minibus (11-Seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Winter Opening hours (May - September)\r\nMonday – Thursday 9.30am – 8pm (last entry 7.30pm)\r\nFriday – Sunday 9.30am – 8.30pm (last entry 8pm)\r\n\r\nSummer Opening hours (October - April)\r\nMonday – Thursday 9.30am – 8pm (last entry 7.30pm)\r\nFriday – Sunday 9.30am – 10pm (last entry 9.30pm)\r\n\r\nNO TRANSFERS - KINDLY MAKE YOUR OWN WAY !!!\r\n\r\nSky Tower will be closing at 8pm (last entry 7.30pm) on Saturday 29 June for the Matariki Night Yoga in the Sky.\r\nPlease be advised that the Sky Tower may be closed from time to time due to adverse weather conditions.\r\n\r\nAddress: Victoria Street West, Auckland CBD, Auckland 1010, New Zealand\r\n\r\n\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100509104",
+      "productname": "GS11HW: Hobbiton & Waitomo Experience (Auckland to Rotorua)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Service GA7659\r\n\r\nAuckland - Central > Hobbiton Movie Set \r\n\r\nPickup Time - 07:45 AM \r\nPickup Location - Sky City Bus Terminal, 102 Hobson St, Auckland\r\n\r\nYour Pickup Location is 04 mins (300m) walk from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!!\r\n\r\nArrives\r\nHobbiton Movie Set at 14:00\r\nLocation - The Shire's Rest Cafe 501 Buckland, Road Matamata\r\n----------------------------------------------------------\r\nExtras \r\nWaitomo Caves Picnic lunch \r\nWaitomo Glowworm Caves Guided Tour (10:45am-12:00pm) \r\nHobbiton Movie Set Tour \r\n----------------------------------------------------------\r\nService GA7656\r\n\r\nHobbiton Movie Set > Rotorua\r\nDeparts\r\nHobbiton Movie Set at 17:00\r\nLocation - The Shire's Rest Cafe 501 Buckland, Road Matamata\r\n\r\nArrives\r\nRotorua at 18:15\r\nLocation - Tourism Rotorua, 1167 Fenton St\r\n\r\n\r\nNo Transfers - Kindly make your own way back to your accomodation !!!\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Checin Time - 08:30 AM\r\nTour time - 09:00 AM\r\n\r\nNo Transfers - Kindly make your own way !!\r\n\r\nAddress: Hemo Road, Tihiotonga, Rotorua 3040, New Zealand\r\n\r\nTour Duration - 90 minutes \r\n\r\nA day of excitement, culture, kai and connection…\r\n\r\nFor generations, Te Puia has welcomed manuhiri (visitors) from all over the world to explore the magic hidden within Te Whakarewarewa Thermal Valley.\r\n\r\n\r\nCome face to face with the biggest, naturally active geyser in the Southern Hemisphere Pōhutu Geyser, and enjoy the up-close experience with the New Zealand Kiwi, in our brand-new Kiwi Conservation Centre. Be mesmerized by exploding mud pools all throughout the valley and gaze at beautifully crafted Māori-made artwork and sculptures visible throughout Te Puia.\r\n\r\n\r\nWatch carvers and weavers demonstrate their skills at the New Zealand Māori Arts and Crafts Institute, and hear our guides share stories passed down from their ancestors. Our wānanga (school) is a lighthouse for indigenous culture, worldwide. We are honoured to open the doors to our wānanga and show you the work of internationally recognised artists\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547710",
+      "productname": "ROT AIRPORT - ROTO CBD (Van max 10 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102548388",
+      "productname": "Christchurch Airport to Christchurch city/Hotel - Sprinter 8 seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "101566033",
+      "productname": "City Sightseeing - Morning tour inc International Antarctic  Centre with Hagglund (SIC)",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Pickup Time - 08:45 AM \r\nPickup Location - Parkview on Hagley\r\n\r\nYour Pickup Location is 09 mins (3.7km) drive from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!!\r\n\r\nTour Duration - 3.5 Hrs "
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548389",
+      "productname": "Christchurch city/Hotel to Christchurch Airport - Sprinter 8-seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Christchurch Hotel to Christchurch Train Station"
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100728689",
+      "productname": "Kiwirailways - TranzAlpine Train : Scenic Train Christchurch - Greymouth",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Departs: 08:15 AM\r\nDeparts from: Christchurch Station, Troup Drive, Christchurch\r\n\r\nLocated approximately 10 minutes by taxi to the city centre.\r\n\r\nPlease arrive at least 20 minutes prior to scheduled departure and check‐ in at the station to receive your boarding pass. Please have this booking confirmation ready for inspection.\r\n\r\nArrives: 01:05 PM,\r\nArrives at: Greymouth Station, Mackay Street, Greymouth\r\nLocated 5 minutes walk to town centre.\r\n\r\nEver-changing views through panoramic windows\r\nComfortable reclined seats\r\nOpen air carriage – perfect for photography\r\nHot and cold food and drinks available for purchase from our Scenic Café\r\nLocation-triggered headphone audio-commentary\r\nOne item of luggage (up to 23kg)\r\nOne small bag* (up to 7kg)\r\n"
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "100509223",
+      "productname": "GSGRMWHO Greymouth to Franz Josef",
+      "city": "Greymouth",
+      "source": "TDU",
+      "comment": "Service GS9829\r\n\r\nPickup Time - 01:30 PM\r\nPickup Location - Greymouth Railway Station, 164 MacKay St.\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!\r\n--------------------------------------------\r\nArrives\r\nFranz Josef at 17:04\r\nLocation - Franz Josef Bus Stop, Main Rd\r\n\r\nNo Transfers - Kindly make your own way to your Accomodation !!"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "101385293",
+      "productname": "HLF5- Neve Discoverer",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": "Check in time - 09:30 AM\r\nTrip time - 10:00 AM \r\n\r\nFlight: Alpine Vista 20 minute flight\r\nCheck in location - The Helicopter Line, 20 Main South Road Franz Josef, SH6, 7856.\r\n\r\nNo Transfers - Kindly make your own way !!\r\n\r\nImportant Information:\r\n- Ensure you have contacted The Helicopter Line office before 5.00pm (0064 3 752 0767 or NZ toll free on a NZ sim 0800 807 767) the day before your scheduled departure to reconfirm booking details and flight status.\r\n- Weather check due to very changeable weather conditions your weather is at same time as Check In\r\n- Get in touch with us if your contact details have changed or need updating from time of booking.\r\n- Double check your check in time to make sure you dont miss us.\r\n-To avoid disappointment please let us know if a passenger's weight changes from time of booking. If your actual weight at check in is 15kg (33lb) or greater than your declared weight, you may need to be rescheduled and would be subject to flight availability.\r\n\r\nWhat to bring:\r\n- Warm clothing - jacket.\r\n- Comfortable and sturdy shoes closed toe shoes.\r\n- Sunglasses and sunscreen.\r\n- Your phone/camera (please make sure large cameras are on a strap).\r\n\r\nWhat to leave behind:\r\n- Bags.\r\n- Selfie sticks and I-pads are not permitted on our aircraft.\r\n- Loose clothing and scarves.\r\n- Dangerous goods including lighters, vapes, power banks or flammable items"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102548046",
+      "productname": "VAN 8-seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Transfer from Franz Josef Hotel to Queenstown "
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Pickup Time - 07:00 AM \r\nPick up Location - Frankton Bus Shelter [C]\r\n\r\nYour Pickup Location is 05 mins (2.1km) drive from your Hotel !!\r\n\r\nPlease be waiting at your Pickup Location 10 minutes before your pick up time listed above.\r\n\r\n\r\n06 x  Picnic Lunch\r\n\r\nPICK-UP DETAILS:\r\nA taxi will collect you from your accommodation and take you to the Southern Discoveries - Queenstown Visitor Centre, where you will be collected by your coach.\r\n\r\n\r\nMULTI-LANGUAGE COACH COMMENTARY\r\nWe offer a free Multi-Language commentary app for your coach journey. This is available in the following languages: English, Chinese (Simplified), French, German, Japanese, Korean (South Korea), Portuguese, Spanish.\r\n\r\nPlease download this app prior to your booking by visiting the App store or Google Play and searching for Southern Discoveries.\r\n\r\nPlease note that to use this app, you MUST use it with headphones. Our coach captains will continue to offer English commentary for those who do not wish to use the app so we must avoid disturbance to this commentary.\r\n\r\n\r\nIMPORTANT INFORMATION\r\nIn accordance with New Zealand Law, all infants and children aged under 7 years must be correctly secured in an approved child seat while travelling in any Southern Discoveries coach. If you need to hire an approved child seat, we recommend you contact Tots on Tour on +64 3 442 0409.\r\n\r\n\r\n**WHAT TO BRING**\r\nInsect Repellent\r\nSunscreen Lotion\r\nCamera\r\nShoes\r\nJacket\r\n"
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102548039",
+      "productname": "Queenstown city to Queenstown Airport - VAN 8-seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Grand Sky city Auckland",
+      "city": "Auckland",
+      "checkin": "2025-10-28",
+      "checkout": "2025-10-30",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Sudima lake Rotorua",
+      "city": "Rotorua",
+      "checkin": "2025-10-30",
+      "checkout": "2025-10-31",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "City Airbnb ",
+      "city": "Christchurch",
+      "checkin": "2025-10-31",
+      "checkout": "2025-11-02",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Alpine Glacier",
+      "city": "Franz Josef",
+      "checkin": "2025-11-02",
+      "checkout": "2025-11-03",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Remarkable Views Queenstown",
+      "city": "Queenstown",
+      "checkin": "2025-11-03",
+      "checkout": "2025-11-07",
+      "source": "Self-Booked"
+    }
+  ]
+}

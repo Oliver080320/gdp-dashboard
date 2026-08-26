@@ -1,0 +1,63 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Melbourne": "4"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU35151",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536753",
+      "productname": "Melbourne Airport to Melbourne City Hotel Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536764",
+      "productname": "Vehicle for 12 hours to Great Ocean Road Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536763",
+      "productname": "Vehicle for 10 hours to Phillip Island Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536754",
+      "productname": "Melbourne City Hotel to Melbourne Airport Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

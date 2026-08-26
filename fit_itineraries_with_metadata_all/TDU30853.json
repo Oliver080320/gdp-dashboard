@@ -1,0 +1,119 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Melbourne": "7"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "7"
+    }
+  ],
+  "quote_no": "TDU30853",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100099555",
+      "productname": "Private Transfer from Melbourne Airport to Melbourne CBD Hotel - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100004088",
+      "productname": "Melbourne Skydeck - General Admission (Entry ticket)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100096060",
+      "productname": "Melbourne River Cruises - City Lights cruise",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536728",
+      "productname": "Melbourne City Discovery tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100096314",
+      "productname": "Melbourne Zoo",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100004561",
+      "productname": "SEA LIFE Melbourne Aquarium (Valid for one day only)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100681248",
+      "productname": "GOR - Great Ocean Road Small Group Eco tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "102536725",
+      "productname": "Phillip Island Penguin Parade Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100575716",
+      "productname": "Puffing Billy And Healesville Sanctuary Coastal Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "100099563",
+      "productname": "Private Transfer from Melbourne CBD Hotel to Melbourne Airport - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-05-11",
+      "checkout": "2025-05-17",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

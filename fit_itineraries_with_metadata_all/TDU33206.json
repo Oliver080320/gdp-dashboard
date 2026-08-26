@@ -1,0 +1,201 @@
+{
+  "days": "10",
+  "citys": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Queenstown": "5"
+    },
+    {
+      "Rotorua": "1"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "5"
+    },
+    {
+      "Auckland": "4"
+    },
+    {
+      "Bay of Plenty": "1"
+    }
+  ],
+  "quote_no": "TDU33206",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547780",
+      "productname": "Auckland Airport to Auckland city - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "102547884",
+      "productname": "BB1 Auckland City Revealed",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101378289",
+      "productname": "SEA LIFE Kelly Tarlton's Aquarium",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102547980",
+      "productname": "Waiheke Walk-up ferry return",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100509104",
+      "productname": "GS11HW: Hobbiton & Waitomo Experience (Auckland to Rotorua)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102544702",
+      "productname": "Agrodome Farm Experience",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102547696",
+      "productname": "ROT AIRPORT - ROTO CBD (Van max 4 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548036",
+      "productname": "Queenstown Airport to Queenstown city - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "102548022",
+      "productname": "Queenstown Highlights Tour SIC - QHT ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548036",
+      "productname": "Queenstown Airport to Queenstown city - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "One Way Transfer to Skyline Queenstown"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548037",
+      "productname": "Queenstown city  to Queenstown Airport - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "One Way Transfer to Hotel from Skyline Queenstown"
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102548036",
+      "productname": "Queenstown Airport to Queenstown city - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "One Way Transfer to Skyline Queenstown"
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "102547773",
+      "productname": "Gondola, Dinner & Stargazing",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102548037",
+      "productname": "Queenstown city  to Queenstown Airport - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "One Way Transfer to Hotel from Skyline Queenstown"
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102548037",
+      "productname": "Queenstown city  to Queenstown Airport - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

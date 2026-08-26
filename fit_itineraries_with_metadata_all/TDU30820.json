@@ -1,0 +1,189 @@
+{
+  "days": "14",
+  "citys": [
+    {
+      "Brisbane": "1"
+    },
+    {
+      "Cairns": "3"
+    },
+    {
+      "Gold Coast": "3"
+    },
+    {
+      "Melbourne": "6"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "7"
+    },
+    {
+      "Victoria": "6"
+    },
+    {
+      "New South Wales": "4"
+    }
+  ],
+  "quote_no": "TDU30820",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100099555",
+      "productname": "Private Transfer from Melbourne Airport to Melbourne CBD Hotel - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100004088",
+      "productname": "Melbourne Skydeck - General Admission (Entry ticket)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102536725",
+      "productname": "Phillip Island Penguin Parade Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "100718259",
+      "productname": "1 Day Car Hire Melbourne (Self Drive)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pick-Up :\r\n26/04/2025 - 09:00\r\n\r\nMELBOURNE CITY\r\n89 FRANKLIN STREET\r\n3000 MELBOURNE,Australia\r\nContact: +61 (03) 86330000\r\n08:00 - 17:00\r\n\r\nReturn :\r\n27/04/2025 - 16:30\r\n\r\nMELBOURNE CITY\r\n89 FRANKLIN STREET\r\n3000 MELBOURNE,Australia\r\nContact: +61 (03) 86330000\r\n09:00 - 17:00\r\n\r\nIncluded in the price (2) :\r\n\r\n\r\nTo be paid to the Tour Operator :\r\n\r\nWindscreen, lights and tyres cover\r\nPremium protection package. Excess amount : 0.01 AUD\r\nLicenses and Fees (L.A.F)\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 61.48 AUD for rental\r\nRoad Side Assistance 22.13 AUD for rental\r\n"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100004392",
+      "productname": "MCG Tour only",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "100099563",
+      "productname": "Private Transfer from Melbourne CBD Hotel to Melbourne Airport - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "100791417",
+      "productname": "Private Transfer from Brisbane Airport to Brisbane Hotel (Upto 6-11 PAX)",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "100004249",
+      "productname": "Private Transfer from Brisbane Airport to Gold Coast Hotel | Upto 06 PAX |",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Transfer from Brisbane Hotel To Gold Coast Hotel"
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "101243453",
+      "productname": "All Park 5 Days (Movie World, Sea World, Wet n Wild + Paradise Country)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "101129734",
+      "productname": "Private Transfer from Gold Coast Hotel to Brisbane Airport | Upto 06 PAX |",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "100102961",
+      "productname": "Private Transfer from Cairns Airport to Hotel - VAN ( 4 - 7 PAX)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Tour",
+      "productid": "102269437",
+      "productname": "SUNLOVER - FITZROY ISLAND FULL DAY PACKAGE with Coach Transfers Ex Cairns",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "16",
+      "category": "Transfers",
+      "productid": "100102963",
+      "productname": "Private Transfer from Cairns Hotel to Airport - VAN ( 4 - 7 PAX)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "16",
+      "category": "Transfers",
+      "productid": "102286287",
+      "productname": "Private Transfer from Sydney Int Airport to Sydney CBD Hotel - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "17",
+      "category": "Tour",
+      "productid": "101265963",
+      "productname": "Blue Mountain Experience - Full Day Tour (SIC)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "18",
+      "category": "Tour",
+      "productid": "102150702",
+      "productname": "Taronga Zoo + 24hr Sydney Harbour Hopper Combo Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Make Own return Transfer from Hotel to Darling Harbour / Circular quay "
+    },
+    {
+      "day": "19",
+      "category": "Transfers",
+      "productid": "102286289",
+      "productname": "Private Transfer from Sydney CBD Hotel to Sydney Airport - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

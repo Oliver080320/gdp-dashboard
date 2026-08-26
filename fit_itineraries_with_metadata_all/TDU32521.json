@@ -1,0 +1,233 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Christchurch": "4"
+    },
+    {
+      "Franz Josef": "2"
+    },
+    {
+      "Greymouth": "1"
+    },
+    {
+      "Lake Tekapo": "1"
+    },
+    {
+      "Queenstown": "4"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "4"
+    },
+    {
+      "Canterbury": "1"
+    },
+    {
+      "New South Wales": "1"
+    }
+  ],
+  "quote_no": "TDU32521",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "102548414",
+      "productname": "Christchurch Airport to Christchurch Hotel - One way SIC Transfer",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "101384915",
+      "productname": "LT19IAH-City Sightseeing - Morning tour inc International Antarctic Centre",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "102548413",
+      "productname": "Christchurch Hotel to Christchurch Airport - One way SIC Transfer",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Route: Christchurch Hotel to Christchurch Station"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100728689",
+      "productname": "Kiwirailways - TranzAlpine Train : Scenic Train Christchurch - Greymouth",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "100509223",
+      "productname": "GSGRMWHO Greymouth to Franz Josef",
+      "city": "Greymouth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "101385293",
+      "productname": "HLF5- Neve Discoverer",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": "No Transfers - Make your own way!!"
+    },
+    {
+      "day": "5",
+      "category": "SIC",
+      "productid": "101440842",
+      "productname": "GLWHOZQN - Franz Josef-Queenstown - SIC Transfer",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100898368",
+      "productname": "Gibbston Valley Wines - Winery Tour with Transport",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "100509216",
+      "productname": "COACH ONLY Queenstown to Te Anau one-way",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Route: Te Anau - Milford - Queenstown \r\n\r\nQuotation based on Intercity pkg content extracted from here => https://www.intercity.co.nz/tours/intercity-milford-sound-tour, online rates as below for Adults:\r\n\r\nZQN-ZQN: $210pp\r\nTe Anau-Te Anau: $156pp\r\n\r\nMilford Sound Full Day Tour\r\n\r\nNo Transfers - Make your own way!!\r\n\r\nRoute: Te Anau - Milford – Queenstown\r\n\r\nBook a great-value Milford Sound day tour from Queenstown or Te Anau and see one of the world's most spectacular natural attractions. Cruise the fiord and experience this dramatically beautiful landscape with its towering mountain peaks, gushing waterfalls, ink-dark water and sheer cliffs covered in lush native rainforest.\r\nOur InterCity Milford Sound tours are available seven days a week. All tours include return travel from Queenstown or Te Anau to Milford Sound, in a glass roof coach* with free Wi-Fi, plus a Milford Sound cruise with entertaining and informative commentary on the natural history and wildlife of the area. \r\n\r\nHere is a approximate timeline of the journey to and from Milford Sound with the cruise departure time. But please note that these timings may change based on cruise timetables and road conditions, so we advise keeping an eye on any communications from our team for the correct tour details:\r\n7:20 am - Tour departs Athol St car park, Queenstown\r\n9:40 am - Morning tea stop, Te Anau\r\n10:10 am - Coach departs Te Anau\r\n1:20 pm - Coach arrives at Milford Sound Cruise Terminal\r\n1:30 pm - Milford Sound cruise departs\r\n3:30 pm - Milford Sound cruise returns\r\n3:35 pm - Coach departs Milford Sound Cruise Terminal\r\n5:30 pm - Afternoon tea stop, Te Anau\r\n5:45 pm - Coach departs Te Anau\r\n8:00 pm - Tour returns to Athol St car park, Queenstown\r\n"
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "102543962",
+      "productname": "Queenstown to Lake Tekapo via Mt Cook (One Way)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102543439",
+      "productname": "Tekapo Stargazing and Hot Pools",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": "No Transfers - Make your own way!!"
+    },
+    {
+      "day": "11",
+      "category": "SIC",
+      "productid": "102548106",
+      "productname": "Tekapo to to Queenstown SIC - One way",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": "Route: Tekapo to Christchurch - One Way\r\n\r\n12:50 pm\r\nDeparts  \r\n4:15 pm\r\nArrives\r\n\r\nOnline: $68/A"
+    },
+    {
+      "day": "12",
+      "category": "SIC",
+      "productid": "102548413",
+      "productname": "Christchurch Hotel to Christchurch Airport - One way SIC Transfer",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-12-12",
+      "checkout": "2025-12-14",
+      "category": "Hotel",
+      "productid": "101677780",
+      "productname": "Pavilions Hotel with breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-14",
+      "checkout": "2025-12-16",
+      "category": "Hotel",
+      "productid": "102548383",
+      "productname": "Legacy Te Waonui Hotel Franz Josef with breakfast",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-16",
+      "checkout": "2025-12-18",
+      "category": "Hotel",
+      "productid": "101469825",
+      "productname": "Heritage Queenstown /  Copthorne Queenstown Lakeview or similar with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-18",
+      "checkout": "2025-12-19",
+      "category": "Hotel",
+      "productid": "100947688",
+      "productname": "Kingsgate Hotel Te Anau with Breakfast",
+      "city": "Te Anau",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-19",
+      "checkout": "2025-12-20",
+      "category": "Hotel",
+      "productid": "101469825",
+      "productname": "Heritage Queenstown /  Copthorne Queenstown Lakeview or similar with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-20",
+      "checkout": "2025-12-22",
+      "category": "Hotel",
+      "productid": "100960640",
+      "productname": "Peppers Bluewater Resort Lake Tekapo with Breakfast",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-22",
+      "checkout": "2025-12-23",
+      "category": "Hotel",
+      "productid": "101677780",
+      "productname": "Pavilions Hotel with breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

@@ -1,0 +1,399 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Auckland": "2"
+    },
+    {
+      "Christchurch": "1"
+    },
+    {
+      "Queenstown": "4"
+    },
+    {
+      "Rotorua": "3"
+    },
+    {
+      "Wellington": "2"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "4"
+    },
+    {
+      "Bay of Plenty": "3"
+    },
+    {
+      "Auckland": "2"
+    },
+    {
+      "Wellington": "2"
+    },
+    {
+      "Western Australia": "1"
+    }
+  ],
+  "quote_no": "TDU36439",
+  "quotestage": "Created",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548233",
+      "productname": "Auckland Airport to Auckland Hotel - 22 Seater coach",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548236",
+      "productname": "10 Hour coach charter including Auckland airport transfer - 22 Seater",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Hotel check-in (3:00 PM onwards)\r\nProceed to sightseeing tour including:\r\nAuckland Bridge (view)\r\nViaduct Harbour\r\nMission Bay\r\nSet dinner at Asian/Chinese/Western Restaurant"
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102548495",
+      "productname": "Asian/Western/Chinese Dinner",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Guide",
+      "productid": "102548503",
+      "productname": "Guide for full day",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102548241",
+      "productname": "12 Hour coach charter Auckland to Rotorua via waitomo - 22 Seater",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Transfer to Matamata (approx. travel time 2 hours)\r\nHobbiton Movie Set Tour + Marquee Buffet Lunch\r\nTransfer to Waitomo Glowworm Caves\r\nWaitomo Glowworm Caves Guided tour\r\nTransfer to Rotorua (approx. 2 hours)\r\nSet dinner at Asian/Chinese/Western Restaurant\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101377661",
+      "productname": "Hobbiton - Tour and Lunch Combo rates",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Guide",
+      "productid": "102548516",
+      "productname": "Guide for full day",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "102549593",
+      "productname": "Dinner at Soho Restaurant",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102548273",
+      "productname": "12 Hour coach charter including sightseeing Rotorua - 22 Seater",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Agrodome Farm Experience Combo\r\nSkyline Gondola Ride & Buffet Lunch\r\nTe Ra / Te Po Combo (Guided + Evening Experience incl. Dinner)"
+    },
+    {
+      "day": "3",
+      "category": "Guide",
+      "productid": "102548516",
+      "productname": "Guide for full day",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102544702",
+      "productname": "Agrodome Farm Experience",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101551600",
+      "productname": "Skyline Rotorua - Gondola & Buffet Lunch",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101328850",
+      "productname": "Te Pō combo (Guided experience + Indigenous Evening Experience Guided Tour + Haka Dance + Hangi Dinner)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102548267",
+      "productname": "Rotorua Hotel to Rotorua Airport - 22 Seater",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102548305",
+      "productname": "10 Hour coach charter including sightseeing Queenstown - 22 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Arrive in Queenstown\r\nBe collected at Queenstown Airport by private touring vehicle\r\nLunch at local Thai Restaurant\r\nFree time to explore Queenstown Central\r\nCheck in hotel and refresh\r\nSkyline Gondola Ride & Buffet Dinner at Skyline"
+    },
+    {
+      "day": "4",
+      "category": "Guide",
+      "productid": "101237846",
+      "productname": "Guide for full day",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Restaurant",
+      "productid": "102548496",
+      "productname": "Asian/Western/Chinese Lunch",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100958900",
+      "productname": "Skyline Gondola & Premium Dinner",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548305",
+      "productname": "10 Hour coach charter including sightseeing Queenstown - 22 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Sightseeing tour including:\r\nBungy Centre (view)\r\nHistoric Arrowtown Chinese Settlement\r\nGibbston Valley Winery (wine tasting)\r\nLunch at Asian/Chinese Western Restaurant\r\nProceed sightseeing including Queenstown Gardens & Lake Wakatipu\r\nDinner at local Western Restaurant"
+    },
+    {
+      "day": "5",
+      "category": "Guide",
+      "productid": "101237846",
+      "productname": "Guide for full day",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Restaurant",
+      "productid": "102548496",
+      "productname": "Asian/Western/Chinese Lunch",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Restaurant",
+      "productid": "102548497",
+      "productname": "Asian/Western/Chinese Dinner",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548308",
+      "productname": "12 Hour coach charter queenstown including milford sound - 22 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Transfer to Milford Sound (approx. 4 hours)\r\nMilford Sound Nature Cruise at 1:30 PM\r\nBuffet lunch\r\nTransfer back to Queenstown\r\nDinner at Asian/Chinese/Western Restaurant"
+    },
+    {
+      "day": "6",
+      "category": "Guide",
+      "productid": "101237846",
+      "productname": "Guide for full day",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Restaurant",
+      "productid": "102548497",
+      "productname": "Asian/Western/Chinese Dinner",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548423",
+      "productname": "12 Hour coach charter  Queenstown to Christchurch via Mount Cook & Lake Tekapo - 22 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Transfer to Mt Cook (approx. travel time 4 hours)\r\nBuffet Lunch Alpine Restaurant at Hermitage Hotel\r\nTransfer to Christchurch\r\nSet Dinner at Asian/Chinese Western Restaurant"
+    },
+    {
+      "day": "7",
+      "category": "Guide",
+      "productid": "101237846",
+      "productname": "Guide for full day",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Restaurant",
+      "productid": "102548496",
+      "productname": "Asian/Western/Chinese Lunch",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Restaurant",
+      "productid": "102548497",
+      "productname": "Asian/Western/Chinese Dinner",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102548342",
+      "productname": "Christchurch Hotel to Christchurch Airport - 22 seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "47546252",
+      "productname": "Wellington Airport to Wellington Hotel - 22 Seater coach",
+      "city": "Wellington",
+      "source": "Customised",
+      "comment": "Flight to Wellington"
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "47546253",
+      "productname": "Wellington Hotel to Wellington Airport - 22 Seater coach",
+      "city": "Wellington",
+      "source": "Customised",
+      "comment": "Transfer to Wellington Airport for departure flight\r\nHome Sweet Home"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-12-24",
+      "checkout": "2026-12-25",
+      "category": "Hotel",
+      "productid": "102548464",
+      "productname": "Four Point By Sheraton Auckland with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-12-25",
+      "checkout": "2026-12-27",
+      "category": "Hotel",
+      "productid": "100894470",
+      "productname": "Rydges Rotorua with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-12-27",
+      "checkout": "2026-12-30",
+      "category": "Hotel",
+      "productid": "102548220",
+      "productname": "Holiday Inn Express & Suites Queenstown with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-12-30",
+      "checkout": "2027-01-01",
+      "category": "Hotel",
+      "productid": "102548854",
+      "productname": "Distinction Christchurch Hotel with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2027-01-01",
+      "checkout": "2027-01-03",
+      "category": "Hotel",
+      "productid": "100729440",
+      "productname": "Novotel Wellington with Breakfast",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

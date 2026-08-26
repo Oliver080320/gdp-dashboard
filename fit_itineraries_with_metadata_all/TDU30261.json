@@ -1,0 +1,299 @@
+{
+  "days": "11",
+  "citys": [
+    {
+      "Byron Bay": "1"
+    },
+    {
+      "Cairns": "3"
+    },
+    {
+      "Gold Coast": "2"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "5"
+    },
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU30261",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "102399183",
+      "productname": "SIC - Return Transfer - Sydney airport to/from CBD hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Day 4th departure to Melbourne "
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100019154",
+      "productname": "Big Bus Discover - 24 hour Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100756231",
+      "productname": "Blue Mountains tour with Scenic Rides, Featherdale & Cruise",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "SIC",
+      "productid": "100100309",
+      "productname": "SIC - Transfer from Melbourne Airport to Melbourne CBD Hotel",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100681248",
+      "productname": "GOR - Great Ocean Road Small Group Eco tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100004392",
+      "productname": "MCG Tour only",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "100100310",
+      "productname": "SIC - Transfer from CBD Hotel to Melbourne Airport",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102474227",
+      "productname": "Full Day Charter  (Sedan)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Transfer from airport to Kuranda.\r\n\r\nKuranda to Hotel transfer \r\n\r\n"
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "100096780",
+      "productname": "One Way Skyrail Experience & One Way Kuranda Scenic Railway",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "100446963",
+      "productname": "Sunlover - Moore Reef Full Day Tour with Transfers -  EX - CAIRNS CITY",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "SIC",
+      "productid": "100096960",
+      "productname": "SIC - Cairns Hotel to Cairns Airport",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "SIC",
+      "productid": "100004236",
+      "productname": "ROO Pass - Return Brisbane Airport Transfers with 2 Theme Park",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Day 9 Airport to Hotel Transfer \r\nDay 10 Sea World Transfer \r\nDay 11 Movie World Transfer \r\nDay 12 Departure "
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "100004314",
+      "productname": "Southern Cross Tours (SIC) - Evening Rainforest & Glow Worm Experience -3.5 Hours",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Day 10 Sea World \r\nDay 11 Movie World "
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100720715",
+      "productname": "Sea World Scenic Helicopter Ride (15 mins) – Burleigh Heads & South Stradbroke Scenic - Tour 3",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100174102",
+      "productname": "Skydive - Byron Bay 15,000 ft",
+      "city": "Byron Bay",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100097535",
+      "productname": "Hotel Grand Chancellor / Mercure Southbank or similar with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100097535",
+      "productname": "Hotel Grand Chancellor / Mercure Southbank or similar with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100097535",
+      "productname": "Hotel Grand Chancellor / Mercure Southbank or similar with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100794390",
+      "productname": "Bay Village / Coral tree Inn or  similar with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100073248",
+      "productname": "Bay Village Tropical Retreat with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

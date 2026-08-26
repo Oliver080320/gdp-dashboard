@@ -1,0 +1,36 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Sydney": "2"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "2"
+    }
+  ],
+  "quote_no": "TDU32724",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100004213",
+      "productname": "Cluster 3:3 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Visit any THREE attractions in the Sydney Cluster. One visit at each attraction.\r\n\r\nMadame Tussauds Sydney\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Sea Life Aquarium\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Wildlife Zoo\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Tower Eye\r\nAddress: Westfield Sydney, Level 5/108 Market St, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 07:00 PM\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102537191",
+      "productname": "Captain cook - Whale Watching",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "FANTASEA CRUISING\r\n\r\nCheckin Time - 12:30 PM\r\nDeparture Time - 01:00 PM\r\n\r\nDeparture Location - Aquarium Wharf, Darling Harbour\r\n\r\nNo Transfers - Kindly make your own way !!!\r\n\r\nInclusions:\r\nExpert commentary and guide.\r\nComplimentary tea, coffee, and bottled water.\r\nMultimedia presentations on-board.\r\nAccess to all indoor and outdoor seating areas.\r\n\r\nTour Duration - 2.5 Hrs "
+    }
+  ],
+  "hotels": []
+}

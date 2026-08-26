@@ -1,0 +1,162 @@
+{
+  "days": "10",
+  "citys": [
+    {
+      "Auckland": "1"
+    },
+    {
+      "Christchurch": "1"
+    },
+    {
+      "Queenstown": "4"
+    },
+    {
+      "Rotorua": "4"
+    }
+  ],
+  "states": [
+    {
+      "Bay of Plenty": "4"
+    },
+    {
+      "Otago": "4"
+    },
+    {
+      "Auckland": "1"
+    },
+    {
+      "Western Australia": "1"
+    }
+  ],
+  "quote_no": "TDU33103",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47543127",
+      "productname": "Car Hire - Christchurch",
+      "city": "Christchurch",
+      "source": "Customised",
+      "comment": "Compact (Group D) CDAR\r\n(D) Kia Stonic or similar \r\n\r\nPick-up Location  (City, State, Airport Code or US Zip Code)\r\nChristchurch Airport\r\nPickup Date & Time:\r\n24/12/2025  \r\n09:00\r\n\r\nReturn Location  (City, State, Airport Code or US Zip Code)\r\nQueenstown Airport \r\nReturn Date & Time:\r\n01/01/2026  \r\n09:00\r\n\r\nIncluded\r\nLocation Fee\r\nTotal Sales Tax\r\nMaximum Damage Waiver"
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100791219",
+      "productname": "Onsen Hot Pools - Original Onsen",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102544648",
+      "productname": "Hydro Attack Individual Shark Ride",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "102548426",
+      "productname": "Kawarau Bungy Jump",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "47543124",
+      "productname": "Milford Sound Overnight Cruise - Ex Milford (Twin/Double)",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "47543126",
+      "productname": "Car Hire - Rotorua",
+      "city": "Rotorua",
+      "source": "Customised",
+      "comment": "Compact (Group D) CDAR\r\n(D) Kia Stonic or similar \r\n\r\nPick-up Location  (City, State, Airport Code or US Zip Code)\r\nRotorua Airport\r\nPickup Date & Time:\r\n01/01/2026  \r\n09:00\r\n\r\nReturn Location  (City, State, Airport Code or US Zip Code)\r\nAuckland Airport \r\nReturn Date & Time:\r\n07/01/2026  \r\n09:00\r\n\r\nIncluded\r\nLocation Fee\r\nTotal Sales Tax\r\nMaximum Damage Waiver\t\r\nUnlimited Kilometers Included"
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100815941",
+      "productname": "Te Ra + Haka (Guided Tour & Cultural performance) Day Time",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "101780824",
+      "productname": "Redwood - Nightlights (Fast Pass)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100813977",
+      "productname": "Kaituna Whitewater Raft - Grade 5 - Rotorua",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

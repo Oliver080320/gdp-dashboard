@@ -1,0 +1,174 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Gold Coast": "4"
+    },
+    {
+      "Melbourne": "6"
+    },
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "6"
+    },
+    {
+      "Queensland": "4"
+    },
+    {
+      "New South Wales": "3"
+    }
+  ],
+  "quote_no": "TDU30811",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100004236",
+      "productname": "ROO Pass - Return Brisbane Airport Transfers with 2 Theme Park",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100004287",
+      "productname": "Dreamworld Admission | Dreamworld 1 Day Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100062480",
+      "productname": "Warner Bros. Movie World Admission Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "100201415",
+      "productname": "Inner City Transfer (Sedan) - 02 PAX",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100876358",
+      "productname": "Infinity Attraction Admission",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "100019154",
+      "productname": "Big Bus Discover - 24 hour Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100004148",
+      "productname": "Sydney Opera House Tour - 1 hour Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "SIC",
+      "productid": "100100309",
+      "productname": "SIC - Transfer from Melbourne Airport to Melbourne CBD Hotel",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "100681248",
+      "productname": "GOR - Great Ocean Road Small Group Eco tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "100501271",
+      "productname": "PI - Phillip Island Penguin Parade Small Group Eco Tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "100681272",
+      "productname": "Yarra Valley Grazing tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "12",
+      "category": "Tour",
+      "productid": "100681280",
+      "productname": "Half Day - Puffing Billy Steam Train Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "13",
+      "category": "SIC",
+      "productid": "100100310",
+      "productname": "SIC - Transfer from CBD Hotel to Melbourne Airport",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

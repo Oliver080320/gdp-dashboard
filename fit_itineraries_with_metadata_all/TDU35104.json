@@ -1,0 +1,275 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Christchurch": "2"
+    },
+    {
+      "Franz Josef": "1"
+    },
+    {
+      "Lake Tekapo": "1"
+    },
+    {
+      "Queenstown": "3"
+    },
+    {
+      "Rotorua": "3"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Bay of Plenty": "3"
+    },
+    {
+      "Otago": "3"
+    },
+    {
+      "Western Australia": "2"
+    },
+    {
+      "Canterbury": "1"
+    },
+    {
+      "New South Wales": "1"
+    },
+    {
+      "West Coast": "1"
+    }
+  ],
+  "quote_no": "TDU35104",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547780",
+      "productname": "Auckland Airport to Auckland city - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100509104",
+      "productname": "GS11HW: Hobbiton & Waitomo Experience (Auckland to Rotorua)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102547810",
+      "productname": "Polynesian spa - Lake View Private Pool",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "101780824",
+      "productname": "Redwood - Nightlights (Fast Pass)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102547976",
+      "productname": "Agrodome Farm Tour",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "SIC",
+      "productid": "47545314",
+      "productname": "Rotorua to Auckland - Central - SIC",
+      "city": "Rotorua",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102547781",
+      "productname": "Auckland city to Auckland Airport - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548395",
+      "productname": "VAN 4 seater 10 Hour South Island charter - Christchurch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Private Transfer from Christchurch Airport to tekapo"
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "102544708",
+      "productname": "Summit Experience (English)",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "102548106",
+      "productname": "Tekapo to to Queenstown SIC - One way",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "102536532",
+      "productname": "60 MINUTE JET BOAT RIDE",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "101359749",
+      "productname": "Coach & Cruise Tour- dep. Queenstown (includes picnic lunch)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "SIC",
+      "productid": "100509237",
+      "productname": "GSZQNWHO Queenstown to Franz Josef",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "SIC",
+      "productid": "102548467",
+      "productname": "Franz Josef to Christchurch",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102548387",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - VAN 4 Seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-04-06",
+      "checkout": "2026-04-07",
+      "category": "Hotel",
+      "productid": "101464632",
+      "productname": "The Quadrant Hotel & Suites with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-04-07",
+      "checkout": "2026-04-10",
+      "category": "Hotel",
+      "productid": "100728061",
+      "productname": "Sudima Lake Rotorua Hotel with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-04-10",
+      "checkout": "2026-04-11",
+      "category": "Hotel",
+      "productid": "101464632",
+      "productname": "The Quadrant Hotel & Suites with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-04-11",
+      "checkout": "2026-04-12",
+      "category": "Hotel",
+      "productid": "100960640",
+      "productname": "Peppers Bluewater Resort Lake Tekapo with Breakfast",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-04-12",
+      "checkout": "2026-04-15",
+      "category": "Hotel",
+      "productid": "100813769",
+      "productname": "Copthorne Hotel and Resort Queenstown Lakefront with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-04-15",
+      "checkout": "2026-04-16",
+      "category": "Hotel",
+      "productid": "100729662",
+      "productname": "Scenic Hotel Group -  Scenic Hotel Franz Josef Glacier with Breakfast",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-04-16",
+      "checkout": "2026-04-17",
+      "category": "Hotel",
+      "productid": "101518793",
+      "productname": "Distinction Christchurch Hotel with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

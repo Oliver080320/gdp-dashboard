@@ -1,0 +1,45 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Cairns": "3"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "3"
+    }
+  ],
+  "quote_no": "TDU34089",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547668",
+      "productname": "Exemplar 7 seater - 8 hour charter (private)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100096406",
+      "productname": "FULL DAY GREEN ISLAND REEF CRUISE - FDBC PAK 4 CRUISE - Admission ticket only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536946",
+      "productname": "Exemplar (8-13 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

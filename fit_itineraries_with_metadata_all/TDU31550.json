@@ -1,0 +1,51 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Melbourne": "2"
+    },
+    {
+      "Sydney": "1"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "2"
+    },
+    {
+      "New South Wales": "1"
+    }
+  ],
+  "quote_no": "TDU31550",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536805",
+      "productname": "Vehicle for 10 hours to Phillip Island Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "100699089",
+      "productname": "Great Ocean Road  (12 Hours) - Minibus (Upto 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102286294",
+      "productname": "Blue Mountains (Upto 10hrs) - Minibus (Max 11 pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

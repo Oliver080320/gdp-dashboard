@@ -1,0 +1,234 @@
+{
+  "days": "8",
+  "citys": [
+    {
+      "Auckland": "2"
+    },
+    {
+      "Franz Josef": "1"
+    },
+    {
+      "Queenstown": "2"
+    },
+    {
+      "Rotorua": "3"
+    }
+  ],
+  "states": [
+    {
+      "Bay of Plenty": "3"
+    },
+    {
+      "Auckland": "2"
+    },
+    {
+      "Otago": "2"
+    },
+    {
+      "West Coast": "1"
+    }
+  ],
+  "quote_no": "TDU34314",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547776",
+      "productname": "Auckland Airport to Auckland city - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547782",
+      "productname": " Auckland 6 hour private charter - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547791",
+      "productname": " Auckland 12 hour private charter - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547742",
+      "productname": "Auckland 10 hour charter - (Sedan 2 pax)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547787",
+      "productname": " Auckland 8 hour private charter - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547743",
+      "productname": "Auckland 10 hour charter - (Van max 4 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547682",
+      "productname": "ROT AIRPORT - ROTO CBD (Sedan 2 pax)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548036",
+      "productname": "Queenstown Airport to Queenstown city - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "101019386",
+      "productname": "PVT Transfer - Franz Josef- Queenstown - O/W - Max 2 Pax",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547744",
+      "productname": "Auckland 10 hour charter - (Van max 10 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548126",
+      "productname": "Auckland Airport to Auckland CBD Hotel Minibus (11-Seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547740",
+      "productname": "Auckland 8 hour charter - (Van max 10 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547741",
+      "productname": "Auckland 8 hour charter - (Sprinter 16 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102547748",
+      "productname": "Auckland 12 hour charter - (Van max 10 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102547745",
+      "productname": "Auckland 10 hour charter - (Sprinter 16 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102547756",
+      "productname": "Rotorua 10 hour charter - (Van max 10 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102547757",
+      "productname": "Rotorua 10 hour charter - (Sprinter 16 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102547724",
+      "productname": "ROT AIRPORT - ROTO CBD (Sprinter 16 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102547710",
+      "productname": "ROT AIRPORT - ROTO CBD (Van max 10 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548038",
+      "productname": "Queenstown Airport to Queenstown city - VAN 8-seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100509263",
+      "productname": "GSMZTCJ Milford Sound (G76J) + ZQN-MON-CHC incl Tekapo stopover",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

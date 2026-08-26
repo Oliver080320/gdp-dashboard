@@ -1,0 +1,214 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Canberra": "2"
+    },
+    {
+      "Hamilton Island": "2"
+    },
+    {
+      "Melbourne": "3"
+    },
+    {
+      "Perth": "3"
+    },
+    {
+      "Sydney": "2"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "3"
+    },
+    {
+      "Western Australia": "3"
+    },
+    {
+      "Canterbury": "2"
+    },
+    {
+      "New South Wales": "2"
+    },
+    {
+      "Ontario": "2"
+    },
+    {
+      "West Bank": "1"
+    }
+  ],
+  "quote_no": "TDU31411",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47539864",
+      "productname": "Perth Airport to CBD hotel Sedan (upto 7 pax)",
+      "city": "Perth",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47539865",
+      "productname": "Perth CBD Hotel to Perth Airport Sedan (Upto 7 Pax) ",
+      "city": "Perth",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47539867",
+      "productname": "Perth CBD Hotel to Perth Airport  (Upto 7 Pax) ",
+      "city": "Perth",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536767",
+      "productname": "Melbourne Airport to Melbourne City Hotel SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536778",
+      "productname": "Vehicle for 12 hours to Great Ocean Road SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536768",
+      "productname": "Melbourne City Hotel to Melbourne Airport SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "47539868",
+      "productname": "Great Barrier Reaf Tour SIC ",
+      "city": "Hamilton Island",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "47539869",
+      "productname": "Whitsundays Islands & Whiteheaven Beach",
+      "city": "Hamilton Island",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "47539870",
+      "productname": "Private Transfer from CanberraAirport to Hotel - SUV",
+      "city": "Canberra",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "47539871",
+      "productname": "Charter - 5 hours SUV",
+      "city": "Canberra",
+      "source": "Customised",
+      "comment": "Code ACRISS : IDAR\r\nClass : intermediate,4 doors,auto,a/c\r\nExample : kia cerato or similiar \r\n\r\n13/10/2025 - 09:00\r\n\r\nCANBERRA CITY\r\n5/26 ESSINGTON STREET\r\n2911 MITCHELL,Australia\r\nContact: +61 (02) 62845170\r\n08:00 - 16:00\r\n\r\nReturn :\r\n15/10/2025 - 15:00\r\nIncluded in the price (2) :\r\n\r\nWindscreen, lights and tyres cover\r\nPremium protection package. Excess amount : 0.01 AUD\r\nLicenses and Fees (L.A.F)\r\nUnlimited mileage\r\n\r\nTo be paid locally upon arrival :\r\n\r\nOne way 100.00 AUD for rental\r\nAdministration fee 3.50 AUD for rental\r\nAirport Surcharge 8.28 AUD for rental\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 92.22 AUD for rental\r\nRoad Side Assistance 31.35 AUD for rental\r\n\r\n\r\n"
+    },
+    {
+      "day": "14",
+      "category": "Tour",
+      "productid": "102537105",
+      "productname": "Blue Mountain Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "16",
+      "category": "Transfers",
+      "productid": "102536819",
+      "productname": "SUV (up to 3 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-10-03",
+      "checkout": "2025-10-04",
+      "category": "Hotel",
+      "productid": "100197682",
+      "productname": "Mercure Perth with Breakfast",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-10-05",
+      "checkout": "2025-10-06",
+      "category": "Hotel",
+      "productid": "100197682",
+      "productname": "Mercure Perth with Breakfast",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-10-08",
+      "checkout": "2025-10-12",
+      "category": "Hotel",
+      "productid": "100727517",
+      "productname": "Reef View Hotel - Garden View Room",
+      "city": "Hamilton Island",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-10-06",
+      "checkout": "2025-10-08",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-10-12",
+      "checkout": "2025-10-13",
+      "category": "Hotel",
+      "productid": "102237762",
+      "productname": "Mercure Canberra with Breakfast",
+      "city": "Canberra",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-10-15",
+      "checkout": "2025-10-18",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

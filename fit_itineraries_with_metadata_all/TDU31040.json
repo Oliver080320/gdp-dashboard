@@ -1,0 +1,92 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Brisbane": "5"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "5"
+    }
+  ],
+  "quote_no": "TDU31040",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100665408",
+      "productname": "SIC - 1Way Transfers from Brisbane Airport to Brisbane City Hotel",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "100690505",
+      "productname": "SIC - 1Way Transfers from Brisbane City to Holt Street Wharf or V.V",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100062418",
+      "productname": "Tangalooma Day Tour with Lunch Ex Brisbane",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "100690505",
+      "productname": "SIC - 1Way Transfers from Brisbane City to Holt Street Wharf or V.V",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100173249",
+      "productname": "Mirimar Cruise - Koala Cruise - Return River cruise to Lone Pine Sanctuary - ENTRY INCLUDED",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100545056",
+      "productname": "Croc Tours - SIC Transfer & Entry Package Ex Brisbane",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "100665429",
+      "productname": "SIC - 1Way Transfers from Brisbane City Hotel to Brisbane Airport",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-04-25",
+      "checkout": "2025-04-30",
+      "category": "Hotel",
+      "productid": "100248380",
+      "productname": "Hotel Grand Chancellor Brisbane with Breakfast",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

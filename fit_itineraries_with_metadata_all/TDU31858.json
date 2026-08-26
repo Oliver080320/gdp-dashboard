@@ -1,0 +1,488 @@
+{
+  "days": "11",
+  "citys": [
+    {
+      "Cairns": "4"
+    },
+    {
+      "Melbourne": "5"
+    },
+    {
+      "Sydney": "4"
+    },
+    {
+      "Uluru": "3"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "5"
+    },
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Queensland": "4"
+    }
+  ],
+  "quote_no": "TDU31858",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536781",
+      "productname": "Melbourne Airport to Melbourne City Hotel VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100189739",
+      "productname": "City Tour (08 Hours) - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Tentative Itinerary:\r\n\r\n13:00 Pick up from Hotel & proceed for City Tour\r\n17:00 Admission to Melbourne Skydeck\r\n19:30 Dinner\r\n21:00 Drop off at the Hotel\r\n\r\n\r\nPlaces to visit (subj. to time permit):\r\n\r\n✦ Melbourne’s laneways\r\n✦ Drive around Melbourne City and view the St Patrick's Cathedral, Arts Centre Melbourne, Shrine of Remembrance and Fitzroy Garden  \r\n✦ Visit Queen Victoria Market, an iconic market (Close on Monday & Wednesday)\r\n✦ Brighton Bathing Boxes\r\n"
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100096076",
+      "productname": "Melbourne Skydeck - Edge Experience (General Admission + Edge + Digital Photo)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102536543",
+      "productname": "Asia/Western/Chinese 2 Course Dinner",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536792",
+      "productname": "Vehicle for 12 hours to Great Ocean Road VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "102536541",
+      "productname": "Asia/Western/Chinese 2 Course Lunch",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "102536543",
+      "productname": "Asia/Western/Chinese 2 Course Dinner",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536782",
+      "productname": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "47541052",
+      "productname": "Camel Farm",
+      "city": "Uluru",
+      "source": "Customised",
+      "comment": "Visit the Camel Farm. Experience an \r\nauthentic outback adventure at Uluru Camel Tours, \r\nhome to Australia’s largest camel farm. Located just \r\nminutes from Ayers Rock Resort, this unique \r\nattraction invites visitors to explore the saddlery, \r\nmeet friendly camels, and enjoy hands-on \r\nencounters at the animal petting farm. Discover the \r\nfascinating history of Australia’s early inland \r\nexploration as you learn about Afghan cameleers, \r\nANZAC cameleers, and the vital role of their Aboriginal guides. "
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "102536541",
+      "productname": "Asia/Western/Chinese 2 Course Lunch",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "47541057",
+      "productname": "Wintjiri Wiru Sunset Dinner",
+      "city": "Uluru",
+      "source": "Customised",
+      "comment": "Your Wintjiri Wiru experience begins deep in the desert. After a short journey from Ayers Rock Resort, take a gentle evening stroll through the desert along an elevated walkway until you reach the open-air theatre, set upon a dune top. Embark on a culinary adventure with a gourmet dinner hamper where native ingredients are combined with modern culinary techniques to create a masterpiece for the palate.  \r\n\r\nWith the heart of Australia as the backdrop, a story passed on for thousands of generations, now passes to you. Choreographed drones, lasers, and projections will take flight, lighting up the night sky in a modern, artistic expression of an ancient, Anangu story.  \r\n\r\nFeel a powerful connection to country as you listen to a traditional Inma soundtrack and narration in the local Pitjantjatjara language, and immerse yourself in a living story. "
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "47541053",
+      "productname": " Sunrise Journeys",
+      "city": "Uluru",
+      "source": "Customised",
+      "comment": "Sunrise Journeys is an immersive indigenous light show experience. Take a breath. Connect with Country. Prepare to be awakened by awe-inspiring storytelling at the world’s most spectacular sunrise. Inspired by the artwork of three local Anangu artists.\r\n  \r\nSunrise Journeys will transport you through past, present and future as projected light and music moves gently across the landscape. Celebrate a story of love, land and hope, all before a delightful nourishing breakfast with native-inspired flavours and Australian chai tea. "
+    },
+    {
+      "day": "4",
+      "category": "Restaurant",
+      "productid": "102536541",
+      "productname": "Asia/Western/Chinese 2 Course Lunch",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "47541054",
+      "productname": "Guided Garden Walk",
+      "city": "Uluru",
+      "source": "Customised",
+      "comment": "Some might assume that the desert lacks abundant plant life, but the Red Centre defies expectations with a diverse array of over 416 native plant species thriving within Uluru-Kata Tjuta National Park. At the Resort Town Square, you can explore gardens showcasing a variety of native species. Wander independently or join a Guided Garden Walk. These guided tours highlight plants' cultural significance, including their roles in food, medicine, and more. "
+    },
+    {
+      "day": "4",
+      "category": "Restaurant",
+      "productid": "101144528",
+      "productname": "A Night at Field of Light",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "47541055",
+      "productname": "Desert Awakenings",
+      "city": "Uluru",
+      "source": "Customised",
+      "comment": "Experience the tranquillity of the pre-dawn land under a canopy of stars, and watch the amazing transformation of colours and life as the desert awakens with Uluru and Kata Tjuta as your backdrop. In the company of your expert guide, Desert Awakenings is designed to introduce you to the natural and cultural landscapes of this remarkable region.  \r\n\r\nWatch the distant domes of Kata Tjuta come into view and enjoy a traditional Aussie breakfast of bacon and egg rolls, tea, coffee, and homemade damper with syrup in the open air. After breakfast your guide will explain the natural history of the region, and as the daylight reveals the myriad of animal tracks in the sand and insight into what activity took place during the night.  \r\n\r\nOnce the sun is up, enjoy a guided tour at the base of Uluru. Here you will see the tjukuritja (physical evidence) of the Mala Tjukurpa (creation story) and gain a deeper understanding of this ancient story, which is brought to life on our must-see cultural storytelling experience, Wintjiri Wiru, with cutting edge drone, laser, light and sound technology, in the outback sky."
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "100102956",
+      "productname": "Private Transfer from Cairns Airport to Hotel - SUV (Upto 1-3 Pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Restaurant",
+      "productid": "102537407",
+      "productname": "Asian/Western/Chinese Lunch",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Restaurant",
+      "productid": "102536488",
+      "productname": "Dinner at Tandoori Nights",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "47541056",
+      "productname": "Cairns Night Market",
+      "city": "Cairns",
+      "source": "Customised",
+      "comment": "The Cairns Night Markets are open nightly from 5pm to 11pm. They offer a variety of goods for sale, including souvenirs, local crafts, and food. The Esplanade is also a popular area for dining and other activities, so it's a great place to spend an evening. "
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536933",
+      "productname": "Exemplar (4-7 pax) Cairns Airport / City to Smithfield / Uni",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102537137",
+      "productname": "One Way  Skyrail  Experience,  One Way  Kuranda  Scenic  Railway & Entry to Rainforestation (no transfers} SKYQRRFS",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100096908",
+      "productname": "Australian Butterfly Sanctuary - Admission (Includes guided aviary & lab tour)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Restaurant",
+      "productid": "102536497",
+      "productname": "Lunch at Frogs Restaurant",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "102537147",
+      "productname": "Package A - Pamagirri Aboriginal Experience, Army Duck Rainforest Tour, Koala & Wildlife Park",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Restaurant",
+      "productid": "102536488",
+      "productname": "Dinner at Tandoori Nights",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536935",
+      "productname": "Exemplar (4-7 pax) Cairns Airport / City to Freshwater",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "100096406",
+      "productname": "FULL DAY GREEN ISLAND REEF CRUISE - FDBC PAK 4 CRUISE - Admission ticket only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536372",
+      "productname": "Private Return transfers from Hotel to Great Barrier reef Cruise terminal | (1-3 pax) ",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Restaurant",
+      "productid": "102536543",
+      "productname": "Asia/Western/Chinese 2 Course Dinner",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536936",
+      "productname": "Exemplar (4-7 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536818",
+      "productname": "SUV (up to 3 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102544971",
+      "productname": "Sydney Value Twilight Cruise",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536828",
+      "productname": "VAN (up to 6 pax) Sydney Showboat return ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "102537119",
+      "productname": "BridgeClimb Sydney SUMMIT (3 hrs) -  Day",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536832",
+      "productname": "VAN (up to 6 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Tentative Itinerary:\r\n\r\n13:00 Pick up from Hotel\r\n15:30 Admission to Jetboating ride\r\n17:00 Night Tour by COACH\r\n19:30 Dinner\r\n21:00 Drop off at the Hotel\r\n\r\nEvening => Sydney Night Tour \r\n\r\nSee Sydney’s city lights sparkle on this enchanting night time tour of Sydney by COACH. As the sun sets, you’ll capture breathtaking views of Sydney’s most iconic landmarks, the Sydney Opera House and Harbour Bridge, bathed in an evening glow. Discover the best locations to capture memorable images of the city’s night lights reflecting on the water whilst hearing fascinating facts about the Harbour city & be immersed in the city lights and create spectacular memories of your captivating time in Sydney."
+    },
+    {
+      "day": "9",
+      "category": "Restaurant",
+      "productid": "102536540",
+      "productname": "Asia/Western/Chinese 2 Course Lunch",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "101222888",
+      "productname": "Thunder Thrill Jetboating Ride - 30 Mins Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Restaurant",
+      "productid": "102536542",
+      "productname": "Asia/Western/Chinese 2 Course Dinner",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536825",
+      "productname": "SUV (up to 3 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Restaurant",
+      "productid": "102536423",
+      "productname": "Lunch at Eats270 ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Restaurant",
+      "productid": "102536542",
+      "productname": "Asia/Western/Chinese 2 Course Dinner",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102536827",
+      "productname": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-04-01",
+      "checkout": "2026-04-03",
+      "category": "Hotel",
+      "productid": "100097535",
+      "productname": "Hotel Grand Chancellor / Mercure Southbank or similar with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-04-03",
+      "checkout": "2026-04-05",
+      "category": "Hotel",
+      "productid": "100509637",
+      "productname": "Voyages Desert Gardens Hotel - Garden View Room",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-04-05",
+      "checkout": "2026-04-08",
+      "category": "Hotel",
+      "productid": "100894022",
+      "productname": "Mercure Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-04-08",
+      "checkout": "2026-04-11",
+      "category": "Hotel",
+      "productid": "100097550",
+      "productname": "Holiday Inn Darling Harbour / Vibe Hotel Sydney or similar  with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

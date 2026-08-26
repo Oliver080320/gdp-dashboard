@@ -1,0 +1,243 @@
+{
+  "days": "15",
+  "citys": [
+    {
+      "Cairns": "4"
+    },
+    {
+      "Gold Coast": "4"
+    },
+    {
+      "Sydney": "7"
+    },
+    {
+      "Whitsundays": "1"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "9"
+    },
+    {
+      "New South Wales": "7"
+    }
+  ],
+  "quote_no": "TDU32405",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102537105",
+      "productname": "Blue Mountain Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "SIC",
+      "productid": "100004237",
+      "productname": "ROO Pass - Return Brisbane Airport Transfers with 3 Theme Park",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100004287",
+      "productname": "Dreamworld Admission | Dreamworld 1 Day Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "100004317",
+      "productname": "Southern Cross Tours (SIC) - Lamington National Park, O’Reillys & Vineyard - 7 Hours",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "SIC",
+      "productid": "102536958",
+      "productname": "Exemplar SIC Cairns Airport to Cairns City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102537376",
+      "productname": "Cape Tribulation & Daintree Wildlife TCT Ex Cairns",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "100173085",
+      "productname": "STAR or 414 - Skyrail & Train ex. Cairns Only (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "SIC",
+      "productid": "102536961",
+      "productname": "Exemplar SIC Cairns City to Cairns Airport",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Attraction",
+      "productid": "101848059",
+      "productname": "Great Barrier Reef - Full Day",
+      "city": "Whitsundays",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "15",
+      "category": "Tour",
+      "productid": "102537392",
+      "productname": "Hunter Valley Scenic Wine Tour BHVC",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "16",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-11-24",
+      "checkout": "2025-11-27",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-11-27",
+      "checkout": "2025-12-02",
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-02",
+      "checkout": "2025-12-05",
+      "category": "Hotel",
+      "productid": "100894022",
+      "productname": "Mercure Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-05",
+      "checkout": "2025-12-07",
+      "category": "Hotel",
+      "productid": "100727517",
+      "productname": "Reef View Hotel - Garden View Room",
+      "city": "Hamilton Island",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-07",
+      "checkout": "2025-12-09",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

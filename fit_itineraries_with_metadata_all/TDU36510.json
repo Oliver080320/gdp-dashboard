@@ -1,0 +1,337 @@
+{
+  "days": "11",
+  "citys": [
+    {
+      "Auckland": "1"
+    },
+    {
+      "Christchurch": "3"
+    },
+    {
+      "Mount Cook": "2"
+    },
+    {
+      "Queenstown": "4"
+    },
+    {
+      "Rotorua": "2"
+    },
+    {
+      "Wanaka": "1"
+    },
+    {
+      "Wellington": "2"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "5"
+    },
+    {
+      "Western Australia": "3"
+    },
+    {
+      "Bay of Plenty": "2"
+    },
+    {
+      "Canterbury": "2"
+    },
+    {
+      "Wellington": "2"
+    },
+    {
+      "Auckland": "1"
+    }
+  ],
+  "quote_no": "TDU36510",
+  "quotestage": "Requote",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548392",
+      "productname": "Christchurch Airport to Christchurch city/Hotel - Sprinter 14-seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100812804",
+      "productname": "Private 45-minute Punt ride - River Avon - CHC",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "- NO Transfers"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102548398",
+      "productname": "Sprinter 14 seater 10 Hour South Island charter-  - Christchurch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "International Antartic Centre with Huggland Ride + Match Day"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102548398",
+      "productname": "Sprinter 14 seater 10 Hour South Island charter-  - Christchurch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Christchurch to Mount Cook + Star Gazing"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101447176",
+      "productname": "Big Star Gazing - Under the Stars- Admission Ticket",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102548047",
+      "productname": "Sprinter 14-seater 10 Hour South Island charter- Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Helicopter Ride"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "101385155",
+      "productname": "HCL5 -Alpine Vista",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548047",
+      "productname": "Sprinter 14-seater 10 Hour South Island charter- Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Lake Pukaki & Punakaiki + Puzzling World Wanaka and onto Queenstown"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100734833",
+      "productname": "Puzzling World | Entry Tickets - illusion Room+ The Great Maze",
+      "city": "Wanaka",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102547767",
+      "productname": "Gondola & Dinner",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548047",
+      "productname": "Sprinter 14-seater 10 Hour South Island charter- Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Shortover Jet Boat + Visit to Arrowtown + Free time in Queenstown"
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102548123",
+      "productname": "Milford Sound Nature Cruise with Picnic lunch (no transfer)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548043",
+      "productname": "Queenstown city to Queenstown Airport - Sprinter 14-seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Flight from Queenstown to Wellington. Match Day"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102546254",
+      "productname": "Private Transfer",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": "Transfer from Wellington Airpor to Wellington Hotel"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102549675",
+      "productname": "One way Wellington Hotel to Interislanders Ferry",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": "(One way Transfers to Stadium)"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102549675",
+      "productname": "One way Wellington Hotel to Interislanders Ferry",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": "(One way Transfers to Hotel from Stadium)"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102546254",
+      "productname": "Private Transfer",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": "Te Papa Museum + Wellington + City tour - Vehicle for 10 Hrs"
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100823995",
+      "productname": "Te Papa Highlights Tour (60 minutes) - Entry Ticket",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "47546285",
+      "productname": "Wellington Cable Car - Tickets",
+      "city": "Wellington",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102547731",
+      "productname": "ROTORUA TO WELLINGTON  (Sprinter 16 seater) ",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Wellington to Rotorua + Redwoods Walk"
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "101780824",
+      "productname": "Redwood - Nightlights (Fast Pass)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102547761",
+      "productname": "Rotorua 12 hour charter - (Sprinter 16 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Rotorua to Waitomo to Auckland + Match Day"
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102548127",
+      "productname": "Auckland CBD Hotel to Auckland Airport Minibus (11-Seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-10-21",
+      "checkout": "2026-10-23",
+      "category": "Hotel",
+      "productid": "102548854",
+      "productname": "Distinction Christchurch Hotel with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-10-23",
+      "checkout": "2026-10-25",
+      "category": "Hotel",
+      "productid": "101518908",
+      "productname": "The Hermitage Hotel with Breakfast",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-10-25",
+      "checkout": "2026-10-27",
+      "category": "Hotel",
+      "productid": "100752103",
+      "productname": "Novotel Queenstown Lakeside with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-10-27",
+      "checkout": "2026-10-29",
+      "category": "Hotel",
+      "productid": "102549212",
+      "productname": "Copthorne Hotel Oriental Bay Wellington with Breakfast",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-10-29",
+      "checkout": "2026-10-30",
+      "category": "Hotel",
+      "productid": "100796895",
+      "productname": "Novotel Rotorua Lakeside Hotel with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-10-30",
+      "checkout": "2026-10-31",
+      "category": "Hotel",
+      "productid": "102548464",
+      "productname": "Four Point By Sheraton Auckland with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

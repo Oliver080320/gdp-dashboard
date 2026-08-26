@@ -1,0 +1,101 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Queenstown": "6"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "6"
+    }
+  ],
+  "quote_no": "TDU32743",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548036",
+      "productname": "Queenstown Airport to Queenstown city - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100509160",
+      "productname": "GS800 Mount Cook Day Tour: Queenstown to Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "102548022",
+      "productname": "Queenstown Highlights Tour SIC - QHT ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "101094339",
+      "productname": "TSS Earnslaw with Walter Peak Farm and BBQ Lunch",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548037",
+      "productname": "Queenstown city  to Queenstown Airport - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-11-06",
+      "checkout": "2025-11-12",
+      "category": "Hotel",
+      "productid": "100994868",
+      "productname": "Crowne Plaza Queenstown - 1 King Bed Standard Balcony + BF",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

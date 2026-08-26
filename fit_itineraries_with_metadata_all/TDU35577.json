@@ -1,0 +1,188 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Christchurch": "4"
+    },
+    {
+      "Mount Cook": "1"
+    },
+    {
+      "Queenstown": "3"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "4"
+    },
+    {
+      "Otago": "3"
+    },
+    {
+      "Canterbury": "1"
+    }
+  ],
+  "quote_no": "TDU35577",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548396",
+      "productname": "VAN 8-seater 10 Hour South Island charter - Christchurch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Kia ora and Welcome to Christchurch The Garden City, NZ! On arrival from Singapore, transfer to hotel\r\nChristchurch Tram Tour + Tramway Restaurant (dinner at Tramway Restaurant under own expenses)"
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "101269262",
+      "productname": "Christchurch Tram All-Day Pass",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Guide",
+      "productid": "101237838",
+      "productname": "Guide for full day",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102548396",
+      "productname": "VAN 8-seater 10 Hour South Island charter - Christchurch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Meet Private Driver and travel south to the Southern Alps\r\nLunch stops at Lake Tekapo\r\nContinue to Aoraki / Mount Cook National Park famous for dark skies\r\nHermitage Activity: Big Sky Stargazing Tour"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101447176",
+      "productname": "Big Star Gazing - Under the Stars- Admission Ticket",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102548396",
+      "productname": "VAN 8-seater 10 Hour South Island charter - Christchurch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Travel from Mount Cook to Wanaka\r\nAfter lunch, continue to Queenstown\r\nEvening: TSS Earnslaw Cruise + Gourmet Buffet Dinner at Walter Peak (dinner under own expenses)"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "101000851",
+      "productname": "TSS Earnslaw Cruises - Walter Peak Gourmet BBQ Dinner",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102548046",
+      "productname": "VAN 8-seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Excursion to Milford Sound The Eighth Wonder of the World\r\nMilford Sound Cruise + Coach + Return Flight"
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102548123",
+      "productname": "Milford Sound Nature Cruise with Picnic lunch (no transfer)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102547865",
+      "productname": "Air Milford - Fly/Cruise/Fly with Picnic Lunch",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548046",
+      "productname": "VAN 8-seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Morning Jet Boat Experience for an hour! \r\n\r\n   Jackets will also be provided and heated handrails\r\nTransfer to airport for flight to Christchurch\r\nOn arrival: transfer to hotel\r\nOptional dinner at Riverside Market"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548391",
+      "productname": "Christchurch city/Hotel to Christchurch Airport - VAN 8-seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-08-02",
+      "checkout": "2026-08-03",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-08-03",
+      "checkout": "2026-08-04",
+      "category": "Hotel",
+      "productid": "100735192",
+      "productname": "The Hermitage Hotel Mount Cook  with BF",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-08-04",
+      "checkout": "2026-08-06",
+      "category": "Hotel",
+      "productid": "102549216",
+      "productname": "Copthorne Hotel & Resort Queenstown, Lakefront with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-08-06",
+      "checkout": "2026-08-07",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

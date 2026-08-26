@@ -1,0 +1,127 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Christchurch": "4"
+    },
+    {
+      "Queenstown": "2"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "4"
+    },
+    {
+      "Otago": "2"
+    }
+  ],
+  "quote_no": "TDU32504",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47542388",
+      "productname": "Christchurch - Intl/Dom airport to Christchurch city (up to 5 Pax)",
+      "city": "Christchurch",
+      "source": "Customised",
+      "comment": "Rates taken from CRM\r\n\r\n22AUG AKL CHC NZ0575 ETA: 2200H"
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47542397",
+      "productname": "Surcharge Apt to Htl",
+      "city": "Christchurch",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100728689",
+      "productname": "Kiwirailways - TranzAlpine Train : Scenic Train Christchurch - Greymouth",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "102548123",
+      "productname": "Milford Sound Nature Cruise with Picnic lunch (no transfer)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "47542550",
+      "productname": "Itinerary Transfers",
+      "city": "Christchurch",
+      "source": "Customised",
+      "comment": "Breakdown:\r\n\r\n23/Aug: CHC City Tour (8 hrs) - $1180\r\n24/Aug: CHC hotel to CHC train station drop off incl. pick up from Greymouth station to Franz Josef (10 hrs) - $1420\r\n25/Aug: Franz Josef to Queenstown (10 hrs)- $1290\r\n26/Aug: Milford Sound Cruise (12hrs) - $1440\r\n27/Aug: Queenstown City Tour (8 hrs) - $960\r\n28/Aug: Queenstown Highlights Tour (8 hrs) - $960\r\n29/Aug: ZQN hotel to ZQN airport (29AUG ZQN MEL JQ220 ETD1335H) - $185\r\n\r\nTotal: $7435\r\n\r\n23/Aug to replicate LT19lAH City Sightseeing - Morning Tour inc. international Antartic Centre (SIC) by Canterbury Leisure Tours\r\n\r\n28/Aug to replicate Queenstown Highlights Tour SIC - QHT by Appellation Wine Tours"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-08-22",
+      "checkout": "2025-08-24",
+      "category": "Hotel",
+      "productid": "101677780",
+      "productname": "Pavilions Hotel with breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-08-24",
+      "checkout": "2025-08-25",
+      "category": "Hotel",
+      "productid": "102548228",
+      "productname": "Scenic Hotel Franz Josef Glacier",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-08-25",
+      "checkout": "2025-08-29",
+      "category": "Hotel",
+      "productid": "102537227",
+      "productname": "Holiday Inn Remarkable Park",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Brisbane": "2"
+    },
+    {
+      "Gold Coast": "3"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "5"
+    }
+  ],
+  "quote_no": "TDU31210",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537030",
+      "productname": "Brisbane Airport to Brisbane Hotel  - 6 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100062418",
+      "productname": "Tangalooma Day Tour with Lunch Ex Brisbane",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102537033",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport  - 6 SEATER VAN",
+      "city": "Gold coast",
+      "source": "TDU",
+      "comment": " brisbance Hotel to gold coast Hotel"
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100004314",
+      "productname": "Southern Cross Tours (SIC) - Evening Rainforest & Glow Worm Experience -3.5 Hours",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102537021",
+      "productname": "Surfers Paradise Hotel to Seaworld (RETURN) -  6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "101953062",
+      "productname": "Arro Jet Experience (45 Minutes)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100092625",
+      "productname": "Sea World Admission (Ticket)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-08-23",
+      "checkout": "2025-08-26",
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-08-20",
+      "checkout": "2025-08-23",
+      "category": "Hotel",
+      "productid": "100248380",
+      "productname": "Hotel Grand Chancellor Brisbane with Breakfast",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

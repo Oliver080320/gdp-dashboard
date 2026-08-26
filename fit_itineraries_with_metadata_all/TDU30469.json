@@ -1,0 +1,202 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU30469",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100099556",
+      "productname": "Private Transfer from Melbourne Airport to Melbourne CBD Hotel - Minibus (Upto 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "100189729",
+      "productname": "Great Ocean Road (12 Hours)  - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "100189731",
+      "productname": "City Tour & Phillip Island (12 Hours) - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "100099565",
+      "productname": "Private Transfer from Melbourne CBD Hotel to Melbourne Airport - Minibus (Upto 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102440362",
+      "productname": "Private Transfer from Sydney Intl / Dom Airport to CBD Hotel - Minibus (Max 11 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102286300",
+      "productname": "City Tour - Vehicle for 08 Hours - Minibus (Up to 11 pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100004148",
+      "productname": "Sydney Opera House Tour - 1 hour Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102286294",
+      "productname": "Blue Mountains (Upto 10hrs) - Minibus (Max 11 pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102382186",
+      "productname": "Private Transfer from CBD Hotel to Sydney Intl / Dom Airport - Minibus (Max 11 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100097535",
+      "productname": "Hotel Grand Chancellor / Mercure Southbank or similar with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100097535",
+      "productname": "Hotel Grand Chancellor / Mercure Southbank or similar with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100097535",
+      "productname": "Hotel Grand Chancellor / Mercure Southbank or similar with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

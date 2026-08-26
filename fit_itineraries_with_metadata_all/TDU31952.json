@@ -1,0 +1,255 @@
+{
+  "days": "17",
+  "citys": [
+    {
+      "Cairns": "4"
+    },
+    {
+      "Hobart": "4"
+    },
+    {
+      "Melbourne": "5"
+    },
+    {
+      "Sydney": "4"
+    },
+    {
+      "Whitsundays": "2"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "6"
+    },
+    {
+      "Victoria": "5"
+    },
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Tasmania": "4"
+    }
+  ],
+  "quote_no": "TDU31952",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536818",
+      "productname": "SUV (up to 3 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536812",
+      "productname": "Sedan (up to 2 pax) Sydney Showboat return ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "102537198",
+      "productname": "Captain cook - Sunset Premium Dinner",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100756231",
+      "productname": "Blue Mountains tour with Scenic Rides, Featherdale & Cruise",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536816",
+      "productname": "Sedan (up to 2 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100004213",
+      "productname": "Cluster 3:3 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102537119",
+      "productname": "BridgeClimb Sydney SUMMIT (3 hrs) -  Day",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536819",
+      "productname": "SUV (up to 3 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47541306",
+      "productname": "Transfer from Hobart Airport to Hobart Hotel",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100708558",
+      "productname": "Bruny Island Safaris - PRJUS6 - Bruny Island Foods, Sightseeing And Lighthouse Tour - Includes Lunch",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100172067",
+      "productname": "Tours Tasmania - Port Arthur, Richmond & Tasman Peninsula",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "47541307",
+      "productname": "Transfer from Hobart Hotel  to Hobart Airport ",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "101848059",
+      "productname": "Great Barrier Reef - Full Day",
+      "city": "Whitsundays",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "101848155",
+      "productname": "Whitehaven & Hill Inlet Chill & Grill - Full Day",
+      "city": "Whitsundays",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102544927",
+      "productname": "Exemplar Van (4–7-seater) 8-hour charter",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102537132",
+      "productname": "One Way Skyrail Experience & One Way Kuranda Scenic Railway (no transfers) SKYQR",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "100173085",
+      "productname": "STAR or 414 - Skyrail & Train ex. Cairns Only (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Tour",
+      "productid": "102537376",
+      "productname": "Cape Tribulation & Daintree Wildlife TCT Ex Cairns",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102536926",
+      "productname": "Exemplar (1-3 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102536767",
+      "productname": "Melbourne Airport to Melbourne City Hotel SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Tour",
+      "productid": "102536722",
+      "productname": "Great Ocean Road Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "15",
+      "category": "Tour",
+      "productid": "102536726",
+      "productname": "Phillip Island Penguin Parade Small Group Eco tour Penguins Plus Upgrade",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "16",
+      "category": "Tour",
+      "productid": "100681272",
+      "productname": "Yarra Valley Grazing tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "17",
+      "category": "Transfers",
+      "productid": "102536768",
+      "productname": "Melbourne City Hotel to Melbourne Airport SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

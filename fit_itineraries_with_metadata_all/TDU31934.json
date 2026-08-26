@@ -1,0 +1,147 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Brisbane": "1"
+    },
+    {
+      "Bundaberg": "1"
+    },
+    {
+      "Gold Coast": "1"
+    },
+    {
+      "Hervey Bay": "1"
+    },
+    {
+      "Melbourne": "2"
+    },
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "3"
+    },
+    {
+      "Queensland": "2"
+    },
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU31934",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536795",
+      "productname": "Melbourne Airport to Melbourne City Hotel Minibus(Up to 11 pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536834",
+      "productname": "Minibus (up to 11 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102537188",
+      "productname": "Captain cook - Hop On Hop Off Harbour Explorer 1-Day Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100107710",
+      "productname": "Featherdale Wildlife Park - General Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "101953062",
+      "productname": "Arro Jet Experience (45 Minutes)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "100004314",
+      "productname": "Southern Cross Tours (SIC) - Evening Rainforest & Glow Worm Experience -3.5 Hours",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100702890",
+      "productname": "Lone Pine Koala Sanctuary - General Admission",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Tour",
+      "productid": "47541191",
+      "productname": "Whalesong Whale Watch Tour Hervey Bay",
+      "city": "Hervey Bay",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Tour",
+      "productid": "47541192",
+      "productname": "LADY MUSGRAVE ISLAND FULL DAY TOUR DEPARTING BUNDABERG",
+      "city": "Bundaberg",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

@@ -1,0 +1,99 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Gold Coast": "2"
+    },
+    {
+      "Melbourne": "4"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "4"
+    },
+    {
+      "Queensland": "2"
+    }
+  ],
+  "quote_no": "TDU36011",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100101309",
+      "productname": "ROO Pass - Return Brisbane Airport Transfers with 5 Theme Park",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "10th July - Arrival\r\n11th July - Movie World\r\n12th July - Sea World \r\n13th July - Wet N Wild\r\n14th July - Paradise Country\r\n15th July - Departure "
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101243453",
+      "productname": "All Park 5 Days (Movie World, Sea World, Wet n Wild + Paradise Country)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "100100309",
+      "productname": "SIC - Transfer from Melbourne Airport to Melbourne CBD Hotel",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "102536722",
+      "productname": "Great Ocean Road Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102536725",
+      "productname": "Phillip Island Penguin Parade Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "SIC",
+      "productid": "100100310",
+      "productname": "SIC - Transfer from CBD Hotel to Melbourne Airport",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-07-10",
+      "checkout": "2026-07-15",
+      "category": "Hotel",
+      "productid": "100377457",
+      "productname": "Voco Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-07-15",
+      "checkout": "2026-07-18",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

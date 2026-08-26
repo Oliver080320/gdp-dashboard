@@ -1,0 +1,231 @@
+{
+  "days": "13",
+  "citys": [
+    {
+      "Cairns": "4"
+    },
+    {
+      "Gold Coast": "2"
+    },
+    {
+      "Melbourne": "5"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "6"
+    },
+    {
+      "Victoria": "5"
+    },
+    {
+      "New South Wales": "4"
+    }
+  ],
+  "quote_no": "TDU34964",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100100309",
+      "productname": "SIC - Transfer from Melbourne Airport to Melbourne CBD Hotel",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "100096026",
+      "productname": "Melbourne River CruisEes - MELBOURNE CITY SIGHTSEEING - Cruise A",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "102543351",
+      "productname": "MCG Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102103578",
+      "productname": "Puffing Billy And Phillip Island Penguin Parade Bus Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536792",
+      "productname": "Vehicle for 12 hours to Great Ocean Road VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102536719",
+      "productname": "12 Apostles London Bridge (45 km 16 minutes)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100681272",
+      "productname": "Yarra Valley Grazing tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "SIC",
+      "productid": "100100310",
+      "productname": "SIC - Transfer from CBD Hotel to Melbourne Airport",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "SIC",
+      "productid": "102536958",
+      "productname": "Exemplar SIC Cairns Airport to Cairns City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100096406",
+      "productname": "FULL DAY GREEN ISLAND REEF CRUISE - FDBC PAK 4 CRUISE - Admission ticket only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Since the Pacific Hotel is located just a 5-minute walk from the Reef Fleet Terminal, transfers have not been included."
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "102537375",
+      "productname": "STAR Ex. Cairns Only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "SIC",
+      "productid": "102536961",
+      "productname": "Exemplar SIC Cairns City to Cairns Airport",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "SIC",
+      "productid": "100004245",
+      "productname": "ROO Pass - Return Gold Coast Airport to GC Hotel with 2 Theme Park",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "100004314",
+      "productname": "Southern Cross Tours (SIC) - Evening Rainforest & Glow Worm Experience -3.5 Hours",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Movie world : 21 April\r\nSea World : 22 April"
+    },
+    {
+      "day": "12",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Tour",
+      "productid": "102537105",
+      "productname": "Blue Mountain Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "14",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Attraction",
+      "productid": "100004213",
+      "productname": "Cluster 3:3 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Attraction",
+      "productid": "102537167",
+      "productname": "Sydney Cricket Ground - Entry ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "14",
+      "category": "Tour",
+      "productid": "102536622",
+      "productname": "SHOWBOAT DINNER CRUISE WITH 3-COURSE INDIAN SET MENU & SHOW",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "15",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

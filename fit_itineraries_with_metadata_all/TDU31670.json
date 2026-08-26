@@ -1,0 +1,153 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Gold Coast": "4"
+    },
+    {
+      "Melbourne": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "4"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU31670",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536504",
+      "productname": "Melbourne Airport to Hotel Transfer(21-25)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536134",
+      "productname": "Coach for 12 hours to Great Ocean Road(21-25 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536129",
+      "productname": "Coach for 12 hours to Phillip Island (21-25 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100004392",
+      "productname": "MCG Tour only",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536282",
+      "productname": "Melbourne Hotel to Airport Transfer(21-25 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536499",
+      "productname": "Brisbane Airport to Gold Coast hotel(24-28 Pax)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536301",
+      "productname": "Gold Coast Hotel to Movie World/Dreamworld return(24-28 Pax)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536299",
+      "productname": "Gold Coast Hotel to Sea World return(24-28 Pax)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "101953062",
+      "productname": "Arro Jet Experience (45 Minutes)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536364",
+      "productname": "Coach for Surfers Hotel to Brisbane Airport(24-28 Pax)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-10-06",
+      "checkout": "2025-10-09",
+      "category": "Hotel",
+      "productid": "100869143",
+      "productname": "Mercure Melbourne Southbank",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-10-09",
+      "checkout": "2025-10-12",
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

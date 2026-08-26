@@ -1,0 +1,63 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Melbourne": "4"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU36629",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536801",
+      "productname": "Vehicle for 6 hours for Melbourne City tour Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Airport Pickup + 05 Hours Local City Visit and City Tour  "
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536806",
+      "productname": "Vehicle for 12 hours to Great Ocean Road Minibus ( Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536804",
+      "productname": "Vehicle for 12 hours Melbourne City tour & Phillip Island Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Shopping in CBD Area + Philip Island Tour"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536796",
+      "productname": "Melbourne City Hotel to Melbourne International Airport Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

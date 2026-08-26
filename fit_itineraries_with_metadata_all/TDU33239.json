@@ -1,0 +1,138 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    }
+  ],
+  "quote_no": "TDU33239",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536839",
+      "productname": "Minibus (up to 11 pax) Sydney City Tour (Up to 6 hrs )",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Tentative Itinerary:\r\n\r\n09:00 Airport Pickup & proceed for City Tour\r\n\r\n- City Sights of Sydney (Sydney Opera House, View of Harbour Bridge, Pass by Art Gallery of NSW and Parliament House, Law Court of Australia, St Mary Cathedral \r\n\r\nNote: Places of visit to be covered subjected to time permit. Photo stops only, no entrance fees included\r\n\r\n13:15 City tour ends with arrival at restaurant\r\n13:30 Lunch\r\n15:00 Hotel Dropoff"
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102536540",
+      "productname": "Asia/Western/Chinese 2 Course Lunch",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536839",
+      "productname": "Minibus (up to 11 pax) Sydney City Tour (Up to 6 hrs )",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Tentative Itinerary:\r\n\r\n09:00 Hotel Pick up & proceed to Wahroonga (approx. 30-35min drive)\r\n09:35 Arrive Wahroonga\r\n10:35 Transfers to Sydney Adventist Hospital Fox Valley Road (approx. 5min)\r\n10:40 Arrive Hospital + Lunch in Cafeteria\r\n12:45 Transfers to Sanitarium Health Food Company Brodie Street (approx. 1hr)\r\n13:45 Arrive Food Company\r\n14:30 Transfers to Avondale University, Cooranbong (approx. 15min)\r\n14:45 Drop off at Avondale University, Cooranbong\r\n\r\nNote: Subj. to traffic conditions (arrival time may change)\r\n\r\n***Service Ends***\r\n\r\nRemarks: Overnight stay at Avondale University, Cooranbong from 27-29/Oct 2025 (self-arranged by guests)"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47543266",
+      "productname": "Suburb Surcharge",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536841",
+      "productname": "Minibus (up to 11 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "09:00 Pick up from Avondale University, Cooranbong\r\n- Blue Mountain Tour incl Featherdale Wildlife Park + Scenic World\r\n19:00 Dropoff Hotel\r\n\r\n***Service Ends***"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47543267",
+      "productname": "Suburb Surcharge",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100107710",
+      "productname": "Featherdale Wildlife Park - General Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Restaurant",
+      "productid": "102536423",
+      "productname": "Lunch at Eats270 ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Menu: Fish and Chips"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536835",
+      "productname": "Minibus (up to 11 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Surcharges apply if transfers are between 9pm to 6am"
+    },
+    {
+      "day": "5",
+      "category": "Restaurant",
+      "productid": "47543215",
+      "productname": "Water Bottles - 2 per day per pax x 4 days",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-10-26",
+      "checkout": "2025-10-27",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-10-29",
+      "checkout": "2025-10-30",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

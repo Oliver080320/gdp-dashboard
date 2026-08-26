@@ -1,0 +1,282 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Airlie Beach": "1"
+    },
+    {
+      "Brisbane": "1"
+    },
+    {
+      "Gold Coast": "3"
+    },
+    {
+      "Hobart": "1"
+    },
+    {
+      "Melbourne": "3"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "5"
+    },
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "3"
+    },
+    {
+      "Tasmania": "1"
+    }
+  ],
+  "quote_no": "TDU34484",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102171278",
+      "productname": "Car Hire - Melbourne",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Car : Cupra Formentor\r\nAutomatic\r\nAir conditioning\r\nCO2 emissions 175 g/km\r\n\r\nStation information\r\n\r\nPick-Up :\r\n06/03/2026 - 06:00\r\n\r\nMELBOURNE AIRPORT\r\nTERMINAL BUILDINGS\r\n3045 MELBOURNE,Australia\r\nContact: +61 (03) 92416800\r\n06:00 - 23:59\r\n\r\nReturn :\r\n11/03/2026 - 11:00\r\n\r\nMELBOURNE AIRPORT\r\nTERMINAL BUILDINGS\r\n3045 MELBOURNE,Australia\r\nContact: +61 (03) 92416800\r\n06:00 - 23:59\r\n\r\n\r\nRate conditions : (1)\r\nDriver must be at least 25 years old to rent selected vehicle\r\nTax 10.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\nTo be paid to the Tour Operator :\r\nWindscreen, lights and tyres cover\r\nPremium protection package. Excess amount : 0.01 AUD\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\ninsurance.SNOW-COV 213.47 AUD for rental\r\nRoad Side Assistance 76.85 AUD for rental\r\n\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102543351",
+      "productname": "MCG Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100670654",
+      "productname": "Peninsula Hot Springs - Revitalise bath house bathing",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100124326",
+      "productname": "De Bortoli - Wine & Cheese Pairing",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "100793399",
+      "productname": "Car Hire - Hobart (Self Drive)",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": "Car : MG 3 Core\r\nAutomatic\r\nAir conditioning\r\nCO2 emissions 159 g/km\r\n\r\nStation information\r\n\r\nPick-Up :\r\n11/03/2026 - 11:00\r\n\r\nHOBART AIRPORT\r\nHOBART AIRPORT\r\n7170 CAMBRIDGE,Australia\r\nContact: +61 (03) 62485849\r\n07:00 - 23:00\r\n\r\nReturn :\r\n14/03/2026 - 11:00\r\n\r\nHOBART AIRPORT\r\nHOBART AIRPORT\r\n7170 CAMBRIDGE,Australia\r\nContact: +61 (03) 62485849\r\n07:00 - 21:30\r\n\r\n\r\nRate conditions : (1)\r\nDriver must be at least 21 years old to rent selected vehicle\r\nTax 10.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\nTo be paid to the Tour Operator :\r\nBasic protection package. Excess amount : 5995.00 AUD\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\nWindscreen, lights and tyres cover 49.18 AUD for rental\r\ninsurance.SNOW-COV 102.48 AUD for rental\r\nRoad Side Assistance 38.94 AUD for rental\r\nPremium protection package 198.78 AUD for rental\r\n"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "102542105",
+      "productname": "Lake Pedder Kayak Adventure",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536834",
+      "productname": "Minibus (up to 11 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536840",
+      "productname": "Minibus (up to 11 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102536841",
+      "productname": "Minibus (up to 11 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102536835",
+      "productname": "Minibus (up to 11 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102537010",
+      "productname": "Brisbane Airport to Surfers Paradise Hotel - SEDAN ",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102537002",
+      "productname": "Surfers Paradise Hotel to Dreamworld (RETURN) - SEDAN ",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "13",
+      "category": "Attraction",
+      "productid": "100004287",
+      "productname": "Dreamworld Admission | Dreamworld 1 Day Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "15",
+      "category": "Transfers",
+      "productid": "102537003",
+      "productname": "Surfers Paradise Hotel to Currumbin wildlife Sanctuary  (RETURN) - SEDAN ",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "15",
+      "category": "Attraction",
+      "productid": "102536641",
+      "productname": "Currumbin Wildlife Sanctuary - GENERAL ADMISSION",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "17",
+      "category": "Transfers",
+      "productid": "102537011",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport - SEDAN ",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "18",
+      "category": "Tour",
+      "productid": "102540828",
+      "productname": "A Whitsunday Islands Sail, SUP & Snorkel Tour- NEW",
+      "city": "Airlie Beach",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-03-06",
+      "checkout": "2026-03-11",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-11",
+      "checkout": "2026-03-14",
+      "category": "Hotel",
+      "productid": "100679280",
+      "productname": "Hotel Grand Chancellor Hobart with Breakfast",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-14",
+      "checkout": "2026-03-17",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-17",
+      "checkout": "2026-03-22",
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-22",
+      "checkout": "2026-03-25",
+      "category": "Hotel",
+      "productid": "100190714",
+      "productname": "Peppers Airlie Beach with Breakfast",
+      "city": "Airlie Beach",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "days": "13",
+  "citys": [
+    {
+      "Brisbane": "1"
+    },
+    {
+      "Gold Coast": "4"
+    },
+    {
+      "Melbourne": "5"
+    },
+    {
+      "Sydney": "5"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "5"
+    },
+    {
+      "Queensland": "5"
+    },
+    {
+      "Victoria": "5"
+    }
+  ],
+  "quote_no": "TDU35214",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536781",
+      "productname": "Melbourne Airport to Melbourne City Hotel VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536722",
+      "productname": "Great Ocean Road Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102536725",
+      "productname": "Phillip Island Penguin Parade Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100681272",
+      "productname": "Yarra Valley Grazing tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536782",
+      "productname": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102537032",
+      "productname": "Brisbane Airport to Surfers Paradise Hotel -  6 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "100101246",
+      "productname": "SIC - Return Transfer to Movie World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100062480",
+      "productname": "Warner Bros. Movie World Admission Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "100004285",
+      "productname": "SIC - Return Transfer to Dream World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100004287",
+      "productname": "Dreamworld Admission | Dreamworld 1 Day Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "101953062",
+      "productname": "Arro Jet Experience (45 Minutes)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102537033",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport  - 6 SEATER VAN",
+      "city": "Gold coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536826",
+      "productname": "VAN (up to 6 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100004214",
+      "productname": "Cluster 4:4 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "102537105",
+      "productname": "Blue Mountain Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Tour",
+      "productid": "102537106",
+      "productname": "Port Stephens Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102536827",
+      "productname": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-04-02",
+      "checkout": "2026-04-06",
+      "category": "Hotel",
+      "productid": "102548537",
+      "productname": "Crowne Plaza Melbourne with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-04-06",
+      "checkout": "2026-04-10",
+      "category": "Hotel",
+      "productid": "100107275",
+      "productname": "Novotel Surfers Paradise with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-04-10",
+      "checkout": "2026-04-14",
+      "category": "Hotel",
+      "productid": "101869782",
+      "productname": "Novotel Sydney City Centre with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

@@ -1,0 +1,396 @@
+{
+  "days": "16",
+  "citys": [
+    {
+      "Brisbane": "1"
+    },
+    {
+      "Cairns": "4"
+    },
+    {
+      "Gold Coast": "4"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "4"
+    },
+    {
+      "Whitsundays": "1"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "10"
+    },
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU36684",
+  "quotestage": "Created",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536805",
+      "productname": "Vehicle for 10 hours to Phillip Island Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Melbourne Airport Transfer + Melbourne Skydeck + Peninsula hot Springs"
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100004088",
+      "productname": "Melbourne Skydeck - General Admission (Entry ticket)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100670654",
+      "productname": "Peninsula Hot Springs - Revitalise bath house bathing",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536806",
+      "productname": "Vehicle for 12 hours to Great Ocean Road Minibus ( Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Full Day Great Ocean Road Tour Suggested Places to be Covered.\r\npanoramic views of the city and Port Phillip Bay\r\nWestgate Bridge, Australia’s longest bridge\r\nLearn a little about Victoria’s second-largest city, Geelong\r\nVisit Torquay\r\nVisit Kennett River\r\nPhoto stop at Cape Patton\r\nOtway Ranges\r\nVisit to Twelve Apostles"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102536719",
+      "productname": "12 Apostles London Bridge (45 km 16 minutes)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536804",
+      "productname": "Vehicle for 12 hours Melbourne City tour & Phillip Island Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102543351",
+      "productname": "MCG Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100107207",
+      "productname": "Penguin Parade - Underground Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536796",
+      "productname": "Melbourne City Hotel to Melbourne International Airport Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102549509",
+      "productname": "Cairns Airport to Cairns Hotel - MINI BUS",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100096743",
+      "productname": "Sunlover - Moore Reef Full Day Tour",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "47546353",
+      "productname": "Private Vehicle for 8 Hrs in Cairns",
+      "city": "Cairns",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102537145",
+      "productname": "Upgrade to Skyrail Diamond View Gondola (additional fee per person)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102537137",
+      "productname": "One Way  Skyrail  Experience,  One Way  Kuranda  Scenic  Railway & Entry to Rainforestation (no transfers} SKYQRRFS",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "101865261",
+      "productname": "Upgrade to Kuranda Scenic Railway's Gold Class (additional fee per person)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102549510",
+      "productname": "Cairns Hotel to Cairns Airport - MINI BUS",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102537059",
+      "productname": "Brisbane Airport to Surfers Paradise (4 HRS INC)- 10 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102537044",
+      "productname": "Surfers Paradise Hotel to Movie world (RETURN) - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102537043",
+      "productname": "Surfers Paradise Hotel to Seaworld (RETURN) - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "101953062",
+      "productname": "Arro Jet Experience (45 Minutes)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102536714",
+      "productname": "Gold Coast Classic Ballooning & Vineyard Breakfast",
+      "city": "Gold coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100004289",
+      "productname": "One Day Admission Ticket to SkyPoint Observation Deck",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100172338",
+      "productname": "iFLY Gold Coast - Basic (2 flights per person)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102537055",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport  -10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Tour",
+      "productid": "102000277",
+      "productname": "Great Barrier Reef - Full Day",
+      "city": "Whitsundays",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102536834",
+      "productname": "Minibus (up to 11 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Transfers",
+      "productid": "102536840",
+      "productname": "Minibus (up to 11 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "15",
+      "category": "Transfers",
+      "productid": "102536841",
+      "productname": "Minibus (up to 11 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "15",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "15",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "16",
+      "category": "Transfers",
+      "productid": "102536835",
+      "productname": "Minibus (up to 11 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-11-22",
+      "checkout": "2026-11-25",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-11-25",
+      "checkout": "2026-11-28",
+      "category": "Hotel",
+      "productid": "100123958",
+      "productname": "Pacific Hotel Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-11-28",
+      "checkout": "2026-12-02",
+      "category": "Hotel",
+      "productid": "100377457",
+      "productname": "Voco Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-12-02",
+      "checkout": "2026-12-04",
+      "category": "Hotel",
+      "productid": "100727517",
+      "productname": "Reef View Hotel - Garden View Room",
+      "city": "Hamilton Island",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-12-04",
+      "checkout": "2026-12-07",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Cairns": "3"
+    },
+    {
+      "Gold Coast": "1"
+    },
+    {
+      "Hobart": "2"
+    },
+    {
+      "Melbourne": "3"
+    },
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "4"
+    },
+    {
+      "New South Wales": "3"
+    },
+    {
+      "Victoria": "3"
+    },
+    {
+      "Tasmania": "2"
+    }
+  ],
+  "quote_no": "TDU31132",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "101504227",
+      "productname": "Private Transfer from Hobart Airport to Hobart Hotel - 03 PAX",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "101504229",
+      "productname": "Private Transfers from Hobart Hotel to Hobart Airport - 03 PAX",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "100100309",
+      "productname": "SIC - Transfer from Melbourne Airport to Melbourne CBD Hotel",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536802",
+      "productname": "Vehicle for 8 hours for Melbourne City tour Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536137",
+      "productname": "Coach for 8 hours Melbourne Airport to Hotel including City(21-25 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536809",
+      "productname": "Additional Booster seat ",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "101836189",
+      "productname": "Melbourne Magic: City Discovery + Penguin Parade Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536767",
+      "productname": "Melbourne Airport to Melbourne City Hotel SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536768",
+      "productname": "Melbourne City Hotel to Melbourne Airport SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "SIC",
+      "productid": "100100310",
+      "productname": "SIC - Transfer from CBD Hotel to Melbourne Airport",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536754",
+      "productname": "Melbourne City Hotel to Melbourne Airport Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536753",
+      "productname": "Melbourne Airport to Melbourne City Hotel Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "SIC",
+      "productid": "100096957",
+      "productname": "SIC - Cairns Airport to Cairns Hotel",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102269437",
+      "productname": "SUNLOVER - FITZROY ISLAND FULL DAY PACKAGE with Coach Transfers Ex Cairns",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "100096960",
+      "productname": "SIC - Cairns Hotel to Cairns Airport",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536811",
+      "productname": "Sedan (up to 2 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536810",
+      "productname": "Sedan (up to 2 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536819",
+      "productname": "SUV (up to 3 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536818",
+      "productname": "SUV (up to 3 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "101222888",
+      "productname": "Thunder Thrill Jetboating Ride - 30 Mins Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "101265963",
+      "productname": "Blue Mountain Experience - Full Day Tour (SIC)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100004281",
+      "productname": "Wet'n' Wild Admission",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100004282",
+      "productname": "Paradise Country Aussie Farm Tour Admission",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "SIC",
+      "productid": "100701916",
+      "productname": "SIC - Return Transfer to Paradise Country Farm",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Restaurant",
+      "productid": "100197442",
+      "productname": "Paradise Country - Maxi Meal",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Restaurant",
+      "productid": "101663128",
+      "productname": "Paradise Country - Farmhouse Restaurant BBQ LUNCH",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "101451923",
+      "productname": "Paradise country - Koala Photo + Bag",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100004283",
+      "productname": "Australian Outback Spectacular Show",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100062480",
+      "productname": "Warner Bros. Movie World Admission Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "SIC",
+      "productid": "100101246",
+      "productname": "SIC - Return Transfer to Movie World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100092625",
+      "productname": "Sea World Admission (Ticket)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "SIC",
+      "productid": "100004254",
+      "productname": "SIC - Return Transfer to Sea World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "101243453",
+      "productname": "All Park 5 Days (Movie World, Sea World, Wet n Wild + Paradise Country)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100004287",
+      "productname": "Dreamworld Admission | Dreamworld 1 Day Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100004289",
+      "productname": "One Day Admission Ticket to SkyPoint Observation Deck",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100004304",
+      "productname": "Currumbin Wildlife Sanctuary -  General Admission Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102536716",
+      "productname": "Gold Coast Classic Ballooning & Vineyard Breakfast Plus FREE Arro Jet",
+      "city": "Gold coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102536714",
+      "productname": "Gold Coast Classic Ballooning & Vineyard Breakfast",
+      "city": "Gold coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "101953062",
+      "productname": "Arro Jet Experience (45 Minutes)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "101953062",
+      "productname": "Arro Jet Experience (45 Minutes)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "101936649",
+      "productname": "Arro Jet Experience with Surfers Paradise Transfers",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-07-02",
+      "checkout": "2025-07-04",
+      "category": "Hotel",
+      "productid": "100679280",
+      "productname": "Hotel Grand Chancellor Hobart with Breakfast",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-07-04",
+      "checkout": "2025-07-06",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-07-06",
+      "checkout": "2025-07-08",
+      "category": "Hotel",
+      "productid": "100894022",
+      "productname": "Mercure Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-07-08",
+      "checkout": "2025-07-10",
+      "category": "Hotel",
+      "productid": "101107199",
+      "productname": "Ibis Styles Sydney Central with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

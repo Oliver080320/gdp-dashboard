@@ -1,0 +1,36 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Melbourne": "2"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU31533",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100099556",
+      "productname": "Private Transfer from Melbourne Airport to Melbourne CBD Hotel - Minibus (Upto 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "100099565",
+      "productname": "Private Transfer from Melbourne CBD Hotel to Melbourne Airport - Minibus (Upto 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

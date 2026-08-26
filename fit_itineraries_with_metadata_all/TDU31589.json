@@ -1,0 +1,258 @@
+{
+  "days": "13",
+  "citys": [
+    {
+      "Cairns": "5"
+    },
+    {
+      "Gold Coast": "3"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "8"
+    },
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU31589",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100004356",
+      "productname": "Private Transfer from Melbourne Airport to Melbourne CBD Hotel - Sedan (Upto 02 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536764",
+      "productname": "Vehicle for 12 hours to Great Ocean Road Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536763",
+      "productname": "Vehicle for 10 hours to Phillip Island Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "100099560",
+      "productname": "Private Transfer from Melbourne CBD Hotel to Melbourne Airport - Sedan (Upto 02 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "100102960",
+      "productname": "Private Transfer from Cairns Airport to Hotel - Sedan (Upto 02 Pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "101790318",
+      "productname": "Private Return transfers from Hotel to Great Barrier reef Cruise terminal | (1-2 pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100096743",
+      "productname": "Sunlover - Moore Reef Full Day Tour",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "100704339",
+      "productname": "Private Transfer from Cairns Hotel to Skyrail - SUV ( 1-3 PAX)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "102537132",
+      "productname": "One Way Skyrail Experience & One Way Kuranda Scenic Railway (no transfers) SKYQR",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536915",
+      "productname": "Exemplar (1-2 pax) Cairns Airport / City to Freshwater",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102537379",
+      "productname": "Mossman, Daintree & Wildlife TPMW Ex Cairns",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": " Seat In Coach Tour. "
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "100102959",
+      "productname": "Private Transfer from Cairns Hotel to Airport - SUV (Upto 3 PAX)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102537011",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport - SEDAN ",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "100004314",
+      "productname": "Southern Cross Tours (SIC) - Evening Rainforest & Glow Worm Experience -3.5 Hours",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100062480",
+      "productname": "Warner Bros. Movie World Admission Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102537000",
+      "productname": "Surfers Paradise Hotel to Movie world (RETURN) - SEDAN ",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102537011",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport - SEDAN ",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102286165",
+      "productname": "Private Transfer from Sydney Airport to Sydney CBD Hotel - Sedan (Upto 02 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102536815",
+      "productname": "Sedan (up to 2 pax) Sydney City Tour (Up to 6 hrs )",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Attraction",
+      "productid": "100004148",
+      "productname": "Sydney Opera House Tour - 1 hour Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Transfers",
+      "productid": "102286222",
+      "productname": "Blue Mountains - Upto 10 Hours - Sedan (Upto 02 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "15",
+      "category": "Transfers",
+      "productid": "102286167",
+      "productname": "Private Transfer from Sydney CBD Hotel to Sydney Airport - Sedan (Upto 02 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

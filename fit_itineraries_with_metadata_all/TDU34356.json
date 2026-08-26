@@ -1,0 +1,222 @@
+{
+  "days": "14",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Christchurch": "3"
+    },
+    {
+      "Franz Josef": "1"
+    },
+    {
+      "Picton": "1"
+    },
+    {
+      "Queenstown": "3"
+    },
+    {
+      "Rotorua": "2"
+    },
+    {
+      "Wellington": "3"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "4"
+    },
+    {
+      "Auckland": "3"
+    },
+    {
+      "Otago": "3"
+    },
+    {
+      "Wellington": "3"
+    },
+    {
+      "Bay of Plenty": "2"
+    },
+    {
+      "West Coast": "1"
+    }
+  ],
+  "quote_no": "TDU34356",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548384",
+      "productname": "Christchurch Airport to Christchurch city/Hotel - Sedan/SUV",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "47544407",
+      "productname": "Christchurcht o Franz Josef - SIC",
+      "city": "Christchurch",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "100509225",
+      "productname": "GSWHOZQN Franz Josef to Queenstown | SIC | O/W",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102536532",
+      "productname": "60 MINUTE JET BOAT RIDE",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100509165",
+      "productname": "GS83 Mount Cook Day Tour: Queenstown to Christchurch",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "47544409",
+      "productname": "Coastal Pacific Train - Christchurch to Picton",
+      "city": "Christchurch",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "100737010",
+      "productname": "Interislanders Ferry from Picton - Wellington",
+      "city": "Picton",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102546254",
+      "productname": "Private Transfer",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": "Wellington Ferry Termnial to Wellington Hotel"
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100823995",
+      "productname": "Te Papa Highlights Tour (60 minutes) - Entry Ticket",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "47544408",
+      "productname": "Wellington - Central to Rotorua",
+      "city": "Wellington",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100815941",
+      "productname": "Te Ra + Haka (Guided Tour & Cultural performance) Day Time",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "102547810",
+      "productname": "Polynesian spa - Lake View Private Pool",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "SIC",
+      "productid": "102547889",
+      "productname": "BB6RA Rotorua to Auckland via Hobbiton and Waitomo",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "SIC",
+      "productid": "102547927",
+      "productname": "24RED Explorer Bus 24-hour Hop On/Hop Off Pass ",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Attraction",
+      "productid": "102547986",
+      "productname": "Waiheke Wine & Dine",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Transfers",
+      "productid": "102547777",
+      "productname": "Auckland city to Auckland Airport -Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

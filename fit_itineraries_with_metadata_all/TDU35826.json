@@ -1,0 +1,45 @@
+{
+  "days": "1",
+  "citys": [
+    {
+      "Gold Coast": "1"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "1"
+    }
+  ],
+  "quote_no": "TDU35826",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100004289",
+      "productname": "One Day Admission Ticket to SkyPoint Observation Deck",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100004287",
+      "productname": "Dreamworld Admission | Dreamworld 1 Day Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100734897",
+      "productname": "2 Day Combo : Dreamworld + Skypoint",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

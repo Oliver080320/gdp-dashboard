@@ -1,0 +1,175 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Cairns": "3"
+    },
+    {
+      "Gold Coast": "4"
+    },
+    {
+      "Melbourne": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "7"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU33611",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547669",
+      "productname": "Exemplar 13 seater - 8 hour charter (private)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Pick up from Airport - Enjoy Kuranda tour - Evening drop at hotel\r\n\r\n(To avail of this tour, guests need to arrive in Cairns on or before 10:00 AM.)"
+    },
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "102537132",
+      "productname": "One Way Skyrail Experience & One Way Kuranda Scenic Railway (no transfers) SKYQR",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Skyrail one way departing Smithfield 12:00 PM\r\nCheck-in at Skyrail's Smithfield Ticketing Office (6 Skyrail Drive, Smithfield) to collect your boarding ticket.\r\n\r\nTrain one way departing Kuranda 03:30 PM\r\n**Your assigned seats will be sent by email approximately 1 hour before your scheduled train departure.** There is free wifi at all Skyrail and Train terminals.\r\n\r\nDownload the Skyrail Audio Guide App\r\nDiscover the World's Oldest Rainforest Story, an exciting collaboration between Buda:dji, the Djabugay Peoples and Skyrail Rainforest Cableway. Hear the dreamtime stories of the Djabuganjdji bama, the traditional custodians of this land. The Story to Country weaves history, language, culture, traditions, and nature. Enhance your experience with in-gondola commentary and more, download free from your preferred app store -available in English, Japanese, Chinese and German.\r\n\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100096423",
+      "productname": "FDBC PAK 4 with Transfers from Cairns - FULL DAY GREEN ISLAND REEF CRUISE (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536946",
+      "productname": "Exemplar (8-13 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102537054",
+      "productname": "Brisbane Airport  to Surfers Paradise Hotel - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537046",
+      "productname": "Surfers Paradise Hotel to Dreamworld (RETURN) - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100004287",
+      "productname": "Dreamworld Admission | Dreamworld 1 Day Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "101936649",
+      "productname": "Arro Jet Experience with Surfers Paradise Transfers",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102537040",
+      "productname": " Surfers Paradise Hotel to Gold coast Airport - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536795",
+      "productname": "Melbourne Airport to Melbourne City Hotel Minibus(Up to 11 pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536806",
+      "productname": "Vehicle for 12 hours to Great Ocean Road Minibus ( Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536805",
+      "productname": "Vehicle for 10 hours to Phillip Island Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536796",
+      "productname": "Melbourne City Hotel to Melbourne International Airport Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Rydges Explanade",
+      "city": "Cairns",
+      "checkin": "2025-10-26",
+      "checkout": "2025-10-28",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Sofitel Gold Coast ",
+      "city": "Gold Coast",
+      "checkin": "2025-10-28",
+      "checkout": "2025-10-31",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Crown Plaza Melbourne",
+      "city": "Melbourne",
+      "checkin": "2025-10-31",
+      "checkout": "2025-11-03",
+      "source": "Self-Booked"
+    }
+  ]
+}

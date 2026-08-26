@@ -1,0 +1,261 @@
+{
+  "days": "14",
+  "citys": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Christchurch": "3"
+    },
+    {
+      "Franz Josef": "2"
+    },
+    {
+      "Greymouth": "1"
+    },
+    {
+      "Queenstown": "3"
+    },
+    {
+      "Rotorua": "3"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Bay of Plenty": "3"
+    },
+    {
+      "Otago": "3"
+    },
+    {
+      "West Coast": "3"
+    },
+    {
+      "Western Australia": "3"
+    }
+  ],
+  "quote_no": "TDU33825",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47543791",
+      "productname": "Christchurch Airport to Christchurch city/Hotel ",
+      "city": "Christchurch",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47543792",
+      "productname": "Sprinter 16 seater 10 Hour South Island charter- - Christchurch",
+      "city": "Christchurch",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47543793",
+      "productname": "Private transfer from Christchurch Hotel to Station",
+      "city": "Christchurch",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100728689",
+      "productname": "Kiwirailways - TranzAlpine Train : Scenic Train Christchurch - Greymouth",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Tranz Alpine Train (Christchurch to Greymouth)"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47543794",
+      "productname": "Greymouth Station to Franz Josef Hotel",
+      "city": "Greymouth",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47543795",
+      "productname": "Sprinter 16-seater 10 Hour South Island charter- Franz Josef",
+      "city": "Franz Josef",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "47543796",
+      "productname": "Franz Josef to Queenstown",
+      "city": "Franz Josef",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "47543797",
+      "productname": "Sprinter 16-seater 12 Hour South Island charter- Queenstown",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102548123",
+      "productname": "Milford Sound Nature Cruise with Picnic lunch (no transfer)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548047",
+      "productname": "Sprinter 14-seater 10 Hour South Island charter- Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Vehicle on Disposal for 10 hours\r\n"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "47543799",
+      "productname": "Transfer from Hotel to Airport",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102547741",
+      "productname": "Auckland 8 hour charter - (Sprinter 16 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Vehicle on disposal for 5 hours including Airport transfers\r\n\r\n"
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102547745",
+      "productname": "Auckland 10 hour charter - (Sprinter 16 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Vehicle on Disposal for 10 hours\r\nCity orientation tour + Admission to Sky Tower  "
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102547745",
+      "productname": "Auckland 10 hour charter - (Sprinter 16 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Vehicle on Disposal for 10 hours (Auckland to Rotorua)"
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102547757",
+      "productname": "Rotorua 10 hour charter - (Sprinter 16 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Vehicle on Disposal for 10 hours\r\nAgrodome Farm Show + Te Ra (Day Pass) ADMISSION - 1.5 hours Guided Tour"
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "102547975",
+      "productname": "Agrodome Farm Show",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102547757",
+      "productname": "Rotorua 10 hour charter - (Sprinter 16 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Vehicle on Disposal for 10 hours (Rotorua to Auckland)\r\nEnroute visit to Waitomo Caves"
+    },
+    {
+      "day": "12",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102547757",
+      "productname": "Rotorua 10 hour charter - (Sprinter 16 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Vehicle on Disposal for 12 hours"
+    },
+    {
+      "day": "14",
+      "category": "Transfers",
+      "productid": "102548234",
+      "productname": "Auckland Hotel to Auckland Airport - 22 Seater coach",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Transfer from Hotel to Airport - 16 Seaters \r\n\r\n"
+    }
+  ],
+  "hotels": []
+}

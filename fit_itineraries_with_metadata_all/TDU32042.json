@@ -1,0 +1,74 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Hobart": "5"
+    }
+  ],
+  "states": [
+    {
+      "Tasmania": "5"
+    }
+  ],
+  "quote_no": "TDU32042",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47541452",
+      "productname": "Airport to hotel ",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47541470",
+      "productname": "Return stadium transfers to and from hotel",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100708558",
+      "productname": "Bruny Island Safaris - PRJUS6 - Bruny Island Foods, Sightseeing And Lighthouse Tour - Includes Lunch",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100172067",
+      "productname": "Tours Tasmania - Port Arthur, Richmond & Tasman Peninsula",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "47541453",
+      "productname": "Hotel to Airport ",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-11-01",
+      "checkout": "2025-11-05",
+      "category": "Hotel",
+      "productid": "100679280",
+      "productname": "Hotel Grand Chancellor Hobart with Breakfast",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

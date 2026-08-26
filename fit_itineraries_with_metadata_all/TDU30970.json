@@ -1,0 +1,214 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Adelaide": "2"
+    },
+    {
+      "Melbourne": "6"
+    },
+    {
+      "Sydney": "5"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "6"
+    },
+    {
+      "New South Wales": "5"
+    },
+    {
+      "South Australia": "2"
+    }
+  ],
+  "quote_no": "TDU30970",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102286287",
+      "productname": "Private Transfer from Sydney Int Airport to Sydney CBD Hotel - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "101265963",
+      "productname": "Blue Mountain Experience - Full Day Tour (SIC)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "101223039",
+      "productname": "Port Stephens Experience - Full Day Tour",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102286289",
+      "productname": "Private Transfer from Sydney CBD Hotel to Sydney Airport - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "100099555",
+      "productname": "Private Transfer from Melbourne Airport to Melbourne CBD Hotel - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100681248",
+      "productname": "GOR - Great Ocean Road Small Group Eco tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "100501271",
+      "productname": "PI - Phillip Island Penguin Parade Small Group Eco Tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102536728",
+      "productname": "Melbourne City Discovery tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100004392",
+      "productname": "MCG Tour only",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "100099563",
+      "productname": "Private Transfer from Melbourne CBD Hotel to Melbourne Airport - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536781",
+      "productname": "Melbourne Airport to Melbourne City Hotel VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Adelaide Airport to Hotel (SUV)"
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "100575864",
+      "productname": "AS5 - Full Day McLaren Vale & The Cube Experience",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "100575868",
+      "productname": "HTCC - Full Day Kangaroo Island Experience Ex  Adelaide",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102536782",
+      "productname": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Adelaide Hotel to Airport (SUV)"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-09-01",
+      "checkout": "2025-09-05",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "1 Single room &  1 - Twin Room"
+    },
+    {
+      "checkin": "2025-09-05",
+      "checkout": "2025-09-09",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": " 1 Single room &  1 - Twin Room"
+    },
+    {
+      "checkin": "2025-09-09",
+      "checkout": "2025-09-12",
+      "category": "Hotel",
+      "productid": "100679226",
+      "productname": "Hotel Grand Chancellor Adelaide with Breakfast",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": "1 Single room &  1 - Twin Room"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Hobart": "7"
+    },
+    {
+      "Launceston": "2"
+    }
+  ],
+  "states": [
+    {
+      "Tasmania": "9"
+    }
+  ],
+  "quote_no": "TDU35763",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102286132",
+      "productname": "Private Transfer from Hobart Airport to Hobart Hotel - 12 Seater",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100546036",
+      "productname": "Tours Tasmania - Mt. Field, Mt. Wellington & Wildlife",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100172067",
+      "productname": "Tours Tasmania - Port Arthur, Richmond & Tasman Peninsula",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100544247",
+      "productname": "Bruny Island Cruises - Full Day Tour from Hobart",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100172066",
+      "productname": "Tours Tasmania - Wineglass Bay & Freycinet National Park",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100546877",
+      "productname": "Tours Tasmania - Cradle Mountain National Park",
+      "city": "Launceston",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "100547212",
+      "productname": "Tours Tasmania - Launceston to Hobart via Wineglass Bay",
+      "city": "Launceston",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "100546036",
+      "productname": "Tours Tasmania - Mt. Field, Mt. Wellington & Wildlife",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "100730344",
+      "productname": "Private Transfer from Hobart Hotel to Hobart Airport - 12 Seater",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-07-01",
+      "checkout": "2026-07-05",
+      "category": "Hotel",
+      "productid": "100679280",
+      "productname": "Hotel Grand Chancellor Hobart with Breakfast",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-07-05",
+      "checkout": "2026-07-07",
+      "category": "Hotel",
+      "productid": "100509785",
+      "productname": "Hotel Grand Chancellor Launceston with Breakfast",
+      "city": "Launceston",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-07-07",
+      "checkout": "2026-07-09",
+      "category": "Hotel",
+      "productid": "100679280",
+      "productname": "Hotel Grand Chancellor Hobart with Breakfast",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

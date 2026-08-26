@@ -1,0 +1,138 @@
+{
+  "days": "10",
+  "citys": [
+    {
+      "Adelaide": "4"
+    },
+    {
+      "Hobart": "4"
+    },
+    {
+      "Perth": "3"
+    }
+  ],
+  "states": [
+    {
+      "South Australia": "4"
+    },
+    {
+      "Tasmania": "4"
+    },
+    {
+      "Western Australia": "3"
+    }
+  ],
+  "quote_no": "TDU35066",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47545230",
+      "productname": "SUV - Airport Transfers",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102539013",
+      "productname": "Bruny Island Day Tour",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100172067",
+      "productname": "Tours Tasmania - Port Arthur, Richmond & Tasman Peninsula",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47545231",
+      "productname": "SUV - Airport Transfers",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537524",
+      "productname": "SUV - Airport Transfers  ",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100575868",
+      "productname": "HTCC - Full Day Kangaroo Island Experience Ex  Adelaide",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100575860",
+      "productname": "AS13 - Half Day Adelaide Hills and Hahndorf",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102537524",
+      "productname": "SUV - Airport Transfers  ",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102544930",
+      "productname": "Perth Airport to Perth City Hotel -  SUV (up to 3 pax)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "100575227",
+      "productname": "MR - Margaret River, Busselton Jetty & Cape Leeuwin Lighthouse Full Day Tour",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "100575229",
+      "productname": "PSG - Full Day Pinnacles Sunset and Night time Stargazing tour with Dinner",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102544931",
+      "productname": "Perth City Hotel to Perth Airport -  SUV (up to 3 pax)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

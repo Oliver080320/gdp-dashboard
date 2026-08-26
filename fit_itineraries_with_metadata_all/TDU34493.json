@@ -1,0 +1,141 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Auckland": "2"
+    },
+    {
+      "Christchurch": "2"
+    },
+    {
+      "Franz Josef": "1"
+    },
+    {
+      "Queenstown": "2"
+    },
+    {
+      "Rotorua": "3"
+    }
+  ],
+  "states": [
+    {
+      "Bay of Plenty": "3"
+    },
+    {
+      "Auckland": "2"
+    },
+    {
+      "Otago": "2"
+    },
+    {
+      "Western Australia": "2"
+    },
+    {
+      "West Coast": "1"
+    }
+  ],
+  "quote_no": "TDU34493",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47544586",
+      "productname": "Auckland Airport to Auckland city - 16 Seater",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102547745",
+      "productname": "Auckland 10 hour charter - (Sprinter 16 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Auckland to Rotorua with Waitomo Caves\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47544587",
+      "productname": "Return transfers from Rotorua Hotel to Hells Gate Geothermal ",
+      "city": "Rotorua",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102544855",
+      "productname": "The Hell's Gate Experience",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547724",
+      "productname": "ROT AIRPORT - ROTO CBD (Sprinter 16 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102548042",
+      "productname": "Queenstown Airport to Queenstown city - Sprinter 14-seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548047",
+      "productname": "Sprinter 14-seater 10 Hour South Island charter- Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Queenstown Hotel to Franz Josef Hotel\r\n"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "100960260",
+      "productname": "South Island Coach - Disposal",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": "Franz Josef Hotel to Greymouth Station\r\n"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548392",
+      "productname": "Christchurch Airport to Christchurch city/Hotel - Sprinter 14-seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Christchurch Station to Hotel\r\n"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548393",
+      "productname": "Christchurch city/Hotel to Christchurch Airport - Sprinter 14-seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

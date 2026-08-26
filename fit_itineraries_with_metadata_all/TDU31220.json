@@ -1,0 +1,371 @@
+{
+  "days": "11",
+  "citys": [
+    {
+      "Cairns": "3"
+    },
+    {
+      "Gold Coast": "3"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "6"
+    },
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU31220",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536029",
+      "productname": "Coach for 3 hours for dinner including airport transfer(21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102536555",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536288",
+      "productname": "Coach for 10 hours Sydney City Tour (21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100004148",
+      "productname": "Sydney Opera House Tour - 1 hour Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "102536550",
+      "productname": "Lunch at Indian Restaurant",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100004160",
+      "productname": "Captain Cook - Harbour Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "102536555",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536046",
+      "productname": "Coach for 10 hours Blue Mountains including Koala Park(25 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "102536555",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536053",
+      "productname": "Coach for Sydney Hotel to Airport(25 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536218",
+      "productname": "Coach for Cairns Airport to Hotel (20 Pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536220",
+      "productname": " Coach for Cairns Inner City return transfer (20 Pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "One way Transfer from Cairns Hotel to Great barrier reef cruise terminal"
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100096406",
+      "productname": "FULL DAY GREEN ISLAND REEF CRUISE - FDBC PAK 4 CRUISE - Admission ticket only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536220",
+      "productname": " Coach for Cairns Inner City return transfer (20 Pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "One way transfer from Great barrier reef cruise terminal to Hotel"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536219",
+      "productname": "Coach for Cairns Hotel to Airport(20 Pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536499",
+      "productname": "Brisbane Airport to Gold Coast hotel(24-28 Pax)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100734897",
+      "productname": "2 Day Combo : Dreamworld + Skypoint",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Skypoint on 28th May - Day ^ with No Transfer"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536301",
+      "productname": "Gold Coast Hotel to Movie World/Dreamworld return(24-28 Pax)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102537099",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport - 21 SEATER COACH",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536138",
+      "productname": "Airport to Hotel Including City tour 10 hours(21-25 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100004392",
+      "productname": "MCG Tour only",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Restaurant",
+      "productid": "102536551",
+      "productname": "Lunch at Indian Restaurant",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Restaurant",
+      "productid": "102536556",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536134",
+      "productname": "Coach for 12 hours to Great Ocean Road(21-25 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Restaurant",
+      "productid": "102536394",
+      "productname": "Lunch at George's Restaurant",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Restaurant",
+      "productid": "102536556",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536128",
+      "productname": "Coach for 10 hours to Phillip Island (21-25 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Restaurant",
+      "productid": "102536551",
+      "productname": "Lunch at Indian Restaurant",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Restaurant",
+      "productid": "102536556",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102536282",
+      "productname": "Melbourne Hotel to Airport Transfer(21-25 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-05-23",
+      "checkout": "2025-05-26",
+      "category": "Hotel",
+      "productid": "100107267",
+      "productname": "Holiday Inn Potts Point with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-05-26",
+      "checkout": "2025-05-28",
+      "category": "Hotel",
+      "productid": "100123958",
+      "productname": "Pacific Hotel Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-05-28",
+      "checkout": "2025-05-30",
+      "category": "Hotel",
+      "productid": "100107275",
+      "productname": "Novotel Surfers Paradise with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-05-30",
+      "checkout": "2025-06-02",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

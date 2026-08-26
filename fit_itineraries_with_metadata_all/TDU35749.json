@@ -1,0 +1,205 @@
+{
+  "days": "11",
+  "citys": [
+    {
+      "Gold Coast": "4"
+    },
+    {
+      "Melbourne": "5"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "5"
+    },
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Queensland": "4"
+    }
+  ],
+  "quote_no": "TDU35749",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536810",
+      "productname": "Sedan (up to 2 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102537105",
+      "productname": "Blue Mountain Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "*Blue Mountain Experience*\r\n\r\nConfirmed: #346468948\r\n\r\nPickup Location: Furama Darling Harbour\r\n\r\nGuide:Alfie\r\nMobile:+61 0478 886 054\r\nCoach:TV321B\r\n\r\nYour pick up location is:\r\n8:15AM @ Furama Hotel Darling Harbour (previously Holiday Inn Darling Harbour)\r\n68 Harbour Street, Haymarket\r\n\r\nTour Drop Off Point is either Central Station Western Forecourt, Coach Bay # 8, or Furama Darling Harbour."
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Visit any TWO attractions in the Sydney Cluster. One visit at each attraction.\r\n\r\nMadame Tussauds Sydney\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Sea Life Aquarium\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Wildlife Zoo\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Tower Eye\r\nAddress: Westfield Sydney, Level 5/108 Market St, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 07:00 PM"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536811",
+      "productname": "Sedan (up to 2 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536995",
+      "productname": "Gold coast Airport to Surfers Paradise Hotel - SEDAN ",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100004289",
+      "productname": "One Day Admission Ticket to SkyPoint Observation Deck",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Address: Q1 Building, Level 77/9 Hamilton Ave, Surfers Paradise QLD 4217, Australia"
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "100004285",
+      "productname": "SIC - Return Transfer to Dream World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Pick-up: Novotel Surfers Paradise Cnr of Surfers Paradise Blvd and Hanlan St Surfers Paradise \nPick-up Point Map: https://www.con-x-ion.com/app/web/meeting-point?origin=-28.002830,153.429100^Novotel Surfers Paradise (FKA. Grand Chancellor)^Hotel&destination=-28.002747,153.428899^Novotel Surfers Paradise Cnr of Surfers Paradise Blvd and Hanlan St Surfers Paradise^Pick-up Point\nPick-up time: Mon 25 May 2026 between 09:05 (09:05 AM) and 09:25 (09:25 AM) \nPlease be ready and waiting at the pickup location for the entirety of your pickup window\n\n#3932889 - Dreamworld Transfer\n2 Adults\nName: NACHIKET NARENDRA \nVoucher#: TDU35749\nPhone #: +918669072243\nHotel: Novotel Surfers Paradise (FKA. Grand Chancellor), Surfers Paradise Boulevard, Surfers Paradise\nDestination: Dreamworld"
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100004287",
+      "productname": "Dreamworld Admission | Dreamworld 1 Day Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Opening Hours - 10:00 AM - 05:00 PM\r\n\r\nAddress: Dreamworld Pkwy, Coomera QLD 4209, Australia\r\n\r\nNo Transfers - Kindly make your own way !!!"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102537003",
+      "productname": "Surfers Paradise Hotel to Currumbin wildlife Sanctuary  (RETURN) - SEDAN ",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100004304",
+      "productname": "Currumbin Wildlife Sanctuary -  General Admission Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Address: 28 Tomewin St, Currumbin QLD 4223, Australia"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536996",
+      "productname": " Surfers Paradise Hotel to Gold coast Airport - SEDAN ",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536753",
+      "productname": "Melbourne Airport to Melbourne City Hotel Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "102536732",
+      "productname": "Melbourne Magic: City Discovery + Penguin Parade Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102536722",
+      "productname": "Great Ocean Road Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Date: 29 May 2026\r\n\r\nPick up location: Europa Melbourne, 310-314 Queen St.\r\n\r\nPickup time: 7:20am"
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102536754",
+      "productname": "Melbourne City Hotel to Melbourne Airport Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102536754",
+      "productname": "Melbourne City Hotel to Melbourne Airport Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102536753",
+      "productname": "Melbourne Airport to Melbourne City Hotel Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Furama Darling Harbour",
+      "city": "Sydney",
+      "checkin": "2026-05-20",
+      "checkout": "2026-05-24",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Novotel Surfers Paradise",
+      "city": "Gold Coast",
+      "checkin": "2026-05-24",
+      "checkout": "2026-05-27",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Novotel Melbourne Central",
+      "city": "Melbourne",
+      "checkin": "2026-05-27",
+      "checkout": "2026-05-31",
+      "source": "Self-Booked"
+    }
+  ]
+}

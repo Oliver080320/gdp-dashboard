@@ -1,0 +1,222 @@
+{
+  "days": "14",
+  "citys": [
+    {
+      "Adelaide": "3"
+    },
+    {
+      "Hobart": "4"
+    },
+    {
+      "Melbourne": "2"
+    },
+    {
+      "Perth": "5"
+    },
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "5"
+    },
+    {
+      "Tasmania": "4"
+    },
+    {
+      "New South Wales": "3"
+    },
+    {
+      "South Australia": "3"
+    },
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU31326",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47539547",
+      "productname": "Private Transfer from Perth Airport to CBD Hotel",
+      "city": "Perth",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100164101",
+      "productname": "The Rottnest Grand Island Package - EX Perth",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100575207",
+      "productname": "PF -  Half Day Perth & Fremantle City Explorer  (AM)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47539548",
+      "productname": "Private Transfer from Perth CBD Hotel to Perth Airport (van upto 6 pax)",
+      "city": "Perth",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47539553",
+      "productname": "Private Transfer from Adelaide Airport to CBD Hotel (Van Upto 6 pax)",
+      "city": "Adelaide",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100575534",
+      "productname": "Adventure Charter Group - Swan River Sunset Cruise",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100575863",
+      "productname": "AS2 - Full Day Barossa Food & Wine Experience",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "47539554",
+      "productname": "Private Transfer from CBD Hotel to Adelaide Airport (Van Upto 6 pax)",
+      "city": "Adelaide",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "100099555",
+      "productname": "Private Transfer from Melbourne Airport to Melbourne CBD Hotel - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102536728",
+      "productname": "Melbourne City Discovery tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100004392",
+      "productname": "MCG Tour only",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102171278",
+      "productname": "Car Hire - Melbourne",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Code ACRISS : SFAR\r\nClass : standard, suv, automatic\r\nExample : kia sportage or similar\r\n\r\n02/10/2025 - 08:30\r\n\r\nMELBOURNE CITY\r\n89 FRANKLIN STREET\r\n3000 MELBOURNE,Australia\r\nContact: +61 (03) 86330000\r\n08:00 - 17:00\r\n\r\nReturn :\r\n03/10/2025 - 19:30\r\n\r\nMELBOURNE AIRPORT\r\nTERMINAL BUILDINGS\r\n3045 MELBOURNE, Australia\r\nContact: +61 (03) 92416800\r\n06:00 - 23:59\r\n\r\nIncluded in the price (2) :\r\n\r\n\r\nTo be paid to the Tour Operator :\r\n\r\nWindscreen, lights and tyres cover\r\nPremium protection package. Excess amount : 0.01 AUD\r\nLicenses and Fees (L.A.F)\r\nUnlimited mileage\r\n\r\nTo be paid locally upon arrival :\r\n\r\nOne way 50.00 AUD for rental\r\nAdministration fee 1.75 AUD for rental\r\nAirport Surcharge 4.14 AUD for rental\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance. SNOW-COV 61.48 AUD for rental\r\nRoad Side Assistance 22.13 AUD for rental\r\n\r\n"
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "47539565",
+      "productname": "Private Transfer from Hobart Airport to CBD Hotel",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "100172067",
+      "productname": "Tours Tasmania - Port Arthur, Richmond & Tasman Peninsula",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Tour",
+      "productid": "100172066",
+      "productname": "Tours Tasmania - Wineglass Bay & Freycinet National Park",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "47539566",
+      "productname": "Private Transfers from Hobart CBD Hotel to Hobart Airport",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102286287",
+      "productname": "Private Transfer from Sydney Int Airport to Sydney CBD Hotel - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Tour",
+      "productid": "101265963",
+      "productname": "Blue Mountain Experience - Full Day Tour (SIC)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "15",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "15",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

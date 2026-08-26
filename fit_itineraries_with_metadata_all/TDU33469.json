@@ -1,0 +1,36 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Perth": "2"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "2"
+    }
+  ],
+  "quote_no": "TDU33469",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102544928",
+      "productname": "Perth Airport to Perth City Hotel -  Sedan (up to 2 pax)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102544929",
+      "productname": "Perth City Hotel to Perth Airport -  Sedan (up to 2 pax)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

@@ -1,0 +1,30 @@
+{
+  "days": "0",
+  "citys": [],
+  "states": [],
+  "quote_no": "TDU32583",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [],
+  "hotels": [
+    {
+      "checkin": "2025-08-22",
+      "checkout": "2025-08-23",
+      "category": "Hotel",
+      "productid": "102053846",
+      "productname": "The Ville Resort-Casino with Breakfast",
+      "city": "Townsville",
+      "source": "TDU",
+      "comment": "deluxe room with breakfast"
+    },
+    {
+      "checkin": "2025-08-23",
+      "checkout": "2025-08-24",
+      "category": "Hotel",
+      "productid": "101022491",
+      "productname": "Crystalbrook Riley with breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "deluxe room with breakfast"
+    }
+  ]
+}

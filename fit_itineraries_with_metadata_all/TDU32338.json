@@ -1,0 +1,92 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Perth": "4"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "4"
+    }
+  ],
+  "quote_no": "TDU32338",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102544934",
+      "productname": "Perth Airport to Perth City Hotel -  Minibus (up to 11 pax)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102544939",
+      "productname": "Perth Charter 8 hours -  Minibus (up to 11 pax)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": "Tentative Itinerary (subj. to changes):\r\n\r\n10:00 Pick up from hotel\r\n10:30 Arrive Caversham Wildlife Park\r\n10:35 Admission to Caversham Wildlife Park\r\n12:35 Depart for Lunch @ Mandoon Estate\r\n13:00 Arrive Mandoon Estate\r\n13:15 Lunch & Wine Tasting\r\n15:15 Head to Cottesloe Beach\r\n16:00 Arrive Cottesloe Beach for swimming, sunbathing, relaxing and enjoying the scenery\r\n17:15 Depart for transfers to Hotel\r\n18:00 Drop off at the Hotel\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100693444",
+      "productname": "Caversham Wildlife Park - General Admission",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "47542154",
+      "productname": "2 Course Western Lunch (with drink)",
+      "city": "Perth",
+      "source": "Customised",
+      "comment": "Inclusion as below:\r\n\r\n- Food (shared entrée and main)\r\n- Beverage (wine, beer or soft drink)\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "47542143",
+      "productname": "Cellar Door Experience - Wine Tasting",
+      "city": "Perth",
+      "source": "Customised",
+      "comment": "Our general Cellar Door bar tastings is for 4-6 wines from the Estate Wine Menu. Allow up to 30 minutes for Cellar Door Tasting."
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47542138",
+      "productname": "Free & Easy Day",
+      "city": "Perth",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102544935",
+      "productname": "Perth City Hotel to Perth Airport -  Minibus (up to 11 pax)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-10-02",
+      "checkout": "2025-10-05",
+      "category": "Hotel",
+      "productid": "100197682",
+      "productname": "Mercure Perth with Breakfast",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

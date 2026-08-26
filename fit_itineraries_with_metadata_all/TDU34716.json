@@ -1,0 +1,279 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Christchurch": "1"
+    },
+    {
+      "Queenstown": "3"
+    },
+    {
+      "Rotorua": "3"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Bay of Plenty": "3"
+    },
+    {
+      "Otago": "3"
+    },
+    {
+      "Western Australia": "1"
+    }
+  ],
+  "quote_no": "TDU34716",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548389",
+      "productname": "Christchurch city/Hotel to Christchurch Airport - Sprinter 8-seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548396",
+      "productname": "VAN 8-seater 10 Hour South Island charter - Christchurch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Private transfer from Christchurch to Queenstown via mt Cook and Lake tekapo  + Stop at Christchurch Temple - 12 Hrs"
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102544966",
+      "productname": "Lunch at Indian restaurant",
+      "city": "christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "101194569",
+      "productname": "Dinner at Indian restaurant",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102548046",
+      "productname": "VAN 8-seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Full Day Milford Sound Cruise - 12 Hrs"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "101814423",
+      "productname": "Gem of the Sound cruise + Picnic Lunch (No transfers)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "101194569",
+      "productname": "Dinner at Indian restaurant",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102548039",
+      "productname": "Queenstown city to Queenstown Airport - VAN 8-seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47544874",
+      "productname": "Auckland 10 hour charter - (Van max 10 seater)",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "Auckland Airport to Rotorua Hotel"
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "102544964",
+      "productname": "Lunch at Indian restaurant",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102548174",
+      "productname": "Katoa Jet - Speed & Spins Jet Boat Tour ",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "101194581",
+      "productname": "Dinner at Indian restaurant",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47544875",
+      "productname": "Rotorua10 hour charter - (Van max 10 seater)",
+      "city": "Rotorua",
+      "source": "Customised",
+      "comment": "Farm Experience and Te puia from Rotorua"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102544702",
+      "productname": "Agrodome Farm Experience",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Restaurant",
+      "productid": "102544965",
+      "productname": "Lunch at Indian restaurant",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Restaurant",
+      "productid": "101194581",
+      "productname": "Dinner at Indian restaurant",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "47544876",
+      "productname": "Rotorua 10 hour charter - (Van max 10 seater)",
+      "city": "Rotorua",
+      "source": "Customised",
+      "comment": "Rotorua to Auckland via Waitomo"
+    },
+    {
+      "day": "5",
+      "category": "Restaurant",
+      "productid": "102544965",
+      "productname": "Lunch at Indian restaurant",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Restaurant",
+      "productid": "101194567",
+      "productname": "Dinner at Indian restaurant",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "47544877",
+      "productname": "Auckland 10 hour charter - (Van max 10 seater)",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "Auckland City tour and Admission to Sky Tower Observation Deck  + Sea life Kelly tarlton's"
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Restaurant",
+      "productid": "102544964",
+      "productname": "Lunch at Indian restaurant",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "101378289",
+      "productname": "SEA LIFE Kelly Tarlton's Aquarium",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Restaurant",
+      "productid": "101194567",
+      "productname": "Dinner at Indian restaurant",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "47544817",
+      "productname": "Auckland CBD Hotel to Auckland Airport Minibus (11-Seater)",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

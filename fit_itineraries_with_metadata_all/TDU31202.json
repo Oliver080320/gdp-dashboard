@@ -1,0 +1,87 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Gold Coast": "2"
+    },
+    {
+      "Melbourne": "3"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "3"
+    },
+    {
+      "Queensland": "2"
+    }
+  ],
+  "quote_no": "TDU31202",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537033",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport  - 6 SEATER VAN",
+      "city": "Gold coast",
+      "source": "TDU",
+      "comment": "Brisbane Airport to Surfer paradise hotel, \r\n\r\nOperation team please note above transfer"
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100734897",
+      "productname": "2 Day Combo : Dreamworld + Skypoint",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "21st April - Sky Point with No transfer\r\n22nd April - Dream World"
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "100004285",
+      "productname": "SIC - Return Transfer to Dream World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "100681248",
+      "productname": "GOR - Great Ocean Road Small Group Eco tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100004392",
+      "productname": "MCG Tour only",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "No Transfer"
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "100096026",
+      "productname": "Melbourne River CruisEes - MELBOURNE CITY SIGHTSEEING - Cruise A",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "No Transfer\r\nMake your own way to cruise terminal"
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536782",
+      "productname": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

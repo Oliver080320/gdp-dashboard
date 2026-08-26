@@ -1,0 +1,432 @@
+{
+  "days": "20",
+  "citys": [
+    {
+      "Brisbane": "3"
+    },
+    {
+      "Cairns": "4"
+    },
+    {
+      "Gold Coast": "6"
+    },
+    {
+      "Melbourne": "5"
+    },
+    {
+      "Sydney": "5"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "13"
+    },
+    {
+      "New South Wales": "5"
+    },
+    {
+      "Victoria": "5"
+    }
+  ],
+  "quote_no": "TDU31649",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47540631",
+      "productname": "Melbourne International Airport to CBD Hotel ( upto 14 seater )",
+      "city": "Melbourne",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536802",
+      "productname": "Vehicle for 8 hours for Melbourne City tour Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100004392",
+      "productname": "MCG Tour only",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100004088",
+      "productname": "Melbourne Skydeck - General Admission (Entry ticket)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536806",
+      "productname": "Vehicle for 12 hours to Great Ocean Road Minibus ( Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536804",
+      "productname": "Vehicle for 12 hours Melbourne City tour & Phillip Island Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102537169",
+      "productname": "Moonlit Sanctuary - ADMISSION",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100107241",
+      "productname": "Antarctic Journey at the Nobbies Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "47540632",
+      "productname": "Melbourne City Hotel to Melbourne Airport (upto 14 seater)",
+      "city": "Melbourne",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102537074",
+      "productname": "Brisbane Airport to Brisbane Hotel - 14 SEATER MINI BUS",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "47540615",
+      "productname": "Brisbane Hotel to Mirimar Cruise Terminal (Upto 10 seater)",
+      "city": "Brisbane",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100173249",
+      "productname": "Mirimar Cruise - Koala Cruise - Return River cruise to Lone Pine Sanctuary - ENTRY INCLUDED",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "47540616",
+      "productname": "Mirimar Cruise Terminal to Brisbane Hotel",
+      "city": "Brisbane",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "47540612",
+      "productname": "Brisbane Hotel to Holt street wharf (upto 10 seater)",
+      "city": "Brisbane",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "47540611",
+      "productname": "Whale Watching Day Cruise with Sunset Cocktail",
+      "city": "Brisbane",
+      "source": "Customised",
+      "comment": "Inclusions : \r\nReturn boat transfer from Brisbane to Tangalooma, across Moreton Bay marine park\r\nPrepacked lunch served on board Whale Watching cruise\r\nTicket on the 12:00pm Whale Watching Cruise (3 hour cruise)\r\nWhale Sighting Guarantee\r\nAccess to Eco Ranger shows\r\n1 x tea, coffee or soft-drink per guest on boat transfer\r\nFull use of resort facilities including swimming pools, restaurants and bar\r\nSunset Cocktail Voucher*\r\n+ Watch the dolphins from the jetty\r\n"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "47540614",
+      "productname": "Holt Street wharf to Brisbane Hotel upto (10 pax)",
+      "city": "Brisbane",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "47540610",
+      "productname": "Brisbane Hotel to Gold coast hotel ( upto 14 seater)",
+      "city": "Gold Coast",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "100004314",
+      "productname": "Southern Cross Tours (SIC) - Evening Rainforest & Glow Worm Experience -3.5 Hours",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102537066",
+      "productname": "Surfers Paradise Hotel to Movie world (RETURN) - 14 SEATER MINI BUS",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102537065",
+      "productname": "Surfers Paradise Hotel to Seaworld (RETURN) - 14 SEATER MINI BUS",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100734897",
+      "productname": "2 Day Combo : Dreamworld + Skypoint",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102537068",
+      "productname": "Surfers Paradise Hotel to Dreamworld (RETURN) - 14 SEATER MINI BUS",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Tour",
+      "productid": "100004317",
+      "productname": "Southern Cross Tours (SIC) - Lamington National Park, O’Reillys & Vineyard - 7 Hours",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102537077",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport - 14 SEATER MINI BUS",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "100421297",
+      "productname": "Private Transfer from Cairns Airport to Hotel - Minibus (Upto 8-13 Pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Transfers",
+      "productid": "102536374",
+      "productname": "Private Return transfers from Hotel to Great Barrier reef Cruise terminal |(20 pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Tour",
+      "productid": "100096406",
+      "productname": "FULL DAY GREEN ISLAND REEF CRUISE - FDBC PAK 4 CRUISE - Admission ticket only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "15",
+      "category": "Transfers",
+      "productid": "101877511",
+      "productname": "Charter 7 Hours - 13 Seater",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "8 hours vehicle"
+    },
+    {
+      "day": "15",
+      "category": "Tour",
+      "productid": "100096792",
+      "productname": "One Way Skyrail & One Way Kuranda Scenic Railway + Rainforestation (No Transfers) SKYQRRFS",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "16",
+      "category": "Transfers",
+      "productid": "100102962",
+      "productname": "Private Transfer from Cairns Hotel to Airport - Minibus (8 - 13 Pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "16",
+      "category": "Transfers",
+      "productid": "47540633",
+      "productname": "Sydney Airport to CBD Hotel ( upto 14 Seater )",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "16",
+      "category": "Tour",
+      "productid": "102536622",
+      "productname": "SHOWBOAT DINNER CRUISE WITH 3-COURSE INDIAN SET MENU & SHOW",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "16",
+      "category": "Transfers",
+      "productid": "102536836",
+      "productname": "Minibus (up to 11 pax) Sydney Showboat return ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "17",
+      "category": "Transfers",
+      "productid": "102536841",
+      "productname": "Minibus (up to 11 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "17",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "17",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "18",
+      "category": "Transfers",
+      "productid": "102286300",
+      "productname": "City Tour - Vehicle for 08 Hours - Minibus (Up to 11 pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "18",
+      "category": "Attraction",
+      "productid": "100004213",
+      "productname": "Cluster 3:3 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "18",
+      "category": "Attraction",
+      "productid": "100004148",
+      "productname": "Sydney Opera House Tour - 1 hour Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "19",
+      "category": "Transfers",
+      "productid": "100892675",
+      "productname": "Charter - Port Stephens Tour | Max 12 Hours | Upto 11 Seater |",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "19",
+      "category": "Tour",
+      "productid": "100107848",
+      "productname": "DD4W - 1 hr Sandboarding & 1.5 hr Dolphin Discover Cruise",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "20",
+      "category": "Transfers",
+      "productid": "47540634",
+      "productname": "Sydney CBD Hotel to Sydney International Airport ( 14 Seater)",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

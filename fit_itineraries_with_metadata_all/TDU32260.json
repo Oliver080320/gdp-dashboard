@@ -1,0 +1,30 @@
+{
+  "days": "0",
+  "citys": [],
+  "states": [],
+  "quote_no": "TDU32260",
+  "quotestage": "Rejected After Confrmation QA completed",
+  "products": [],
+  "hotels": [
+    {
+      "checkin": "2025-07-30",
+      "checkout": "2025-08-03",
+      "category": "Hotel",
+      "productid": "101107199",
+      "productname": "Ibis Styles Sydney Central with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-08-03",
+      "checkout": "2025-08-09",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    }
+  ]
+}

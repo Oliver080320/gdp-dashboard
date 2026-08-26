@@ -1,0 +1,96 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Hobart": "4"
+    },
+    {
+      "Launceston": "2"
+    }
+  ],
+  "states": [
+    {
+      "Tasmania": "6"
+    }
+  ],
+  "quote_no": "TDU32310",
+  "quotestage": "Rejected After Confrmation QA pending",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47543091",
+      "productname": "Private transfers from Hobart Airport to CBD Hotel",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100172067",
+      "productname": "Tours Tasmania - Port Arthur, Richmond & Tasman Peninsula",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": "Pickup Time - 07:10 AM\r\nPickup Location - Travelodge Hotel Hobart \r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!!\r\n\r\nReturns:   Around 6:00 PM"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100546036",
+      "productname": "Tours Tasmania - Mt. Field, Mt. Wellington & Wildlife",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": "Pickup Time - 07:10 AM \r\nPickup Location - Travelodge Hotel Hobart \r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!!\r\n\r\nReturns:  Around 05:30 PM"
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100546476",
+      "productname": "Tours Tasmania - Hobart to Launceston via Wineglass Bay",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": "Pickup Time - 07:10 AM \r\nPickup Location - Travelodge Hotel Hobart\r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!!\r\n\r\nReturns:  Around 6:00PM  Hotel Grand Chancellor Launceston \r\n"
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100546877",
+      "productname": "Tours Tasmania - Cradle Mountain National Park",
+      "city": "Launceston",
+      "source": "TDU",
+      "comment": "Pickup Time - 07:20 AM\r\nPickup Location - Hotel Grand Chancellor, 29 Cameron Street, Launceston\r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!!\r\n\r\nReturns:  Around 6:00 PM"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "47543090",
+      "productname": "Private transfers from CBD Hotel to Launceston Airport",
+      "city": "Launceston",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-03-09",
+      "checkout": "2026-03-12",
+      "category": "Hotel",
+      "productid": "100264901",
+      "productname": "Travelodge  Hobart with Breakfast",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": "Twin room with breakfast"
+    },
+    {
+      "checkin": "2026-03-12",
+      "checkout": "2026-03-14",
+      "category": "Hotel",
+      "productid": "100509785",
+      "productname": "Hotel Grand Chancellor Launceston with Breakfast",
+      "city": "Launceston",
+      "source": "TDU",
+      "comment": "Twin room with breakfast"
+    }
+  ]
+}

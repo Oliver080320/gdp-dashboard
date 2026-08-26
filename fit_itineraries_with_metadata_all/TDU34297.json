@@ -1,0 +1,60 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Auckland": "2"
+    },
+    {
+      "Rotorua": "1"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "2"
+    },
+    {
+      "Bay of Plenty": "1"
+    }
+  ],
+  "quote_no": "TDU34297",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547787",
+      "productname": " Auckland 8 hour private charter - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "102547907",
+      "productname": "Auckland to Rotorua via Hobbiton (one way)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102547755",
+      "productname": "Rotorua 10 hour charter - (Van max 4 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Rotorua - Te Puia - Tauranga"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100815941",
+      "productname": "Te Ra + Haka (Guided Tour & Cultural performance) Day Time",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

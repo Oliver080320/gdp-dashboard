@@ -1,0 +1,87 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Hobart": "4"
+    },
+    {
+      "Launceston": "2"
+    },
+    {
+      "Tasmania": "1"
+    }
+  ],
+  "states": [
+    {
+      "Tasmania": "7"
+    }
+  ],
+  "quote_no": "TDU35520",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "100163998",
+      "productname": "774SM - Port Arthur with Salamanca Market",
+      "city": "Tasmania",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102539013",
+      "productname": "Bruny Island Day Tour",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100172071",
+      "productname": "Tours Tasmania - Maria Island National Park",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100172066",
+      "productname": "Tours Tasmania - Wineglass Bay & Freycinet National Park",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "102538997",
+      "productname": "Cradle Mountain Explorer: Hobart to Launceston",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100546877",
+      "productname": "Tours Tasmania - Cradle Mountain National Park",
+      "city": "Launceston",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "47545709",
+      "productname": "Private airport transfer from Grand Chancellor Launceston  ",
+      "city": "Launceston",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

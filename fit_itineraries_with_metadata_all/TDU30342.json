@@ -1,0 +1,60 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Melbourne": "2"
+    },
+    {
+      "Sydney": "2"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "2"
+    },
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU30342",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100004357",
+      "productname": "Private Transfer from Melbourne Airport to Melbourne CBD Hotel - SUV (Upto 03 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Melbourne BAPS Mandir address: 175-177 Smiths Ln, Cranbourne South VIC 3977, Australia"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "100099562",
+      "productname": "Private Transfer from Melbourne CBD Hotel to Melbourne Airport - SUV (Upto 03 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Melbourne BAPS Mandir address: 175-177 Smiths Ln, Cranbourne South VIC 3977, Australia"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102286237",
+      "productname": "Private Transfer from Sydney Int Airport to Sydney CBD Hotel - SUV",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Sydney BAPS Mandir address: 232 Aldington Rd, Kemps Creek NSW 2178, Australia"
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102286252",
+      "productname": "Private Transfer from Sydney CBD Hotel to Sydney Airport - SUV",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Sydney BAPS Mandir address: 232 Aldington Rd, Kemps Creek NSW 2178, Australia"
+    }
+  ],
+  "hotels": []
+}

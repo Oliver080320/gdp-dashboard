@@ -1,0 +1,245 @@
+{
+  "days": "11",
+  "citys": [
+    {
+      "Cairns": "3"
+    },
+    {
+      "Gold Coast": "4"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "7"
+    },
+    {
+      "Victoria": "4"
+    },
+    {
+      "New South Wales": "3"
+    }
+  ],
+  "quote_no": "TDU31636",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100099556",
+      "productname": "Private Transfer from Melbourne Airport to Melbourne CBD Hotel - Minibus (Upto 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "100699089",
+      "productname": "Great Ocean Road  (12 Hours) - Minibus (Upto 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "100699095",
+      "productname": "City Tour & Phillip Island (12 Hours) - Minibus (Upto 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "100099565",
+      "productname": "Private Transfer from Melbourne CBD Hotel to Melbourne Airport - Minibus (Upto 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537054",
+      "productname": "Brisbane Airport  to Surfers Paradise Hotel - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100019145",
+      "productname": "Best of Both Worlds Packages (Movie + Sea World)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Day 5 : Movie World\r\nDay 6 : Sea World"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102537044",
+      "productname": "Surfers Paradise Hotel to Movie world (RETURN) - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102537043",
+      "productname": "Surfers Paradise Hotel to Seaworld (RETURN) - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102537055",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport  -10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "100421297",
+      "productname": "Private Transfer from Cairns Airport to Hotel - Minibus (Upto 8-13 Pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "101355055",
+      "productname": "Private Return transfers from Hotel to Great Barrier reef Cruise terminal | (8-13 pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "100096406",
+      "productname": "FULL DAY GREEN ISLAND REEF CRUISE - FDBC PAK 4 CRUISE - Admission ticket only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "100102962",
+      "productname": "Private Transfer from Cairns Hotel to Airport - Minibus (8 - 13 Pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102440362",
+      "productname": "Private Transfer from Sydney Intl / Dom Airport to CBD Hotel - Minibus (Max 11 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536840",
+      "productname": "Minibus (up to 11 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100004213",
+      "productname": "Cluster 3:3 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102382186",
+      "productname": "Private Transfer from CBD Hotel to Sydney Intl / Dom Airport - Minibus (Max 11 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-09-09",
+      "checkout": "2025-09-12",
+      "category": "Hotel",
+      "productid": "100794343",
+      "productname": "Crowne Plaza / Voco Melboune Central or similar with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-09-12",
+      "checkout": "2025-09-15",
+      "category": "Hotel",
+      "productid": "101031237",
+      "productname": "Crowne Plaza Surfers Paradise with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-09-15",
+      "checkout": "2025-09-17",
+      "category": "Hotel",
+      "productid": "100123958",
+      "productname": "Pacific Hotel Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-09-17",
+      "checkout": "2025-09-19",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

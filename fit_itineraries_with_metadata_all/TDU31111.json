@@ -1,0 +1,213 @@
+{
+  "days": "14",
+  "citys": [
+    {
+      "Cairns": "4"
+    },
+    {
+      "Gold Coast": "4"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "5"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "8"
+    },
+    {
+      "New South Wales": "5"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU31111",
+  "quotestage": "Rejected After Confrmation QA completed",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536781",
+      "productname": "Melbourne Airport to Melbourne City Hotel VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100681248",
+      "productname": "GOR - Great Ocean Road Small Group Eco tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Cancelled #278969201\r\n\r\nPickup time - 07:45 AM \r\nPickup location - The Great Southern Hotel Melbourne\r\n\r\nYour pickup Locaion is 04 min 290 m walk from your hotel !!\r\n\r\nPlease be waiting at the pikcup location 10 min prior to the pickup time !!"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100501271",
+      "productname": "PI - Phillip Island Penguin Parade Small Group Eco Tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Cancelled #278969461\r\n\r\nPickup Time - 10:45 AM \r\nPickup location - The Great Southern Hotel Melbourne\r\n\r\nYour pickup Locaion is 04 min 290 m walk from your hotel !!\r\n\r\nPlease be waiting at the pikcup location 10 min prior to the pickup time !!\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536782",
+      "productname": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47539095",
+      "productname": "Private Transfer from Brisbane Airport to Gold Coast Hotel (Up to 06PAX)",
+      "city": "Gold Coast",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Confirmed #TBA \r\n\r\nMovie World\r\nENTERTAINMENT SCHEDULE:\r\n10:35 AM - Somewhere Over The Rainbow (Dorothy) at Main Street\r\n10:45 AM - Looney Tunes Dance Party at Main Street\r\n11:00 AM - Hollywood Stunt Driver 2 at Hollywood Stunt Driver 2 Arena\r\n11:55 AM - Shall We Dance at Main Street\r\n12:40 PM - The Good Citizens Awards at Main Street\r\n12:50 PM - Marilyn Live at Main Street at Main Street\r\n02:00 PM - Hollywood Stunt Driver 2 at Hollywood Stunt Driver 2 Arena\r\n02:50 PM - Wonder Woman Show at Main Street\r\n03:30 PM - Star Parade at Main Street\r\n\r\nPlease Note: Show schedules subject to change, delay or cancellation without notice due to inclement weather, maintenance or other operational requirements. Shows start when venues are full or performance begins.\r\n\r\nSea World\r\n10:20 AM & 02:30 PM - Seal Guardians Presentation at Seal Stadium\r\n11:30 AM & 03:30 PM - Affinity Dolphin Presentation at Dolphin Beach Stadium\r\n10:45 AM & 03:00 PM - Little Penguin Educational Talk at Penguin Point\r\n01:15 PM & 04:15 PM - Thunder Lake Stunt Show at Sea World Lake\r\n12:00 PM - Turtle Power Live Show! at Nickelodeon Stage\r\n\r\nPlease Note: Show schedules subject to change, delay or cancellation without notice due to inclement weather, maintenance or other operational requirements. Shows start when venues are full or performance begins"
+    },
+    {
+      "day": "5",
+      "category": "SIC",
+      "productid": "100101246",
+      "productname": "SIC - Return Transfer to Movie World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Pick up Time – \r\nPick up Location – \r\nDrop off Location –\r\n\r\nYour Pickup Location is 00 mins (000m) walk from your Hotel !!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !! \r\n\r\n*Return Transfer*\r\n\r\nPlease coordinate with the coach Driver/Representative and confirm your return pick up at the time of drop at Theme park\r\n\r\n"
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "100004254",
+      "productname": "SIC - Return Transfer to Sea World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Pick up Time – \r\nPick up Location – \r\nDrop off Location –\r\n\r\nYour Pickup Location is 00 mins (000m) walk from your Hotel !!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !! \r\n\r\n*Return Transfer*\r\n\r\nPlease coordinate with the coach Driver/Representative and confirm your return pick up at the time of drop at Theme park\r\n\r\n"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "47539096",
+      "productname": "Private Transfer from Gold Coast Hotel to Brisbane Airport | Upto 06 PAX | ",
+      "city": "Gold Coast",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "47539097",
+      "productname": "Private transfer from Cairns Airport to Hotel",
+      "city": "Cairns",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "100096423",
+      "productname": "FDBC PAK 4 with Transfers from Cairns - FULL DAY GREEN ISLAND REEF CRUISE (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Cancelled #36639125\r\n\r\nPickup Time - 08:15 AM \r\nPickup Location - - Mercure Cairns (formerly Ibis Cairns)\r\n\r\nPlease be waiting outside the hotel 10 min prior to the pickup time !!\r\n\r\n4 x Full Day Green Island departing Cairns 9.00am with Boat Tranfers, Lunch, Semi-Submarine, Choice Glass Bottom Boat or Snorkel Gear\r\n\r\n\r\n"
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "100173085",
+      "productname": "STAR or 414 - Skyrail & Train ex. Cairns Only (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Cancelled #14837877\r\n\r\nPickup time - 08:10 AM \r\nPickup location - NOVOTEL OASIS\r\n\r\nYour pickup location is 02 min 160 m Walk from your hotel !!\r\n\r\nPlease be waiting at the pickup location 0 min prior to the pickup time !!\r\n=======================================================\r\n**Inclusions**\r\n\r\n- Skyrail Rainforest Cableway\r\n\r\n- Approximately 4 hours of free time in Kuranda Village\r\n\r\n- Kuranda Scenic Railway\r\n\r\n"
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "47539098",
+      "productname": "Private transfer from Cairns Hotel to Airport ",
+      "city": "Cairns",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536826",
+      "productname": "VAN (up to 6 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Confirmation #\r\n\r\nCITY TOUR (RED ROUTE) \r\nStop No. 1 Address:- \r\nDistance - \r\nFrequency - \r\nFirst bus -00:00\r\nLast bus -00:00\r\n\r\nCITY TOUR (RED ROUTE) \r\nStop No. 1 Address:- \r\nDistance - \r\nFrequency - \r\nFirst bus -00:00\r\nLast bus -00:00\r\n\r\nBONDI BEACHES AND BAYS ( BLUE ROUTE) \r\nStop no. 1 Address:-\r\nDistance - \r\nFrequency - \r\nFirst bus - \r\nLast bus - \r\n\r\nFind a Bus Stop:\r\nhttps://www.bigbustours.com/en/sydney/find-a-bus-stop-sydney\r\n"
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Confirmed #TBA \r\n\r\nVisit any Two attractions in the Sydney Cluster. One visit at each attraction.\r\n\r\nMadame Tussauds Sydney\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Sea Life Aquarium\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Wildlife Zoo\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Tower Eye\r\nAddress: Westfield Sydney, Level 5/108 Market St, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 07:00 PM\r\n"
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Confirmed #49373474\r\n\r\nTime Slot - 02:00 PM \r\n\r\nAddress: Bennelong Point, Sydney NSW 2000, Australia\r\n\r\nPhone: +61 2 9250 7111\r\n\r\n"
+    },
+    {
+      "day": "12",
+      "category": "Tour",
+      "productid": "101265963",
+      "productname": "Blue Mountain Experience - Full Day Tour (SIC)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Cancelled #278401869\r\n\r\npickup time - 08:00 AM \r\nPickup location - Furama Darling Harbour \r\n\r\nPlease be waiting outside the hotel 10 min prior to the pickup time !!"
+    },
+    {
+      "day": "13",
+      "category": "Tour",
+      "productid": "101223039",
+      "productname": "Port Stephens Experience - Full Day Tour",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Cancelled #278401332\r\n\r\npickup time - 06:45 AM \r\nPickup location - Furama Darling Harbour \r\n\r\nPlease be waiting outside the hotel 10 min prior to the pickup time !!"
+    },
+    {
+      "day": "15",
+      "category": "Transfers",
+      "productid": "102536827",
+      "productname": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

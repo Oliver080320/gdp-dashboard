@@ -1,0 +1,251 @@
+{
+  "days": "14",
+  "citys": [
+    {
+      "Brisbane": "4"
+    },
+    {
+      "Cairns": "5"
+    },
+    {
+      "Gold Coast": "4"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "13"
+    },
+    {
+      "New South Wales": "4"
+    }
+  ],
+  "quote_no": "TDU36556",
+  "quotestage": "Created",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537030",
+      "productname": "Brisbane Airport to Brisbane Hotel  - 6 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100062418",
+      "productname": "Tangalooma Day Tour with Lunch Ex Brisbane",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102537032",
+      "productname": "Brisbane Airport to Surfers Paradise Hotel -  6 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": "Brisbane Hotel to Pick up Point (Aquaduck)"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100720793",
+      "productname": "Southern Cross Tours (SIC)- The Tastes of Tamborine Mountain - PREMIUM TOUR 8 hours",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102537033",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport  - 6 SEATER VAN",
+      "city": "Gold coast",
+      "source": "TDU",
+      "comment": "Drop off Point (Aquaduck) to Brisbane Hotel"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537032",
+      "productname": "Brisbane Airport to Surfers Paradise Hotel -  6 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": "Brisbane Hotel to Gold Coast Hotel"
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "102536714",
+      "productname": "Gold Coast Classic Ballooning & Vineyard Breakfast",
+      "city": "Gold coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100703553",
+      "productname": "Jet Ski Safaris Gold Coast - 55 Min Thrill Jet Boat Ride",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100004316",
+      "productname": "Southern Cross Tours (SIC) - Springbrook, Natural Bridge & Purlingbrook Falls - 5 Hours",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102537033",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport  - 6 SEATER VAN",
+      "city": "Gold coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102549505",
+      "productname": "Cairns Airport to Cairns Hotel - SUV",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102537375",
+      "productname": "STAR Ex. Cairns Only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "102005578",
+      "productname": "Reef Magic - Outer Great Barrier Reef Day Cruise (Admission Ticket Only)-PEAK SEASON",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102537379",
+      "productname": "Mossman, Daintree & Wildlife TPMW Ex Cairns",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102549506",
+      "productname": "Cairns Hotel to Cairns Airport - SUV",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102536818",
+      "productname": "SUV (up to 3 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Tour",
+      "productid": "102537105",
+      "productname": "Blue Mountain Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Transfers",
+      "productid": "102536819",
+      "productname": "SUV (up to 3 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-11-06",
+      "checkout": "2026-11-09",
+      "category": "Hotel",
+      "productid": "100248380",
+      "productname": "Hotel Grand Chancellor Brisbane with Breakfast",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-11-09",
+      "checkout": "2026-11-12",
+      "category": "Hotel",
+      "productid": "100377457",
+      "productname": "Voco Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-11-12",
+      "checkout": "2026-11-16",
+      "category": "Hotel",
+      "productid": "100123958",
+      "productname": "Pacific Hotel Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-11-18",
+      "checkout": "2026-11-21",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

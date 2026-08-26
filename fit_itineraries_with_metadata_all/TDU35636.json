@@ -1,0 +1,148 @@
+{
+  "days": "8",
+  "citys": [
+    {
+      "Gold Coast": "2"
+    },
+    {
+      "Sydney": "4"
+    },
+    {
+      "Uluru": "2"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Queensland": "2"
+    }
+  ],
+  "quote_no": "TDU35636",
+  "quotestage": "Created",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102268734",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102537106",
+      "productname": "Port Stephens Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "102549004",
+      "productname": "Inbound AAT KINGS - Uluru Sunrise & Kata Tjuta",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100725890",
+      "productname": "National Park Fee",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "101144488",
+      "productname": "Field of Light General Admission",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "100004236",
+      "productname": "ROO Pass - Return Brisbane Airport Transfers with 2 Theme Park",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "12th October - Arrival \r\n13th October - Movie World\r\n14th October - Sea World\r\n15th October - Departure "
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-10-06",
+      "checkout": "2026-10-09",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-10-09",
+      "checkout": "2026-10-12",
+      "category": "Hotel",
+      "productid": "100509637",
+      "productname": "Voyages Desert Gardens Hotel - Garden View Room",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-10-12",
+      "checkout": "2026-10-15",
+      "category": "Hotel",
+      "productid": "100377457",
+      "productname": "Voco Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "days": "8",
+  "citys": [
+    {
+      "Auckland": "1"
+    },
+    {
+      "Lake Tekapo": "1"
+    },
+    {
+      "Queenstown": "4"
+    },
+    {
+      "Rotorua": "2"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "4"
+    },
+    {
+      "Bay of Plenty": "2"
+    },
+    {
+      "Auckland": "1"
+    },
+    {
+      "New South Wales": "1"
+    }
+  ],
+  "quote_no": "TDU34500",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102548488",
+      "productname": "SKYWALK",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101780824",
+      "productname": "Redwood - Nightlights (Fast Pass)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100813977",
+      "productname": "Kaituna Whitewater Raft - Grade 5 - Rotorua",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "102533633",
+      "productname": "Secret Spot - Hot Tub",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "47545026",
+      "productname": "Bungy and Swing - Nevis Playground ",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": "This is the cheapest way to make a mockery out of fear. As if one of the world’s largest swings isn’t enough, you can double up the thrill with our 134m, beast of a bungy jump. This is where adrenaline junkies come to hang out."
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "12",
+      "category": "Attraction",
+      "productid": "100870581",
+      "productname": "Tekapo Springs - STAR GAZING TOUR  (No Transfer)",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Attraction",
+      "productid": "100898367",
+      "productname": "Gibbston Valley Winery Tour - Self  Drive",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

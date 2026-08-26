@@ -1,0 +1,53 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Sydney": "2"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "2"
+    }
+  ],
+  "quote_no": "TDU33233",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "102537105",
+      "productname": "Blue Mountain Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Pickup Time - 08:00 AM \r\nPickup Location - Furama Darling Harbour\r\n\r\nYour Pickup Location is 13 mins (850m) walk from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!!\r\n--------------------------------------------------\r\nItinerary :\r\n8:00am – Pickup from your departure point in Sydney\r\n9:00am – Visit Sydney zoo, join Kangaroo Feeding activities and take photo with Koala\r\n10:00am – Depart Sydney Zoo\r\n11:00am – Stopover at Leura Village\r\n12:00pm – Arrive Echo Point lookout and the Three Sisters\r\n1:30pm – Scenic World Unlimited Discovery Pass\r\n5:45/6:00 pm – Arrive back in Sydney\r\n----------------------------------------------------\r\nWhat to Bring :\r\n• Comfortable casual clothing & footwear\r\n• Sunglasses, hat & sun cream are recommended\r\n• Camera\r\n• Dress warmer for winter trips\r\n-----------------------------------------------------\r\nInclusions :\r\n• Return coach transfer to Blue Mountains\r\n• 1 hr Visit to Sydney Zoo enroute to the Blue Mountains\r\n• Visit to Echo Point and the Three Sisters\r\n• Visit to Leura Village\r\n• 3 Scenic World Rides Ticket (Scenic Railway/Skyway/Cableway)\r\n• Morning refreshments\r\n• Complimentary bottled water\r\n• Tips for Driver\r\n------------------------------------------------------\r\nTour Duration - 10 Hrs "
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102536555",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Masala Kitchen World Square "
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536835",
+      "productname": "Minibus (up to 11 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Ibis Styles Sydney Central ",
+      "city": "Sydney",
+      "checkin": "2025-09-20",
+      "checkout": "2025-09-21",
+      "source": "Self-Booked"
+    }
+  ]
+}

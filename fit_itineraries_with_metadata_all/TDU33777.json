@@ -1,0 +1,93 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Christchurch": "2"
+    },
+    {
+      "Queenstown": "4"
+    },
+    {
+      "Twizel": "1"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "4"
+    },
+    {
+      "Western Australia": "2"
+    },
+    {
+      "Canterbury": "1"
+    }
+  ],
+  "quote_no": "TDU33777",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548034",
+      "productname": "Queenstown Airport to Queenstown city - Sedan/SUV",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101541862",
+      "productname": "Skyline Gondola (Ticket only)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548044",
+      "productname": "Sedan/SUV 10 Hour South Island charter - Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Queenstown to Twizel"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102318855",
+      "productname": "South Island Coach at disposal (Upto 10 hours)",
+      "city": "Twizel",
+      "source": "TDU",
+      "comment": "Twizel to Christchurch"
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "101566033",
+      "productname": "City Sightseeing - Morning tour inc International Antarctic  Centre with Hagglund (SIC)",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102548385",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - Sedan/SUV",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

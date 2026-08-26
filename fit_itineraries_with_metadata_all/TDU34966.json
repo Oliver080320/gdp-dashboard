@@ -1,0 +1,346 @@
+{
+  "days": "17",
+  "citys": [
+    {
+      "Auckland": "5"
+    },
+    {
+      "Christchurch": "4"
+    },
+    {
+      "Franz Josef": "1"
+    },
+    {
+      "Greymouth": "1"
+    },
+    {
+      "Lake Tekapo": "1"
+    },
+    {
+      "Queenstown": "3"
+    },
+    {
+      "Rotorua": "2"
+    },
+    {
+      "Wanaka": "1"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "5"
+    },
+    {
+      "Otago": "4"
+    },
+    {
+      "Western Australia": "4"
+    },
+    {
+      "West Coast": "3"
+    },
+    {
+      "Bay of Plenty": "2"
+    },
+    {
+      "Canterbury": "1"
+    },
+    {
+      "New South Wales": "1"
+    }
+  ],
+  "quote_no": "TDU34966",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547780",
+      "productname": "Auckland Airport to Auckland city - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "102547884",
+      "productname": "BB1 Auckland City Revealed",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100509104",
+      "productname": "GS11HW: Hobbiton & Waitomo Experience (Auckland to Rotorua)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102547696",
+      "productname": "ROT AIRPORT - ROTO CBD (Van max 4 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548386",
+      "productname": "Christchurch Airport to Christchurch city/Hotel - VAN 4 Seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548387",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - VAN 4 Seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "CHC hotel to train station"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100728689",
+      "productname": "Kiwirailways - TranzAlpine Train : Scenic Train Christchurch - Greymouth",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "100509223",
+      "productname": "GSGRMWHO Greymouth to Franz Josef",
+      "city": "Greymouth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "47545357",
+      "productname": "Franz Josef Nature Tour",
+      "city": "Franz Josef",
+      "source": "Customised",
+      "comment": "Inclusions : \r\nHot drinks (tea/coffee/hot chocolate) and biscuits\r\nRaincoats, over-trousers and large heavy-duty umbrellas to keep you dry if required.\r\nHiking poles and sunscreen\r\nMacpac Baby Carrier for under 3-year-olds (if required)\r\nHiking boots available (if required)\r\n\r\nWhat To Bring : \r\nOutdoor clothing for the day’s weather conditions, comfortable walking shoes, sun hat, sunglasses, camera, raincoat if you have one, drinking water.\r\n\r\nCheck-in: 9.15 am\r\n\r\nDeparts: 9:30 am from Glacier Valley Eco Tours office - Franz Josef.\r\n\r\nReturns: 12:30 pm at the latest to Glacier Valley Eco Tours office - Franz Josef."
+    },
+    {
+      "day": "9",
+      "category": "SIC",
+      "productid": "100509224",
+      "productname": "GSWHOWKA Franz Josef to Wanaka",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "SIC",
+      "productid": "100509226",
+      "productname": "GSWKAZQN Wanaka to Queenstown",
+      "city": "Wanaka",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "101359749",
+      "productname": "Coach & Cruise Tour- dep. Queenstown (includes picnic lunch)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Attraction",
+      "productid": "100898368",
+      "productname": "Gibbston Valley Wines - Winery Tour with Transport",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "SIC",
+      "productid": "102547952",
+      "productname": "GLZQNTPO Queenstown-Mount Cook-Tekapo",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Attraction",
+      "productid": "102544708",
+      "productname": "Summit Experience (English)",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "15",
+      "category": "SIC",
+      "productid": "47545390",
+      "productname": "Tekapo to Christchurch - SIC (One Way)",
+      "city": "Lake Tekapo",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "16",
+      "category": "Tour",
+      "productid": "101566042",
+      "productname": "LT19- City Sightseeing - Discover Christchurch- Morning Tour",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "17",
+      "category": "Transfers",
+      "productid": "102548387",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - VAN 4 Seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "17",
+      "category": "Transfers",
+      "productid": "102547780",
+      "productname": "Auckland Airport to Auckland city - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "18",
+      "category": "Transfers",
+      "productid": "102547781",
+      "productname": "Auckland city to Auckland Airport - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-04-11",
+      "checkout": "2026-04-14",
+      "category": "Hotel",
+      "productid": "100761500",
+      "productname": "VR Queen Street Hotel & Suites with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Room: 2 x One Bedroom Suite"
+    },
+    {
+      "checkin": "2026-04-14",
+      "checkout": "2026-04-16",
+      "category": "Hotel",
+      "productid": "101578408",
+      "productname": "Distinction Rotorua Hotel / Rydges Rotorua or similar with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Room: 2 x City View Twin / Double"
+    },
+    {
+      "checkin": "2026-04-16",
+      "checkout": "2026-04-17",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-04-17",
+      "checkout": "2026-04-19",
+      "category": "Hotel",
+      "productid": "102548228",
+      "productname": "Scenic Hotel Franz Josef Glacier",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-04-19",
+      "checkout": "2026-04-20",
+      "category": "Hotel",
+      "productid": "100734796",
+      "productname": "Edgewater Hotel - Lake Wanaka, New Zealand  with Breakfast",
+      "city": "Wanaka",
+      "source": "TDU",
+      "comment": "Te Wanaka Lodge Double Beds"
+    },
+    {
+      "checkin": "2026-04-20",
+      "checkout": "2026-04-23",
+      "category": "Hotel",
+      "productid": "101469825",
+      "productname": "Heritage Queenstown /  Copthorne Queenstown Lakeview or similar with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Sherwood Queenstown "
+    },
+    {
+      "checkin": "2026-04-23",
+      "checkout": "2026-04-25",
+      "category": "Hotel",
+      "productid": "100960640",
+      "productname": "Peppers Bluewater Resort Lake Tekapo with Breakfast",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": "Room: 1 x 2 Bedroom Mountain View Suite"
+    },
+    {
+      "checkin": "2026-04-25",
+      "checkout": "2026-04-27",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-04-27",
+      "checkout": "2026-04-28",
+      "category": "Hotel",
+      "productid": "102257136",
+      "productname": "Mercure Auckland with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

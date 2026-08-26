@@ -1,0 +1,154 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Auckland": "6"
+    },
+    {
+      "Rotorua": "2"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "6"
+    },
+    {
+      "Bay of Plenty": "2"
+    }
+  ],
+  "quote_no": "TDU32453",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547787",
+      "productname": " Auckland 8 hour private charter - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Route: Airport pick up – City Tour – Hotel drop off"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102547790",
+      "productname": " Auckland 10 hour private charter - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Route: Auckland to Rotorua"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101433452",
+      "productname": "Hobbiton Movie Set Tour - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47542445",
+      "productname": "Driver - Rotorua 02 x nights stay",
+      "city": "Rotorua",
+      "source": "Customised",
+      "comment": "$150 x 2 nights = $300"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102547790",
+      "productname": " Auckland 10 hour private charter - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Reoute: Rotorua Tour"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102547975",
+      "productname": "Agrodome Farm Show",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101620899",
+      "productname": "Te Pō (Indigenous Evening Experience Haka Dance + Hangi Dinner)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547787",
+      "productname": " Auckland 8 hour private charter - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Route: Rotorua to Auckland"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102547781",
+      "productname": "Auckland city to Auckland Airport - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Restaurant",
+      "productid": "47542443",
+      "productname": "Water Bottles - 4 days",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "$1.50 per bottle x 2 = $3pp x 4 days = $12pp"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-12-26",
+      "checkout": "2025-12-27",
+      "category": "Hotel",
+      "productid": "102257136",
+      "productname": "Mercure Auckland with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-27",
+      "checkout": "2025-12-29",
+      "category": "Hotel",
+      "productid": "100813351",
+      "productname": "Distinction Rotorua Hotel & Conference Centre with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-29",
+      "checkout": "2025-12-30",
+      "category": "Hotel",
+      "productid": "102257136",
+      "productname": "Mercure Auckland with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

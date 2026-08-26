@@ -1,0 +1,50 @@
+{
+  "days": "0",
+  "citys": [],
+  "states": [],
+  "quote_no": "TDU31389",
+  "quotestage": "Rejected After Confrmation QA completed",
+  "products": [],
+  "hotels": [
+    {
+      "checkin": "2025-05-23",
+      "checkout": "2025-05-26",
+      "category": "Hotel",
+      "productid": "100107263",
+      "productname": "Rendezvous Melbourne with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Double Double Guest Room with breakfast"
+    },
+    {
+      "checkin": "2025-05-26",
+      "checkout": "2025-05-28",
+      "category": "Hotel",
+      "productid": "100123942",
+      "productname": "DoubleTree by Hilton with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Double Double Guest Room with breakfast"
+    },
+    {
+      "checkin": "2025-05-28",
+      "checkout": "2025-06-01",
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Double Double guest room with breakfast"
+    },
+    {
+      "checkin": "2025-06-01",
+      "checkout": "2025-06-04",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Deluxe King with rollaway bed"
+    }
+  ]
+}

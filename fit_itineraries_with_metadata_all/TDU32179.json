@@ -1,0 +1,65 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Perth": "4"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "4"
+    }
+  ],
+  "quote_no": "TDU32179",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102544928",
+      "productname": "Perth Airport to Perth City Hotel -  Sedan (up to 2 pax)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": "16OCT     SIN / PERTH     1540 / 2040\r\n\r\n* Night surcharge included"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100575226",
+      "productname": "WR - Full Day  Wave Rock, York, Aboriginal Culture & seasonal Wildflowers including rustic lunch",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100575224",
+      "productname": "P3L - Full Day Pinnacles, Koalas & Sand Boarding 4WD Adventure including 1/2 grilled lobster lover l",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102544929",
+      "productname": "Perth City Hotel to Perth Airport -  Sedan (up to 2 pax)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": "20OCT     PERTH / SIN     1825 / 2345"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-10-16",
+      "checkout": "2025-10-20",
+      "category": "Hotel",
+      "productid": "100197682",
+      "productname": "Mercure Perth with Breakfast",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

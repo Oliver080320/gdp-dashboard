@@ -1,0 +1,62 @@
+{
+  "days": "1",
+  "citys": [
+    {
+      "Sydney": "1"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "1"
+    }
+  ],
+  "quote_no": "TDU34786",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536810",
+      "productname": "Sedan (up to 2 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100004216",
+      "productname": "Sydney Towe Eye - General Admission Ticket (Valid for one day only)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Opening Hours - 10:00 AM - 06:00 PM\r\n\r\nAddress: Westfield Sydney, Level 5/108 Market St, Sydney NSW 2000, Australia\r\n\r\nNo Transfers - Kindly make your own way !!!\r\n\r\n\r\n"
+    },
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "102544971",
+      "productname": "Sydney Value Twilight Cruise",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Boards 04:30 PM\r\nDeparts 50:00 PM\r\nReturns 06:00 PM\r\n\r\nDeparture King Street Wharf - 5\r\n\r\nTour Duration - 1.5 Hrs\r\n===========================================\r\nINCLUSIONS\r\nWhat's Included\r\n1.5hr sunset dinner cruise on Sydney Harbour\r\nChef’s Signature 3-course menu with entrées, main course & dessert\r\nBreathtaking views of the sunset and harbour attractions\r\nRestaurant-quality dining with reserved seats\r\nBeverages can be purchased on board\r\n===========================================\r\nHighlights\r\nUnique dining experience — enjoy a delicious dinner as you cruise the harbour at twilight\r\nPhoto ops of Opera House, Harbour Bridge & other harbour attractions\r\nCruise on a premium Australian-built boat with air-conditioned interiors & outer decks"
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536812",
+      "productname": "Sedan (up to 2 pax) Sydney Showboat return ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Mercure Sydney",
+      "city": "Sydney",
+      "checkin": "2026-01-27",
+      "checkout": "2026-01-28",
+      "source": "Self-Booked"
+    }
+  ]
+}

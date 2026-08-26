@@ -1,0 +1,243 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Melbourne": "6"
+    },
+    {
+      "Sydney": "2"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "6"
+    },
+    {
+      "New South Wales": "2"
+    }
+  ],
+  "quote_no": "TDU35182",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536033",
+      "productname": "Private transfer from Airport to Hotel including City tour 10 hours (21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102536546",
+      "productname": "Water Bottle per person * 2",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102536540",
+      "productname": "Asia/Western/Chinese 2 Course Lunch",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102536542",
+      "productname": "Asia/Western/Chinese 2 Course Dinner",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536032",
+      "productname": "Coach for Sydney Hotel to Airport(21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "102536546",
+      "productname": "Water Bottle per person * 2",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47545347",
+      "productname": "FOC for TM",
+      "city": "Melbourne",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536138",
+      "productname": "Airport to Hotel Including City tour 10 hours(21-25 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Restaurant",
+      "productid": "102536541",
+      "productname": "Asia/Western/Chinese 2 Course Lunch",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Restaurant",
+      "productid": "102536543",
+      "productname": "Asia/Western/Chinese 2 Course Dinner",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536134",
+      "productname": "Coach for 12 hours to Great Ocean Road(21-25 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "7",
+      "category": "Restaurant",
+      "productid": "102536394",
+      "productname": "Lunch at George's Restaurant",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "7",
+      "category": "Restaurant",
+      "productid": "102536543",
+      "productname": "Asia/Western/Chinese 2 Course Dinner",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536129",
+      "productname": "Coach for 12 hours to Phillip Island (21-25 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "101530152",
+      "productname": "Puffing Billy Railway | Belgrave - Lakeside One way",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "8",
+      "category": "Restaurant",
+      "productid": "102536541",
+      "productname": "Asia/Western/Chinese 2 Course Lunch",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "8",
+      "category": "Restaurant",
+      "productid": "102536543",
+      "productname": "Asia/Western/Chinese 2 Course Dinner",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536125",
+      "productname": "Coach for 10 hours to Yarra Valley (21-25 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "102200418",
+      "productname": "Rochford Wines - Lunch",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "9",
+      "category": "Restaurant",
+      "productid": "102536543",
+      "productname": "Asia/Western/Chinese 2 Course Dinner",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536282",
+      "productname": "Melbourne Hotel to Airport Transfer(21-25 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-11-09",
+      "checkout": "2026-11-10",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-11-14",
+      "checkout": "2026-11-18",
+      "category": "Hotel",
+      "productid": "100751534",
+      "productname": "Oaks on Market with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

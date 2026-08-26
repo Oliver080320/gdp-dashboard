@@ -1,0 +1,60 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Melbourne": "1"
+    },
+    {
+      "Sydney": "1"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "1"
+    },
+    {
+      "Victoria": "1"
+    }
+  ],
+  "quote_no": "TDU33085",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536835",
+      "productname": "Minibus (up to 11 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Hotel Name: The Fullerton Hotel Sydney\r\n\r\nHotel Address: Lobby Level/1 Martin Pl, Sydney NSW 2000, Australia\r\n\r\nDomestic Dep Flight - 13.30 PM\r\nCheck in: 2 hrs before flight departure time\r\nHotel pick up: 11:00 AM\r\n\r\nInternational Dep Flight - 13.30 PM\r\nCheck in: 3 hrs before flight departure time\r\nHotel pick up: 10:00 AM"
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536843",
+      "productname": "Additional Booster seat",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536796",
+      "productname": "Melbourne City Hotel to Melbourne International Airport Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Hotel Name: Novotel Melbourne Central\r\n\r\nHotel Address: level 1/399 Little Lonsdale St, Melbourne VIC 3000, Australia\r\n\r\nDomestic Dep Flight: 14.50 PM\r\nCheck in: 2 hrs before flight departure time\r\nHotel pick up: 12:15 PM\r\n\r\nInternational Dep Flight: 14.50 PM\r\nCheck in: 3 hrs before flight departure time\r\nHotel pick up: 11:15 AM"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536809",
+      "productname": "Additional Booster seat ",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

@@ -1,0 +1,86 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Margaret River, Perth": "1"
+    },
+    {
+      "Perth": "3"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "4"
+    }
+  ],
+  "quote_no": "TDU32470",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537440",
+      "productname": "Coach for Perth Airport to Perth City Hotel(24 Seater)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": "Route:\r\n\r\n- Airport pickup\r\n- Hotel dropoff\r\n\r\n* 12 seater\r\n* trailer included"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102537460",
+      "productname": "Coach for Full Day 10 hours(24 Seater)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": "Route:\r\n\r\n- Hotel pickup\r\n- Kings Park Botanical Garden\r\n- Cottesloe Beach\r\n- Fremantle Exploring\r\n- Hotel dropoff\r\n\r\n* 12 seater\r\n** Max 150km"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102537464",
+      "productname": "Coach from Perth city Hotel to Pinnacles 12 hours(24 Seater)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": "Route:\r\n\r\n- Hotel pickup\r\n- Busselton Jetty\r\n- Margaret River Cave\r\n- Cape Leeuwin Light House Wines\r\n- Airport dropoff\r\n\r\n* 12 seater\r\n* trailer included"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "47542489",
+      "productname": "Grounds Entrance Fee",
+      "city": "Margaret River, Perth",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "47542490",
+      "productname": "Admission",
+      "city": "Margaret River, Perth",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "47542491",
+      "productname": "Lake Cave - Fully Guided Tour (1hr)",
+      "city": "Margaret River, Perth",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-09-05",
+      "checkout": "2025-09-07",
+      "category": "Hotel",
+      "productid": "100197682",
+      "productname": "Mercure Perth with Breakfast",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Sydney": "2"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "2"
+    }
+  ],
+  "quote_no": "TDU30963",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Time Slot - 02:45 PM\r\n\r\nAddress: Bennelong Point, Sydney NSW 2000, Australia\r\n\r\nMeeting Point  - Please Go to the Counter  at the Welcome Centre located on the Lower Concourse at least 15 minutes prior to the tour departure time.\r\n\r\nNo Transfers - Kindly make your own way !!!\r\n\r\n\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "101265963",
+      "productname": "Blue Mountain Experience - Full Day Tour (SIC)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Confirmed #275491759\r\n\r\nPickup Time - 08:00 AM\r\nPickup Location - Furama Darling Harbour \r\n\r\nYour Pickup is 12 mins (950m) walk from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location 10 mins Pickup Time !!!"
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "mercure syd",
+      "city": "Sydney",
+      "checkin": "2025-04-01",
+      "checkout": "2025-04-05",
+      "source": "Self-Booked"
+    }
+  ]
+}

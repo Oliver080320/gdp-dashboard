@@ -1,0 +1,66 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Auckland": "1"
+    },
+    {
+      "Christchurch": "2"
+    },
+    {
+      "Mount Cook": "1"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "2"
+    },
+    {
+      "Auckland": "1"
+    },
+    {
+      "Canterbury": "1"
+    }
+  ],
+  "quote_no": "TDU36206",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47546130",
+      "productname": "Car Hire - Auckland",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "Code ACRISS : IFAR\r\nClass : intermediate , 2wd automatic\r\nExample : honda zr-v sport\r\n\r\nStation information\r\n\r\nPick-Up :\r\n28/07/2026 - 09:00\r\n\r\nAUCKLAND CITY\r\n73 SHORTLAND STREET\r\n1010 AUCKLAND,New Zealand\r\nContact: +64 (09) 3795080\r\n08:00 - 16:00\r\n\r\nReturn :\r\n29/07/2026 - 09:00\r\n\r\nAUCKLAND AIRPORT\r\nAUCKLAND INTERNATIONAL TERMINAL\r\n2150 AUCKLAND,New Zealand\r\nContact: +64 (09) 2750066\r\n00:00 - 02:00\r\n06:00 - 23:59\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 21 years old to rent selected vehicle\r\nTax 15.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\nPremium protection package\r\nWindscreen, lights and tyres cover\r\nOne way\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 8.05 NZD for rental\r\nRoad Side Assistance 13.80 NZD for rental\r\ninsurance.PREMPLUS 82.80 NZD for rental"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100866439",
+      "productname": "Tasman Glacier Heli hike - Mount cook",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": "*UPDATE FOR 3 Aug 2026*\r\n\r\n*Tasman Glacier Heli hike - Mount cook*\r\n*Confirmed:  #357371068*\r\n\r\n\r\n*Supplier Name: The Helicopter Line* \r\n*Tour Time: 11:00 AM - 02:00 PM*\r\n\r\nCheckin Time 30  minutes before tour timings.\r\n\r\nThe Helicopter Line offers the Tasman Glacier Heli Hike, an exceptional experience in the Aoraki/Mount Cook National Park, New Zealand. This adventure, typically reserved for experienced mountaineers, combines a scenic helicopter flight with a guided hike on the Tasman Glacier, New Zealand's longest glacier. The helicopter flight departs from Mount Cook Airport and provides stunning aerial views of the Tasman Glacier Lake and its unique ice formations. Upon landing on the glacier, participants embark on a professionally guided 2-hour hike, exploring the ever-changing ice structures, seracs, and crevasses. If you're lucky, you might even discover ice caves. The Helicopter Line partners with Alpine Guides Ltd, Mount Cook, who have been operating since 1966, ensuring a high standard of safety and expertise. The pilots are experienced in mountain flying, and the helicopters are regularly inspected and maintained. The Tasman Glacier measures 27km long, up to 4km wide, and 600m thick, covering an area of 101km2 within the Aoraki/Mount Cook National Park. The Tasman Glacier Heli Hike requires a moderate level of physical fitness, as it involves two hours of hiking in alpine conditions. Participants are equipped with glacier boots and crampons for safe exploration of the ice terrain. The return flight includes views of the Hochstetter Icefall on the eastern face of Aoraki/Mount Cook. The Helicopter Line operates from Glentanner Park, a short drive from Mount Cook Village, offering various scenic flight options in the Aoraki/Mount Cook National Park.\r\n\r\nSupplier Call: +64 3 435 1801"
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "UPDATE FOR 04 AUG 2026\r\n\r\nInternational Antarctic Centre - General admission\r\nConfirmed: TDU35938\r\n\r\nThe International Antarctic Centre is open from 9am till 4:30pm, your arrival can be anytime between our opening hours. We do recommend allowing 2 – 3 hours to experience everything and therefore advise arriving no later than 2:30pm.\r\nInternational Antarctic Centre - General admission\r\n\r\nActivity: General Admission\r\n\r\n\r\nAddress:38 Orchard Road, Christchurch Airport, Christchurch 8053\r\n\r\nSupplier Call: +64 3357 0519\r\n\r\nOperating Hours - you can visit any time between 09:00 Hrs - 16:30 Hrs"
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "101269262",
+      "productname": "Christchurch Tram All-Day Pass",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

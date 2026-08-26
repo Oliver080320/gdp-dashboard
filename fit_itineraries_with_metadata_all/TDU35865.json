@@ -1,0 +1,44 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Adelaide": "2"
+    }
+  ],
+  "states": [
+    {
+      "South Australia": "2"
+    }
+  ],
+  "quote_no": "TDU35865",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100575868",
+      "productname": "HTCC - Full Day Kangaroo Island Experience Ex  Adelaide",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": "Please note that pick up and drop off times can vary by up to 10 minutes. For all hotel pick\r\nups, please be waiting in view of the coach at your departure point.\r\n\r\nFERRY\r\nCape Jervis to Penneshaw\r\n\r\nPersonal luggage may be loaded into the luggage van for transport if you prefer, and collected by\r\nyou on arrival.\r\n\r\nSeaLink provide an electric wheelchair to assist passengers with embarking and disembarking via\r\nthe passenger ramp (maximum passenger weight 120kgs). Visit our website for more\r\ninformation."
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100575863",
+      "productname": "AS2 - Full Day Barossa Food & Wine Experience",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Grand Chancellor Adelaide",
+      "city": "Adelaide",
+      "checkin": "2026-05-15",
+      "checkout": "2026-05-17",
+      "source": "Self-Booked"
+    }
+  ]
+}

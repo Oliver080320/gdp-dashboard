@@ -1,0 +1,180 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Christchurch": "3"
+    },
+    {
+      "Franz Josef": "1"
+    },
+    {
+      "Greymouth": "1"
+    },
+    {
+      "Lake Tekapo": "1"
+    },
+    {
+      "Queenstown": "2"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "3"
+    },
+    {
+      "Otago": "2"
+    },
+    {
+      "West Coast": "2"
+    },
+    {
+      "New South Wales": "1"
+    }
+  ],
+  "quote_no": "TDU35022",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548386",
+      "productname": "Christchurch Airport to Christchurch city/Hotel - VAN 4 Seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102548387",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - VAN 4 Seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100728689",
+      "productname": "Kiwirailways - TranzAlpine Train : Scenic Train Christchurch - Greymouth",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47545188",
+      "productname": "Car Hire - Greymouth",
+      "city": "Greymouth",
+      "source": "Customised",
+      "comment": "Code ACRISS : PFAR\r\nClass : premium , suv, automatic\r\nExample : ford everest\r\n\r\nStation information\r\n\r\nPick-Up :\r\n19/03/2026 - 13:00\r\n\r\nGREYMOUTH\r\nGREYMOUTH TRAIN STATION\r\n7805 GREYMOUTH,New Zealand\r\nContact: +64 (021) 2218070\r\n11:00 - 16:00\r\n\r\nReturn :\r\n27/03/2026 - 13:00\r\n\r\nCHRISTCHURCH AIRPORT\r\nCHRISTCHURCH INTERNATIONAL TERMINAL\r\n1225 CHRISTCHURCH,New Zealand\r\nContact: +64 (03) 3579202\r\n00:00 - 01:30\r\n07:00 - 23:59\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 25 years old to rent selected vehicle\r\nTax 15.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\nWindscreen, lights and tyres cover\r\nPremium protection package. Excess amount : 991.88 NZD\r\nOne way\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 64.40 NZD for rental\r\nRoad Side Assistance 101.20 NZD for rental"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101385293",
+      "productname": "HLF5- Neve Discoverer",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102536532",
+      "productname": "60 MINUTE JET BOAT RIDE",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "101814423",
+      "productname": "Gem of the Sound cruise + Picnic Lunch (No transfers)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100870581",
+      "productname": "Tekapo Springs - STAR GAZING TOUR  (No Transfer)",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-03-18",
+      "checkout": "2026-03-19",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-19",
+      "checkout": "2026-03-21",
+      "category": "Hotel",
+      "productid": "102548228",
+      "productname": "Scenic Hotel Franz Josef Glacier",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-21",
+      "checkout": "2026-03-24",
+      "category": "Hotel",
+      "productid": "100867482",
+      "productname": "Heritage Queenstown with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-24",
+      "checkout": "2026-03-25",
+      "category": "Hotel",
+      "productid": "100960640",
+      "productname": "Peppers Bluewater Resort Lake Tekapo with Breakfast",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-25",
+      "checkout": "2026-03-27",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

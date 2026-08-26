@@ -1,0 +1,108 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Queenstown": "3"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Otago": "3"
+    }
+  ],
+  "quote_no": "TDU35064",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548034",
+      "productname": "Queenstown Airport to Queenstown city - Sedan/SUV",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47545227",
+      "productname": "Private vehicle 05 Hrs - Queenstown",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": "flexible places - Within City Limits"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102548035",
+      "productname": "Queenstown city  to Queenstown Airport - Sedan/SUV",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547776",
+      "productname": "Auckland Airport to Auckland city - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102547782",
+      "productname": " Auckland 6 hour private charter - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "flexible Places - Within city Limits"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102547785",
+      "productname": " Auckland 8 hour private charter - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Option B: West Coast scenic drive (Piha area scenic stops only)\r\n\r\n- No Admission ticket incl.\r\n"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102547777",
+      "productname": "Auckland city to Auckland Airport -Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-04-10",
+      "checkout": "2026-04-13",
+      "category": "Hotel",
+      "productid": "102548617",
+      "productname": "Crowne Plaza Queenstown  with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-04-13",
+      "checkout": "2026-04-17",
+      "category": "Hotel",
+      "productid": "100753969",
+      "productname": "Crowne Plaza Auckland  with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

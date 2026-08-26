@@ -1,0 +1,45 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Melbourne": "2"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU35574",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "102543351",
+      "productname": "MCG Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536804",
+      "productname": "Vehicle for 12 hours Melbourne City tour & Phillip Island Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

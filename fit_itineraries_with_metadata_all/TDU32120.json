@@ -1,0 +1,177 @@
+{
+  "days": "10",
+  "citys": [
+    {
+      "Canberra": "2"
+    },
+    {
+      "Geraldton": "1"
+    },
+    {
+      "Kalbarri": "1"
+    },
+    {
+      "Perth": "4"
+    },
+    {
+      "Sydney": "3"
+    },
+    {
+      "Whitsundays": "2"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "5"
+    },
+    {
+      "New South Wales": "3"
+    },
+    {
+      "Canterbury": "2"
+    },
+    {
+      "Queensland": "2"
+    }
+  ],
+  "quote_no": "TDU32120",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102544930",
+      "productname": "Perth Airport to Perth City Hotel -  SUV (up to 3 pax)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102544931",
+      "productname": "Perth City Hotel to Perth Airport -  SUV (up to 3 pax)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47541617",
+      "productname": "Private Transfers from Geraldton airport to Kalbarri hotel - SUV",
+      "city": "Geraldton",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "47541618",
+      "productname": "Morning 45minutes scenic flight over Pink Lake with return transfer",
+      "city": "Kalbarri",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47541619",
+      "productname": "Private Transfers from Kalbarri Hotel to Geraldton Airport  - SUV",
+      "city": "Kalbarri",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102544932",
+      "productname": "Perth Airport to Perth City Hotel -  VAN (up to 5 pax)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102544931",
+      "productname": "Perth City Hotel to Perth Airport -  SUV (up to 3 pax)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101848059",
+      "productname": "Great Barrier Reef - Full Day",
+      "city": "Whitsundays",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "102000564",
+      "productname": "Whitehaven & Hill Inlet Chill & Grill - Full Day",
+      "city": "Whitsundays",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "47541612",
+      "productname": "Private Transfers from Canberra Airport to Hotel - SUV",
+      "city": "Canberra",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "47541613",
+      "productname": "Private Transfers from Canberra Hotel to Airport - SUV",
+      "city": "Canberra",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536818",
+      "productname": "SUV (up to 3 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102536825",
+      "productname": "SUV (up to 3 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102536819",
+      "productname": "SUV (up to 3 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

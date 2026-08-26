@@ -1,0 +1,165 @@
+{
+  "days": "8",
+  "citys": [
+    {
+      "Melbourne": "5"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "5"
+    },
+    {
+      "New South Wales": "4"
+    }
+  ],
+  "quote_no": "TDU31337",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536781",
+      "productname": "Melbourne Airport to Melbourne City Hotel VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536791",
+      "productname": "Vehicle for 10 hours to Phillip Island VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Confirmed #993899\r\n\r\nAprrox Penguin Arrival - 06:00 PM - 06:15 PM\r\n\r\nAddress: 1019 Ventnor Rd, Summerlands VIC 3922, Australia\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536792",
+      "productname": "Vehicle for 12 hours to Great Ocean Road VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536786",
+      "productname": "Vehicle for 5 hours for Melbourne City tour VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102543351",
+      "productname": "MCG Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Time Slot - 01:00 PM\r\n\r\nAddress: Brunton Ave, Richmond VIC 3002, Australia (gate 3 of Melbourne Cricket Ground)\r\n"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536782",
+      "productname": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102286287",
+      "productname": "Private Transfer from Sydney Int Airport to Sydney CBD Hotel - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102286282",
+      "productname": "City Tour - Vehicle for 08 Hours - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100004148",
+      "productname": "Sydney Opera House Tour - 1 hour Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Confirmed #49470502\r\n\r\nTime Slot - 12:30 PM\r\n\r\nAddress: Bennelong Point, Sydney NSW 2000, Australia\r\nMeeting Point  - Please Go to the Counter  at the Welcome Centre located on the Lower Concourse at least 15 minutes prior to the tour departure time.\r\n"
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "102537198",
+      "productname": "Captain cook - Sunset Premium Dinner",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "confirmed #2DW6XX\r\n\r\nDeparture Time - 05:30 PM\r\nDeparture Location - Circular Quay, Wharf No.06\r\n\r\nYour Departure Location is 04 mins (270m) walk from your Hotel !!\r\n\r\nPlease be waiting at your Departure Location 10 mins prior your Departure Time !!!\r\n\r\nTour Duration - Approximately 02 Hrs \r\n\r\n\r\n"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102286276",
+      "productname": "Blue Mountains - Up to10 Hours - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Confirmed #4453722\r\n\r\n\r\nPark Timings - 09:00 AM to 05:00 PM\r\n\r\n\r\nAddress: 700 Great Western Hwy, Eastern Creek NSW 2766, Australia\r\n"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102286289",
+      "productname": "Private Transfer from Sydney CBD Hotel to Sydney Airport - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Grand Hyatt",
+      "city": "Melbourne",
+      "checkin": "2025-09-27",
+      "checkout": "2025-10-01",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Marriott Sydney Harbour at circular quay",
+      "city": "Sydney",
+      "checkin": "2025-10-01",
+      "checkout": "2025-10-04",
+      "source": "Self-Booked"
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Auckland": "1"
+    },
+    {
+      "Christchurch": "2"
+    },
+    {
+      "Greymouth": "1"
+    },
+    {
+      "Lake Tekapo": "1"
+    },
+    {
+      "Mount Cook": "1"
+    },
+    {
+      "Paihia": "1"
+    },
+    {
+      "Queenstown": "3"
+    },
+    {
+      "Rotorua": "3"
+    },
+    {
+      "Wanaka": "1"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "4"
+    },
+    {
+      "Bay of Plenty": "3"
+    },
+    {
+      "Western Australia": "2"
+    },
+    {
+      "Auckland": "1"
+    },
+    {
+      "Canterbury": "1"
+    },
+    {
+      "New South Wales": "1"
+    },
+    {
+      "Northland": "1"
+    },
+    {
+      "West Coast": "1"
+    }
+  ],
+  "quote_no": "TDU34081",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47544181",
+      "productname": "Car Hire",
+      "city": "Christchurch",
+      "source": "Customised",
+      "comment": "Car - Cherry Tiggo or Similar \r\n\r\nPick-Up :\r\n01/03/2026 - 09:00\r\n\r\nCHRISTCHURCH AIRPORT\r\nCHRISTCHURCH INTERNATIONAL TERMINAL\r\n1225 CHRISTCHURCH,New Zealand\r\nContact: +64 (03) 3579202\r\n00:00 - 01:30\r\n07:00 - 23:59\r\n\r\nReturn :\r\n13/03/2026 - 14:00\r\n\r\nGREYMOUTH\r\nGREYMOUTH TRAIN STATION\r\n7805 GREYMOUTH,New Zealand\r\nContact: +64 (03) 7689980\r\n11:00 - 16:00\r\n\r\n\r\nIncluded in the price (2) :\r\n\r\n\r\nTo be paid to the Tour Operator :\r\n\r\nWindscreen, lights and tyres cover\r\nPremium protection package\r\nMedium protection package\r\nBasic protection package\r\nOne way\r\nUnlimited mileage\r\n\r\nTo be paid locally upon arrival :\r\n\r\nPremium Station Surcharge (example: Airport station) (free of charge)\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 104.65 NZD for rental\r\nRoad Side Assistance 156.98 NZD for rental"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100870581",
+      "productname": "Tekapo Springs - STAR GAZING TOUR  (No Transfer)",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102545088",
+      "productname": "10,000ft Skydive – Mt. Cook",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "47544164",
+      "productname": "FREEDOM KAYAK RENTAL",
+      "city": "Wanaka",
+      "source": "Customised",
+      "comment": "Highlights\r\nTour -01 Hrs \r\n\r\nScenic paddle on Lake Wanaka at your own pace\r\nHire from 1 hour\r\nSingle and Double Kayaks available\r\nKayak up to and including Ruby Island"
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "102548477",
+      "productname": "KAWARAU BRIDGE BUNGY",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "101359749",
+      "productname": "Coach & Cruise Tour- dep. Queenstown (includes picnic lunch)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "102544648",
+      "productname": "Hydro Attack Individual Shark Ride",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "102536532",
+      "productname": "60 MINUTE JET BOAT RIDE",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "101410080",
+      "productname": "Quad Bike Tours: Above The Skyline (1hr)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "13",
+      "category": "Attraction",
+      "productid": "100735725",
+      "productname": "Kiwirailways - TranzAlpine Train Ticket : Scenic Train Greymouth - Christchurch",
+      "city": "Greymouth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102548385",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - Sedan/SUV",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102548385",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - Sedan/SUV",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Tour",
+      "productid": "102544896",
+      "productname": "Discover Scuba Diving Day Trip",
+      "city": "Paihia",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Transfers",
+      "productid": "47544182",
+      "productname": "Car Hire",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "Car - Cherry Tiggo or Similar \r\n\r\nPick-Up :\r\n14/03/2026 - 09:00\r\n\r\nAUCKLAND AIRPORT\r\nAUCKLAND INTERNATIONAL TERMINAL\r\n2150 AUCKLAND,New Zealand\r\nContact: +64 (09) 2750066\r\n00:00 - 02:00\r\n06:00 - 23:59\r\n\r\nReturn :\r\n21/03/2026 - 14:00\r\n\r\nAUCKLAND AIRPORT\r\nAUCKLAND INTERNATIONAL TERMINAL\r\n2150 AUCKLAND,New Zealand\r\nContact: +64 (09) 2750066\r\n00:00 - 02:00\r\n06:00 - 23:59\r\n\r\nIncluded in the price (2) :\r\n\r\n\r\nTo be paid to the Tour Operator :\r\n\r\nWindscreen, lights and tyres cover\r\nPremium protection package\r\nMedium protection package\r\nBasic protection package\r\nUnlimited mileage\r\n\r\nTo be paid locally upon arrival :\r\n\r\nPremium Station Surcharge (example: Airport station) (free of charge)\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 64.40 NZD for rental\r\nRoad Side Assistance 101.20 NZD for rental"
+    },
+    {
+      "day": "16",
+      "category": "Attraction",
+      "productid": "100898542",
+      "productname": "Thermal Park & Lady Knox Geyser - Wai O Tapu - (Ticket)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "16",
+      "category": "Attraction",
+      "productid": "101551482",
+      "productname": "Redwood - Treewalk Day",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "17",
+      "category": "Attraction",
+      "productid": "100813977",
+      "productname": "Kaituna Whitewater Raft - Grade 5 - Rotorua",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "18",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "18",
+      "category": "Attraction",
+      "productid": "101433452",
+      "productname": "Hobbiton Movie Set Tour - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-03-01",
+      "checkout": "2026-03-04",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-04",
+      "checkout": "2026-03-06",
+      "category": "Hotel",
+      "productid": "100982905",
+      "productname": "Lake Tekapo Village Motel- Studio Room + BF",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-06",
+      "checkout": "2026-03-08",
+      "category": "Hotel",
+      "productid": "100734796",
+      "productname": "Edgewater Hotel - Lake Wanaka, New Zealand  with Breakfast",
+      "city": "Wanaka",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-08",
+      "checkout": "2026-03-11",
+      "category": "Hotel",
+      "productid": "101469797",
+      "productname": "Heartland Hotel Queenstown / Sudima Five Mile or similar with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-11",
+      "checkout": "2026-03-13",
+      "category": "Hotel",
+      "productid": "101101576",
+      "productname": "Bella Vista Motel Franz Josef | Compact Queen Studio + BF",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-13",
+      "checkout": "2026-03-14",
+      "category": "Hotel",
+      "productid": "100729686",
+      "productname": "Sudima Christchurch Airport with breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-14",
+      "checkout": "2026-03-17",
+      "category": "Hotel",
+      "productid": "100920601",
+      "productname": "Kingsgate Hotel Autolodge Paihia-Standard Room + BF or similar",
+      "city": "Paihia",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-17",
+      "checkout": "2026-03-20",
+      "category": "Hotel",
+      "productid": "101578408",
+      "productname": "Distinction Rotorua Hotel / Rydges Rotorua or similar with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-20",
+      "checkout": "2026-03-21",
+      "category": "Hotel",
+      "productid": "100761500",
+      "productname": "VR Queen Street Hotel & Suites with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

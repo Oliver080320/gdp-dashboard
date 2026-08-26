@@ -1,0 +1,56 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "3"
+    }
+  ],
+  "quote_no": "TDU30872",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536752",
+      "productname": "City Tour - Vehicle for 12 Hours - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536752",
+      "productname": "City Tour - Vehicle for 12 Hours - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102286289",
+      "productname": "Private Transfer from Sydney CBD Hotel to Sydney Airport - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-05-12",
+      "checkout": "2025-05-14",
+      "category": "Hotel",
+      "productid": "100794506",
+      "productname": "Holiday Inn Potts Point / Metro Aspire or similar with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

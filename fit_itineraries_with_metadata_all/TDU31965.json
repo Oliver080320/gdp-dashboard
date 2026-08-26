@@ -1,0 +1,95 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Brisbane": "2"
+    },
+    {
+      "Gold Coast": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "6"
+    }
+  ],
+  "quote_no": "TDU31965",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537059",
+      "productname": "Brisbane Airport to Surfers Paradise (4 HRS INC)- 10 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": "Tentative Flight Details:\r\n\r\nSQ255 SIN BNE 0045: 10:20\r\n\r\nTentative Itinerary (based on 4hrs charter):\r\n\r\n11:30 Pick up from Airport\r\n13:00 Reach Southport Spit Main Beach\r\n13:55 Depart from Beach for transfers to HOTA\r\n14:15 Reach HOTA\r\n15:10 Depart from HOTA for transfers to Hotel\r\n15:30 Reach Hotel\r\n\r\n\r\nDay 01 : Arrival Brisbane BNE Airport\r\n\t\t\t\t\t\t\t\r\n·       Surfer Paradise beach, 2 kilometres of golden sand (passby)\t\t\r\n·       The Spit, is a sandy strip at the northern end of Main Beach\r\n·       HOTA ((Home of the Arts).\r\n\r\n* Above places to visit/passby (subject to time permits).\r\n* Activities at own expenses.\r\n* No Entrance Fees included.\r\n* All transfers are subjected to traffic conditions.\r\n* Additional hourly rate @ $152 per hour\r\n* Surcharges apply:\r\n- Transfers between 22:00 (10pm) to 06:00 (6am)\r\n- Transfers involving non CBD areas"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100092625",
+      "productname": "Sea World Admission (Ticket)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102537043",
+      "productname": "Surfers Paradise Hotel to Seaworld (RETURN) - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102537051",
+      "productname": "Gold coast  10 Hours charter - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "10:00 Pick up from Goldcoast Hotel\r\n11:00 Arrive Sirromet Winery\r\n      - Winery Tour & Tasting (90min)\r\n13:00 Depart for transfers to Brisbane City Tour (photo stops)\r\n      - Story Bridge\r\n      - Brisbane Sign\r\n      - Southbank\r\n17:00 Arrive Harbour Town Premium Outlets (Shopping)\r\n19:30 Depart for transfers to Hotel\r\n20:00 Arrive Hotel\r\n\r\n* Above places to visit/passby (subject to time permits).\r\n* Activities at own expenses.\r\n* No Entrance Fees included.\r\n* All transfers are subjected to traffic conditions."
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "47541247",
+      "productname": "Winery Tour & Tasting - Standard",
+      "city": "Brisbane",
+      "source": "Customised",
+      "comment": "Sirromet Winery is located in Mount Cotton, which is near Brisbane. While it's a short drive from both Brisbane and the Gold Coast\r\n\r\nA popular choice for visitors to Sirromet. This packages gives you the opportunity to go behind the scenes and take a look at the full scale operation of the working winery, giving you the opportunity to learn about how the award winning Sirromet wines are created.\r\n\r\nDuration: 90 minute tour and tasting\r\nAvailability: 7 days a week subject to availability. Bookings essential\r\nIncludes: Winery Tour and Tasting with a dedicated team member\r\nCriteria: Ages 18+"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47541248",
+      "productname": "Free & Easy",
+      "city": "Gold Coast",
+      "source": "Customised",
+      "comment": "Day at Leisure.\r\n\r\nSuggested option as below:\r\n\r\nMovie World Admission + SIC Return Transfer => Add on as below:\r\n\r\n- Movie World Admission: $80/A/C\r\n- SIC Return Transfer: $24/A & $17/C\r\n\r\nor\r\n\r\nParadise Country Farm Admission + Koala Photo + SIC Return Transfer => Add on as below:\r\n\r\n- Paradise Country Farm Admission: $36/A/C\r\n- Koala Photo & Bag: $34/A/C\r\n- SIC Return Transfer: $24/A & $17/C"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102537055",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport  -10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Tentative Flight Details:\r\n\r\nSQ266 BNE SIN 18:10 0010+1\r\n\r\nSurcharges apply:\r\n\r\n* Transfers between 22:00 (10pm) to 06:00 (6am)\r\n* Transfers involving non CBD areas"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-08-12",
+      "checkout": "2025-08-16",
+      "category": "Hotel",
+      "productid": "100377457",
+      "productname": "Voco Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

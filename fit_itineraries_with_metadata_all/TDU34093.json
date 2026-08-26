@@ -1,0 +1,259 @@
+{
+  "days": "10",
+  "citys": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Queenstown": "4"
+    },
+    {
+      "Rotorua": "4"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Bay of Plenty": "4"
+    },
+    {
+      "Otago": "4"
+    }
+  ],
+  "quote_no": "TDU34093",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547776",
+      "productname": "Auckland Airport to Auckland city - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102547788",
+      "productname": "Auckland 10 hour private charter - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Gentle morning walk around the harbour\r\nSky Tower (lifts, no climbing)\r\nAuckland War Memorial Museum excellent Mori cultural show\r\nHarbour cruise (1.5 hours)"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102536539",
+      "productname": "Auckland Museum - entry ticket",
+      "city": "auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "47544696",
+      "productname": "Māori Cultural Experience: Living Taonga",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "Taonga is the Māori word meaning treasure, or something prized. Māori culture is a living taonga of Aotearoa New Zealand.  \r\n\r\nIn this immersive experience, be introduced to Māori culture by a group of esteemed indigenous artists and orators. Our Māori Cultural Experience will take you on a journey. You will hear beautiful songs, see incredible poi skills in action and learn about the endurance of Māori people throughout history. \r\n\r\nDiscover the origins, traditional uses, and differences of the well-known and powerful ritual – the haka."
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100894440",
+      "productname": "HC- Harbour Sailing Cruise Auckland l No Transfer",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47544697",
+      "productname": "Return Transfer for Waiheke Wine & Dine",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102547986",
+      "productname": "Waiheke Wine & Dine",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547788",
+      "productname": "Auckland 10 hour private charter - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Auckland to Rotoeua via Hobbiton"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "101433452",
+      "productname": "Hobbiton Movie Set Tour - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102547750",
+      "productname": "Rotorua 8 hour charter - (Sedan 2 pax)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102547754",
+      "productname": "Rotorua 10 hour charter - (Sedan 2 pax)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Waitomo and Redwood From Rotorua"
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "101780824",
+      "productname": "Redwood - Nightlights (Fast Pass)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102547682",
+      "productname": "ROT AIRPORT - ROTO CBD (Sedan 2 pax)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548034",
+      "productname": "Queenstown Airport to Queenstown city - Sedan/SUV",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102548044",
+      "productname": "Sedan/SUV 10 Hour South Island charter - Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Skyline Gondola (smooth cable car)\r\nGentle sightseeing of Glenorchy"
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "101541862",
+      "productname": "Skyline Gondola (Ticket only)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102548044",
+      "productname": "Sedan/SUV 10 Hour South Island charter - Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Full Day Milford Sound Cruise"
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "101814423",
+      "productname": "Gem of the Sound cruise + Picnic Lunch (No transfers)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102548035",
+      "productname": "Queenstown city  to Queenstown Airport - Sedan/SUV",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-03-01",
+      "checkout": "2026-03-04",
+      "category": "Hotel",
+      "productid": "100816550",
+      "productname": "The Grand  Skycity with breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-04",
+      "checkout": "2026-03-07",
+      "category": "Hotel",
+      "productid": "102548213",
+      "productname": "Pullman Rotorua with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-07",
+      "checkout": "2026-03-10",
+      "category": "Hotel",
+      "productid": "100943818",
+      "productname": "Hilton Queenstown Resort & Spa with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

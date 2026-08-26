@@ -1,0 +1,169 @@
+{
+  "days": "8",
+  "citys": [
+    {
+      "Adelaide": "1"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "4"
+    },
+    {
+      "New South Wales": "3"
+    },
+    {
+      "South Australia": "1"
+    }
+  ],
+  "quote_no": "TDU30498",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "100189729",
+      "productname": "Great Ocean Road (12 Hours)  - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100681264",
+      "productname": "CITY -  Melbourne City Discovery Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100004392",
+      "productname": "MCG Tour only",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "100189733",
+      "productname": "Phillip Island 10 Hours - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "102257653",
+      "productname": "Chadstone - The Fashion Capital - Full Day Shopping with Return Shuttle Transfers",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "100575868",
+      "productname": "HTCC - Full Day Kangaroo Island Experience Ex  Adelaide",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102286287",
+      "productname": "Private Transfer from Sydney Int Airport to Sydney CBD Hotel - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102286276",
+      "productname": "Blue Mountains - Up to10 Hours - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "102537229",
+      "productname": "Sydney Harbour Heli Flight - Shared 1+ pax",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-08-09",
+      "checkout": "2025-08-13",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-08-01",
+      "checkout": "2025-08-06",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-08-06",
+      "checkout": "2025-08-09",
+      "category": "Hotel",
+      "productid": "102384665",
+      "productname": "Vibe Hotel Adelaide with Breakfast",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

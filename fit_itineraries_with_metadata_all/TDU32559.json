@@ -1,0 +1,333 @@
+{
+  "days": "13",
+  "citys": [
+    {
+      "Cairns": "4"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Perth": "3"
+    },
+    {
+      "Sydney": "5"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "5"
+    },
+    {
+      "Queensland": "4"
+    },
+    {
+      "Victoria": "4"
+    },
+    {
+      "Western Australia": "3"
+    }
+  ],
+  "quote_no": "TDU32559",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100189739",
+      "productname": "City Tour (08 Hours) - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Vehicle on disposal for 8 hours including Airport transfers and City orientation tour\r\nMeal : Dinner at Local Indian Restaurant"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536791",
+      "productname": "Vehicle for 10 hours to Phillip Island VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Vehicle on disposal for 10-12 hours for Philip Island Tour\r\nEntry ticket to Penguine Plus\r\nMeal : Dinner at Local Indian Restaurant"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100107201",
+      "productname": "Penguin Parade - Penguin Plus Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536792",
+      "productname": "Vehicle for 12 hours to Great Ocean Road VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Vehicle on disposal for 12 hours for Great Ocean Road tour\r\n12 Apostles London Bridge (45 km 16 minutes) Helicopter ride\r\nMeal : Dinner at Local Indian Restaurant / Packed Dinner"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102536719",
+      "productname": "12 Apostles London Bridge (45 km 16 minutes)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47542703",
+      "productname": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "Customised",
+      "comment": "Transfer from Hotel to Airport"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536936",
+      "productname": "Exemplar (4-7 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102547672",
+      "productname": "Exemplar 7 seater - 10 hour charter (private)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "\t\r\n\t\r\nVehicle on disposal for 10 hours for Kuranda Tour\r\nOne-way Skyrail (Diamond View Gondola) + One-way Scenic Rail (Gold Class) \r\nMeal : Dinner at Local Indian Restaurant"
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "102537145",
+      "productname": "Upgrade to Skyrail Diamond View Gondola (additional fee per person)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "102537132",
+      "productname": "One Way Skyrail Experience & One Way Kuranda Scenic Railway (no transfers) SKYQR",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "101865261",
+      "productname": "Upgrade to Kuranda Scenic Railway's Gold Class (additional fee per person)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102536707",
+      "productname": "Cairns Classic Ballooning ",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536373",
+      "productname": "Private Return transfers from Hotel to Great Barrier reef Cruise terminal |Upto (4-7 pax)  Pax",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Sunlover - Moore Reef Full Day Tour with return Private transfers\r\n\r\nMeal : Dinner at Local Indian Restaurant"
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100096406",
+      "productname": "FULL DAY GREEN ISLAND REEF CRUISE - FDBC PAK 4 CRUISE - Admission ticket only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536936",
+      "productname": "Exemplar (4-7 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Transfer from Hotel to Airport"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "47542704",
+      "productname": "Vehicle for 10 hours (up to 6 pax)",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": "Vehicle on disposal for 10 hours including Airport transfers\r\nUpon arrival, orientation tour of Sydney City and Sydney Bridge Climb Summit\r\nMeal : Dinner at Local Indian Restaurant"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "102537119",
+      "productname": "BridgeClimb Sydney SUMMIT (3 hrs) -  Day",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "47542705",
+      "productname": "Vehicle for 12 hours (up to 6 pax) ",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": "Vehicle on disposal for 12 hours\r\nSydney Opera House 1 Hour English Guided Tour + Jet Boat Ride 30 minutes + Sydney Cricket Ground-90 Mins Guided Walking Tour\r\nSunset Premium Dinner Cruise"
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "102537166",
+      "productname": "Sydney Cricket Ground - 90-minute Private Group Guided Walking Tour",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "101222888",
+      "productname": "Thunder Thrill Jetboating Ride - 30 Mins Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "102537198",
+      "productname": "Captain cook - Sunset Premium Dinner",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "102537204",
+      "productname": "Captain cook - Add on:  Guranteed window seat",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "47542706",
+      "productname": "VAN (up to 6 pax) Blue Mountains (up to 10 hrs)",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": "Vehicle on disposal for 10 hours\r\nBlue Mountain Tour with Ultimate Discovery Pass - Unlimited use of Railway Skyway and Cableway and Sydney Zoo (Koala Photo and Kangaroo Feeding Package)\r\n\r\nMeal : Dinner at Local Indian Restaurant)"
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "101992134",
+      "productname": "Koala Photo Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536833",
+      "productname": "VAN (up to 6 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102536827",
+      "productname": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "47542707",
+      "productname": "Perth Airport to Perth City Hotel - VAN (up to 5 pax)",
+      "city": "Perth",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Tour",
+      "productid": "100575229",
+      "productname": "PSG - Full Day Pinnacles Sunset and Night time Stargazing tour with Dinner",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Tour",
+      "productid": "100575232",
+      "productname": "RFF-DR-GIT - Full Day Rottnest Island Grand Island Tour from Perth including lunch (via Hillarys)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "47542709",
+      "productname": "Perth City Hotel to Perth Airport - VAN (up to 5 pax)",
+      "city": "Perth",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

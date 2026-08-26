@@ -1,0 +1,219 @@
+{
+  "days": "14",
+  "citys": [
+    {
+      "Cairns": "4"
+    },
+    {
+      "Gold Coast": "5"
+    },
+    {
+      "Port Stephens": "1"
+    },
+    {
+      "Sydney": "6"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "9"
+    },
+    {
+      "New South Wales": "7"
+    }
+  ],
+  "quote_no": "TDU31811",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536826",
+      "productname": "VAN (up to 6 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536622",
+      "productname": "SHOWBOAT DINNER CRUISE WITH 3-COURSE INDIAN SET MENU & SHOW",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102537108",
+      "productname": "Hunter Valley Day Tour Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "101265963",
+      "productname": "Blue Mountain Experience - Full Day Tour (SIC)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "100794887",
+      "productname": "Car Hire - Sydney",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "kia carnival\r\nStation information\r\n\r\nPick-Up :\r\n24/06/2025 - 09:00\r\n\r\nSYDNEY DARLING HARBOUR\r\nIBIS DARLING HARBOUR - 70 MURRAY ST\r\n2009 PYRMONT,Australia\r\nContact: +61 (02) 82559050\r\nEmail: ecau-syde01-ul@europcar.com\r\n08:00 - 15:00\r\n\r\nReturn :\r\n30/06/2025 - 09:00\r\n\r\nGOLD COAST SURFERS PARADISE\r\n81 SURF PARADE\r\n4218 BROADBEACH,Australia\r\nContact: +61 (07) 55836430\r\n08:00 - 16:00\r\n\r\n\r\nPrice Incl. VAT(2) : 961.40 AUD\r\nTo be paid to the Tour Operator : 906.55 AUD\r\nTo be paid locally upon arrival : 54.85 AUD\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 25 years old to rent selected vehicle\r\nTax 10.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\n\r\nTo be paid to the Tour Operator :\r\n\r\nWindscreen, lights and tyres cover\r\nPremium protection package. Excess amount : 825.00 AUD\r\nLicenses and Fees (L.A.F)\r\nUnlimited mileage"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100543485",
+      "productname": "Irukandji Shark & Ray Encounters - Entry Pass in Bare Feet + Wear & keep souvenir socks",
+      "city": "Port Stephens",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102537111",
+      "productname": "Beach & Dune Tour with Sandboarding",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100107852",
+      "productname": "WCDUPACK - 3 Hour whale watching cruise with 1 Hour sandboarding Package",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100383928",
+      "productname": "Tropical Fruit World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100004284",
+      "productname": "Australian Outback Spectacular Show (Top Rail Premium)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100062480",
+      "productname": "Warner Bros. Movie World Admission Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Tour",
+      "productid": "102536716",
+      "productname": "Gold Coast Classic Ballooning & Vineyard Breakfast Plus FREE Arro Jet",
+      "city": "Gold coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Attraction",
+      "productid": "100092625",
+      "productname": "Sea World Admission (Ticket)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102537021",
+      "productname": "Surfers Paradise Hotel to Seaworld (RETURN) -  6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102537033",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport  - 6 SEATER VAN",
+      "city": "Gold coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102536936",
+      "productname": "Exemplar (4-7 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "14",
+      "category": "Transfers",
+      "productid": "102536373",
+      "productname": "Private Return transfers from Hotel to Great Barrier reef Cruise terminal |Upto (4-7 pax)  Pax",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "14",
+      "category": "Tour",
+      "productid": "100096743",
+      "productname": "Sunlover - Moore Reef Full Day Tour",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "15",
+      "category": "Tour",
+      "productid": "102537358",
+      "productname": "Grand Kuranda Ex Cairns CKBB",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "16",
+      "category": "Transfers",
+      "productid": "102536936",
+      "productname": "Exemplar (4-7 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

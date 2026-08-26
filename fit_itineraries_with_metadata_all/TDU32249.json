@@ -1,0 +1,47 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Gold Coast": "2"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "2"
+    }
+  ],
+  "quote_no": "TDU32249",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100004245",
+      "productname": "ROO Pass - Return Gold Coast Airport to GC Hotel with 2 Theme Park",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-09-07",
+      "checkout": "2025-09-10",
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    }
+  ]
+}

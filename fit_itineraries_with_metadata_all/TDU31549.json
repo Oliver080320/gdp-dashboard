@@ -1,0 +1,27 @@
+{
+  "days": "1",
+  "citys": [
+    {
+      "Melbourne": "1"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "1"
+    }
+  ],
+  "quote_no": "TDU31549",
+  "quotestage": "Rejected After Confrmation QA completed",
+  "products": [
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "100681248",
+      "productname": "GOR - Great Ocean Road Small Group Eco tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pickup location: Rendezvous Hotel\r\nPickup time: 7:50am\r\nPlease make your own way to pick up location, please be waiting 10 minutes prior to pick up time"
+    }
+  ],
+  "hotels": []
+}

@@ -1,0 +1,146 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Cairns": "1"
+    },
+    {
+      "Gold Coast": "2"
+    },
+    {
+      "Melbourne": "2"
+    },
+    {
+      "Sydney": "1"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "3"
+    },
+    {
+      "Victoria": "2"
+    },
+    {
+      "New South Wales": "1"
+    }
+  ],
+  "quote_no": "TDU33069",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102543351",
+      "productname": "MCG Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100107235",
+      "productname": "3 Parks pass - Penguin (General Viewing) / Koala Centre / Churchill Island",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100168033",
+      "productname": "Whale Watching Cruise (June-Nov)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102536641",
+      "productname": "Currumbin Wildlife Sanctuary - GENERAL ADMISSION",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100734897",
+      "productname": "2 Day Combo : Dreamworld + Skypoint",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "100096428",
+      "productname": "HDAM or HDPM - PAK 5 no Transfers - HALF  DAY GREEN ISLAND REEF CRUISE",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "102536967",
+      "productname": "Fantasea Cruising - Sightseeing Cruise - Darling Harbour Departure",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "47543466",
+      "productname": "Bubble Planet: An Immersive Experience in Sydney",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": "Bubble Planet is an immersive experience in which you'll surround yourself with bubbles like never before! Step into a planet beyond your imagination with VR technology, themed rooms, fantastical landscapes, and even the biggest ball pit you have ever seen. Jump from one immersive space to the next and explore them all with your five senses!\r\n\r\nHighlights\r\nEnter a surreal and colourful world of bubbles\r\nDiscover all kinds of bubbles, interact with them, and immerse yourself in a dreamy environment\r\nGo on a journey with more than 10 rooms, each with a different theme\r\nTravel through fantastic landscapes designed to stimulate the senses\r\nEnjoy an immersive experience with VR tech, simulators, and illusions\r\n\r\n\r\n\r\n\r\n"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-10-24",
+      "checkout": "2025-10-28",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-10-28",
+      "checkout": "2025-10-31",
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-10-31",
+      "checkout": "2025-11-01",
+      "category": "Hotel",
+      "productid": "100123958",
+      "productname": "Pacific Hotel Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-11-01",
+      "checkout": "2025-11-04",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

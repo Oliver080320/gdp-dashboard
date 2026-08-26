@@ -1,0 +1,69 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Melbourne": "2"
+    },
+    {
+      "Sydney": "1"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "2"
+    },
+    {
+      "New South Wales": "1"
+    }
+  ],
+  "quote_no": "TDU34751",
+  "quotestage": "Rejected After Confrmation QA pending",
+  "products": [
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100004088",
+      "productname": "Melbourne Skydeck - General Admission (Entry ticket)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100096076",
+      "productname": "Melbourne Skydeck - Edge Experience (General Admission + Edge + Digital Photo)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536123",
+      "productname": "Coach for 10 hours City tour (21-25 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100096314",
+      "productname": "Melbourne Zoo",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

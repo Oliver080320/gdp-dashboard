@@ -1,0 +1,171 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Brisbane": "1"
+    },
+    {
+      "Gold Coast": "3"
+    },
+    {
+      "Melbourne": "3"
+    },
+    {
+      "Sydney": "3"
+    },
+    {
+      "Uluru": "1"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "4"
+    },
+    {
+      "New South Wales": "3"
+    },
+    {
+      "Victoria": "3"
+    }
+  ],
+  "quote_no": "TDU32054",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536826",
+      "productname": "VAN (up to 6 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Day 2 : Visit 3 attractions (Sealife, wildlife zoo , sydney tower eye) : \r\nCluster 3 : AUD 55 Per person without transfers \r\n\r\n\r\nDay 3 : Ocean Whale watching experience : AUD 76 Per Person  without transfers \r\n "
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536831",
+      "productname": "VAN (up to 6 pax) Sydney City Tour (Up to 6 hrs )",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Checkin Time - 03:00 PM \r\nTime Slot - 03:30 PM\r\n\r\nAddress: Bennelong Point, Sydney NSW 2000, Australia\r\n\r\nMeeting Point  - Please Go to the Counter  at the Welcome Centre located on the Lower Concourse at least 15 minutes prior to the tour departure time.\r\n\r\n\r\n"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536827",
+      "productname": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102537032",
+      "productname": "Brisbane Airport to Surfers Paradise Hotel -  6 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100004289",
+      "productname": "One Day Admission Ticket to SkyPoint Observation Deck",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Opening Hours - 07:30 AM to 09:00 PM\r\n\r\nLocated at -\r\nLevel 77, Q1 Building/9 Hamilton Ave, Surfers Paradise QLD 4217, Australia\r\n\r\nby walk - 12 minutes walk -850m \r\n\r\nNo Transfers - Please make your own way !!\r\n\r\nEntry will be provided on showing the voucher. Please carry a print of the voucher - Voucher has been issued as a separate document"
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "101865667",
+      "productname": "Gold Coast Hot Air Balloon Flight with Buffet Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Departure Time: 4:00 AM sharp - (please note we will confirm final meeting time based on final numbers and weather at approximately 7pm the night before via text message)"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102537022",
+      "productname": "Surfers Paradise Hotel to Movie world (RETURN) -  6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100062480",
+      "productname": "Warner Bros. Movie World Admission Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Opening Hours - 10:00 AM - 05:00 PM\r\nAddress: Pacific Mwy, Oxenford QLD 4210, Australia\r\n\r\nENTERTAINMENT SCHEDULE:\r\n10:35 AM - Somewhere Over The Rainbow (Dorothy) at Main Street\r\n10:45 AM - Looney Tunes Dance Party at Main Street\r\n11:00 AM - Hollywood Stunt Driver 2 at Hollywood Stunt Driver 2 Arena\r\n11:55 AM - Shall We Dance at Main Street\r\n12:40 PM - The Good Citizens Awards at Main Street\r\n12:50 PM - Marilyn Live at Main Street at Main Street\r\n02:00 PM - Hollywood Stunt Driver 2 at Hollywood Stunt Driver 2 Arena\r\n02:50 PM - Wonder Woman Show at Main Street\r\n03:30 PM - Star Parade at Main Street\r\n\r\nPlease Note: Show schedules subject to change, delay or cancellation without notice due to inclement weather, maintenance or other operational requirements. Shows start when venues are full or performance begins.\r\n\r\nEntry will be provided on showing the voucher. Please carry a print of the voucher - Voucher has been issued as a separate document"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102537033",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport  - 6 SEATER VAN",
+      "city": "Gold coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "100176760",
+      "productname": "Y17* - Uluru Sacred Sites & Sunset",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": "Pickup Time - 02:45 PM\r\nPickup Location - Desert Garden Hotel\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!!\r\n\r\n"
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536785",
+      "productname": "Vehicle for 4 hours for Melbourne City tour VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536781",
+      "productname": "Melbourne Airport to Melbourne City Hotel VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102536722",
+      "productname": "Great Ocean Road Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Confirmation Number: #307397569\r\nPickup Location: Mercure Melbourne Southbank (Address: 9 Riverside Quay Melbourne. Please wait just outside the front entrance for pickup.)\r\n\r\n--- --- ---\r\n\r\nduration: 12-13 hours\r\ncancellation_summary: Cancellations made at least 24 hours before the tour receive a full refund\r\nmeeting_point: Selected hotels in Melbourne\r\nmax_age: 99\r\ngroup_size: Maximum 24 people\r\naccessibility: Recommended for guests with a moderate level of mobility/fitness\r\ndescription: Come and explore Victoria’s Surf Coast and the extraordinary scenery of the Great Ocean Road. Visit picturesque townships & stunning beaches along this world-famous coastline. Soak up the history of the Shipwreck Coast at Loch Ard Gorge & wonder at the majesty of the 12 Apostles. There’s so much more to the Great Ocean Road than just the photo opportunities. Come and see for yourself!\r\nwhat_is_included: - Hotel pickup & vehicle transfers\r\n- Morning tea, coffee & cake by the beach\r\n- Complimentary onboard Wi-Fi\r\n- Friendly & informative professional tour guide\r\n- All entry fees and taxes\r\n- Access to our free translation app\r\nwhat_is_not_included: - Meals & beverages\r\nhighlights: - Scenic drive along the Great Ocean Road & charming coastal towns\r\n- See koalas in their natural habitat\r\n- Rainforest tour in the Great Otway National Park\r\n-  The Twelve Apostles & Loch Ard Gorge in Port Campbell National Park\r\n- View the Apostles from the sand at Gibson Steps\r\ncheck_in_details: Your pickup details will appear on the confirmation email sent instantly after booking. Please arrive 10 minutes early at the designated pickup location.\r\nwhat_to_bring: - Comfortable walking shoes\r\n- Snacks & a refillable water bottle\r\n- Spending money for lunch & dinner\r\n- Appropriate clothing for the weather, we recommend layers"
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102536782",
+      "productname": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

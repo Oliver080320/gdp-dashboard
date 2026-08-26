@@ -1,0 +1,225 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Christchurch": "4"
+    },
+    {
+      "Franz Josef": "1"
+    },
+    {
+      "Greymouth": "1"
+    },
+    {
+      "Queenstown": "3"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "4"
+    },
+    {
+      "Auckland": "3"
+    },
+    {
+      "Otago": "3"
+    },
+    {
+      "West Coast": "2"
+    }
+  ],
+  "quote_no": "TDU32257",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547780",
+      "productname": "Auckland Airport to Auckland city - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "102547884",
+      "productname": "BB1 Auckland City Revealed",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Confirmed #RC1FPVE\r\n\r\nPickup Time - 08:30 AM\r\nPickup Location - VR Queen Street\r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup TIme !!\r\n\r\nRETURN TRANSFERS\r\nDrop off Time - 12:00 PM (Approx)"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Winter Opening hours (May - September)\r\nMonday – Thursday 9.30am – 8pm (last entry 7.30pm)\r\nFriday – Sunday 9.30am – 8.30pm (last entry 8pm)\r\n\r\nSummer Opening hours (October - April)\r\nMonday – Thursday 9.30am – 8pm (last entry 7.30pm)\r\nFriday – Sunday 9.30am – 10pm (last entry 9.30pm)\r\n\r\nSky Tower will be closing at 8pm (last entry 7.30pm) on Saturday 29 June for the Matariki Night Yoga in the Sky.\r\nPlease be advised that the Sky Tower may be closed from time to time due to adverse weather conditions.\r\n\r\n\r\nAddress: Victoria Street West, Auckland CBD, Auckland 1010, New Zealan"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102547781",
+      "productname": "Auckland city to Auckland Airport - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "47541976",
+      "productname": "Private Transfer from Christchurch Airport - Christchurch Hotel (VAN)",
+      "city": "Christchurch",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "47541977",
+      "productname": "Mount Cook Day Tour - Christchurch To Queenstown",
+      "city": "Christchurch",
+      "source": "Customised",
+      "comment": "Confirmed #1846CCF﻿\r\n\r\nChristchurch > Queenstown\r\n\r\nDeparts\r\nChristchurch at 07:20 AM\r\nOutside Bus Interchange on Lichfield Street, near Colombo Street\r\n\r\nYour Departure Location is 08 mins (2.5 km) drive from your Hotel !!\r\n\r\nPlease be waitng at Departure Loccation 10 mins prior your Departure Time !!!\r\n----------------------------------------------------------------\r\nArrives\r\nQueenstown at 18:25\r\nAthol St in the middle of the carpark (all-day parking is NOT available at this carpark)\r\n\r\nNo Transfers - Kindly make your own way to your Accomodation !!!"
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Confirmed #1219248\r\n\r\nPickup TIme - 06:15 AM\r\nPickup Location - Heritage Hotel [T/SDQVC]\r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!\r\n\r\nFOOD - 4x Picnic Lunch\r\n--------------------------------------------------------------------------\r\nA taxi will collect you from your accommodation and take you to the Southern Discoveries - Queenstown Visitor Centre, where you will be collected by your coach. Please be ready at reception 10 minutes before your pick up time listed above.\r\n\r\nWe offer a free Multi-Language commentary app for your coach journey. This is available in the following languages: English, Chinese (Simplified), French, German, Japanese, Korean (South Korea), Portuguese, Spanish.\r\n\r\nPlease download this app prior to your booking by visiting the App store or Google Play and searching for Southern Discoveries.\r\n\r\nPlease note that to use this app, you MUST use it with headphones. Our coach captains will continue to offer English commentary for those who do not wish to use the app so we must avoid disturbance to this commentary."
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "47541979",
+      "productname": "Queenstown Highlights - Small group sightseeing tours (SIC)",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": "Confirmed #R1EHFKX\r\n\r\nPickup Time - 09:05 AM\r\nPickup Location - Heritage Queenstown, 91 Fernhill Road, Queenstown, New Zealand\r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!!!"
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "101385298",
+      "productname": "HLQ4- Queenstown Panorama",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Confirmed #298279918\r\n\r\nCheckin Time - 02:00 PM\r\nTour Time - 02:30 PM\r\n\r\nAddress: 29 Lucas Place, Frankton, Queenstown 9348, New Zealand"
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Confirmed #91834354\r\n\r\nAddress - 53 Brecon Street, Queenstown 9300, New Zealand\r\n\r\nOperating Hours -\r\nGondola - 09:30 AM to 09:00 PM\r\nLuge - 10:00 AM to 07:00 PM\r\n\r\nGondola: The closing time above indicates latest time guests can board the Gondola allowing 1 hour at the top before returning back down.\r\n\r\nLuge: The closing time above indicates the latest time guests can begin their last run of the day.\r\n\r\nLuge tickets must be collected at least 1 hour before Luge tracks close. Please advise guests to ensure they have sufficient time to complete all activities within the same day of visit."
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "47541980",
+      "productname": "SIC - Intercity Transfer Queenstown - Franz Josef",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": "Confirmed #1846CCF\r\n\r\nQueenstown > Franz Josef on Sat 16 Aug 2025 Service GS9824\r\n\r\nDeparture Details -\r\nPickup time - 08:10 AM\r\nPickup Location - Athol St in the middle of the carpark (all-day parking is NOT available at this carpark)\r\n\r\nArrival Details -\r\n\r\nArrival Time - 04:30 PM\r\nArrival Location - Scenic Hotel\r\n\r\nYour drop-off point will be: Ouside in front of the Hotel"
+    },
+    {
+      "day": "10",
+      "category": "SIC",
+      "productid": "101440854",
+      "productname": "GLWHOGRM - Franz Josef-Greymouth - SIC Transfer",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": "Confirmed #1846CCF\r\n\r\nFranz Josef > Greymouth on Sun 17 Aug 2025 Service GS9830\r\n\r\nDeparture Details -\r\nPickup Time - 09:10 AM\r\nPickup Location - Scenic Hotel\r\n\r\nPlease be waiting outside the hotel 10 min prior to the pickup time !!\r\n\r\nArrival Details -\r\n\r\nArrival Time - 01:35 PM\r\nArrival Location - Greymouth Railway Station, 164 MacKay St\r\n\r\nYour pick up point will be: Ouside in front of the Hotel\r\n\r\nSupplier Contact - +64 9 583 5790, +64 800 744 487"
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100735725",
+      "productname": "Kiwirailways - TranzAlpine Train Ticket : Scenic Train Greymouth - Christchurch",
+      "city": "Greymouth",
+      "source": "TDU",
+      "comment": "Confirmed #GJNZ37866\r\n\r\nDeparts: 02:05 PM\r\nDeparts from: Greymouth Station, Mackay Street, Greymouth\r\n\r\nLocated approximately 10 minutes by taxi to the city centre.\r\n\r\nPlease arrive at least 20 minutes prior to scheduled departure and check‐ in at the station to receive your boarding pass. Please have this booking confirmation ready for inspection.\r\n\r\nArrives: 07:00 PM,\r\nArrives at: Christchurch Station, Troup Drive, Christchurch\r\nLocated 5 minutes walk to town centre.\r\n\r\nEver-changing views through panoramic windows\r\nComfortable reclined seats\r\nOpen air carriage – perfect for photography\r\nHot and cold food and drinks available for purchase from our Scenic Café\r\nLocation-triggered headphone audio-commentary\r\nOne item of luggage (up to 23kg)\r\nOne small bag* (up to 7kg)"
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "47541978",
+      "productname": "Private Transfer from Christchurch Train Station - Christchurch Hotel (VAN)",
+      "city": "Christchurch",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "47541981",
+      "productname": "Private Transfer Christchurch Hotel - Christchurch Airport - VAN",
+      "city": "Christchurch",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-08-08",
+      "checkout": "2025-08-12",
+      "category": "Hotel",
+      "productid": "100761500",
+      "productname": "VR Queen Street Hotel & Suites with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Confirmation #548157261\r\nRoom Type - standard room with breakfast\r\nNo. of Rooms - 02 Double Rooms\r\nAddress: 401 Queen Street, Auckland Central, Auckland 1010, New Zealand\r\nPhone: +64 9 222 0199\r\nEmail Id - vrq.reservations@vrhotels.co.nz"
+    },
+    {
+      "checkin": "2025-08-12",
+      "checkout": "2025-08-13",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Confirmation #548157982\r\nRoom Type - Standard room with breakfast\r\nNo. of Rooms - 02 Double Rooms\r\nAddress: 1 Riccarton Rd, Bartlett Street, Riccarton, Christchurch 8011, New Zealand\r\nPhone: +64 3 348 0723"
+    },
+    {
+      "checkin": "2025-08-13",
+      "checkout": "2025-08-16",
+      "category": "Hotel",
+      "productid": "101469825",
+      "productname": "Heritage Queenstown /  Copthorne Queenstown Lakeview or similar with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Deluxe room with Breakfast"
+    },
+    {
+      "checkin": "2025-08-16",
+      "checkout": "2025-08-17",
+      "category": "Hotel",
+      "productid": "102548383",
+      "productname": "Legacy Te Waonui Hotel Franz Josef with breakfast",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": "Deluxe room with Breakfast"
+    },
+    {
+      "checkin": "2025-08-17",
+      "checkout": "2025-08-21",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Confirmation #548157982\r\nRoom Type - Standard room with breakfast\r\nNo. of Rooms - 02 Double Rooms\r\nAddress: 1 Riccarton Rd, Bartlett Street, Riccarton, Christchurch 8011, New Zealand\r\nPhone: +64 3 348 0723"
+    }
+  ]
+}

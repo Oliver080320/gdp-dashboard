@@ -1,0 +1,74 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Hobart": "5"
+    }
+  ],
+  "states": [
+    {
+      "Tasmania": "5"
+    }
+  ],
+  "quote_no": "TDU35032",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47545197",
+      "productname": "Hobart Airport to Hobart City Hotel SEDAN (Up to 2 Pax)",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100172066",
+      "productname": "Tours Tasmania - Wineglass Bay & Freycinet National Park",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100172067",
+      "productname": "Tours Tasmania - Port Arthur, Richmond & Tasman Peninsula",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102539013",
+      "productname": "Bruny Island Day Tour",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "47545198",
+      "productname": "Hobart City Hotel to Hobart  Airport SEDAN (Up to 2 Pax)",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-04-04",
+      "checkout": "2026-04-08",
+      "category": "Hotel",
+      "productid": "100679280",
+      "productname": "Hotel Grand Chancellor Hobart with Breakfast",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

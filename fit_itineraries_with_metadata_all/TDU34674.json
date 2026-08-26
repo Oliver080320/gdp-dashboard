@@ -1,0 +1,65 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Gold Coast": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "4"
+    }
+  ],
+  "quote_no": "TDU34674",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100004237",
+      "productname": "ROO Pass - Return Brisbane Airport Transfers with 3 Theme Park",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "15 FEB 2026 - Arrival Transfers \r\n16 FEB 2026 - Movie World \r\n17 FEB 2026 - Sea World \r\n18 FEB 2026 - Dream world \r\n20 FEB 2026 - Departure Transfers. "
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "16 FEB 2026 - Movie World \r\n17 FEB 2026 - Sea world "
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100004287",
+      "productname": "Dreamworld Admission | Dreamworld 1 Day Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100004314",
+      "productname": "Southern Cross Tours (SIC) - Evening Rainforest & Glow Worm Experience -3.5 Hours",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-02-15",
+      "checkout": "2025-02-20",
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

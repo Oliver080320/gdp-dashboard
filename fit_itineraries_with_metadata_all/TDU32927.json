@@ -1,0 +1,213 @@
+{
+  "days": "13",
+  "citys": [
+    {
+      "Cairns": "2"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "5"
+    },
+    {
+      "Whitsundays": "2"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "5"
+    },
+    {
+      "Queensland": "4"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU32927",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536926",
+      "productname": "Exemplar (1-3 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Transfer from Airport to Hotel"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536926",
+      "productname": "Exemplar (1-3 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Transfer from Hotel to Train Station "
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102000564",
+      "productname": "Whitehaven & Hill Inlet Chill & Grill - Full Day",
+      "city": "Whitsundays",
+      "source": "TDU",
+      "comment": "SIC "
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "47542969",
+      "productname": "Port of Airlie (Airlie Beach) to Hamilton Island",
+      "city": "Whitsundays",
+      "source": "Customised",
+      "comment": "SIC "
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536818",
+      "productname": "SUV (up to 3 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Transfer from Airport to Hotel\r\n"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "47542970",
+      "productname": "Transfer from Sydney to Kiama Town",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": "Transfer from Sydney to Kiama Town"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "47542971",
+      "productname": "Pvt - Vehicle for 8 hrs",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": "Vehicle for 8 hrs\r\n\r\n\t\r\nKiama Town ROAD TRIP\r\nSea Cliff Bridge(Migrating Whales)\r\nKiama Lighthouse\r\nScenic Beaches and Coastal Walks."
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "47542972",
+      "productname": "Pvt - Vehicle for 8 hrs",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": "Kiama Blowhole (Big & Small Hole)\r\nMinnamura Rainforest and Falls\r\nBerry Daytrip ( Famous Doughnuts)"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "47542973",
+      "productname": "Transfer from Kiama Town to Sydney",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": "Transfer from Kiama Town to Sydney"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536816",
+      "productname": "Sedan (up to 2 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Sydney Opera House Tour\r\n\r\nCircular Quay Strole\r\n\r\nRoyal Botanics Garden\r\n\r\nMuseum of Contemporary Art\r\n\r\n"
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536816",
+      "productname": "Sedan (up to 2 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "\t\r\nTaronga Zoo\r\nDarling Harbour"
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100697575",
+      "productname": "Taronga Zoo  -  General Zoo Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536811",
+      "productname": "Sedan (up to 2 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Transfer from Hotel to Airport "
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536753",
+      "productname": "Melbourne Airport to Melbourne City Hotel Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Transfer from Airport to Hotel\r\n"
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536788",
+      "productname": "Vehicle for 6 hours for Melbourne City tour Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Melbourne City Tour "
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "100096026",
+      "productname": "Melbourne River CruisEes - MELBOURNE CITY SIGHTSEEING - Cruise A",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "102536722",
+      "productname": "Great Ocean Road Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "SIC"
+    },
+    {
+      "day": "12",
+      "category": "Tour",
+      "productid": "102536725",
+      "productname": "Phillip Island Penguin Parade Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "SIC"
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102536754",
+      "productname": "Melbourne City Hotel to Melbourne Airport Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Transfer from Hotel to Airport "
+    }
+  ],
+  "hotels": []
+}

@@ -1,0 +1,40 @@
+{
+  "days": "0",
+  "citys": [],
+  "states": [],
+  "quote_no": "TDU32468",
+  "quotestage": "Rejected After Confrmation QA pending",
+  "products": [],
+  "hotels": [
+    {
+      "checkin": "2025-12-27",
+      "checkout": "2025-12-30",
+      "category": "Hotel",
+      "productid": "102548502",
+      "productname": "Holiday Inn Melbourne Bourke Street Mall",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2026-01-01",
+      "checkout": "2026-01-04",
+      "category": "Hotel",
+      "productid": "100097448",
+      "productname": "Mercure Cairns /Rydges Esplanade or similar with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2026-01-04",
+      "checkout": "2026-01-07",
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    }
+  ]
+}

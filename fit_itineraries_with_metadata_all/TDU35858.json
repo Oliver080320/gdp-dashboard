@@ -1,0 +1,195 @@
+{
+  "days": "10",
+  "citys": [
+    {
+      "Auckland": "1"
+    },
+    {
+      "Christchurch": "1"
+    },
+    {
+      "Kaikoura": "1"
+    },
+    {
+      "Picton": "1"
+    },
+    {
+      "Queenstown": "2"
+    },
+    {
+      "Rotorua": "3"
+    },
+    {
+      "Wellington": "2"
+    }
+  ],
+  "states": [
+    {
+      "Bay of Plenty": "3"
+    },
+    {
+      "Otago": "2"
+    },
+    {
+      "Wellington": "2"
+    },
+    {
+      "Western Australia": "2"
+    },
+    {
+      "Auckland": "1"
+    },
+    {
+      "Canterbury": "1"
+    }
+  ],
+  "quote_no": "TDU35858",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47545969",
+      "productname": "Car Hire - Auckland ",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "Fullsize Van 8 Seat (Group K) FVAR\r\n(K) Kia Carnival or similar\r\n\r\nPick-up Location  (City, State, Airport Code or US Zip Code)\r\nAuckland Airport\r\nPickup Date & Time:\r\n10/06/2026  \r\n09:00\r\n\r\nReturn Location  (City, State, Airport Code or US Zip Code)\r\nWellington Inter Island Ferry Terminal \r\nReturn Date & Time:\r\n16/06/2026  \r\n08:30\r\n\r\nIncluded\r\nLocation Fee\r\nTotal Sales Tax\r\nMaximum Damage Waiver\r\nDrop fee\r\nUnlimited Kilometers Included"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Booking Reference # : 4132933\r\nDate : 11th June 2026\r\nTour Time : 10:30 am WGC\r\nPassengers : 4 adults + 3 children\r\n\r\nBy receiving this confirmation, you are agreeing to our terms and conditions as below:\r\nhttps://www.waitomo.com/terms-and-conditions"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Date: 12/06/2026\r\nPax: 4 + 3\r\nShared Te R Tour Time: 10am\r\nConfirmation Number: 1228675\r\n\r\n "
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102547975",
+      "productname": "Agrodome Farm Show",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102547391",
+      "productname": "General Admission",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "General AdmissionOpening hours are 10:30am - 8pm and the last entry to the pools is 7pm. We begin to drain our first pool at 7:15pm.\r\nContinue to the end of our driveway to locate our main carpark. Additional parking is available in the first car park on the left when you enter our driveway. Please do not park in the campground or staff carpark.\r\nAll members of your group will need to be present at reception before you access the pools.\r\nThere is free shelving available or lockers that require a $2 coin for up to 3 hours.\r\nWe do not offer Wifi and the surrounding cellphone reception is very limited unless your provider is One NZ (Vodafone).\r\nOur snack cafe is open from 11:30am - 6pm. These hours are subject to change.\r\nWe have drinking water, swimming nappies, hire towels and hire adult swimsuits available at reception.\r\nNo outside food is to be brought or consumed on cafe terraces and/or in the cafe. All picnic food is required to be eaten on the picnic tables by the Settlers Pool which is an uncovered area. Use of the cafe area and tables for picnic food will not be permitted if it rains during your visit.\r\nAccess to our Eco Trail is included in your entry fee so be sure to check it out."
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101433452",
+      "productname": "Hobbiton Movie Set Tour - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Booking Reference | Agent Reference: 3480672 | TDU35858  \r\nCheck in: 9:20 am\r\nTour Details: 9:40 am Hobbiton Movie Set Signature Tour\r\nDate: Saturday 13th June 2026\r\nPax: 4 x Adults + 3 x Youth"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "47545964",
+      "productname": "Wellington Cable Car - Tickets",
+      "city": "Wellington",
+      "source": "Customised",
+      "comment": " One Way*7"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102549675",
+      "productname": "One way Wellington Hotel to Interislanders Ferry",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "SIC",
+      "productid": "100735885",
+      "productname": "Interislanders Ferry from Wellington - Picton| O/W",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": "Interislanders Ferry from Wellington - Picton| O/W 8;45 am"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "47545966",
+      "productname": "Car Hire - Picton",
+      "city": "Picton",
+      "source": "Customised",
+      "comment": "Fullsize Van 8 Seat (Group K) FVAR\r\n(K) Kia Carnival or similar\r\n\r\nPick-up Location  (City, State, Airport Code or US Zip Code)\r\nPicton Ferry Terminal\r\nPickup Date & Time:\r\n16/06/2026  \r\n13:00\r\n\r\nReturn Location  (City, State, Airport Code or US Zip Code)\r\nQueenstown Airport \r\nReturn Date & Time:\r\n25/06/2026  \r\n09:00\r\n\r\nIncluded\r\nLocation Fee\r\nTotal Sales Tax\r\nMaximum Damage Waiver\r\nDrop fee\r\nUnlimited Kilometers Included"
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100797379",
+      "productname": "Whale Watch Kaikoura - Ocean Cabin",
+      "city": "Kaikoura",
+      "source": "TDU",
+      "comment": "Please arrive 30 minutes prior to departure time.\r\n\r\nPlease arrive at 1 Whaleway Station Road, Kaikoura 30 minutes prior to your departure time at, check-in will promptly close five minutes prior to the stated departure time\r\n\r\nDecisions on whether a tour will sail or not are made by the Captain, on the day of the tour and 15min prior to the check-in time. We cannot guarantee that a tour will sail, if you are travelling to us from out of town please be mindful of this possibility.\r\n\r\nThe comfort and safety of our passengers is of paramount importance to us. If the sea and weather conditions are not suitable we reserve the right to cancel the tour. Tours are always subject to favourable sea and weather conditions.\r\n\r\nThe minimum age limit for children traveling on a whale watch tour is 3yrs+, although Whale Watch Kaikoura maintains the right to raise the age limit depending on sea and weather conditions at the time of check-in.\r\n\r\nIncluding check-in and bus transfers to and from our marina you should allow 3-hours and 15-mins in total. Actual time on the water is just over 2-hours.\r\n\r\nThere is no guarantee that whales will be seen on your tour. In the event your tour does not sight a whale we guarantee to refund 80% of your tour cost. This refund guarantee does not apply to Nature Cruises (i.e. tours not focused on Whale Watching)\r\n\r\nFor the avoidance of doubt, a whale, as defined by the Marine Mammals Protection Regulations 1992, means all species commonly known as whales; and includes baleen whales, sperm whales, beaked whales, killer whales and pilot whales.\r\n\r\nPlease familiarise yourself with our Terms & Conditions https://whalewatch.co.nz/information/terms-and-conditions/ & Frequently Asked Questions https://whalewatch.co.nz/our-tours/faqs/.\r\n\r\nTo manage your booking yourself please click here https://apps.customlinc.co.nz/WhaleWatchKaikoura/ManageBookingPortal/Dashboard/?Token=795wbZDJjnO2WeTgzEc9ZwOH77rxfiDr"
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Time: 12:00\r\n\r\nInternational Antarctic Centre - General admission\r\nDate: 18-Jun-2026\r\nNumber of Passengers: 4 adults, 3 children\r\n\r\nPassenger Details:\r\nANKEET JITENDRA +91 9870008564\r\nNEHAL ANKEET +91 9870008564\r\nVIVAAN ANKEET +91 9870008564\r\nHIYANKA ANKEET +91 9870008564\r\nJIGAR VINOD SHAH +91 9870008564\r\nURVI JIGAR SHAH +91 9870008564\r\nNEEVAN JIGAR SHAH +91 9870008564\r\n\r\nOPTIONS\r\n4x Adult 3x Child 5-15\r\nIncludes Storm Experience, Penguin Rescue, 4D Theatre, Antarctic Gallery, HD Theatre & Hägglunds Field Trip.\r\nPlease allow for 2-3 hours to explore the entire centre"
+    },
+    {
+      "day": "13",
+      "category": "Attraction",
+      "productid": "102536532",
+      "productname": "60 MINUTE JET BOAT RIDE",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "MEET AT *KJet Main Town Pier at 12:45 PM\r\nDEPARTURE TIME 1:00 PM\r\n\r\nBOOKING DETAILS\r\nNAME Ankeet Jitendra\r\nRESERVATION NUMBER 308447\r\nACTIVITY K Jet\r\nPASSENGERS 4x Adult,3x Child [5-14 yrs]\r\nDATE Sunday, June 21, 2026\r\n\r\nWe will do our best to accommodate your preferred trip time. Due to rising fuel costs and ongoing uncertainty in the Middle East, we need to load our boats as fuel efficient as possible. In some circumstances, this may require us to adjust your booking time slightly.\r\n\r\nClients must advise KJet if they have any medical/physical conditions that may be aggravated by participating in this activity or affect the enjoyment of the ride. KJet prohibits pregnant passengers from participating in the ride.\r\n\r\nWHERE TO FIND US https://goo.gl/maps/HD3mQrqL2m2wmfa46\r\nFAQs https://www.kjet.co.nz/faqs/\r\nTERMS & CONDITIONS https://www.kjet.co.nz/terms-conditions/"
+    },
+    {
+      "day": "13",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Address: 53 Brecon Street, Queenstown Otago 9300 New Zealand\r\n\r\nSpecial Requirements\r\nRejected booking fields\r\nFirst Name: ANKEET\r\nLast Name: JITENDRA\r\nFirst Name: NEHAL\r\nLast Name: ANKEET\r\nFirst Name: VIVAAN\r\nLast Name: ANKEET\r\nFirst Name: HIYANKA\r\nLast Name: ANKEET\r\nFirst Name: JIGAR VINOD\r\nLast Name: SHAH\r\nFirst Name: URVI JIGAR\r\nLast Name: SHAH\r\nFirst Name: NEEVAN JIGAR\r\nLast Name: SHAH\r\nSpecial Requirements:"
+    },
+    {
+      "day": "14",
+      "category": "Tour",
+      "productid": "101359749",
+      "productname": "Coach & Cruise Tour- dep. Queenstown (includes picnic lunch)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

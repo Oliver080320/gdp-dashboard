@@ -1,0 +1,147 @@
+{
+  "days": "10",
+  "citys": [
+    {
+      "Brisbane": "2"
+    },
+    {
+      "Cairns": "4"
+    },
+    {
+      "Gold Coast": "2"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "8"
+    },
+    {
+      "New South Wales": "4"
+    }
+  ],
+  "quote_no": "TDU30709",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100102960",
+      "productname": "Private Transfer from Cairns Airport to Hotel - Sedan (Upto 02 Pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100096423",
+      "productname": "FDBC PAK 4 with Transfers from Cairns - FULL DAY GREEN ISLAND REEF CRUISE (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100096836",
+      "productname": "CKB or 484 - Classic Kuranda ex Cairns (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "100102959",
+      "productname": "Private Transfer from Cairns Hotel to Airport - SUV (Upto 3 PAX)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "100791455",
+      "productname": "Private Transfer from Brisbane Airport to Brisbane Hotel | Upto 2 PAX |",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100062418",
+      "productname": "Tangalooma Day Tour with Lunch Ex Brisbane",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "100791400",
+      "productname": "Private Transfer from Brisbane Airport to Gold Coast Hotel | Upto 02 PAX |",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Brisbane Hotel - Gold coast hotel transfer"
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100004314",
+      "productname": "Southern Cross Tours (SIC) - Evening Rainforest & Glow Worm Experience -3.5 Hours",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102281696",
+      "productname": "Private Transfer from Gold Coast Hotel to Brisbane Airport - Sedan (Upto 02 Pax)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102286167",
+      "productname": "Private Transfer from Sydney CBD Hotel to Sydney Airport - Sedan (Upto 02 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "101867299",
+      "productname": "AM Panoramic Sydney Sights (City Tour on SIC)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "101265963",
+      "productname": "Blue Mountain Experience - Full Day Tour (SIC)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102286167",
+      "productname": "Private Transfer from Sydney CBD Hotel to Sydney Airport - Sedan (Upto 02 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

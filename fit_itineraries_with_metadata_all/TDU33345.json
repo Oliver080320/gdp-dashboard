@@ -1,0 +1,227 @@
+{
+  "days": "10",
+  "citys": [
+    {
+      "Christchurch": "2"
+    },
+    {
+      "Kaikoura": "2"
+    },
+    {
+      "Mount Cook": "1"
+    },
+    {
+      "Picton": "1"
+    },
+    {
+      "Queenstown": "5"
+    },
+    {
+      "Wellington": "1"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "5"
+    },
+    {
+      "Canterbury": "3"
+    },
+    {
+      "Western Australia": "3"
+    },
+    {
+      "Wellington": "1"
+    }
+  ],
+  "quote_no": "TDU33345",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100735885",
+      "productname": "Interislanders Ferry from Wellington - Picton| O/W",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100814446",
+      "productname": "PVT - Picton to Kaikoura x (10 Pax Max )",
+      "city": "Picton",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100797379",
+      "productname": "Whale Watch Kaikoura - Ocean Cabin",
+      "city": "Kaikoura",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "101019383",
+      "productname": "PVT Transfer - Kaikoura - Christchurch - O/W - Max 2 Pax",
+      "city": "Kaikoura",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102548395",
+      "productname": "VAN 4 seater 10 Hour South Island charter - Christchurch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548395",
+      "productname": "VAN 4 seater 10 Hour South Island charter - Christchurch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548045",
+      "productname": "VAN 4 seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "101385155",
+      "productname": "HCL5 -Alpine Vista",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548045",
+      "productname": "VAN 4 seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102548045",
+      "productname": "VAN 4 seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102547818",
+      "productname": "Milford Sound Nature Cruise (No lunch & Transfers)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102548045",
+      "productname": "VAN 4 seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102548037",
+      "productname": "Queenstown city  to Queenstown Airport - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-11-03",
+      "checkout": "2025-11-05",
+      "category": "Hotel",
+      "productid": "101017092",
+      "productname": "Sudima Kaikoura with Breakfast",
+      "city": "Kaikoura",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-11-05",
+      "checkout": "2025-11-07",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-11-07",
+      "checkout": "2025-11-09",
+      "category": "Hotel",
+      "productid": "100735192",
+      "productname": "The Hermitage Hotel Mount Cook  with BF",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-11-09",
+      "checkout": "2025-11-12",
+      "category": "Hotel",
+      "productid": "102548220",
+      "productname": "Holiday Inn Express & Suites Queenstown with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

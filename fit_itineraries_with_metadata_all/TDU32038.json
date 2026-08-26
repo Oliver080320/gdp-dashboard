@@ -1,0 +1,74 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Brisbane": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "4"
+    }
+  ],
+  "quote_no": "TDU32038",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100665408",
+      "productname": "SIC - 1Way Transfers from Brisbane Airport to Brisbane City Hotel",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47541647",
+      "productname": "Return stadium transfers",
+      "city": "Brisbane",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100173249",
+      "productname": "Mirimar Cruise - Koala Cruise - Return River cruise to Lone Pine Sanctuary - ENTRY INCLUDED",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47541439",
+      "productname": "Brisbane hotel to Southbank Broadwalk return transfers ",
+      "city": "Brisbane",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "SIC",
+      "productid": "100665429",
+      "productname": "SIC - 1Way Transfers from Brisbane City Hotel to Brisbane Airport",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-11-07",
+      "checkout": "2025-11-10",
+      "category": "Hotel",
+      "productid": "100248380",
+      "productname": "Hotel Grand Chancellor Brisbane with Breakfast",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

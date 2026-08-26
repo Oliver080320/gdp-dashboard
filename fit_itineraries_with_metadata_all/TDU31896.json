@@ -1,0 +1,351 @@
+{
+  "days": "19",
+  "citys": [
+    {
+      "Brisbane": "2"
+    },
+    {
+      "Cairns": "4"
+    },
+    {
+      "Gold Coast": "3"
+    },
+    {
+      "Hobart": "4"
+    },
+    {
+      "Melbourne": "3"
+    },
+    {
+      "Sydney": "7"
+    },
+    {
+      "Tangalooma Island": "2"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "11"
+    },
+    {
+      "New South Wales": "7"
+    },
+    {
+      "Tasmania": "4"
+    },
+    {
+      "Victoria": "3"
+    }
+  ],
+  "quote_no": "TDU31896",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536810",
+      "productname": "Sedan (up to 2 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536817",
+      "productname": "Sedan (up to 2 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536816",
+      "productname": "Sedan (up to 2 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536975",
+      "productname": "Sedan (up to 2 pax) Hunter valley tour - 10 hour",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100575486",
+      "productname": "Tulloch Wines - Wine Tasting paired with Local Handmade Chocolates",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536811",
+      "productname": "Sedan (up to 2 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536916",
+      "productname": "Exemplar (1-2 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536924",
+      "productname": "Exemplar (1-3 pax) Cairns Airport / City to Skyrail / Tjapukai",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102537137",
+      "productname": "One Way  Skyrail  Experience,  One Way  Kuranda  Scenic  Railway & Entry to Rainforestation (no transfers} SKYQRRFS",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536925",
+      "productname": "Exemplar (1-3 pax) Cairns Airport / City to Freshwater",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "101790318",
+      "productname": "Private Return transfers from Hotel to Great Barrier reef Cruise terminal | (1-2 pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "100096406",
+      "productname": "FULL DAY GREEN ISLAND REEF CRUISE - FDBC PAK 4 CRUISE - Admission ticket only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536916",
+      "productname": "Exemplar (1-2 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102537010",
+      "productname": "Brisbane Airport to Surfers Paradise Hotel - SEDAN ",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102537000",
+      "productname": "Surfers Paradise Hotel to Movie world (RETURN) - SEDAN ",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536999",
+      "productname": "Surfers Paradise Hotel to Seaworld (RETURN) - SEDAN ",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "47541126",
+      "productname": "Surfers Hotel to Holt Street Wharf ",
+      "city": "Gold Coast",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "SIC",
+      "productid": "100236951",
+      "productname": "Holt St Wharf to Tangalooma Island Resort Ferry Transfers",
+      "city": "Tangalooma Island",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "SIC",
+      "productid": "100236952",
+      "productname": "Tangalooma Island Resort to Holt St Wharf Ferry Transfers",
+      "city": "Tangalooma Island",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "47541127",
+      "productname": "HOLT STREET WHARF - BRISBANE AIRPORT",
+      "city": "Brisbane",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102536753",
+      "productname": "Melbourne Airport to Melbourne City Hotel Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Transfers",
+      "productid": "102536762",
+      "productname": "Vehicle for 12 hours Melbourne City tour & Phillip Island Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Attraction",
+      "productid": "100107207",
+      "productname": "Penguin Parade - Underground Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "15",
+      "category": "Transfers",
+      "productid": "100718259",
+      "productname": "1 Day Car Hire Melbourne (Self Drive)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Car : MG 3 core\r\n\r\nPick-Up :\r\n18/07/2025 - 08:00\r\n\r\nMELBOURNE CITY\r\n89 FRANKLIN STREET\r\n3000 MELBOURNE,Australia\r\nContact: +61 (03) 86330000\r\n08:00 - 17:00\r\n\r\nReturn :\r\n19/07/2025 - 18:00\r\n\r\nMELBOURNE AIRPORT\r\nTERMINAL BUILDINGS\r\n3045 MELBOURNE,Australia\r\nContact: +61 (03) 92416800\r\n06:00 - 23:59\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 25 years old to rent selected vehicle\r\nTax 10.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\n\r\nTo be paid to the Tour Operator :\r\n\r\nWindscreen, lights and tyres cover\r\nPremium protection package. Excess amount : 0.01 AUD\r\nLicenses and Fees (L.A.F)\r\nUnlimited mileage\r\n\r\nTo be paid locally upon arrival :\r\n\r\nOne way 50.00 AUD for rental\r\nAdministration fee 1.75 AUD for rental\r\nAirport Surcharge 4.14 AUD for rental\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 61.48 AUD for rental\r\nRoad Side Assistance 22.13 AUD for rental\r\nLoyalty roadside assistance: Wrong or run out of fuel, flat tyre, flat battery, lost or locked in keys.\r\n\r\nCaption :\r\n(1) Mandatory young driver insurance : Click on \"Equipment(s)/Extra(s)\"\r\n(2) VAT included\r\n\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "16",
+      "category": "Transfers",
+      "productid": "47541131",
+      "productname": "Hobart Airport to Hotel",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "17",
+      "category": "Tour",
+      "productid": "100172067",
+      "productname": "Tours Tasmania - Port Arthur, Richmond & Tasman Peninsula",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "18",
+      "category": "Tour",
+      "productid": "100708558",
+      "productname": "Bruny Island Safaris - PRJUS6 - Bruny Island Foods, Sightseeing And Lighthouse Tour - Includes Lunch",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "19",
+      "category": "Transfers",
+      "productid": "47541132",
+      "productname": "Hotel to Hobart Airport",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "19",
+      "category": "Transfers",
+      "productid": "102536810",
+      "productname": "Sedan (up to 2 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "20",
+      "category": "Transfers",
+      "productid": "102536811",
+      "productname": "Sedan (up to 2 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

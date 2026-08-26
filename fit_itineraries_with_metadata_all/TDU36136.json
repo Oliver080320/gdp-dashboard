@@ -1,0 +1,221 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Auckland": "2"
+    },
+    {
+      "Christchurch": "2"
+    },
+    {
+      "Franz Josef": "1"
+    },
+    {
+      "Queenstown": "2"
+    },
+    {
+      "Rotorua": "2"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "2"
+    },
+    {
+      "Bay of Plenty": "2"
+    },
+    {
+      "Otago": "2"
+    },
+    {
+      "Western Australia": "2"
+    },
+    {
+      "West Coast": "1"
+    }
+  ],
+  "quote_no": "TDU36136",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47546110",
+      "productname": "Car Hire - Auckland ",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "Code ACRISS : CFAH\r\nClass : compact , suv , automativ,hybrid ac\r\nExample : chery tiggo 4 ultimate hybrid or similiar \r\n\r\nPick-Up :\r\n07/12/2026 - 09:00\r\n\r\nAUCKLAND AIRPORT\r\nAUCKLAND INTERNATIONAL TERMINAL\r\n2150 AUCKLAND,New Zealand\r\nContact: +64 (09) 2750066\r\n00:00 - 02:00\r\n06:00 - 23:59\r\n\r\nReturn :\r\n11/12/2026 - 09:00\r\n\r\nROTORUA AIRPORT\r\nTERMINAL BUILDING\r\n3074 ROTORUA,New Zealand\r\nContact: +64 6473461720\r\nEmail: nzstrott01@europcar.com\r\n08:00 - 16:30\r\n16:31 - 20:00 - With after hour charge\r\n\r\nIncluded in the price (2) :\r\nUnlimited mileage\r\nPremium protection package 131.61 NZD for rental\r\nWindscreen, lights and tyres cover (free of charge)\r\nPremium Station Surcharge (example: Airport station) (free of charge)\r\nOne way (free of charge)\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\ninsurance.SNOW-COV 32.20 NZD for rental\r\nRoad Side Assistance 52.90 NZD for rental\r\ninsurance.PREMPLUS 296.70 NZD for rental"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101433452",
+      "productname": "Hobbiton Movie Set Tour - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102547975",
+      "productname": "Agrodome Farm Show",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "47546111",
+      "productname": "Car Hire - Christchurch",
+      "city": "Christchurch",
+      "source": "Customised",
+      "comment": "Code ACRISS : CFAR\r\nClass : compact , suv , automatic\r\nExample : chery tiggo 4 ultimate or similiar\r\n\r\nPick-Up :\r\n11/12/2026 - 09:00\r\n\r\nCHRISTCHURCH AIRPORT\r\nCHRISTCHURCH INTERNATIONAL TERMINAL\r\n1225 CHRISTCHURCH,New Zealand\r\nContact: +64 (03) 3579202\r\n00:00 - 01:30\r\n07:00 - 23:59\r\n\r\nReturn :\r\n21/12/2026 - 09:00\r\n\r\nCHRISTCHURCH AIRPORT\r\nCHRISTCHURCH INTERNATIONAL TERMINAL\r\n1225 CHRISTCHURCH,New Zealand\r\nContact: +64 (03) 3579202\r\n00:00 - 01:30\r\n07:00 - 23:59\r\n\r\nIncluded in the price (2) :\r\nPremium protection package\r\nWindscreen, lights and tyres cover\r\nUnlimited mileage\r\nPremium Station Surcharge (example: Airport station) (free of charge)\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\ninsurance.SNOW-COV 80.50 NZD for rental\r\nRoad Side Assistance 126.50 NZD for rental\r\ninsurance.PREMPLUS 655.50 NZD for rental\r\n"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "101385293",
+      "productname": "HLF5- Neve Discoverer",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "102536532",
+      "productname": "60 MINUTE JET BOAT RIDE",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-12-07",
+      "checkout": "2026-12-09",
+      "category": "Hotel",
+      "productid": "100761500",
+      "productname": "VR Queen Street Hotel & Suites with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-12-09",
+      "checkout": "2026-12-11",
+      "category": "Hotel",
+      "productid": "100894470",
+      "productname": "Rydges Rotorua with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-12-11",
+      "checkout": "2026-12-12",
+      "category": "Hotel",
+      "productid": "101357096",
+      "productname": "Fable Christchurch Hotel with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-12-12",
+      "checkout": "2026-12-14",
+      "category": "Hotel",
+      "productid": "102548921",
+      "productname": "Scenic Hotel Franz Josef Glacier with Breakfast",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-12-14",
+      "checkout": "2026-12-18",
+      "category": "Hotel",
+      "productid": "102548631",
+      "productname": "Rendezvous Heritage Hotel Queenstown with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-12-18",
+      "checkout": "2026-12-19",
+      "category": "Hotel",
+      "productid": "102548867",
+      "productname": "Distinction Dunedin Hotel with Breakfast",
+      "city": "Dunedin",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-12-19",
+      "checkout": "2026-12-21",
+      "category": "Hotel",
+      "productid": "101357096",
+      "productname": "Fable Christchurch Hotel with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

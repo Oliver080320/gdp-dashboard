@@ -1,0 +1,44 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Gold Coast": "2"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "2"
+    }
+  ],
+  "quote_no": "TDU30969",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102368244",
+      "productname": "Private Transfer from Brisbane Airport to Gold Coast Hotel - SUV (Upto 03 PAX)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "100791398",
+      "productname": "Private Transfer from Gold Coast Hotel to Brisbane Airport - SUV (Upto 03 Pax)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Rhapsody Resort",
+      "city": "Gold Coast",
+      "checkin": "2025-03-16",
+      "checkout": "2025-03-20",
+      "source": "Self-Booked"
+    }
+  ]
+}

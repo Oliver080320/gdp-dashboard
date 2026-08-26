@@ -1,0 +1,142 @@
+{
+  "days": "8",
+  "citys": [
+    {
+      "Airlie Beach": "2"
+    },
+    {
+      "Gold Coast": "2"
+    },
+    {
+      "Hamilton Island": "1"
+    },
+    {
+      "Melbourne": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "5"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU31148",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100004238",
+      "productname": "ROO Pass - Return Brisbane Airport Transfers with 1 Theme Park",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "15May - Brisbane Airport to Gold Coast Hotel\r\n\r\n16May - Return transfers for Sea World theme park\r\n\r\n17May - Gold Coast Hotel to Brisbane Airport"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100092625",
+      "productname": "Sea World Admission (Ticket)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "102497695",
+      "productname": "Whitsunday Coast Airport to Airlie Beach Hotels",
+      "city": "Airlie Beach",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100176592",
+      "productname": "Great Barrier Reef (Full Day)",
+      "city": "Hamilton Island",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "SIC",
+      "productid": "102497696",
+      "productname": "Airlie Beach Hotels to Whitsunday Coast Airport",
+      "city": "Airlie Beach",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "SIC",
+      "productid": "100100310",
+      "productname": "SIC - Transfer from CBD Hotel to Melbourne Airport",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100681248",
+      "productname": "GOR - Great Ocean Road Small Group Eco tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "100501271",
+      "productname": "PI - Phillip Island Penguin Parade Small Group Eco Tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "SIC",
+      "productid": "100100310",
+      "productname": "SIC - Transfer from CBD Hotel to Melbourne Airport",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-05-15",
+      "checkout": "2025-05-17",
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-05-17",
+      "checkout": "2025-05-19",
+      "category": "Hotel",
+      "productid": "102497843",
+      "productname": "Mirage Whitsundays with Breakfast",
+      "city": "Airlie Beach",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-05-19",
+      "checkout": "2025-05-22",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

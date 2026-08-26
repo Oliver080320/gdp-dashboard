@@ -1,0 +1,74 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Cairns": "5"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "5"
+    }
+  ],
+  "quote_no": "TDU32847",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536916",
+      "productname": "Exemplar (1-2 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100096406",
+      "productname": "FULL DAY GREEN ISLAND REEF CRUISE - FDBC PAK 4 CRUISE - Admission ticket only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "102537361",
+      "productname": "Classic Kuranda Ex Cairns CKB",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102537376",
+      "productname": "Cape Tribulation & Daintree Wildlife TCT Ex Cairns",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536916",
+      "productname": "Exemplar (1-2 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-10-17",
+      "checkout": "2025-10-21",
+      "category": "Hotel",
+      "productid": "100123958",
+      "productname": "Pacific Hotel Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

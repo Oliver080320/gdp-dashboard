@@ -1,0 +1,359 @@
+{
+  "days": "10",
+  "citys": [
+    {
+      "Auckland": "5"
+    },
+    {
+      "Queenstown": "4"
+    },
+    {
+      "Rotorua": "3"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "5"
+    },
+    {
+      "Otago": "4"
+    },
+    {
+      "Bay of Plenty": "3"
+    }
+  ],
+  "quote_no": "TDU32820",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547778",
+      "productname": "Auckland Airport to Auckland city - SUV",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "47542888",
+      "productname": "Asian/Western/Chinese 2 course Dinner",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102547789",
+      "productname": " Auckland 10 hour private charter - SUV",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "No Transfers - Kindly make your own way!!"
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "47542889",
+      "productname": "Asian/Western/Chinese 2 course Lunch",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "47542890",
+      "productname": "Asian/Western/Chinese 2 course Dinner",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102547792",
+      "productname": " Auckland 12 hour private charter - SUV",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Route: Auckland to Rotorua oneway"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101377661",
+      "productname": "Hobbiton - Tour and Lunch Combo rates",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "47542891",
+      "productname": "Asian/Western/Chinese 2 course Dinner",
+      "city": "Rotorua",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547759",
+      "productname": "Rotorua 12 hour charter - (Van max 4 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102547810",
+      "productname": "Polynesian spa - Lake View Private Pool",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Restaurant",
+      "productid": "47542892",
+      "productname": "Asian/Western/Chinese 2 course Lunch",
+      "city": "Rotorua",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102544702",
+      "productname": "Agrodome Farm Experience",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "101780824",
+      "productname": "Redwood - Nightlights (Fast Pass)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Restaurant",
+      "productid": "47542893",
+      "productname": "Asian/Western/Chinese 2 course Dinner",
+      "city": "Rotorua",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102547759",
+      "productname": "Rotorua 12 hour charter - (Van max 4 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Route: Rotorua to Auckland"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Restaurant",
+      "productid": "47542894",
+      "productname": "Asian/Western/Chinese 2 course Lunch",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100801956",
+      "productname": "Auckland Harbour Dinner Cruise",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102547779",
+      "productname": "Auckland city to Auckland Airport - SUV",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548034",
+      "productname": "Queenstown Airport to Queenstown city - Sedan/SUV",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Restaurant",
+      "productid": "47542895",
+      "productname": "Asian/Western/Chinese 2 course Lunch",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Restaurant",
+      "productid": "47542896",
+      "productname": "Asian/Western/Chinese 2 course Dinner",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548045",
+      "productname": "VAN 4 seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "102548123",
+      "productname": "Milford Sound Nature Cruise with Picnic lunch (no transfer)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Restaurant",
+      "productid": "47542897",
+      "productname": "Asian/Western/Chinese 2 course Dinner",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102548045",
+      "productname": "VAN 4 seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Restaurant",
+      "productid": "47542898",
+      "productname": "Asian/Western/Chinese 2 course Lunch",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100958900",
+      "productname": "Skyline Gondola & Premium Dinner",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102548034",
+      "productname": "Queenstown Airport to Queenstown city - Sedan/SUV",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Route: CBD Hotel to Airport oneway"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-01-20",
+      "checkout": "2026-01-22",
+      "category": "Hotel",
+      "productid": "101235077",
+      "productname": "The Grand by SkyCity - Grand Room + BF or similar",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-01-22",
+      "checkout": "2026-01-24",
+      "category": "Hotel",
+      "productid": "102548213",
+      "productname": "Pullman Rotorua with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-01-24",
+      "checkout": "2026-01-25",
+      "category": "Hotel",
+      "productid": "101235077",
+      "productname": "The Grand by SkyCity - Grand Room + BF or similar",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-01-25",
+      "checkout": "2026-01-28",
+      "category": "Hotel",
+      "productid": "100943818",
+      "productname": "Hilton Queenstown Resort & Spa with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

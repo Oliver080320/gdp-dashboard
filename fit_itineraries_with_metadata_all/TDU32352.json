@@ -1,0 +1,45 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Melbourne": "3"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "3"
+    }
+  ],
+  "quote_no": "TDU32352",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100096397",
+      "productname": "Werribee Open Range Zoo",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Opening Hours - 09:00 AM - 05:00 PM (Last Entry 03:30 PM)\r\n\r\nAddress: K Rd, Werribee South VIC 3030, Australia\r\n\r\nNo Transfers - Kindly make your own way !!!\r\n\r\n"
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "47542211",
+      "productname": "Gondola Ride at Arthurs Pass",
+      "city": "Melbourne",
+      "source": "Customised",
+      "comment": "25th November, 2025\r\n\r\nOpening Hours - 10:00 AM - 05:00 PM (Last Ride 04:00 PM)\r\n\r\nAddress: PO Box 279, Dromana, Victoria 3936\r\n\r\nNo Transfers - Kindly make your own way !!!\r\n\r\n"
+    },
+    {
+      "day": "26",
+      "category": "Attraction",
+      "productid": "100004561",
+      "productname": "SEA LIFE Melbourne Aquarium (Valid for one day only)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Opening Hours - 10:00 AM - 05:00 PM (Last Entry 04:00 PM)\r\n\r\nAddress: King St, Melbourne VIC 3000, Australia\r\n\r\nNo Transfers - Kindly make your own way !!!\r\n\r\n\r\n\r\n"
+    }
+  ],
+  "hotels": []
+}

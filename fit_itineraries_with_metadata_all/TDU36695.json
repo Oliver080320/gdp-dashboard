@@ -1,0 +1,255 @@
+{
+  "days": "10",
+  "citys": [
+    {
+      "Auckland": "2"
+    },
+    {
+      "Christchurch": "4"
+    },
+    {
+      "Mount Cook": "1"
+    },
+    {
+      "Queenstown": "3"
+    },
+    {
+      "Rotorua": "3"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "4"
+    },
+    {
+      "Bay of Plenty": "3"
+    },
+    {
+      "Otago": "3"
+    },
+    {
+      "Auckland": "2"
+    },
+    {
+      "Canterbury": "1"
+    }
+  ],
+  "quote_no": "TDU36695",
+  "quotestage": "Created",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102549390",
+      "productname": "Auckland Airport to Auckland CBD Hotel Minibus (11-Seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102547740",
+      "productname": "Auckland 8 hour charter - (Van max 10 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Check out from AKL - Pvt Transfer to Rotorua - Check into hotel -  Polynesian Spa"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102547808",
+      "productname": "Polynesian spa -Family Pools",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102547756",
+      "productname": "Rotorua 10 hour charter - (Van max 10 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Wai-O-Tapu Thermal Wonderland,  Huka Falls\r\nLady Knox Geyser - Evening  Mori Cultural Show"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100898542",
+      "productname": "Thermal Park & Lady Knox Geyser - Wai O Tapu - (Ticket)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101620899",
+      "productname": "Te Pō (Indigenous Evening Experience Haka Dance + Hangi Dinner)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547710",
+      "productname": "ROT AIRPORT - ROTO CBD (Van max 10 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102548038",
+      "productname": "Queenstown Airport to Queenstown city - VAN 8-seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "101365401",
+      "productname": "Milford Sound Fly / Cruise / Fly - 11.30am includes picnic lunch",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548046",
+      "productname": "VAN 8-seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Glenorchy Paradise & Evening Onsen Spa + Shotover Jet + Skyline Gondola + Dinner"
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "102547767",
+      "productname": "Gondola & Dinner",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100791219",
+      "productname": "Onsen Hot Pools - Original Onsen",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548396",
+      "productname": "VAN 8-seater 10 Hour South Island charter - Christchurch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Check out from Queenstown hotel - Pvt Transfer to Mt Cook then Helicopter Glacier Landing"
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "101385155",
+      "productname": "HCL5 -Alpine Vista",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102548396",
+      "productname": "VAN 8-seater 10 Hour South Island charter - Christchurch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "101378157",
+      "productname": "Punting on the Avon (30 mins / Shared basis))",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102548389",
+      "productname": "Christchurch city/Hotel to Christchurch Airport - Sprinter 8-seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-11-18",
+      "checkout": "2026-11-19",
+      "category": "Hotel",
+      "productid": "102548464",
+      "productname": "Four Point By Sheraton Auckland with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-11-19",
+      "checkout": "2026-11-21",
+      "category": "Hotel",
+      "productid": "100894470",
+      "productname": "Rydges Rotorua with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-11-21",
+      "checkout": "2026-11-24",
+      "category": "Hotel",
+      "productid": "100752103",
+      "productname": "Novotel Queenstown Lakeside with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-11-24",
+      "checkout": "2026-11-25",
+      "category": "Hotel",
+      "productid": "101518908",
+      "productname": "The Hermitage Hotel with Breakfast",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-11-25",
+      "checkout": "2026-11-27",
+      "category": "Hotel",
+      "productid": "102549293",
+      "productname": "Crowne Plaza Christchurch with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Melbourne": "2"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU36603",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100100309",
+      "productname": "SIC - Transfer from Melbourne Airport to Melbourne CBD Hotel",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Flight Details: TG461"
+    },
+    {
+      "day": "8",
+      "category": "SIC",
+      "productid": "100100310",
+      "productname": "SIC - Transfer from CBD Hotel to Melbourne Airport",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Flight Details: TG462"
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Novotel Melbourne on Collins",
+      "city": "Melbourne",
+      "checkin": "2026-07-30",
+      "checkout": "2026-08-06",
+      "source": "Self-Booked"
+    }
+  ]
+}

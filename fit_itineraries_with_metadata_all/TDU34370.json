@@ -1,0 +1,137 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Cairns": "2"
+    },
+    {
+      "Gold Coast": "1"
+    },
+    {
+      "Melbourne": "2"
+    },
+    {
+      "Sydney": "2"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "3"
+    },
+    {
+      "New South Wales": "2"
+    },
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU34370",
+  "quotestage": "Rejected After Confrmation QA pending",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100100309",
+      "productname": "SIC - Transfer from Melbourne Airport to Melbourne CBD Hotel",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "SIC",
+      "productid": "100100310",
+      "productname": "SIC - Transfer from CBD Hotel to Melbourne Airport",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "SIC",
+      "productid": "100004239",
+      "productname": "Return Brisbane Airport Transfers to Gold Coast with No Theme Parks",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "SIC",
+      "productid": "102536958",
+      "productname": "Exemplar SIC Cairns Airport to Cairns City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "102536961",
+      "productname": "Exemplar SIC Cairns City to Cairns Airport",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-02-24",
+      "checkout": "2026-02-27",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Standard Room with Breakfast"
+    },
+    {
+      "checkin": "2026-02-27",
+      "checkout": "2026-03-02",
+      "category": "Hotel",
+      "productid": "100108237",
+      "productname": "Mantra On View with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "City View Twin Room with Breakfast"
+    },
+    {
+      "checkin": "2026-03-02",
+      "checkout": "2026-03-04",
+      "category": "Hotel",
+      "productid": "100123962",
+      "productname": "Rydges Esplanade Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Standard Room with Breakfast"
+    },
+    {
+      "checkin": "2026-03-04",
+      "checkout": "2026-03-07",
+      "category": "Hotel",
+      "productid": "101107199",
+      "productname": "Ibis Styles Sydney Central with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Standard Room with Breakfast"
+    }
+  ]
+}

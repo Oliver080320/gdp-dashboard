@@ -1,0 +1,241 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Christchurch": "3"
+    },
+    {
+      "Franz Josef": "1"
+    },
+    {
+      "Queenstown": "4"
+    },
+    {
+      "Rotorua": "2"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "4"
+    },
+    {
+      "Auckland": "3"
+    },
+    {
+      "Bay of Plenty": "2"
+    }
+  ],
+  "quote_no": "TDU32507",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "102548409",
+      "productname": "Auckland Airport to Auckland Hotel - One way SIC Transfer",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "No Transfers - Make your own way!!"
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "102547908",
+      "productname": "Auckland To Rotorua via Waitomo (one way)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102547808",
+      "productname": "Polynesian spa -Family Pools",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "*** Begin your day with a relaxing soak at Polynesian Spa. Arrive early to make the most of the various geothermal pools and their healing properties. Consider their Deluxe Lake Spa option for a more private experience ***\r\n\r\nNo Transfers - Make your own way!!"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101178633",
+      "productname": "Skyline Rotorua - Gondola & 3 Luge",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "*** After your spa experience, make your way to Skyline Rotorua. Enjoy breathtaking views of the city and lake during the gondola ride up. Then, experience the excitement of the luge, with multiple runs to enjoy ***\r\n\r\nNo Transfers - Make your own way!!"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101780824",
+      "productname": "Redwood - Nightlights (Fast Pass)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "*** Head to the Redwood Forest for a peaceful walk amongst the towering trees. Choose from various trails based on your preference for difficulty and length. Consider the Redwood Treewalk for a unique perspective ***\r\n\r\nNo Transfers - Make your own way!!"
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100509125",
+      "productname": "GS48S Hobbiton Movie Set Tour (Rotorua to Auckland)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "SIC",
+      "productid": "102548410",
+      "productname": "Auckland Hotel to Auckland Airport - One way SIC Transfer",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "SIC",
+      "productid": "102548411",
+      "productname": "Queenstown Airport to Queenstown Hotel - One way SIC Transfer",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "101814423",
+      "productname": "Gem of the Sound cruise + Picnic Lunch (No transfers)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "No Transfers - Make your own way!!"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100898368",
+      "productname": "Gibbston Valley Wines - Winery Tour with Transport",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "SIC",
+      "productid": "102547963",
+      "productname": "GLZQNWHO Queenstown-Franz Josef",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "101385293",
+      "productname": "HLF5- Neve Discoverer",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": "No Transfers - Make your own way!!"
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102543949",
+      "productname": "Franz Josef to Christchurch via Hokitika One Way with TranzAlpine",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "101566033",
+      "productname": "City Sightseeing - Morning tour inc International Antarctic  Centre with Hagglund (SIC)",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "No Transfers - Make your own way!!"
+    },
+    {
+      "day": "12",
+      "category": "SIC",
+      "productid": "102548413",
+      "productname": "Christchurch Hotel to Christchurch Airport - One way SIC Transfer",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-11-07",
+      "checkout": "2025-11-08",
+      "category": "Hotel",
+      "productid": "102257136",
+      "productname": "Mercure Auckland with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-11-08",
+      "checkout": "2025-11-10",
+      "category": "Hotel",
+      "productid": "101406105",
+      "productname": "JetPark Hotel / Arawa Park Hotel Rotorua or similar with breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-11-10",
+      "checkout": "2025-11-11",
+      "category": "Hotel",
+      "productid": "102257136",
+      "productname": "Mercure Auckland with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-11-11",
+      "checkout": "2025-11-14",
+      "category": "Hotel",
+      "productid": "102537227",
+      "productname": "Holiday Inn Remarkable Park",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-11-14",
+      "checkout": "2025-11-16",
+      "category": "Hotel",
+      "productid": "102548383",
+      "productname": "Legacy Te Waonui Hotel Franz Josef with breakfast",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-11-16",
+      "checkout": "2025-11-18",
+      "category": "Hotel",
+      "productid": "101677780",
+      "productname": "Pavilions Hotel with breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "days": "14",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Christchurch": "4"
+    },
+    {
+      "Franz Josef": "2"
+    },
+    {
+      "Greymouth": "1"
+    },
+    {
+      "Queenstown": "3"
+    },
+    {
+      "Rotorua": "3"
+    },
+    {
+      "Taupo": "1"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "4"
+    },
+    {
+      "Auckland": "3"
+    },
+    {
+      "Bay of Plenty": "3"
+    },
+    {
+      "Otago": "3"
+    },
+    {
+      "West Coast": "3"
+    },
+    {
+      "New South Wales": "1"
+    }
+  ],
+  "quote_no": "TDU32956",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547776",
+      "productname": "Auckland Airport to Auckland city - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "One way Private transfer in Sedan from Airport to Hotel in Auckland "
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "102547884",
+      "productname": "BB1 Auckland City Revealed",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "uckland City Discovery Tour"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101388404",
+      "productname": "America’s Cup Sailing Experience",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "America's Cup Sailing Experience \r\n-- No Transfers --"
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "101440799",
+      "productname": "GL16WHR- Waitomo Caves, Picnic Lunch and Hobbiton Movie Set (AKL-ROT) - SIC Tour O/W AKL - ROT",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "47543000",
+      "productname": "Geothermal Attractions With Experienced Local Guides",
+      "city": "Rotorua",
+      "source": "Customised",
+      "comment": "Duration: Half Day\r\nVisit Rotorua’s most natural and popular geothermal parks and thermal hot pools:\r\n\r\nWai O Tapu\r\nLady Knox geyser\r\nWaimangu Volcanic Valley\r\nBoiling mud pools\r\nRainbow Mountain and its craters\r\nThese are small group tours of no more than 11 people. Medium level of fitness required.\r\n\r\nThe tour departs daily 8:00-8:30 am. and returns 12:30-1:00 pm. We pick you up from your accommodation then drive through forestry and farmland to New Zealand’s largest boiling mud pool. Your guide shows you a series of colourful hot springs and volcanic features at Wai-O-Tapu. Then see the Lady Knox geyser eruption at 10:15 am.\r\n\r\nNext, a short drive to the Waimangu Volcanic Valley where your guide explains the Mt. Tarawera eruption which blew open this spectacular, bush covered, geothermal park. This award-winning eco tourism adventure is one you won’t want to miss!"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "101780824",
+      "productname": "Redwood - Nightlights (Fast Pass)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "No Transfers "
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100818066",
+      "productname": "Black Water Rafting tour | BLACK LABYRINTH| - No Transfer",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102536527",
+      "productname": "Hukafalls Jet Boat Ride",
+      "city": "Taupo",
+      "source": "TDU",
+      "comment": "No Transfers "
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102547682",
+      "productname": "ROT AIRPORT - ROTO CBD (Sedan 2 pax)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548384",
+      "productname": "Christchurch Airport to Christchurch city/Hotel - Sedan/SUV",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "102536533",
+      "productname": "Tram & Gondola combo",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "47543004",
+      "productname": "Half Day Guided Walk",
+      "city": "Christchurch",
+      "source": "Customised",
+      "comment": "WHAT'S INCLUDED:\r\nPersonal guided walking tour for small groups of up to 10\r\nTransport from the CBD to the walk in a 12-seater van (30mins)\r\nReturn hotel transfers within 5km of CBD\r\nLight morning OR afternoon tea\r\nWater bottle to keep\r\nWalking sticks and a day bag"
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102543988",
+      "productname": "Mt Cook, Day Tour From Christchurch Via Lake Tekapo (Small Group & Carbon Neutral)",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102548385",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - Sedan/SUV",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "One-way Transfer from Christchurch Hotel to Train"
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100728689",
+      "productname": "Kiwirailways - TranzAlpine Train : Scenic Train Christchurch - Greymouth",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "SIC",
+      "productid": "100509223",
+      "productname": "GSGRMWHO Greymouth to Franz Josef",
+      "city": "Greymouth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "47543005",
+      "productname": "Franz Josef Nature Tour",
+      "city": "Franz Josef",
+      "source": "Customised",
+      "comment": "Expert Guidance: Your knowledgeable guide will enhance your experience with fascinating stories and insights about the local history, flora, fauna, glaciology and geology.\r\n\r\nScenic Beauty: Wander at your own pace through glacial rivers, streams and native podocarp rainforest, discovering hidden treasures like wild mushrooms and dozens of orchid species.\r\n\r\nWildlife Encounters: Listen to the melodies of native bird songs and cascading waterfalls. Watch for Chamois or Tahr on the towering snow-capped mountains while enjoying a relaxing break with tea, coffee, hot chocolate and a cookie.\r\n\r\nSafety and Personalisation: Benefit from a personalized experience with a 1:10 guide-to-guest ratio, ensuring safety and individual attention.\r\n\r\nInspiring Knowledge: Our guides' encyclopedic knowledge and passion for the ecosystem will inspire you to see the rocks, trees and birds in an entirely new way."
+    },
+    {
+      "day": "11",
+      "category": "SIC",
+      "productid": "100509225",
+      "productname": "GSWHOZQN Franz Josef to Queenstown | SIC | O/W",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Tour",
+      "productid": "101391856",
+      "productname": "Nomad safari - Quad safari",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Tour",
+      "productid": "47543006",
+      "productname": "12,000ft Tandem Skydive",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": "Up to 45 seconds freefall!\r\nAt speeds of 200km/hour\r\n15-20 minute flight to altitude\r\n3-4 minute flight under canopy\r\nDramatic Queenstown scenery\r\n"
+    },
+    {
+      "day": "14",
+      "category": "Transfers",
+      "productid": "102548035",
+      "productname": "Queenstown city  to Queenstown Airport - Sedan/SUV",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "One-way Transfer from Queenstown Hotel to Airport"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-11-29",
+      "checkout": "2025-12-01",
+      "category": "Hotel",
+      "productid": "100761500",
+      "productname": "VR Queen Street Hotel & Suites with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-01",
+      "checkout": "2025-12-04",
+      "category": "Hotel",
+      "productid": "101578408",
+      "productname": "Distinction Rotorua Hotel / Rydges Rotorua or similar with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-04",
+      "checkout": "2025-12-07",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-07",
+      "checkout": "2025-12-09",
+      "category": "Hotel",
+      "productid": "100729662",
+      "productname": "Scenic Hotel Group -  Scenic Hotel Franz Josef Glacier with Breakfast",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-09",
+      "checkout": "2026-01-12",
+      "category": "Hotel",
+      "productid": "101469825",
+      "productname": "Heritage Queenstown /  Copthorne Queenstown Lakeview or similar with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

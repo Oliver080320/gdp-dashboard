@@ -1,0 +1,222 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Hobart": "4"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "4"
+    },
+    {
+      "Whitsundays": "1"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Tasmania": "4"
+    },
+    {
+      "Victoria": "4"
+    },
+    {
+      "Queensland": "1"
+    }
+  ],
+  "quote_no": "TDU32163",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536810",
+      "productname": "Sedan (up to 2 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102537105",
+      "productname": "Blue Mountain Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "100794887",
+      "productname": "Car Hire - Sydney",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Code ACRISS : RFAR\r\nClass : standard elite,suv,auto,4x4,a/c\r\nExample : mercedes glc300\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 25 years old to rent selected vehicle\r\nTax 10.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\nTo be paid to the Tour Operator :\r\n\r\nWindscreen, lights and tyres cover\r\nPremium protection package. Excess amount : 1100.00 AUD\r\nMedium protection package. Excess amount : 1100.00 AUD\r\nBasic protection package. Excess amount : 1100.00 AUD\r\nLicenses and Fees (L.A.F)\r\n400 KM for the rental and 0.33 AUD ( 0.36 AUD VAT included ) per KM additional\r\n\r\nTo be paid locally upon arrival :\r\n\r\nOne way 50.00 AUD for rental\r\nAdministration fee 1.75 AUD for rental\r\nAirport Surcharge 4.14 AUD for rental\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 61.48 AUD for rental\r\nRoad Side Assistance 22.13 AUD for rental\r\n\r\nStation information\r\n\r\nPick-Up :\r\n04/09/2025 - 09:00\r\n\r\nSYDNEY CITY\r\nPULLMAN HOTEL / 26-36 COLLEGE ST\r\n2010 SYDNEY,Australia\r\nContact: +61 (02) 82559050\r\nEmail: scott.birchall@europcar.com\r\n08:00 - 17:00\r\n\r\nReturn :\r\n05/09/2025 - 18:00\r\n\r\nSYDNEY AIRPORT\r\nSYDNEY AIRPORT\r\n2020 SYDNEY,Australia\r\nContact: +61 (02) 92079400\r\n05:30 - 23:00"
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "101848059",
+      "productname": "Great Barrier Reef - Full Day",
+      "city": "Whitsundays",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536753",
+      "productname": "Melbourne Airport to Melbourne City Hotel Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102536732",
+      "productname": "Melbourne Magic: City Discovery + Penguin Parade Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "102536722",
+      "productname": "Great Ocean Road Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536754",
+      "productname": "Melbourne City Hotel to Melbourne Airport Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "47541676",
+      "productname": "Hobart Airport to Hobart Hotel - Sedan ",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "100546036",
+      "productname": "Tours Tasmania - Mt. Field, Mt. Wellington & Wildlife",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Tour",
+      "productid": "100172067",
+      "productname": "Tours Tasmania - Port Arthur, Richmond & Tasman Peninsula",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "47541677",
+      "productname": "Hobart Hotel to Hobart Airport - Sedan",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-09-01",
+      "checkout": "2025-09-04",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-09-04",
+      "checkout": "2025-09-05",
+      "category": "Hotel",
+      "productid": "100417081",
+      "productname": "Jamala Wildlife Lodge with Breakfast",
+      "city": "Canberra",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-09-05",
+      "checkout": "2025-09-07",
+      "category": "Hotel",
+      "productid": "100727517",
+      "productname": "Reef View Hotel - Garden View Room",
+      "city": "Hamilton Island",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-09-07",
+      "checkout": "2025-09-10",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-09-10",
+      "checkout": "2025-09-13",
+      "category": "Hotel",
+      "productid": "100679280",
+      "productname": "Hotel Grand Chancellor Hobart with Breakfast",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

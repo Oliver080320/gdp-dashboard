@@ -1,0 +1,89 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Melbourne": "2"
+    },
+    {
+      "Perth": "4"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "4"
+    },
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU30760",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100164101",
+      "productname": "The Rottnest Grand Island Package - EX Perth",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100575218",
+      "productname": "PFC - Half Day Perth & Fremantle City Explorer with Swan River Cruise (AM - Own Return)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100575223",
+      "productname": "P3 - Full Day  Pinnacles, Koalas & Sand Boarding 4WD Adventure including fish and chip lunch",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100575227",
+      "productname": "MR - Margaret River, Busselton Jetty & Cape Leeuwin Lighthouse Full Day Tour",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100099555",
+      "productname": "Private Transfer from Melbourne Airport to Melbourne CBD Hotel - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "100099563",
+      "productname": "Private Transfer from Melbourne CBD Hotel to Melbourne Airport - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-08-05",
+      "checkout": "2025-08-11",
+      "category": "Hotel",
+      "productid": "100197682",
+      "productname": "Mercure Perth with Breakfast",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

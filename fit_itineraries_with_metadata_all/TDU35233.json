@@ -1,0 +1,106 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Christchurch": "2"
+    },
+    {
+      "Mount Cook": "1"
+    },
+    {
+      "Queenstown": "2"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "2"
+    },
+    {
+      "Western Australia": "2"
+    },
+    {
+      "Canterbury": "1"
+    }
+  ],
+  "quote_no": "TDU35233",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102549592",
+      "productname": "Christchurch Airport to Christchurch city/Hotel - Sedan/SUV",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100509143",
+      "productname": "GS61 Christchurch To Mount Cook Day Tour: One Way",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Service GA9661\r\n\r\nPickup Time - 07:20 AM \r\nPickup Location - Outside Bus Interchange on Lichfield Street, near Colombo Street\r\n\r\nYour Pickup Location is 05 mins (400m) walk from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!!\r\n----------------------------------------\r\nArrives \r\n\r\nMt Cook(Aoraki) at 06:25 PM\r\nLocation - Aoraki Hermitage Hotel, Level 2 Rear of Building Coach Park\r\n\r\nNo Transfers - Kindly make your own way to your Accomodation !!!\r\n\r\nYour Accomodation is 05 mins (350m) walk from Hotel !!\r\n "
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "102547947",
+      "productname": "GL73 Mount Cook-Queenstown",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": "Service GA9661\r\n\r\nPickup Time - 02:25 PM\r\nPickup Location - Aoraki Hermitage Hotel, Level 2 Rear of Building Coach Park\r\n\r\nYour Pickup Location is 05 mins (350m) walk from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!!\r\n----------------------------------------\r\nArrives \r\n\r\nQueenstown at 06:25 PM\r\nLocation - Athol St in the middle of the carpark (all-day parking is NOT available at this carpark)\r\n\r\nNo Transfers - Kindly make your own way to your Accomodation !!!\r\n\r\nYour Accomodation is 06 mins (500m) walk from Hotel !!"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Starts 1:30 PM\r\nAddress: New Zealand\r\n\r\nTuesday, May 19, 2026 1:30 PM\r\nItem Summary\r\n2 Adult (Adult)\r\nSpecial Requirements\r\nRejected booking fields\r\nFirst Name: Raghav\r\nLast Name: Chawla\r\nFirst Name: Jahnvi\r\nLast Name: Prinja\r\nSpecial Requirements: \r\n\r\nHIMKDBHYNL-CJ-22W"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548035",
+      "productname": "Queenstown city  to Queenstown Airport - Sedan/SUV",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102548478",
+      "productname": "KAWARAU ZIPRIDE",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Check In: Meet at the Kawarau Bridge at 10:30 AM\n\nBooking ID: 2526944\nName: Raghav Chawla\nDate: Tuesday, May 19, 2026\nActivity: Zipride with Media\nPassengers: 2x Adult\nOnline Waiver http://checkin.ibisnz.com/PreArrival?system=ajhackett&nxID=HIMLYH2N9B-2X-80O to complete your pre arrival check in form. Please forward this email in full to each member of your group to complete prior to arrival."
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Ibis Christchurch",
+      "city": "Christchurch",
+      "checkin": "2026-05-15",
+      "checkout": "2026-05-16",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Aoraki Mount Cook Alpine Lodge or Hermitage Aoraki Mount Cook",
+      "city": "Mount Cook",
+      "checkin": "2026-05-16",
+      "checkout": "2026-05-17",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Holiday Inn Express & Suites Queenstown",
+      "city": "Queenstown",
+      "checkin": "2026-05-17",
+      "checkout": "2026-05-20",
+      "source": "Self-Booked"
+    }
+  ]
+}

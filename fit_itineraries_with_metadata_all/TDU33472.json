@@ -1,0 +1,153 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Christchurch": "1"
+    },
+    {
+      "Mount Cook": "1"
+    },
+    {
+      "Queenstown": "2"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Otago": "2"
+    },
+    {
+      "Canterbury": "1"
+    },
+    {
+      "Western Australia": "1"
+    }
+  ],
+  "quote_no": "TDU33472",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547776",
+      "productname": "Auckland Airport to Auckland city - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "102547931",
+      "productname": "GL16WH Waitomo Caves & Hobbiton Movie Set Tour with Picnic Lunch (AKL return) ",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102547777",
+      "productname": "Auckland city to Auckland Airport -Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "102548022",
+      "productname": "Queenstown Highlights Tour SIC - QHT ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "101094339",
+      "productname": "TSS Earnslaw with Walter Peak Farm and BBQ Lunch",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "102548479",
+      "productname": "NEVIS BUNGY",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "102548476",
+      "productname": "NZONE SKYDIVE 15,000ft",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "18",
+      "category": "Attraction",
+      "productid": "100728689",
+      "productname": "Kiwirailways - TranzAlpine Train : Scenic Train Christchurch - Greymouth",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "18",
+      "category": "Attraction",
+      "productid": "101378157",
+      "productname": "Punting on the Avon (30 mins / Shared basis))",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "18",
+      "category": "Attraction",
+      "productid": "101254808",
+      "productname": "TranzAlpine: Scenic Train Christchurch - Greymouth (Scenic Plus Upgrade)",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "19",
+      "category": "Attraction",
+      "productid": "101385155",
+      "productname": "HCL5 -Alpine Vista",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "102544648",
+      "productname": "Hydro Attack Individual Shark Ride",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

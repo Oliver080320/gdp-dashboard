@@ -1,0 +1,308 @@
+{
+  "days": "15",
+  "citys": [
+    {
+      "Cairns": "4"
+    },
+    {
+      "Gold Coast": "3"
+    },
+    {
+      "Melbourne": "6"
+    },
+    {
+      "Sydney": "5"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "7"
+    },
+    {
+      "Victoria": "6"
+    },
+    {
+      "New South Wales": "5"
+    }
+  ],
+  "quote_no": "TDU36176",
+  "quotestage": "Requote",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536781",
+      "productname": "Melbourne Airport to Melbourne City Hotel VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102543351",
+      "productname": "MCG Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100096076",
+      "productname": "Melbourne Skydeck - Edge Experience (General Admission + Edge + Digital Photo)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "47546270",
+      "productname": "Scandal / Society - Lower Floor Booths",
+      "city": "Melbourne",
+      "source": "Customised",
+      "comment": "Step inside our Society– an invitation only experience set within the world of The Upstairs Club.\r\n\r\nThe Upstairs Club is a secret playground for the bold, the curious, and the unapologetically indulgent. Behind closed doors, rules dissolve and the night unfolds in a high-energy spectacle of unexpected moments that leave you hungry for more.\r\n\r\nInside this hidden world, the entertainment is anything but ordinary, the line between performer and audience blurs beyond recognition. It is here, the city’s most captivating performers come to play, pushing boundaries, breaking expectations, and carving unforgettable memories into you."
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102536722",
+      "productname": "Great Ocean Road Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100681272",
+      "productname": "Yarra Valley Grazing tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "102549597",
+      "productname": "Puffing Billy & Penguin Parade Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536782",
+      "productname": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102549507",
+      "productname": "Cairns Airport to Cairns Hotel - VAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "102537361",
+      "productname": "Classic Kuranda Ex Cairns CKB",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "100096406",
+      "productname": "FULL DAY GREEN ISLAND REEF CRUISE - FDBC PAK 4 CRUISE - Admission ticket only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102549508",
+      "productname": "Cairns Hotel to Cairns Airport - VAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102537017",
+      "productname": "Gold coast Airport to Surfers Paradise Hotel - 6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "100004314",
+      "productname": "Southern Cross Tours (SIC) - Evening Rainforest & Glow Worm Experience -3.5 Hours",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102537021",
+      "productname": "Surfers Paradise Hotel to Seaworld (RETURN) -  6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "100168033",
+      "productname": "Whale Watching Cruise (June-Nov)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Guide",
+      "productid": "47546271",
+      "productname": "Cali Booth - Cali Day Club",
+      "city": "Gold Coast",
+      "source": "Customised",
+      "comment": "Please advise us of the package you've selected and this will be arranged before your arrival.\r\n\r\nWe look forward to seeing you at Cali Beach.\r\n\r\nArrival times:\r\n\r\nFriday Session starts from 5pm until close, we recommend arriving before 9.30pm at the latest to get the best value out of your booking.\r\n\r\nSaturday Day Session is from 12pm until 6pm, we recommend you arrive by 2pm to get the best value out of your booking. At 6pm all VIP bookings must vacate their reserved area but are welcome to stay in the venue.\r\n\r\nSaturday Night Session begins at 7pm until close, we recommend you arrive by 9.30pm at the latest to get the best value out of your booking.\r\n\r\nSunday Session is from 12pm until close, we recommend you arrive by 4pm to get the best value out of your booking.\r\n\r\nBooking Terms & Conditions:\r\n\r\nOur venue policies include a dress code, a tattoo policy, and much more. To ensure you are permitted entry and to have the best experience possible, you should review our terms and conditions in full before your arrival."
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "47546272",
+      "productname": "Late Night Vice - Brisbane",
+      "city": "Gold Coast",
+      "source": "Customised",
+      "comment": "You’re one step closer to the flame, darling. The air is thicker here.\r\n\r\nSupplement cost :\r\n\r\nMoët & Chandon Table for Two\r\nThe best seats in the house, with a private table & a bottle of Moët Chandon, plus table service throughout the night — because you don’t lift fingers, only glasses."
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102537018",
+      "productname": "Surfers Paradise Hotel to Gold coast Airport - 6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102536810",
+      "productname": "Sedan (up to 2 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "102537199",
+      "productname": "Captain cook - Sunset Dinner",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Tour",
+      "productid": "102537105",
+      "productname": "Blue Mountain Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Attraction",
+      "productid": "100004214",
+      "productname": "Cluster 4:4 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Tour",
+      "productid": "102536983",
+      "productname": "AEA - AM Panoramic Sydney Sights (A115 / AHDSS)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "15",
+      "category": "Transfers",
+      "productid": "102536811",
+      "productname": "Sedan (up to 2 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-10-01",
+      "checkout": "2026-10-06",
+      "category": "Hotel",
+      "productid": "102548749",
+      "productname": "Novotel Melbourne on Collins with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-10-06",
+      "checkout": "2026-10-09",
+      "category": "Hotel",
+      "productid": "100123958",
+      "productname": "Pacific Hotel Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-10-09",
+      "checkout": "2026-10-11",
+      "category": "Hotel",
+      "productid": "100377457",
+      "productname": "Voco Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-10-11",
+      "checkout": "2026-10-15",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

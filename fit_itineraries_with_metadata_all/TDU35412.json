@@ -1,0 +1,105 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Mount Cook": "2"
+    },
+    {
+      "Queenstown": "4"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "4"
+    },
+    {
+      "Canterbury": "2"
+    }
+  ],
+  "quote_no": "TDU35412",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548038",
+      "productname": "Queenstown Airport to Queenstown city - VAN 8-seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102548046",
+      "productname": "VAN 8-seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102536532",
+      "productname": "60 MINUTE JET BOAT RIDE",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "101359749",
+      "productname": "Coach & Cruise Tour- dep. Queenstown (includes picnic lunch)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47545692",
+      "productname": "Car Hire - Queenstown ",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": "Fullsize Van 8 Seat (Group K) FVAR\r\n(K) Kia Carnival or similar\r\n\r\nPick-up Location  (City, State, Airport Code or US Zip Code)\r\nQueenstown Frankton\r\nPickup Date & Time:\r\n20/05/2026  \r\n09:00\r\n\r\nReturn Location  (City, State, Airport Code or US Zip Code)\r\nQueenstown Airport \r\nReturn Date & Time:\r\n24/05/2026  \r\n09:00\r\n\r\nIncluded\r\nTotal Sales Tax\r\nMaximum Damage Waiver\r\nUnlimited Kilometers Included"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "101447176",
+      "productname": "Big Star Gazing - Under the Stars- Admission Ticket",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101385155",
+      "productname": "HCL5 -Alpine Vista",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101075617",
+      "productname": "GLACIER EXPLORER  - Mount Cook",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

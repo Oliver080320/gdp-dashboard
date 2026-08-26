@@ -1,0 +1,45 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Cairns": "2"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "2"
+    }
+  ],
+  "quote_no": "TDU36474",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "101433313",
+      "productname": "Reef Magic - Outer Great Barrier Reef Day Cruise with Transfers - EX CAIRNS CITY",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102537361",
+      "productname": "Classic Kuranda Ex Cairns CKB",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "101865261",
+      "productname": "Upgrade to Kuranda Scenic Railway's Gold Class (additional fee per person)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

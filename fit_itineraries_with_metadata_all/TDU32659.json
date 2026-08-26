@@ -1,0 +1,38 @@
+{
+  "days": "1",
+  "citys": [
+    {
+      "Melbourne": "1"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "1"
+    }
+  ],
+  "quote_no": "TDU32659",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102171278",
+      "productname": "Car Hire - Melbourne",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-08-23",
+      "checkout": "2025-08-26",
+      "category": "Hotel",
+      "productid": "100861481",
+      "productname": "Crowne Plaza Melbourne with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    }
+  ]
+}

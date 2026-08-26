@@ -1,0 +1,90 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Christchurch": "2"
+    },
+    {
+      "Queenstown": "3"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "3"
+    },
+    {
+      "Western Australia": "2"
+    }
+  ],
+  "quote_no": "TDU36281",
+  "quotestage": "Created",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "102548411",
+      "productname": "Queenstown Airport to Queenstown Hotel - One way SIC Transfer",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100509165",
+      "productname": "GS83 Mount Cook Day Tour: Queenstown to Christchurch",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "101566033",
+      "productname": "City Sightseeing - Morning tour inc International Antarctic  Centre with Hagglund (SIC)",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "102548413",
+      "productname": "Christchurch Hotel to Christchurch Airport - One way SIC Transfer",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-08-26",
+      "checkout": "2026-08-29",
+      "category": "Hotel",
+      "productid": "102548220",
+      "productname": "Holiday Inn Express & Suites Queenstown with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-08-29",
+      "checkout": "2026-08-31",
+      "category": "Hotel",
+      "productid": "102548854",
+      "productname": "Distinction Christchurch Hotel with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

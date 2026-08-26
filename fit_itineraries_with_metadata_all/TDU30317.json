@@ -1,0 +1,90 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Cairns": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "4"
+    }
+  ],
+  "quote_no": "TDU30317",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100421297",
+      "productname": "Private Transfer from Cairns Airport to Hotel - Minibus (Upto 8-13 Pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47536374",
+      "productname": "Hotel Stay - Sudima Lake Rotorua or Similar ",
+      "city": "",
+      "source": "Customised",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100096406",
+      "productname": "FULL DAY GREEN ISLAND REEF CRUISE - FDBC PAK 4 CRUISE - Admission ticket only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100096792",
+      "productname": "One Way Skyrail & One Way Kuranda Scenic Railway + Rainforestation (No Transfers) SKYQRRFS",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "100705658",
+      "productname": "Private Transfer from Cairns Hotel to Skyrail- Minibus ( 8-13 PAX )",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "100710687",
+      "productname": "Private Transfer from Skyrail to Cairns Hotel - Minibus ( 8-13 PAX )",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "100102962",
+      "productname": "Private Transfer from Cairns Hotel to Airport - Minibus (8 - 13 Pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47536374",
+      "productname": "Hotel Stay - Sudima Lake Rotorua or Similar ",
+      "city": "",
+      "source": "Customised",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

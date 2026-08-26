@@ -1,0 +1,47 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Gold Coast": "2"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "2"
+    }
+  ],
+  "quote_no": "TDU31387",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537099",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport - 21 SEATER COACH",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102537099",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport - 21 SEATER COACH",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-06-14",
+      "checkout": "2025-06-15",
+      "category": "Hotel",
+      "productid": "100107275",
+      "productname": "Novotel Surfers Paradise with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

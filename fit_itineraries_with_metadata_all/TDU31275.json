@@ -1,0 +1,264 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Airlie Beach": "4"
+    },
+    {
+      "Brisbane": "1"
+    },
+    {
+      "Cairns": "3"
+    },
+    {
+      "Gold Coast": "3"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "7"
+    },
+    {
+      "New South Wales": "4"
+    }
+  ],
+  "quote_no": "TDU31275",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47539379",
+      "productname": "8 Hr Vehicle including Pick up from Gold Coast Airport - 6 seater van",
+      "city": "Gold Coast",
+      "source": "Customised",
+      "comment": "vehicle taken for pick up from gold coast airport and visit to byron bay and later drop at gold coast hotel"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102537021",
+      "productname": "Surfers Paradise Hotel to Seaworld (RETURN) -  6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100092625",
+      "productname": "Sea World Admission (Ticket)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47539380",
+      "productname": "10 Hour Vehicle taken with drop at brisbane hotel",
+      "city": "Gold Coast",
+      "source": "Customised",
+      "comment": "Pick up from Gold coast hotel, visit wet and wild for half day, later transfer to brisbane, proceed for half day city tour of brisbane covering Southbank, Brisbane river, Botanical gardens. later drop at brisbane hotel"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537031",
+      "productname": "Brisbane Hotel to Brisbane Airport - 6 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47539393",
+      "productname": "Reef N Beyond - One Way Airport Shuttle - Airlie Beach Airport - (13 Pax)",
+      "city": "Airlie Beach",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "47539398",
+      "productname": "Hamilton Island Day trip Ex Airlie (SIC)",
+      "city": "Airlie Beach",
+      "source": "Customised",
+      "comment": "Including Airlie Hotel transfers"
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "47539402",
+      "productname": "Great Barrier Reef (Full Day) Ex Airlie",
+      "city": "Airlie Beach",
+      "source": "Customised",
+      "comment": "Including Airlie Hotel transfers"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "47539394",
+      "productname": "Reef N Beyond - One Way Airport Shuttle - Airlie Beach Airport - (13 Pax)",
+      "city": "Airlie Beach",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536946",
+      "productname": "Exemplar (8-13 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "100678716",
+      "productname": "TPMD -  Port Douglas & Mossman Gorge with Dreamtime Walk",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "100096836",
+      "productname": "CKB or 484 - Classic Kuranda ex Cairns (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "100102963",
+      "productname": "Private Transfer from Cairns Hotel to Airport - VAN ( 4 - 7 PAX)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102286287",
+      "productname": "Private Transfer from Sydney Int Airport to Sydney CBD Hotel - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102286282",
+      "productname": "City Tour - Vehicle for 08 Hours - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100004148",
+      "productname": "Sydney Opera House Tour - 1 hour Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102286276",
+      "productname": "Blue Mountains - Up to10 Hours - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102286289",
+      "productname": "Private Transfer from Sydney CBD Hotel to Sydney Airport - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-05-06",
+      "checkout": "2025-05-08",
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-05-08",
+      "checkout": "2025-05-09",
+      "category": "Hotel",
+      "productid": "100248380",
+      "productname": "Hotel Grand Chancellor Brisbane with Breakfast",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-05-09",
+      "checkout": "2025-05-12",
+      "category": "Hotel",
+      "productid": "100665722",
+      "productname": "Mantra Club Croc Airlie Beach",
+      "city": "Airlie Beach",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-05-12",
+      "checkout": "2025-05-14",
+      "category": "Hotel",
+      "productid": "100894022",
+      "productname": "Mercure Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-05-14",
+      "checkout": "2025-05-17",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Melbourne": "2"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU33854",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "47543822",
+      "productname": "Sorrento → Queenscliff ",
+      "city": "Melbourne",
+      "source": "Customised",
+      "comment": "Sorrento → Queenscliff at Any Time\r\n\r\nCrossing time: 40 minutes\r\n\r\nNO VEHICLE INCLUDED \r\nGUEST FERRY TICKET ONLY"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536764",
+      "productname": "Vehicle for 12 hours to Great Ocean Road Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

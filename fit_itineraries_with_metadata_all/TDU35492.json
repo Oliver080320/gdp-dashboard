@@ -1,0 +1,111 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Gold Coast": "3"
+    },
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "3"
+    },
+    {
+      "Queensland": "3"
+    }
+  ],
+  "quote_no": "TDU35492",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537017",
+      "productname": "Gold coast Airport to Surfers Paradise Hotel - 6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102537021",
+      "productname": "Surfers Paradise Hotel to Seaworld (RETURN) -  6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100092625",
+      "productname": "Sea World Admission (Ticket)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "opening Hours - 10:00 AM - 05:00 PM\r\nAddress: Seaworld Dr, Main Beach QLD 4217, Australia\r\n\r\nYou can use your mobile device to view and scan your tickets or print them from your desktop!\r\nVIEW OR PRINT TICKETS https://url5845.themeparks.com.au/ls/click?upn=u001.O9HF-2B5EcymO2NonExz6uO6RBF4vALNkpN02u6ZF-2F4SE4I6EOyQ3gmD2mnOvpV0mVEyz-2FlI2F001s-2BUdxLp5t-2FvayOh30gxINFniarz272A6LG7u01Y-2BQPHO3aDmUQ1EIAdg3Kpat4bS7Ev7NAWojOy7XX51aj3TjLPLpnG48a27LWbTo4EA5DFH6YZ1Xf1V1GpG6bNRUa-2B8IOSl5-2FW9SIPrr0InIXVFHP3-2BQNvF0RVjLITotlww5LDyPYbn3qmasnKVDfSED1wfcPB1xTd2qxcQaWcJs7oDqry9DMCf9nUSHeb-2FgVo9BVaDhp60MDeg-2FAr5OYfk11CvNtLCrV7Mgv9YHnNUFzBnuVYfcBTLWEgNw-2B6rAax-2BXkNJt0e1m3F4u0g6PParUQNvuqAS8-2BLcBjYKurpI3Tl8MBqlp8DnNwto-3DdkTj_7p3ZnUt5iNDl34yH4P8GMAj19fy5t7EWw5kRuL-2BpucJukJmDjQlpzaM7mJzZv23vKwH46gHnKO-2BJTYK1jeERPLaaXqOMBahuw1o0ujNDPvkp5IXbrdyovGx-2FQfrrfmROTJPaA9CnFwcKX6N-2F-2FR83xc4oA7-2FOjq8UHnfIHp0zqR0-2FKOQSRIb1W6RoSG74XXq-2F4jFV-2BUhHFZWIFivilYdWwSfJP1S0naWuF-2Brgb4tYwv0CE2KxWLl0KsvINTJS70mW\r\nType: Individual\r\nPackage ID: 3305\r\nQuantity: 3\r\n\r\nPlease Note: Show schedules subject to change, delay or cancellation without notice due to inclement weather, maintenance or other operational requirements. Shows start when venues are full or performance begins."
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102537018",
+      "productname": "Surfers Paradise Hotel to Gold coast Airport - 6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536818",
+      "productname": "SUV (up to 3 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536833",
+      "productname": "VAN (up to 6 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536819",
+      "productname": "SUV (up to 3 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Hilton Surfers Paradise",
+      "city": "Gold Coast",
+      "checkin": "2026-04-18",
+      "checkout": "2026-04-20",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Novotel Sydney on Darling Harbour, Sydney",
+      "city": "Sydney",
+      "checkin": "2026-04-20",
+      "checkout": "2026-04-22",
+      "source": "Self-Booked"
+    }
+  ]
+}

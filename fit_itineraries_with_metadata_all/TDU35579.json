@@ -1,0 +1,95 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Gold Coast": "1"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "1"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "4"
+    },
+    {
+      "New South Wales": "1"
+    },
+    {
+      "Queensland": "1"
+    }
+  ],
+  "quote_no": "TDU35579",
+  "quotestage": "Rejected After Confrmation QA pending",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102549321",
+      "productname": "Test Transfers 3",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102549319",
+      "productname": "Test Transfers",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102549320",
+      "productname": "Test Transfers 2",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "102549322",
+      "productname": "Test Attraction",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Time: 09:00\r\n\r\nPassengers: Adults: 2\r\n\r\nPassenger Details:\r\n- TESTER TDU (+61 412345678)\r\n\r\nTest Attraction\r\nDate: 04-08-2026"
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102549546",
+      "productname": "Test Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Time: 11:00\r\n\r\nPassengers: Adults: 2\r\n\r\nPassenger Details:\r\n- TESTER TDU (+61 412345678)\r\n\r\nTest Tour\r\nDate: 04-08-2026"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100062480",
+      "productname": "Warner Bros. Movie World Admission Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-09-21",
+      "checkout": "2026-09-22",
+      "category": "Hotel",
+      "productid": "102549545",
+      "productname": "Test Hotel 2",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

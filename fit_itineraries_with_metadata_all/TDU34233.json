@@ -1,0 +1,213 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Christchurch": "1"
+    },
+    {
+      "Mount Cook": "1"
+    },
+    {
+      "Queenstown": "4"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Otago": "4"
+    },
+    {
+      "Canterbury": "1"
+    },
+    {
+      "Western Australia": "1"
+    }
+  ],
+  "quote_no": "TDU34233",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547776",
+      "productname": "Auckland Airport to Auckland city - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "102547927",
+      "productname": "24RED Explorer Bus 24-hour Hop On/Hop Off Pass ",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "102547931",
+      "productname": "GL16WH Waitomo Caves & Hobbiton Movie Set Tour with Picnic Lunch (AKL return) ",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "47544238",
+      "productname": "Rotorua Highlights Tour including Te Puia Tour, Cultural Show & Buffet Lunch",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "Highlights:\r\n\r\nLake Rotorua\r\nGovernment Gardens, Blue Baths, Whangapipiro (Rachel Spring) & Rotorua Museum\r\nWaikato Farm Region  \r\nTime at chosen activities\r\n\r\nInclusions:\r\n\r\nComplimentary hotel pick-up and drop-off in Auckland\r\nEntry to Te Puia with fully guided tour, cultrual show & buffet lunch \r\nFully guided tour with an experienced, friendly driver-guide\r\nComfortable, air-conditioned transport\r\nSmall group size for a personalized experience"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547777",
+      "productname": "Auckland city to Auckland Airport -Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47544224",
+      "productname": "Car Hire - Christchurch",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": "Code ACRISS : SFAR\r\nClass : standard, suv, automatic\r\nExample : mitsubishi outlander\r\n\r\n\r\nPick-Up :\r\n08/02/2026 - 09:00\r\n\r\nCHRISTCHURCH AIRPORT\r\nCHRISTCHURCH INTERNATIONAL TERMINAL\r\n1225 CHRISTCHURCH,New Zealand\r\nContact: +64 (03) 3579202\r\n00:00 - 01:30\r\n07:00 - 23:59\r\n\r\nReturn :\r\n18/02/2026 - 09:00\r\n\r\nCHRISTCHURCH AIRPORT\r\nCHRISTCHURCH INTERNATIONAL TERMINAL\r\n1225 CHRISTCHURCH,New Zealand\r\nContact: +64 (03) 3579202\r\n00:00 - 01:30\r\n07:00 - 23:59\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 21 years old to rent selected vehicle\r\nTax 15.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\nWindscreen, lights and tyres cover\r\nPremium protection package\r\nUnlimited mileage\r\n\r\nTo be paid locally upon arrival :\r\n\r\nPremium Station Surcharge (example: Airport station) (free of charge)\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 80.50 NZD for rental\r\nRoad Side Assistance 126.50 NZD for rental"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101075617",
+      "productname": "GLACIER EXPLORER  - Mount Cook",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101447176",
+      "productname": "Big Star Gazing - Under the Stars- Admission Ticket",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100791219",
+      "productname": "Onsen Hot Pools - Original Onsen",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-02-05",
+      "checkout": "2026-02-08",
+      "category": "Hotel",
+      "productid": "100761500",
+      "productname": "VR Queen Street Hotel & Suites with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-02-08",
+      "checkout": "2026-02-10",
+      "category": "Hotel",
+      "productid": "100735192",
+      "productname": "The Hermitage Hotel Mount Cook  with BF",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-02-10",
+      "checkout": "2026-02-14",
+      "category": "Hotel",
+      "productid": "101469825",
+      "productname": "Heritage Queenstown /  Copthorne Queenstown Lakeview or similar with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-02-14",
+      "checkout": "2026-02-16",
+      "category": "Hotel",
+      "productid": "102548228",
+      "productname": "Scenic Hotel Franz Josef Glacier",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-02-16",
+      "checkout": "2026-02-18",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

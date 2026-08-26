@@ -1,0 +1,60 @@
+{
+  "days": "0",
+  "citys": [],
+  "states": [],
+  "quote_no": "TDU31650",
+  "quotestage": "Auto Rejected",
+  "products": [],
+  "hotels": [
+    {
+      "checkin": "2025-07-19",
+      "checkout": "2025-07-20",
+      "category": "Hotel",
+      "productid": "100536754",
+      "productname": "Hilton Sydney with breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Hotel rate taken for port Macquire :\r\nSails Port Macquarie by Rydges or similar with breakfast"
+    },
+    {
+      "checkin": "2025-07-20",
+      "checkout": "2025-07-24",
+      "category": "Hotel",
+      "productid": "100794387",
+      "productname": "Novotel Surfers / Crowne Plaza Surfers  or Similar with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-07-24",
+      "checkout": "2025-07-27",
+      "category": "Hotel",
+      "productid": "100123995",
+      "productname": "Shangri-La The Marina Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-07-27",
+      "checkout": "2025-07-31",
+      "category": "Hotel",
+      "productid": "100866465",
+      "productname": "Oakwood Premier Melbourne with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100107275",
+      "productname": "Novotel Surfers Paradise with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    }
+  ]
+}

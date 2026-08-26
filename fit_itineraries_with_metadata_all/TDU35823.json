@@ -1,0 +1,48 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Melbourne": "2"
+    },
+    {
+      "Uluru": "1"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU35823",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "102549007",
+      "productname": "Inbound AAT KINGS - Uluru Sunset",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536753",
+      "productname": "Melbourne Airport to Melbourne City Hotel Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102538418",
+      "productname": "Melbourne City - 25 minute Bayside Scenic Helicopter Flight ",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

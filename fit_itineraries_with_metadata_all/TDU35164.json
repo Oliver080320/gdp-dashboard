@@ -1,0 +1,36 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Gold Coast": "2"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "2"
+    }
+  ],
+  "quote_no": "TDU35164",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102537043",
+      "productname": "Surfers Paradise Hotel to Seaworld (RETURN) - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102537054",
+      "productname": "Brisbane Airport  to Surfers Paradise Hotel - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

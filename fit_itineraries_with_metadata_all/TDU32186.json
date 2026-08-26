@@ -1,0 +1,92 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    }
+  ],
+  "quote_no": "TDU32186",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536834",
+      "productname": "Minibus (up to 11 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "12NOV MH123 KUL SYD 23:00 10:20 +1 (13NOV)"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536840",
+      "productname": "Minibus (up to 11 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Places of visit subj. to time permit & traffic conditions:\r\n\r\nDarling Harbour\r\nThe Rocks Precinct\r\nOpera House (Photo Stop)\r\nHyde Park\r\nHarbour Bridge\r\nMrs. Macquarie's Chair and Bondi Beach\r\n\r\nNote: Entrance fees not included where required"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102544971",
+      "productname": "Sydney Value Twilight Cruise",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536841",
+      "productname": "Minibus (up to 11 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536835",
+      "productname": "Minibus (up to 11 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Hotel check-out\r\n\r\n17NOV MH250 SYD KUL 10:25 16:00\r\n"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-11-13",
+      "checkout": "2025-11-17",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

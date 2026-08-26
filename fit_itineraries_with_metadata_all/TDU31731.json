@@ -1,0 +1,115 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Adelaide": "2"
+    },
+    {
+      "Perth": "2"
+    },
+    {
+      "Sydney": "2"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "2"
+    },
+    {
+      "South Australia": "2"
+    },
+    {
+      "Western Australia": "2"
+    }
+  ],
+  "quote_no": "TDU31731",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102544928",
+      "productname": "Perth Airport to Perth City Hotel -  Sedan (up to 2 pax)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102544929",
+      "productname": "Perth City Hotel to Perth Airport -  Sedan (up to 2 pax)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537523",
+      "productname": "Executive sedan - Airport Transfers  ",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102537523",
+      "productname": "Executive sedan - Airport Transfers  ",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-11-25",
+      "checkout": "2025-11-28",
+      "category": "Hotel",
+      "productid": "100197682",
+      "productname": "Mercure Perth with Breakfast",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-11-28",
+      "checkout": "2025-12-01",
+      "category": "Hotel",
+      "productid": "100509635",
+      "productname": "Hotel Grand Chancellor Adelaide / Rydges Adelaide with Breakfast or similar",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-01",
+      "checkout": "2025-12-04",
+      "category": "Hotel",
+      "productid": "101107199",
+      "productname": "Ibis Styles Sydney Central with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

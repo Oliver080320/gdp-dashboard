@@ -1,0 +1,71 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Brisbane": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "4"
+    }
+  ],
+  "quote_no": "TDU34354",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537030",
+      "productname": "Brisbane Airport to Brisbane Hotel  - 6 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": "Driver Assistance Included"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102537038",
+      "productname": "Brisbane Airport to Surfers Paradise (8 HRS INC) -   6 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": "Brisbane City Tour and Day Trip to Surfers Paradise Beach"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102544955",
+      "productname": "Brisbane Hotel to Mirimar Cruise Terminal return -  6 seater van",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": "Driver Assistance Included"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100173249",
+      "productname": "Mirimar Cruise - Koala Cruise - Return River cruise to Lone Pine Sanctuary - ENTRY INCLUDED",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": "Checkin Time - 08:30 AM\r\nDeparture Time - 09:00 AM \r\nCheckin Location - Cultural Centre Pontoon\r\n\r\nNo Tranfers - Kindly make your own way !!!\r\n\r\nPlease be waiting at the Checkin Location 10 mins prior your Checkin Time !!"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537031",
+      "productname": "Brisbane Hotel to Brisbane Airport - 6 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": "Driver Assistance Included"
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Ibis Styles Brisbane Elizabeth Street",
+      "city": "Brisbane",
+      "checkin": "2025-12-27",
+      "checkout": "2025-12-30",
+      "source": "Self-Booked"
+    }
+  ]
+}

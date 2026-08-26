@@ -1,0 +1,60 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Melbourne": "1"
+    },
+    {
+      "Sydney": "1"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "1"
+    },
+    {
+      "Victoria": "1"
+    }
+  ],
+  "quote_no": "TDU32539",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536827",
+      "productname": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Route: Hotel to Gentari Office – 12/08/2025 (Sydney) – 5 pax\r\n\r\nPick up time: 7:30 AM\r\nPick up location: Sydney Harbour Marriott Hotel\r\nDrop off location: Gentari Solar Australia Pty Ltd\r\nDrop off address: 201/39 E Esplanade, Manly NSW 2095, Australia"
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47542611",
+      "productname": "Surcharge",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": "Transfer calculations:\r\n\r\n12/Aug: $155\r\n14/Aug: $135\r\n14/Aug: $110\r\n\r\nTotal: $400"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536781",
+      "productname": "Melbourne Airport to Melbourne City Hotel VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Route: Airport to Meeting Venue – 14/08/2025 (Melbourne) – 5 pax\r\n  • Flight details - TBA\r\n\r\nPick up location: Sydney International Airport\r\nDrop off location: Meeting Venue\r\nDrop off address: Pacific Blue L 13 700 Collins Street, Docklands, Victoria 3008\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536782",
+      "productname": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Route: Meeting Venue to Hotel – 14/08/2025 (Melbourne) – 5 pax\r\n  • Pick up time - TBA\r\n\r\nPick up location: Meeting Venue\r\nPick up address: Pacific Blue L 13 700 Collins Street, Docklands, Victoria 3008\r\nDrop off location: The Westin Melbourne Hotel"
+    }
+  ],
+  "hotels": []
+}

@@ -1,0 +1,131 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Auckland": "2"
+    },
+    {
+      "Napier": "1"
+    },
+    {
+      "Rotorua": "2"
+    },
+    {
+      "Wellington": "1"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "2"
+    },
+    {
+      "Bay of Plenty": "2"
+    },
+    {
+      "Hawke's Bay": "1"
+    },
+    {
+      "Wellington": "1"
+    }
+  ],
+  "quote_no": "TDU35177",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547776",
+      "productname": "Auckland Airport to Auckland city - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "102547908",
+      "productname": "Auckland To Rotorua via Waitomo (one way)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "47545346",
+      "productname": "Rotorua  to Napier SIC - One way",
+      "city": "Rotorua",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "102548097",
+      "productname": "Napier to Wellington SIC - One way",
+      "city": "Napier",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102546254",
+      "productname": "Private Transfer",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-05-05",
+      "checkout": "2026-05-06",
+      "category": "Hotel",
+      "productid": "100761500",
+      "productname": "VR Queen Street Hotel & Suites with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-05-06",
+      "checkout": "2026-05-08",
+      "category": "Hotel",
+      "productid": "100813351",
+      "productname": "Distinction Rotorua Hotel & Conference Centre with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-05-08",
+      "checkout": "2026-05-10",
+      "category": "Hotel",
+      "productid": "100727979",
+      "productname": "Scenic Hotel Te Pania Napier with breakfast",
+      "city": "Napier",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-05-10",
+      "checkout": "2026-05-11",
+      "category": "Hotel",
+      "productid": "100729440",
+      "productname": "Novotel Wellington with Breakfast",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

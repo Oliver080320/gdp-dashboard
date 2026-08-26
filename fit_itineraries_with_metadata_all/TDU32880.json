@@ -1,0 +1,116 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Franz Josef": "1"
+    },
+    {
+      "Mount Cook": "1"
+    },
+    {
+      "Paihia": "1"
+    },
+    {
+      "Rotorua": "1"
+    },
+    {
+      "Wanaka": "1"
+    }
+  ],
+  "states": [
+    {
+      "Bay of Plenty": "1"
+    },
+    {
+      "Canterbury": "1"
+    },
+    {
+      "Northland": "1"
+    },
+    {
+      "Otago": "1"
+    },
+    {
+      "West Coast": "1"
+    }
+  ],
+  "quote_no": "TDU32880",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "47542936",
+      "productname": "Waitangi treaty grounds",
+      "city": "Paihia",
+      "source": "Customised",
+      "comment": "The Waitangi Treaty Grounds, located in the Bay of Islands, New Zealand, is a historic site where the Treaty of Waitangi was signed in 1840 between the British Crown and Māori chiefs. It is considered the founding document of New Zealand, establishing a partnership between the two parties. The grounds feature the Treaty House, a carved Māori meeting house, and the iconic flagstaff. Visitors can learn about New Zealand’s history through guided tours, cultural performances, and interactive exhibits, making it a significant and educational destination for understanding the nation’s heritage."
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101433452",
+      "productname": "Hobbiton Movie Set Tour - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "47542939",
+      "productname": "Big Star Gazing - Under the Stars- Admission Ticket",
+      "city": "Mount Cook",
+      "source": "Customised",
+      "comment": "Big Star Gazing at the Hermitage Hotel offers an incredible opportunity to explore the night sky from one of New Zealand's most renowned stargazing locations. Situated in Aoraki / Mount Cook National Park, the hotel provides access to some of the clearest and darkest skies in the Southern Hemisphere. With the guidance of expert astronomers, guests can observe distant galaxies, constellations, and planets through high-powered telescopes. It's a breathtaking experience that combines stunning natural beauty with a deep dive into the wonders of the universe, making it a must-do activity for any stargazing enthusiast."
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "47542937",
+      "productname": "GLACIER EXPLORER  - Mount Cook",
+      "city": "Mount Cook",
+      "source": "Customised",
+      "comment": "The Glacier Explorer experience at Mount Cook takes you on an unforgettable adventure to the Tasman Glacier, New Zealand’s longest glacier. This guided tour allows you to explore the glacier's stunning ice formations, deep crevasses, and towering icebergs up close, with the help of specialized vehicles designed for glacier terrain. Guests can marvel at the raw beauty of the glacier landscape, learn about the area's geological history, and even take short walks on the ice. It’s an exhilarating way to connect with the rugged beauty of the Southern Alps and witness one of the most spectacular natural environments in New Zealand."
+    },
+    {
+      "day": "16",
+      "category": "Attraction",
+      "productid": "100734833",
+      "productname": "Puzzling World | Entry Tickets - illusion Room+ The Great Maze",
+      "city": "Wanaka",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "16",
+      "category": "Attraction",
+      "productid": "47542938",
+      "productname": "Lavender Farm Experience Ticket",
+      "city": "Wanaka",
+      "source": "Customised",
+      "comment": "The Wanaka Lavender Farm offers a peaceful and aromatic escape in the heart of New Zealand’s Southern Alps. Visitors can stroll through fields of vibrant lavender, enjoy stunning views of the surrounding mountains, and experience the calming atmosphere of the farm. In addition to the lavender fields, the farm features a café serving lavender-infused treats, a gift shop with local products, and a chance to learn about the farm's sustainable practices. It’s a perfect spot for a relaxing day out, combining nature, beauty, and a little touch of lavender magic."
+    },
+    {
+      "day": "18",
+      "category": "Attraction",
+      "productid": "101751500",
+      "productname": "Single Quad Bike -",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-11-06",
+      "checkout": "2025-11-08",
+      "category": "Hotel",
+      "productid": "101206495",
+      "productname": "Aoraki Court Motel | Executive Spa Studio - with Breakfast",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

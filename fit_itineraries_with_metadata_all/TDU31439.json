@@ -1,0 +1,74 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Gold Coast": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "4"
+    }
+  ],
+  "quote_no": "TDU31439",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100099572",
+      "productname": "Private Transfer from Gold Coast Airport to Gold Coast Hotel - Minibus (Upto 11 Pax)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "100099574",
+      "productname": "Private Return Transfer from Gold Coast Hotel to Movie World - Minibus (Upto 11 Pax)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100019145",
+      "productname": "Best of Both Worlds Packages (Movie + Sea World)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "100099582",
+      "productname": "Private Return Transfer from Gold Coast Hotel to Sea World (Upto 7-11 PAX )",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "100418528",
+      "productname": "Private Transfer from Gold Coast Hotel to Gold Coast Airport - Minibus (Upto 11 Pax)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-05-09",
+      "checkout": "2025-05-12",
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    }
+  ]
+}

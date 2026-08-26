@@ -1,0 +1,177 @@
+{
+  "days": "11",
+  "citys": [
+    {
+      "Auckland": "2"
+    },
+    {
+      "Kaikoura": "1"
+    },
+    {
+      "Lake Tekapo": "1"
+    },
+    {
+      "Mount Cook": "1"
+    },
+    {
+      "Queenstown": "4"
+    },
+    {
+      "Rotorua": "2"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "4"
+    },
+    {
+      "Canterbury": "3"
+    },
+    {
+      "Auckland": "2"
+    },
+    {
+      "Bay of Plenty": "2"
+    }
+  ],
+  "quote_no": "TDU36099",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47546088",
+      "productname": "Car Hire - Auckland",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "Intermediate SUV 2WD (Group I) IFAR\r\n(I) Mitsubishi Outlander or similar\r\n\r\nPick-up Location  (City, State, Airport Code or US Zip Code)\r\nAuckland Airport\r\nPickup Date & Time:\r\n23/07/2026  \r\n09:00\r\n\r\nReturn Location  (City, State, Airport Code or US Zip Code)\r\nRotorua Airport \r\nReturn Date & Time:\r\n27/07/2026  \r\n09:00\r\n\r\nIncluded\r\nLocation Fee\r\nTotal Sales Tax\r\nMaximum Damage Waiver\r\nDrop fee\r\nUnlimited Kilometers Included"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102548488",
+      "productname": "SKYWALK",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101433452",
+      "productname": "Hobbiton Movie Set Tour - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101780824",
+      "productname": "Redwood - Nightlights (Fast Pass)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100898542",
+      "productname": "Thermal Park & Lady Knox Geyser - Wai O Tapu - (Ticket)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102533633",
+      "productname": "Secret Spot - Hot Tub",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "101328850",
+      "productname": "Te Pō combo (Guided experience + Indigenous Evening Experience Guided Tour + Haka Dance + Hangi Dinner)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "47546089",
+      "productname": "Car Hire - Queenstown ",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": "Intermediate SUV 2WD (Group I) IFAR\r\n(I) Mitsubishi Outlander or similar \r\n\r\nPick-up Location  (City, State, Airport Code or US Zip Code)\r\nQueenstown Airport\r\nPickup Date & Time:\r\n27/07/2026  \r\n09:00\r\n\r\nReturn Location  (City, State, Airport Code or US Zip Code)\r\nChristchurch Airport \r\nReturn Date & Time:\r\n06/08/2026  \r\n09:00\r\n\r\nIncluded\r\nLocation Fee\r\nTotal Sales Tax\r\nMaximum Damage Waiver\r\nUnlimited Kilometers Included"
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102548123",
+      "productname": "Milford Sound Nature Cruise with Picnic lunch (no transfer)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "102544648",
+      "productname": "Hydro Attack Individual Shark Ride",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100866439",
+      "productname": "Tasman Glacier Heli hike - Mount cook",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "102544708",
+      "productname": "Summit Experience (English)",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Attraction",
+      "productid": "100878123",
+      "productname": "Whale Watch Kaikoura - captains cabins",
+      "city": "Kaikoura",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

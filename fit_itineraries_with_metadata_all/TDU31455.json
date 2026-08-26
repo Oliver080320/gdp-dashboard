@@ -1,0 +1,90 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Gold Coast": "6"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "6"
+    }
+  ],
+  "quote_no": "TDU31455",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100004250",
+      "productname": "Private Transfer from Brisbane Airport to Gold Coast Hotel (Upto 8-13 PAX )",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101243453",
+      "productname": "All Park 5 Days (Movie World, Sea World, Wet n Wild + Paradise Country)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "100099582",
+      "productname": "Private Return Transfer from Gold Coast Hotel to Sea World (Upto 7-11 PAX )",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "100099574",
+      "productname": "Private Return Transfer from Gold Coast Hotel to Movie World - Minibus (Upto 11 Pax)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537044",
+      "productname": "Surfers Paradise Hotel to Movie world (RETURN) - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Wet n Wild transfer"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "100099580",
+      "productname": "Private Return Transfer from Gold Coast Hotel to Dreamworld (Upto 11 PAX)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100004287",
+      "productname": "Dreamworld Admission | Dreamworld 1 Day Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102537040",
+      "productname": " Surfers Paradise Hotel to Gold coast Airport - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

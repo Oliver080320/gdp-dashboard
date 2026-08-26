@@ -1,0 +1,135 @@
+{
+  "days": "8",
+  "citys": [
+    {
+      "Hobart": "5"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Tasmania": "5"
+    },
+    {
+      "New South Wales": "4"
+    }
+  ],
+  "quote_no": "TDU32134",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47541607",
+      "productname": "Airport to hotel transfer - Sedan ",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100172066",
+      "productname": "Tours Tasmania - Wineglass Bay & Freycinet National Park",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100172067",
+      "productname": "Tours Tasmania - Port Arthur, Richmond & Tasman Peninsula",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "47541680",
+      "productname": "Tasmanian Devils",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": "Tour Duration - 05 Hrs\r\nDeparts at 1.10pm\r\nReturns by 5.00/5.30pm \r\n\r\nHighlights \r\nShort coach orientation tour of Richmond\r\nFree time to explore the historic village of Richmond\r\nExplore Richmond, the bridge, gaol and convict-built homes & cottages.\r\nVisit shops, galleries & restaurants\r\nApproximately one hour free time to enjoy the village at your own pace.\r\nGuided tour and close-up encounters at Bonorong Wildlife Sanctuary\r\nGet to know a Tasmanian Devil\r\nHand feed the roaming Kangaroos\r\nApproximately one hour to stroll around the Sanctuary\r\n\r\nInclusions\r\n\r\nComplimentary hotel pickup and drop on request\r\nLive commentary\r\nBus tour to Richmond\r\nOrientation tour of Richmond Village\r\nDiscount coupons\r\nBonorong Wildlife Sanctuary entry fee\r\n\r\n"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "47541608",
+      "productname": "Hotel to Airport transfers ",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "102537105",
+      "productname": "Blue Mountain Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102536983",
+      "productname": "AEA - AM Panoramic Sydney Sights (A115 / AHDSS)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-10-07",
+      "checkout": "2025-10-12",
+      "category": "Hotel",
+      "productid": "100679280",
+      "productname": "Hotel Grand Chancellor Hobart with Breakfast",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-10-12",
+      "checkout": "2025-10-15",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

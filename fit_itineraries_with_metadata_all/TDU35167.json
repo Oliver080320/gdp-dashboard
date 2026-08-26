@@ -1,0 +1,124 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Auckland": "2"
+    },
+    {
+      "Christchurch": "1"
+    },
+    {
+      "Queenstown": "3"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "3"
+    },
+    {
+      "Auckland": "2"
+    },
+    {
+      "Western Australia": "1"
+    }
+  ],
+  "quote_no": "TDU35167",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47545335",
+      "productname": "Car Hire - Queenstown",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": "Fullsize Van 8 Seat (Group K) FVAR\r\n(K) Kia Carnival or similar\r\n\r\nPick-up Location  (City, State, Airport Code or US Zip Code)\r\nQueenstown Airport\r\nPickup Date & Time:\r\n03/06/2026  \r\n09:00\r\n\r\nReturn Location  (City, State, Airport Code or US Zip Code)\r\nChristchurch Airport \r\nReturn Date & Time:\r\n08/06/2026  \r\n09:00\r\n\r\nIncluded\r\nLocation Fee\r\nTotal Sales Tax\r\nMaximum Damage Waiver\r\nUnlimited Kilometers Included"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102536532",
+      "productname": "60 MINUTE JET BOAT RIDE",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "101814423",
+      "productname": "Gem of the Sound cruise + Picnic Lunch (No transfers)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "47545336",
+      "productname": "Car Hire - Auckland ",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "Fullsize Van 8 Seat (Group K) FVAR\r\n(K) Kia Carnival or similar\r\n\r\nPick-up Location  (City, State, Airport Code or US Zip Code)\r\nAuckland Airport\r\nPickup Date & Time:\r\n08/06/2026  \r\n09:00\r\n \r\nReturn Date & Time:\r\n10/06/2026  \r\n09:00\r\n\r\nIncluded\r\nLocation Fee\r\nTotal Sales Tax\r\nMaximum Damage Waiver\r\nUnlimited Kilometers Included"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-06-03",
+      "checkout": "2026-06-06",
+      "category": "Hotel",
+      "productid": "100867482",
+      "productname": "Heritage Queenstown with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-06-06",
+      "checkout": "2026-06-08",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-06-08",
+      "checkout": "2026-06-10",
+      "category": "Hotel",
+      "productid": "100761500",
+      "productname": "VR Queen Street Hotel & Suites with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

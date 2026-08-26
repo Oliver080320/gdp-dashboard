@@ -1,0 +1,122 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Gold Coast": "5"
+    },
+    {
+      "Tangalooma Island": "1"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "6"
+    }
+  ],
+  "quote_no": "TDU35222",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537039",
+      "productname": "Gold coast Airport to Surfers Paradise Hotel - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102537043",
+      "productname": "Surfers Paradise Hotel to Seaworld (RETURN) - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100092625",
+      "productname": "Sea World Admission (Ticket)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102537057",
+      "productname": "Holt Street Wharf to Surfers Paradise 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Surfers Paradise to Holt Street Wharf Transfer"
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "102547992",
+      "productname": "Return BOAT TRANSFERS - Brisbane to Tangalooma / Tangalooma to Brisbane",
+      "city": "Tangalooma Island",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100739694",
+      "productname": "DESERT SAFARI DAY CRUISE",
+      "city": "Tangalooma Island",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102537057",
+      "productname": "Holt Street Wharf to Surfers Paradise 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537046",
+      "productname": "Surfers Paradise Hotel to Dreamworld (RETURN) - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100734897",
+      "productname": "2 Day Combo : Dreamworld + Skypoint",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102537040",
+      "productname": " Surfers Paradise Hotel to Gold coast Airport - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-04-05",
+      "checkout": "2026-04-09",
+      "category": "Hotel",
+      "productid": "100377457",
+      "productname": "Voco Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Noosa": "3"
+    },
+    {
+      "Sydney": "2"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "4"
+    },
+    {
+      "Queensland": "3"
+    },
+    {
+      "New South Wales": "2"
+    }
+  ],
+  "quote_no": "TDU35357",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47545534",
+      "productname": "Private vehicle on Disposal for 10 Hrs",
+      "city": "Noosa",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "47545488",
+      "productname": "Australia Zoo - Admission Ticket ",
+      "city": "Noosa",
+      "source": "Customised",
+      "comment": "Conservation shows throughout the day \r\nSplash Park Access\r\nMultiple children’s play areas including jumping pillow"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47545535",
+      "productname": "Private vehicle on Disposal for 10 Hrs",
+      "city": "Noosa",
+      "source": "Customised",
+      "comment": "Mary Cairncross Rainforest Discovery Centre - No Admission Incl."
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47545489",
+      "productname": "Private Transfer from Noosa to Brisbane Airport",
+      "city": "Noosa",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536802",
+      "productname": "Vehicle for 8 hours for Melbourne City tour Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100004392",
+      "productname": "MCG Tour only",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536806",
+      "productname": "Vehicle for 12 hours to Great Ocean Road Minibus ( Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536807",
+      "productname": "Vehicle for 8 hours to Yarra Valley Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Private Transfer from Melbourne to Yarra Valley"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "102200418",
+      "productname": "Rochford Wines - Lunch",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536807",
+      "productname": "Vehicle for 8 hours to Yarra Valley Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Privae Transfer from Yarra Valley to Melbourne Airport"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536834",
+      "productname": "Minibus (up to 11 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536840",
+      "productname": "Minibus (up to 11 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100004190",
+      "productname": "Oz Jet Boating Sydney Thrill Ride- 30 Mins Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

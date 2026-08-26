@@ -1,0 +1,71 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Melbourne": "2"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU33022",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536781",
+      "productname": "Melbourne Airport to Melbourne City Hotel VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536781",
+      "productname": "Melbourne Airport to Melbourne City Hotel VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102536556",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Flora Indian Restaurant\r\n\r\nMenu: 02 Veg & 01 Non-Veg, Dal, Rice, Indian Bread, Salad, Papad, Pickle, 01 Sweet.\r\nAddress: 238 Flinders St, Melbourne VIC 3000, Australia\r\nPhone: +61 3 9663 1212\r\n\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536722",
+      "productname": "Great Ocean Road Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pickup Time - 07:30 AM \r\nPickup Location - The Victoria Hotel \r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!!\r\n-------------------------------------------------\r\n***Tours Highlights***\r\n- Enjoy a complimentary morning tea at a beachside location on Victoria’s Surf Coast\r\n- Scenic journey – with photo stops – along the spectacular Great Ocean Road\r\n- See koalas in their natural habitat in the eucalyptus forests of the Kennett River township\r\n- Lunch break (own expense) in the charming coastal township of Apollo Bay\r\n- Guided walk through the Otway Ranges ancient cool temperate rainforest\r\n- View the iconic Twelve Apostles in the Port Campbell National Park\r\n- Visit Loch Ard Gorge & hear the story of the tragic shipwreck of 1878\r\n- View the collapsed Island Archway & the Razorback\r\n- Descend to beach level at Gibsons Steps to view 2 awesome limestone stacks\r\n----------------------------------------------------\r\nIncluded :\r\nFriendly, informative driver/guide\r\nWell-maintained, high-quality vehicles\r\nMorning tea at a beachside location\r\nAll transfers in air-conditioned comfort\r\nAll entry fees and taxes\r\nAccess to our free translation app\r\nFree onboard Wi-Fi\r\n------------------------------------------------------\r\nWhat to bring :\r\nDress appropriately for all weather conditions\r\nSnacks and a refillable water bottle\r\nWarm weather: sunscreen and a hat\r\nWinter: warm clothes and layers as coastal winds can make conditions quite cold\r\nSwimming costume if you want to take a dip\r\n------------------------------------------------------\r\nTour Duration - 10 - 12 Hours\r\n\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "102536556",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Flora Indian Restaurant\r\n\r\nMenu: 02 Veg & 01 Non-Veg, Dal, Rice, Indian Bread, Salad, Papad, Pickle, 01 Sweet.\r\nAddress: 238 Flinders St, Melbourne VIC 3000, Australia\r\nPhone: +61 3 9663 1212\r\n"
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "The Victoria Hotel ",
+      "city": "Melbourne",
+      "checkin": "2025-09-09",
+      "checkout": "2025-09-12",
+      "source": "Self-Booked"
+    }
+  ]
+}

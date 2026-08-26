@@ -1,0 +1,72 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Cairns": "5"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "5"
+    }
+  ],
+  "quote_no": "TDU31192",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100096957",
+      "productname": "SIC - Cairns Airport to Cairns Hotel",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "102537180",
+      "productname": "Giant Swing",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "101433313",
+      "productname": "Reef Magic - Outer Great Barrier Reef Day Cruise with Transfers - EX CAIRNS CITY",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100173085",
+      "productname": "STAR or 414 - Skyrail & Train ex. Cairns Only (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100096865",
+      "productname": "TCT or 488 - Cape Tribulation & Daintree Wilderness ex. Cairns / Beaches / Port Douglas - [SIC]",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "SIC",
+      "productid": "100096960",
+      "productname": "SIC - Cairns Hotel to Cairns Airport",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

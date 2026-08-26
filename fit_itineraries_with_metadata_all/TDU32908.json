@@ -1,0 +1,102 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Christchurch": "1"
+    },
+    {
+      "Franz Josef": "1"
+    },
+    {
+      "Greymouth": "1"
+    },
+    {
+      "Kaikoura": "1"
+    },
+    {
+      "Queenstown": "1"
+    }
+  ],
+  "states": [
+    {
+      "West Coast": "2"
+    },
+    {
+      "Canterbury": "1"
+    },
+    {
+      "Otago": "1"
+    },
+    {
+      "Western Australia": "1"
+    }
+  ],
+  "quote_no": "TDU32908",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102536533",
+      "productname": "Tram & Gondola combo",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100797379",
+      "productname": "Whale Watch Kaikoura - Ocean Cabin",
+      "city": "Kaikoura",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "102548123",
+      "productname": "Milford Sound Nature Cruise with Picnic lunch (no transfer)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "102547762",
+      "productname": "Gondola & Lunch",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100898367",
+      "productname": "Gibbston Valley Winery Tour - Self  Drive",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101385293",
+      "productname": "HLF5- Neve Discoverer",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100735725",
+      "productname": "Kiwirailways - TranzAlpine Train Ticket : Scenic Train Greymouth - Christchurch",
+      "city": "Greymouth",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

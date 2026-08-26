@@ -1,0 +1,204 @@
+{
+  "days": "10",
+  "citys": [
+    {
+      "Cairns": "4"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Port Douglas": "1"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "5"
+    },
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU34115",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536818",
+      "productname": "SUV (up to 3 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "100794887",
+      "productname": "Car Hire - Sydney",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Code ACRISS : IDAR\r\nClass : intermediate,4 doors,auto,a/c\r\nExample : mazda 3\r\n\r\nStation information\r\n\r\nPick-Up :\r\n19/06/2026 - 09:00\r\n\r\nSYDNEY CITY\r\nPULLMAN HOTEL / 26-36 COLLEGE ST\r\n2010 SYDNEY,Australia\r\nContact: +61 (02) 82559050\r\nEmail: scott.birchall@europcar.com\r\n08:00 - 17:00\r\n\r\nReturn :\r\n20/06/2026 - 12:00\r\n\r\nSYDNEY CITY\r\nPULLMAN HOTEL / 26-36 COLLEGE ST\r\n2010 SYDNEY,Australia\r\nContact: +61 (02) 82559050\r\nEmail: scott.birchall@europcar.com\r\n08:00 - 17:00\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 21 years old to rent selected vehicle\r\nTax 10.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\nPremium protection package\r\nWindscreen, lights and tyres cover\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 61.48 AUD for rental\r\nRoad Side Assistance 24.60 AUD for rental\r\ninsurance.PREMPLUS 152.47 AUD for rental"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536816",
+      "productname": "Sedan (up to 2 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536819",
+      "productname": "SUV (up to 3 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102549515",
+      "productname": "Cairns Airport to Port Douglas Hotel - SEDAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102549516",
+      "productname": "Port Douglas Hotel to Cairns Airport - SEDAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Port Douglas Hotel to Outer reef Cruise"
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "101872128",
+      "productname": "QUICKSILVER OUTER REEF CRUISE",
+      "city": "Port Douglas",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102549516",
+      "productname": "Port Douglas Hotel to Cairns Airport - SEDAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Outer reef Cruise to Port Douglas Hotel"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102549523",
+      "productname": "Cairns City to Port Douglas Hotel - SEDAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Port Douglas to Cairns"
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102549504",
+      "productname": "Cairns Hotel to Cairns Airport - SEDAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536767",
+      "productname": "Melbourne Airport to Melbourne City Hotel SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102171278",
+      "productname": "Car Hire - Melbourne",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Code ACRISS : CFAR\r\nClass : compact , suv , automatic\r\nExample : mazda cx3\r\n\r\nStation information\r\n\r\nPick-Up :\r\n27/06/2026 - 09:00\r\n\r\nMELBOURNE CITY\r\n89 FRANKLIN STREET\r\n3000 MELBOURNE,Australia\r\nContact: +61 (03) 86330000\r\n08:00 - 17:00\r\n\r\nReturn :\r\n29/06/2026 - 17:00\r\n\r\nMELBOURNE CITY\r\n89 FRANKLIN STREET\r\n3000 MELBOURNE,Australia\r\nContact: +61 (03) 86330000\r\n08:00 - 17:00\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 21 years old to rent selected vehicle\r\nTax 10.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\nPremium protection package\r\nWindscreen, lights and tyres cover\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 92.22 AUD for rental\r\nRoad Side Assistance 35.05 AUD for rental\r\ninsurance.PREMPLUS 217.26 AUD for rental"
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "102543351",
+      "productname": "MCG Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102536768",
+      "productname": "Melbourne City Hotel to Melbourne Airport SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Check out and proceed to Melbourne Airport on Private transfers"
+    }
+  ],
+  "hotels": []
+}

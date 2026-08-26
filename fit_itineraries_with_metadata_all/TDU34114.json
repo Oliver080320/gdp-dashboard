@@ -1,0 +1,47 @@
+{
+  "days": "1",
+  "citys": [
+    {
+      "Melbourne": "1"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "1"
+    }
+  ],
+  "quote_no": "TDU34114",
+  "quotestage": "PRE QA - pending",
+  "products": [
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "102543350",
+      "productname": "MCG Tour and Australian Sports Museum entry",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Time Slot - 12:30 PM\r\n\r\nAddress: Brunton Ave, Richmond VIC 3002, Australia (gate 3 of Melbourne Cricket Ground)"
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Approx Penguin Arrival - 08:00 PM - 08:15 PM\r\n\r\nAddress: 1019 Ventnor Rd, Summerlands VIC 3922, Australia"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-12-19",
+      "checkout": "2025-12-21",
+      "category": "Hotel",
+      "productid": "102537409",
+      "productname": "Marriot Melbourne Hotel with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    }
+  ]
+}

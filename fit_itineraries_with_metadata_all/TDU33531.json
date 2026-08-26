@@ -1,0 +1,154 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Byron Bay": "1"
+    },
+    {
+      "Gold Coast": "2"
+    },
+    {
+      "Melbourne": "2"
+    },
+    {
+      "Sydney": "5"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "6"
+    },
+    {
+      "Queensland": "2"
+    },
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU33531",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "102537229",
+      "productname": "Sydney Harbour Heli Flight - Shared 1+ pax",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "This is shared helicopter \r\n\r\nPickup From Hotel or Neareast Location is included "
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102537194",
+      "productname": "Captain cook - Taronga Zoo Express",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Fantasea Cruising"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536835",
+      "productname": "Minibus (up to 11 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536795",
+      "productname": "Melbourne Airport to Melbourne City Hotel Minibus(Up to 11 pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "101774262",
+      "productname": "Melbourne Skydeck - Ultimate Skydeck (General Admission + VR Theatre + Edge + Digital Photo + $5 Bar Voucher)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536796",
+      "productname": "Melbourne City Hotel to Melbourne International Airport Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "47543485",
+      "productname": "Byron Bay Airport to Surfer paradise Hotel (Upto 11 PAX)",
+      "city": "Byron Bay",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "101243453",
+      "productname": "All Park 5 Days (Movie World, Sea World, Wet n Wild + Paradise Country)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "21st OCtober, 2025\r\nMovie World \r\nOpening Hours - 10:00 AM - 05:00 PM\r\nAddress: Entertainment Rd, Oxenford QLD 4210, Australia\r\n\r\nENTERTAINMENT SCHEDULE:\r\n10:35 AM - Somewhere Over The Rainbow (Dorothy) at Main Street\r\n10:45 AM - Looney Tunes Dance Party at Main Street\r\n11:00 AM - Hollywood Stunt Driver 2 at Hollywood Stunt Driver 2 Arena\r\n11:55 AM - Shall We Dance at Main Street\r\n12:40 PM - The Good Citizens Awards at Main Street\r\n12:50 PM - Marilyn Live at Main Street at Main Street\r\n02:00 PM - Hollywood Stunt Driver 2 at Hollywood Stunt Driver 2 Arena\r\n02:50 PM - Wonder Woman Show at Main Street\r\n03:30 PM - Star Parade at Main Street\r\n-----------------------------------------------------------\r\n22nd October, 2025\r\nSea World \r\nOpening Hours - 10:00 AM - 05:00 PM\r\nAddress: Seaworld Dr, Main Beach QLD 4217, Australia\r\n\r\nENTERTAINMENT SCHEDULE:\r\n10:20 AM & 02:30 PM - Seal Guardians Presentation at Seal Stadium\r\n11:30 AM & 03:30 PM - Affinity Dolphin Presentation at Dolphin Beach Stadium\r\n10:45 AM & 03:00 PM - Little Penguin Educational Talk at Penguin Point\r\n01:15 PM & 04:15 PM - Thunder Lake Stunt Show at Sea World Lake\r\n12:00 PM - Turtle Power Live Show! at Nickelodeon Stage\r\n----------------------------------------------------------\r\n23rd October, 2025\r\nWet N Wild\r\nOpening Hours - 10:00 AM - 05:00 PM\r\nAddress: Pacific Mwy, Oxenford QLD 4210, Australia\r\n-----------------------------------------------------------\r\n24th October, 2025\r\nParadise Country\r\nOpening Hours - 10:00 AM - 03:00 PM\r\nAddress: Production Dr, Oxenford QLD 4210, Australia\r\n\r\nPlease Note: Show schedules subject to change, delay or cancellation without notice due to inclement weather, maintenance or other operational requirements. Shows start when venues are full or performance begins.\r\n\r\nEntry will be provided on showing the voucher. Please carry a print of the voucher - Voucher has been issued as a separate document\r\n\r\nNO TRANSFERS - KINDLY MAKE YOUR OWN WAY !!!\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102537040",
+      "productname": " Surfers Paradise Hotel to Gold coast Airport - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102536834",
+      "productname": "Minibus (up to 11 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102536835",
+      "productname": "Minibus (up to 11 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Pullman Sydney Hyde Park",
+      "city": "Sydney",
+      "checkin": "2025-10-12",
+      "checkout": "2025-10-17",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": " Meriton Suites Surfers Paradise",
+      "city": "Gold Coast",
+      "checkin": "2025-10-20",
+      "checkout": "2025-10-22",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Sheraton Grand Mirage Resort",
+      "city": "Gold Coast",
+      "checkin": "2025-10-22",
+      "checkout": "2025-10-25",
+      "source": "Self-Booked"
+    }
+  ]
+}

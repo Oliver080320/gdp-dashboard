@@ -1,0 +1,292 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Airlie Beach": "2"
+    },
+    {
+      "Cairns": "4"
+    },
+    {
+      "Melbourne": "3"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "6"
+    },
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "3"
+    }
+  ],
+  "quote_no": "TDU34977",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536810",
+      "productname": "Sedan (up to 2 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102537190",
+      "productname": "Captain cook - Hop On Hop Off Harbour Explorer 1-Day Pass + Taronga Zoo Entry",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "100794887",
+      "productname": "Car Hire - Sydney",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Code ACRISS : IFAR\r\nClass : intermediate , 2wd automatic\r\nExample : hyundai kona\r\n\r\nStation information\r\n\r\nPick-Up :\r\n05/04/2026 - 09:00\r\n\r\nSYDNEY CITY\r\nPULLMAN HOTEL / 26-36 COLLEGE ST\r\n2010 SYDNEY,Australia\r\nContact: +61 (02) 82559050\r\nEmail: scott.birchall@europcar.com\r\n08:00 - 17:00\r\n\r\nReturn :\r\n06/04/2026 - 18:00\r\n\r\nSYDNEY AIRPORT\r\nALL TERMINAL BUILDINGS\r\n2020 SYDNEY,Australia\r\nContact: +61 (02) 92079400\r\n06:00 - 23:00\r\n\r\nIncluded in the price (2) :\r\n\r\n\r\nTo be paid to the Tour Operator :\r\n\r\nPremium protection package\r\nWindscreen, lights and tyres cover\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nUnlimited mileage\r\n\r\nTo be paid locally upon arrival :\r\n\r\nOne way 50.00 AUD for rental\r\nAdministration fee 1.75 AUD for rental\r\nAirport Surcharge 4.14 AUD for rental\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 61.48 AUD for rental\r\nRoad Side Assistance 24.60 AUD for rental\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536916",
+      "productname": "Exemplar (1-2 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102537361",
+      "productname": "Classic Kuranda Ex Cairns CKB",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "102548197",
+      "productname": "Mission Beach up to 15,000ft tandem skydive with Cairns transfer",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536912",
+      "productname": "Exemplar (1-2 pax) Cairns Airport / City to Hartleys Creek",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100543806",
+      "productname": "Hartley's Crocodile Adventures General  Entry Ticket",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536912",
+      "productname": "Exemplar (1-2 pax) Cairns Airport / City to Hartleys Creek",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "47545123",
+      "productname": "Self Drive Car - Cairns",
+      "city": "Cairns",
+      "source": "Customised",
+      "comment": "Code ACRISS : IFAR\r\nClass : intermediate , 2wd automatic\r\nExample : hyundai kona\r\n\r\nPick-Up :\r\n09/04/2026 - 09:00\r\n\r\nCAIRNS CITY\r\nSHOP 14 / 56-60 ABBOTT ST\r\n4870 CAIRNS,Australia\r\nContact: +61 (07) 40348200\r\nEmail: ecau-cnsc01-ul@europcar.com\r\n08:00 - 16:00\r\n\r\nReturn :\r\n12/04/2026 - 20:00\r\n\r\nCAIRNS AIRPORT\r\nTERMINAL BUILDING\r\n4870 CAIRNS,Australia\r\nContact: +61 (07) 40349088\r\n08:00 - 23:30\r\n\r\nIncluded in the price (2) :\r\n\r\n\r\nTo be paid to the Tour Operator :\r\n\r\nPremium protection package\r\nWindscreen, lights and tyres cover\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nOne way\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\nRoad Side Assistance 45.43 AUD for rental\r\n"
+    },
+    {
+      "day": "12",
+      "category": "Tour",
+      "productid": "102542028",
+      "productname": "The Ultimate Whitehaven Beach & Hill Inlet Experience",
+      "city": "Airlie Beach",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "SIC",
+      "productid": "102497696",
+      "productname": "Airlie Beach Hotels to Whitsunday Coast Airport",
+      "city": "Airlie Beach",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102536760",
+      "productname": "Vehicle for 8 hours for Melbourne City tour Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pick up from Aiport - Hosier Lane + Shrine of Rem + Shopping + Melbourne Skydeck (T) - Drop at the hotel"
+    },
+    {
+      "day": "13",
+      "category": "Attraction",
+      "productid": "100004088",
+      "productname": "Melbourne Skydeck - General Admission (Entry ticket)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Transfers",
+      "productid": "102536759",
+      "productname": "Vehicle for 4 hours for Melbourne City tour Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Visit ACMI (T) + Melbourne Museum (T) + Brighton Beach "
+    },
+    {
+      "day": "15",
+      "category": "Transfers",
+      "productid": "102171278",
+      "productname": "Car Hire - Melbourne",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Code ACRISS : IFAR\r\nClass : intermediate , 2wd automatic\r\nExample : hyundai kona\r\n\r\nStation information\r\n\r\nPick-Up :\r\n15/04/2026 - 09:00\r\n\r\nMELBOURNE CITY\r\n89 FRANKLIN STREET\r\n3000 MELBOURNE,Australia\r\nContact: +61 (03) 86330000\r\n08:00 - 17:00\r\n\r\nReturn :\r\n18/04/2026 - 20:00\r\n\r\nMELBOURNE AIRPORT\r\nTERMINAL BUILDINGS\r\n3045 MELBOURNE,Australia\r\nContact: +61 (03) 92416800\r\n06:00 - 23:59\r\n\r\nIncluded in the price (2) :\r\n\r\n\r\nTo be paid to the Tour Operator :\r\n\r\nPremium protection package\r\nWindscreen, lights and tyres cover\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nOne way\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 122.96 AUD for rental\r\nRoad Side Assistance 46.73 AUD for rental"
+    },
+    {
+      "day": "15",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-04-02",
+      "checkout": "2026-04-06",
+      "category": "Hotel",
+      "productid": "100107267",
+      "productname": "Holiday Inn Potts Point with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-04-06",
+      "checkout": "2026-04-09",
+      "category": "Hotel",
+      "productid": "100123958",
+      "productname": "Pacific Hotel Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-04-09",
+      "checkout": "2026-04-11",
+      "category": "Hotel",
+      "productid": "101121433",
+      "productname": "Oaks Port Douglas Resort  with Breakfast",
+      "city": "Port Douglas",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-04-12",
+      "checkout": "2026-04-14",
+      "category": "Hotel",
+      "productid": "100190714",
+      "productname": "Peppers Airlie Beach with Breakfast",
+      "city": "Airlie Beach",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-04-11",
+      "checkout": "2026-04-12",
+      "category": "Hotel",
+      "productid": "100123958",
+      "productname": "Pacific Hotel Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-04-14",
+      "checkout": "2026-04-18",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

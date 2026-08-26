@@ -1,0 +1,165 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Cairns": "4"
+    },
+    {
+      "Melbourne": "5"
+    },
+    {
+      "Sydney": "5"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "5"
+    },
+    {
+      "Victoria": "5"
+    },
+    {
+      "Queensland": "4"
+    }
+  ],
+  "quote_no": "TDU30695",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100099555",
+      "productname": "Private Transfer from Melbourne Airport to Melbourne CBD Hotel - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100004400",
+      "productname": "Global Ballooning Australia  - Flight Only (Melbourne)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Confirmed #162094 \r\n\r\nMeeting Time - TBA\r\n(Expected meeting time is between 4:30 and 5:15am)\r\n\r\nYour Flight Status will be updated by 6pm the night before your flight. Please ensure you download the Global Ballooning mobile APP, so you can receive the update immediately."
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536728",
+      "productname": "Melbourne City Discovery tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Confirmed #272363200\r\n\r\nPickup Time - 02:15 PM\r\nPickup Location - The corner of Market & Flinders Streets\r\nMelbourne, VIC 3000\r\n\r\nYour Pickup Location is 09 mins (700m) walk from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102536722",
+      "productname": "Great Ocean Road Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Confirmed #272214387\r\n\r\nPickup Time - 07:50 AM \r\nPickup Location - Rendezvous Hotel Melbourne \r\n\r\nYour Pickup Location is 06 mins (450m) walk from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!"
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102536725",
+      "productname": "Phillip Island Penguin Parade Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Confirmed #272214936\r\n\r\nPickup Time - 11:50 AM \r\n\r\nPickup Location -Rendezvous Hotel Melbourne \r\n\r\nYour Pickup Location is 06 mins (450m) walk from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "100099563",
+      "productname": "Private Transfer from Melbourne CBD Hotel to Melbourne Airport - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "100102961",
+      "productname": "Private Transfer from Cairns Airport to Hotel - VAN ( 4 - 7 PAX)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100096423",
+      "productname": "FDBC PAK 4 with Transfers from Cairns - FULL DAY GREEN ISLAND REEF CRUISE (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Date - 15th March, 2025\r\n\r\nConfirmed #30306978\r\n\r\nPickup Time - 08:10 AM \r\nPickup Location - Rydges Esplanade\r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!\r\n\r\n3 x Full Day Green Island departing Cairns 9.00am with Boat Tranfers, Lunch, Semi-Submarine, Choice Glass Bottom Boat or Snorkel Gear"
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "100096833",
+      "productname": "CKBB or 484B - Grand Kuranda  Tour ex Cairns",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Date - 14th March, 2025\r\n\r\nConfirmed #14701375\r\n\r\nPickup Time - 07:40 AM \r\nPickup Location - Rydges Esplanade\r\n\r\nPlease be waiting outside the Hotel  10 mins prior your Pickup Time !!"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "100102963",
+      "productname": "Private Transfer from Cairns Hotel to Airport - VAN ( 4 - 7 PAX)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102286291",
+      "productname": "Private Transfer from Sydney Dom Airport to Sydney CBD Hotel - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "101867299",
+      "productname": "AM Panoramic Sydney Sights (City Tour on SIC)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Confirmed #B066873\r\n\r\nPickup Time - 07:30 (approximately)\r\nPickup Location -Furama Darling Harbour\r\n\r\nPlease be waitingoutside the hotel 10 mins prior your Pickup Time !!"
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "101265963",
+      "productname": "Blue Mountain Experience - Full Day Tour (SIC)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Confirmed #272390940\r\n\r\nPickup Time - 08:00 AM \r\nPickup Location - Furama Darling Harbour \r\n\r\nYour Pickup Location is 08 mins (550m) walk from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!"
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "102004492",
+      "productname": "Sydney Harbor Heli Flight - 20 mins - Private (Min 02 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Confirmed #272392853\r\n\r\nPick up time - 09:00 AM \r\nPick up location - Park Doyal Darling Harbour \r\n \r\nDeparture time - 02:30 PM\r\nArrival Time - 02:50 PM\r\n\r\nYour pickup location is 08 mins 550 m Walk from your hotel\r\n\r\nPlease be waiting at the pick up location 10 mins prior to your pick up time!!!\r\n\r\nReturn Location - Circular Quay\r\n"
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102286289",
+      "productname": "Private Transfer from Sydney CBD Hotel to Sydney Airport - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

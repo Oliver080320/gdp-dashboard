@@ -1,0 +1,44 @@
+{
+  "days": "1",
+  "citys": [
+    {
+      "Whitsundays": "1"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "1"
+    }
+  ],
+  "quote_no": "TDU34388",
+  "quotestage": "Rejected After Confrmation QA pending",
+  "products": [
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "101848059",
+      "productname": "Great Barrier Reef - Full Day",
+      "city": "Whitsundays",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "102537259",
+      "productname": "INTRODUCTORY/RESORT DIVE - FIRST DIVE",
+      "city": "Whitsundays",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Reef View Hotel ",
+      "city": "Hamilton Island",
+      "checkin": "2026-01-09",
+      "checkout": "2026-01-10",
+      "source": "Self-Booked"
+    }
+  ]
+}

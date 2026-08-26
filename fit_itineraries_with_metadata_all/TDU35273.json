@@ -1,0 +1,105 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "4"
+    },
+    {
+      "New South Wales": "3"
+    }
+  ],
+  "quote_no": "TDU35273",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536767",
+      "productname": "Melbourne Airport to Melbourne City Hotel SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536722",
+      "productname": "Great Ocean Road Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102536725",
+      "productname": "Phillip Island Penguin Parade Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102543351",
+      "productname": "MCG Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100004088",
+      "productname": "Melbourne Skydeck - General Admission (Entry ticket)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536768",
+      "productname": "Melbourne City Hotel to Melbourne Airport SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "47545482",
+      "productname": "Jervis Bay Full Day Tour Experience",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": "Itinerary\r\n6:30am Depart Central Railway Station\r\n6:45am Depart Furama Hotel, Harbour Street, Haymarket\r\n8:00am Arrive Stanwell Park (Bald Hill)\r\n8:15am Depart Stanwell Park for Jervis Bay Dolphin Tour, via the M1\r\n10:10am Arrive Jervis Bay - Board vessel for Dolphin Watch Cruise\r\n10:30am Depart on 1 ½ hour Dolphin Watch Tour\r\n12:00pm Return to Jervis Bay Marina\r\n12:15pm Lunch Jervis Bay Wharf Restaurant\r\n1:15pm Depart for the world-famous Berry Donut Van, Queen Street, Berry\r\n2:00pm Arrive Berry Donut Van - enjoy a coffee and a world-famous donut!\r\n2:30pm Depart for the world-famous Kiama Blowhole\r\n3:00pm Arrive Kiama Blowhole\r\n3:30pm Depart Kiama Blowhole for Sydney - Travel via M1 back to Sydney\r\n6:30pm Arrive Central Railway Station\r\n6:45pm Arrive Furama Hotel"
+    },
+    {
+      "day": "9",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

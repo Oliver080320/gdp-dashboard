@@ -1,0 +1,302 @@
+{
+  "days": "13",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Christchurch": "4"
+    },
+    {
+      "Franz Josef": "2"
+    },
+    {
+      "Greymouth": "1"
+    },
+    {
+      "Mount Cook": "1"
+    },
+    {
+      "Queenstown": "3"
+    },
+    {
+      "Rotorua": "2"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "4"
+    },
+    {
+      "Auckland": "3"
+    },
+    {
+      "Otago": "3"
+    },
+    {
+      "West Coast": "3"
+    },
+    {
+      "Bay of Plenty": "2"
+    },
+    {
+      "Canterbury": "2"
+    }
+  ],
+  "quote_no": "TDU36251",
+  "quotestage": "Accepted",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548126",
+      "productname": "Auckland Airport to Auckland CBD Hotel Minibus (11-Seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "102547884",
+      "productname": "BB1 Auckland City Revealed",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100509104",
+      "productname": "GS11HW: Hobbiton & Waitomo Experience (Auckland to Rotorua)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102545611",
+      "productname": "Eco-Thermal Morning Tour",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Confirmation Number: #368730050\n--- --- ---\n\nmeeting_point: Rotorua\ndescription: #*See it all, the ultimate volcanic and geothermal Rotorua Tour.*\n______________\n##Rates\n- **Adult:** NZ$200 per person\n- **Child (age 5-15):** NZ$155 per person\n- **Under Five:** Free of Charge\n______________\n##Times\n7 Days a Week / 8am - 1 pm\n\n________________\n##Duration:\n5 Hours\n\n________________\n##About\n\nLearn about our huge colourful hot springs, erupting geysers and active boiling mud pools, spectacular volcanoes and lush native forest. All on a fully guided 1/2 day tour in Rotorua. These are small group tours no more than 15 people. Medium level of fitness required.\n\nVisit Rotorua’s most natural and popular geothermal parks.\n\n- Wai O Tapu\n- Lady Knox Geyser\n- Waimangu Volcanic Valley\n- Boiling Mud Pools\n\n\nThe tour departs daily 8:00-8:30am and returns 12:30-1:00pm. Pick up from accommodation then drive through forestry and farmland to NZ’s largest boiling mud pool. Your guide will then show you a series of colourful hot springs and volcanic features at Wai-o-tapu. Then see the Lady Knox geyser eruption at 10.15am.\n\nNext a short drive to the Waimangu Volcanic valley where your guide will explain the Mt Tarawera eruption which blew open this spectacular, bush covered, geothermal park, winner of NZ Eco Tourism Award 2001."
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "101328850",
+      "productname": "Te Pō combo (Guided experience + Indigenous Evening Experience Guided Tour + Haka Dance + Hangi Dinner)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102549394",
+      "productname": "ROT AIRPORT -ROT CBD (Van Max 10  Seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548388",
+      "productname": "Christchurch Airport to Christchurch city/Hotel - Sprinter 8 seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100509143",
+      "productname": "GS61 Christchurch To Mount Cook Day Tour: One Way",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "101447176",
+      "productname": "Big Star Gazing - Under the Stars- Admission Ticket",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "102547947",
+      "productname": "GL73 Mount Cook-Queenstown",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "SIC",
+      "productid": "100509237",
+      "productname": "GSZQNWHO Queenstown to Franz Josef",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "101385293",
+      "productname": "HLF5- Neve Discoverer",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "SIC",
+      "productid": "100509231",
+      "productname": "GSWHOGRM Franz Josef to Greymouth",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Attraction",
+      "productid": "100735725",
+      "productname": "Kiwirailways - TranzAlpine Train Ticket : Scenic Train Greymouth - Christchurch",
+      "city": "Greymouth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102548388",
+      "productname": "Christchurch Airport to Christchurch city/Hotel - Sprinter 8 seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Train station to Hotel"
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102548389",
+      "productname": "Christchurch city/Hotel to Christchurch Airport - Sprinter 8-seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-11-18",
+      "checkout": "2026-11-20",
+      "category": "Hotel",
+      "productid": "101439167",
+      "productname": "SkyCity Hotel Auckland with breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "premium room with breakfast"
+    },
+    {
+      "checkin": "2026-11-20",
+      "checkout": "2026-11-22",
+      "category": "Hotel",
+      "productid": "102549208",
+      "productname": "Copthorne Hotel Rotorua with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2026-11-22",
+      "checkout": "2026-11-23",
+      "category": "Hotel",
+      "productid": "102548453",
+      "productname": "Rydge's Latimer Christchurch with breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2026-11-23",
+      "checkout": "2026-11-24",
+      "category": "Hotel",
+      "productid": "101518908",
+      "productname": "The Hermitage Hotel with Breakfast",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2026-11-24",
+      "checkout": "2026-11-27",
+      "category": "Hotel",
+      "productid": "102549216",
+      "productname": "Copthorne Hotel & Resort Queenstown, Lakefront with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-11-27",
+      "checkout": "2026-11-29",
+      "category": "Hotel",
+      "productid": "102548383",
+      "productname": "Legacy Te Waonui Hotel Franz Josef with breakfast",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": "deluxe room with breakfast"
+    },
+    {
+      "checkin": "2026-11-29",
+      "checkout": "2026-11-30",
+      "category": "Hotel",
+      "productid": "102548453",
+      "productname": "Rydge's Latimer Christchurch with breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    }
+  ]
+}

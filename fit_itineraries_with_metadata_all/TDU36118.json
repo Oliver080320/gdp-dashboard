@@ -1,0 +1,36 @@
+{
+  "days": "1",
+  "citys": [
+    {
+      "Melbourne": "1"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "1"
+    }
+  ],
+  "quote_no": "TDU36118",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100004561",
+      "productname": "SEA LIFE Melbourne Aquarium (Valid for one day only)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Address: King St, Melbourne VIC 3000, Australia"
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100004088",
+      "productname": "Melbourne Skydeck - General Admission (Entry ticket)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Opening Hours - 12:00 PM - 07:00 PM\r\n\r\nAddress: 7 Riverside Quay, Southbank VIC 3006, Australia"
+    }
+  ],
+  "hotels": []
+}

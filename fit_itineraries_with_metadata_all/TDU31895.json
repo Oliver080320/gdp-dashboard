@@ -1,0 +1,196 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Canberra": "2"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "4"
+    },
+    {
+      "Canterbury": "2"
+    }
+  ],
+  "quote_no": "TDU31895",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536781",
+      "productname": "Melbourne Airport to Melbourne City Hotel VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "100189739",
+      "productname": "City Tour (08 Hours) - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Melbourne City Highlights:\r\nFederation Square: A public square known for its unique architecture, events, attractions, restaurants, and bars. * **Flinders Street Station:** An iconic Melbourne landmark and a central transportation hub.\r\n\r\nRoyal Botanic Gardens: Explore diverse plant collections and scenic landscapes.\r\n\r\nQueen Victoria Market: A historic market offering a variety of food, clothing, and souvenirs.\r\n\r\nLygon Street: Known for its Italian restaurants and vibrant atmosphere.\r\n\r\nShrine of Remembrance: A war memorial honoring Australians who have served in armed conflicts. \r\n\r\nSouthbank: Offers views of skyscrapers and attractions like Crown Melbourne and the Arts Centre."
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102510947",
+      "productname": "City Tour & Yarra Valley (12 Hours) - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101530152",
+      "productname": "Puffing Billy Railway | Belgrave - Lakeside One way",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102200418",
+      "productname": "Rochford Wines - Lunch",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "102536543",
+      "productname": "Asia/Western/Chinese 2 Course Dinner",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102544979",
+      "productname": "Transfer from Melbourne to Canberra VAN(Up to 6 pax) ",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102547680",
+      "productname": "Vehicle for 8 hours Canberra City Tour VAN (Up to 6 Pax)",
+      "city": "Canberra",
+      "source": "TDU",
+      "comment": "Parliament House: Visit the Australian Parliament and learn about the country's political system. You can often observe parliamentary sessions and explore the building's architecture and gardens.\r\n\r\nAustralian War Memorial: A moving tribute to Australian servicemen and women. It includes a museum, research center, and extensive archives.\r\n\r\nNational Gallery of Australia: Explore a vast collection of Australian and international art.\r\n\r\nNational Museum of Australia: Discover the history and culture of Australia through diverse exhibits.\r\n\r\nQuestacon – National Science and Technology Centre: An interactive science museum perfect for all ages.\r\n\r\nLake Burley Griffin: Enjoy a walk or bike ride around the lake, or take a boat tour. You can also visit attractions along the shore, such as the National Capital Exhibition.\r\n\r\nAustralian National Botanic Gardens: Explore a diverse collection of Australian native plants.\r\n\r\nMount Ainslie Lookout: Offers panoramic views of Canberra and the surrounding landscape.\r\n\r\nOld Parliament House (Museum of Australian Democracy): Step back in time and explore the former seat of Australian Parliament.\r\n"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102547679",
+      "productname": "Transfer from Canberra to Sydney VAN (Up to 06 Pax)",
+      "city": "Canberra",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536826",
+      "productname": "VAN (up to 6 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536832",
+      "productname": "VAN (up to 6 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "The Rocks: Sydney's historic district, with cobblestone streets, historic buildings, shops, and restaurants.\r\n\r\nBondi Beach: One of Australia's most famous beaches, perfect for swimming, surfing, or simply relaxing.\r\n\r\nCircular Quay: A bustling transport hub and gateway to many of Sydney's attractions, including the Opera House and Harbour Bridge.\r\n\r\nDarling Harbour: A waterfront precinct with attractions, restaurants, and shops.\r\n\r\nQueen Victoria Building (QVB): A historic shopping arcade with stunning architecture.\r\n\r\nHyde Park: A large park in the city center, perfect for a relaxing stroll.\r\n\r\n\r\n\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536833",
+      "productname": "VAN (up to 6 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Transfers",
+      "productid": "102536827",
+      "productname": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-12-22",
+      "checkout": "2025-12-26",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-26",
+      "checkout": "2025-12-28",
+      "category": "Hotel",
+      "productid": "102237762",
+      "productname": "Mercure Canberra with Breakfast",
+      "city": "Canberra",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-28",
+      "checkout": "2026-01-04",
+      "category": "Hotel",
+      "productid": "100107267",
+      "productname": "Holiday Inn Potts Point with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "days": "8",
+  "citys": [
+    {
+      "Gold Coast": "3"
+    },
+    {
+      "Melbourne": "3"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Queensland": "3"
+    },
+    {
+      "Victoria": "3"
+    }
+  ],
+  "quote_no": "TDU30655",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100004357",
+      "productname": "Private Transfer from Melbourne Airport to Melbourne CBD Hotel - SUV (Upto 03 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "- Night Surcharge Included"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100681248",
+      "productname": "GOR - Great Ocean Road Small Group Eco tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "100699057",
+      "productname": "City Tour (04 Hours) - SUV (Upto 03 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "100099562",
+      "productname": "Private Transfer from Melbourne CBD Hotel to Melbourne Airport - SUV (Upto 03 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "100099571",
+      "productname": "Private Transfer from Gold Coast Airport to Gold Coast Hotel | Upto 06 PAX |",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "100791465",
+      "productname": "Private Return Transfer from Gold Coast Hotel to Sea World | Upto 04 PAX |",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100092625",
+      "productname": "Sea World Admission (Ticket)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "101953062",
+      "productname": "Arro Jet Experience (45 Minutes)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "100700019",
+      "productname": "Private Return Transfer from Gold Coast Hotel to Currumbin Wildlife Sanctuary (Upto 04 PAX)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100004304",
+      "productname": "Currumbin Wildlife Sanctuary -  General Admission Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "100416635",
+      "productname": "Private Transfer from Gold Coast Hotel to Gold Coast Airport | Upto 06 PAX |",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102286254",
+      "productname": "Private Transfer from Sydney Dom Airport to Sydney CBD Hotel - SUV",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102286278",
+      "productname": "City Tour - Vehicle for 06 Hours - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "CITY TOUR + Sydney Opera House "
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100004148",
+      "productname": "Sydney Opera House Tour - 1 hour Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102286284",
+      "productname": "Dinner transfer (Up to 2hrs) - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "SCG Return Transfers"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100124330",
+      "productname": "SCG - 90 minute Guided Walking Tour Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "TRANSFERS FOR SCG & SYDNEY TOWER EYE "
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100004216",
+      "productname": "Sydney Towe Eye - General Admission Ticket (Valid for one day only)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102286234",
+      "productname": "Showboat Return Transfer Within City - SUV",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "One way transfer from Sydney Tower Eye to Hotel"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102286252",
+      "productname": "Private Transfer from Sydney CBD Hotel to Sydney Airport - SUV",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

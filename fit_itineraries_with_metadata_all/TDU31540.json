@@ -1,0 +1,169 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Canberra": "3"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "4"
+    },
+    {
+      "Canterbury": "3"
+    }
+  ],
+  "quote_no": "TDU31540",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100004356",
+      "productname": "Private Transfer from Melbourne Airport to Melbourne CBD Hotel - Sedan (Upto 02 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100681248",
+      "productname": "GOR - Great Ocean Road Small Group Eco tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102536732",
+      "productname": "Melbourne Magic: City Discovery + Penguin Parade Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "100099560",
+      "productname": "Private Transfer from Melbourne CBD Hotel to Melbourne Airport - Sedan (Upto 02 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47540251",
+      "productname": "Canberra Airport to CBD Hotel - Sadan (Upto to 2 pax)",
+      "city": "Canberra",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "47540254",
+      "productname": "Highlights Of Canberra Tour / City Tour",
+      "city": "Canberra",
+      "source": "Customised",
+      "comment": "Canberra’s best day tour! Encompasses all the highlights of Canberra. Witness the wonderful views of Canberra and the region from the top of Mount Ainslie. Visit NCA Exhibition Centre. Be guided through the corridors of power at Australia’s Parliament House. Survey the Parliamentary Triangle & its National Institutions. Explore the Australian War Memorial and experience the moving Last Post Ceremony. All fees included. Personally guided throughout.\r\n\r\nThis experience packs as much as possible into a single day, giving you the best possible experience and context of Australia’s Capital in a days’ tour."
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "47540252",
+      "productname": "Canbera Hotel to Canberra Airport - Sadan (Upto 2 Pax)",
+      "city": "Canberra",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102286165",
+      "productname": "Private Transfer from Sydney Airport to Sydney CBD Hotel - Sedan (Upto 02 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102536622",
+      "productname": "SHOWBOAT DINNER CRUISE WITH 3-COURSE INDIAN SET MENU & SHOW",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "No Transfers"
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "101265963",
+      "productname": "Blue Mountain Experience - Full Day Tour (SIC)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102286167",
+      "productname": "Private Transfer from Sydney CBD Hotel to Sydney Airport - Sedan (Upto 02 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-06-21",
+      "checkout": "2025-06-24",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-06-24",
+      "checkout": "2025-06-26",
+      "category": "Hotel",
+      "productid": "102237762",
+      "productname": "Mercure Canberra with Breakfast",
+      "city": "Canberra",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-06-26",
+      "checkout": "2025-06-29",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

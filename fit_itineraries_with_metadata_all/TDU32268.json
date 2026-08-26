@@ -1,0 +1,117 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "3"
+    }
+  ],
+  "quote_no": "TDU32268",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536825",
+      "productname": "SUV (up to 3 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Tentative suggested itinerary:\r\n\r\n- Pick up from CBD Hotel around 08:15\r\n- Hotel to Featherdale Wildlife Park\r\n- Scenic World\r\n- Explore the Blue Mountains National Park. Visit Echo Point for views of the Three Sisters rock formation, and consider a short bushwalk\r\n- Sydney Zoo\r\n- Bondi Beach\r\n- Drop back to the CBD hotel"
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47542012",
+      "productname": "Additional 2hrs",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": "Blue Mountain Tour for 12hrs"
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47542013",
+      "productname": "April Surcharge",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": "5% of $1050"
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100107710",
+      "productname": "Featherdale Wildlife Park - General Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "47542014",
+      "productname": "Buffer for 03 x Attractions for April travel",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536976",
+      "productname": "SUV (up to 3 pax) Hunter valley tour - 10 hour",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "47542129",
+      "productname": "Tulloch Hunter Icons Wine Tasting & Lunch",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536820",
+      "productname": "SUV (up to 3 pax) Sydney Showboat return ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Route: Hotel - Circular Quay - Hotel"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101000864",
+      "productname": "Fantasea Cruising -Taronga Zoo Direct",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

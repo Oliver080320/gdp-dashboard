@@ -1,0 +1,61 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Uluru": "3"
+    }
+  ],
+  "states": [],
+  "quote_no": "TDU34696",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100176756",
+      "productname": "Y14* - Uluru Sunrise & Kata Tjuta",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100725890",
+      "productname": "National Park Fee",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "101144488",
+      "productname": "Field of Light General Admission",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100671634",
+      "productname": "Uluru Segway Tours - Uluru Sunrise\t& Segway Tour",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-03-20",
+      "checkout": "2026-03-24",
+      "category": "Hotel",
+      "productid": "100509637",
+      "productname": "Voyages Desert Gardens Hotel - Garden View Room",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

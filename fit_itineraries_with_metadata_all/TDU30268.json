@@ -1,0 +1,68 @@
+{
+  "days": "1",
+  "citys": [
+    {
+      "Cairns": "1"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "1"
+    }
+  ],
+  "quote_no": "TDU30268",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "100096423",
+      "productname": "FDBC PAK 4 with Transfers from Cairns - FULL DAY GREEN ISLAND REEF CRUISE (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Pickup Time - 08:15 AM \r\nPickup Location - Mercure Cairns \r\nDrop off LOcation - Reef Fleet Terminal\r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!!\r\n\r\n2 x Full Day Green Island departing Cairns 9.00am with Boat Tranfers, Lunch, Semi-Submarine, Choice Glass Bottom Boat or Snorkel Gear\r\n\r\nReturn Transfers \r\nPickup Time - 05:00 PM\r\nPickup Location - Reef Fleet Terminal \r\nDrop off Location - Mercure Cairns "
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-03-11",
+      "checkout": "2025-03-14",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Standard Room with Breakfast"
+    },
+    {
+      "checkin": "2025-03-14",
+      "checkout": "2025-03-17",
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Guest Room with Breakfast"
+    },
+    {
+      "checkin": "2025-03-17",
+      "checkout": "2025-03-19",
+      "category": "Hotel",
+      "productid": "100894022",
+      "productname": "Mercure Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Standard Queen room with the breakfast\r\n\r\n"
+    },
+    {
+      "checkin": "2025-03-19",
+      "checkout": "2025-03-22",
+      "category": "Hotel",
+      "productid": "101107199",
+      "productname": "Ibis Styles Sydney Central with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Standard Room with Breakfast"
+    }
+  ]
+}

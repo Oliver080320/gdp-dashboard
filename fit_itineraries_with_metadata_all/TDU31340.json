@@ -1,0 +1,75 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Melbourne": "2"
+    },
+    {
+      "Perth": "1"
+    },
+    {
+      "Sydney": "2"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "2"
+    },
+    {
+      "Victoria": "2"
+    },
+    {
+      "Western Australia": "1"
+    }
+  ],
+  "quote_no": "TDU31340",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47543166",
+      "productname": "Car Hire perth",
+      "city": "Perth",
+      "source": "Customised",
+      "comment": "Code ACRISS : XVAR\r\nClass : special, van , automatic , has a/c\r\nExample : toyota commuter Or similar\r\n\r\nStation information\r\n\r\nPick-Up :\r\n30/11/2025 - 09:00\r\n\r\nPERTH AIRPORT\r\nT1/T2 & T3/T4 - TERMINAL BUILDINGS\r\n6105 PERTH,Australia\r\nContact: +61 (08) 92374330\r\n07:00 - 22:00\r\n22:01 - 23:59 - With after hour charge\r\n\r\nReturn :\r\n08/12/2025 - 09:00\r\n\r\nPERTH AIRPORT\r\nT1/T2 & T3/T4 - TERMINAL BUILDINGS\r\n6105 PERTH,Australia\r\nContact: +61 (08) 92374330\r\n07:00 - 22:00\r\n22:01 - 23:59 - With after hour charge\r\n\r\nPrice Incl. VAT(2) : 2,462.88 AUD\r\nTo be paid to the Tour Operator : 2,462.88 AUD\r\nTo be paid locally upon arrival : 00.00 AUD\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 25 years old to rent selected vehicle\r\nTax 10.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\n\r\nWindscreen, lights and tyres cover\r\nPremium protection package. Excess amount : 825.00 AUD\r\nLicenses and Fees (L.A.F)\r\n1600 KM for the rental and 0.33 AUD ( 0.36 AUD VAT included ) per KM additional\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\nRoad Side Assistance 92.53 AUD for rental\r\nUnsealed Road Cover: Allows the use of all wheel drive vehicles to be driven on gazetted roads. 231.34 AUD for rental"
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536834",
+      "productname": "Minibus (up to 11 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102536835",
+      "productname": "Minibus (up to 11 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102536795",
+      "productname": "Melbourne Airport to Melbourne City Hotel Minibus(Up to 11 pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Transfers",
+      "productid": "102536796",
+      "productname": "Melbourne City Hotel to Melbourne International Airport Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

@@ -1,0 +1,54 @@
+{
+  "days": "1",
+  "citys": [
+    {
+      "Sydney": "1"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "1"
+    }
+  ],
+  "quote_no": "TDU31059",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536814",
+      "productname": "Sedan (up to 2 pax) Sydney City Tour (Up to 4 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536820",
+      "productname": "SUV (up to 3 pax) Sydney Showboat return ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "100189686",
+      "productname": "Sunset Sydney Harbour Dinner Cruise",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

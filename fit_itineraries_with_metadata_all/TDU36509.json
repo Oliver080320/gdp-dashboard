@@ -1,0 +1,133 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Cairns": "3"
+    },
+    {
+      "Melbourne": "1"
+    },
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "3"
+    },
+    {
+      "Queensland": "3"
+    },
+    {
+      "Victoria": "1"
+    }
+  ],
+  "quote_no": "TDU36509",
+  "quotestage": "Accepted",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536782",
+      "productname": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Melbourne Residence Pick up from Glen Waverley to Melbourne Airport"
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102549507",
+      "productname": "Cairns Airport to Cairns Hotel - VAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100096423",
+      "productname": "FDBC PAK 4 with Transfers from Cairns - FULL DAY GREEN ISLAND REEF CRUISE (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Enjoy a scenic cruise to the popular Green Island and spend hours exploring the beautiful coral cay with a On board the 'Big Cat', a luxury 35-metre catamaran, you'll be comfortably transported to the island to enjoy a total of 5hrs 30mins exploring the island and enjoying some of its best attractions.\n\nWith the choice of snorkelling equipment hire OR a glass bottom boat tour (except if the Transfer only option is selected), you'll be able to see the beautiful reef from either the water or from the dry and comfortable seat of the glass bottom boat. While on Green Island you can also enjoy the various walking trails through the rainforest to see the other side of this tropical paradise."
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102549508",
+      "productname": "Cairns Hotel to Cairns Airport - VAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536826",
+      "productname": "VAN (up to 6 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Sydeny Airport to Darling Hourbour area (Sydney Residence)"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536828",
+      "productname": "VAN (up to 6 pax) Sydney Showboat return ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Return Transfer for Whale Watching"
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102537522",
+      "productname": "Whale Watching - 2hr Express Cruise from Circular Quay",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Pickup Location: Circular Quay"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102537229",
+      "productname": "Sydney Harbour Heli Flight - Shared 1+ pax",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Dropoff Location: Sydney Helitours 472 Ross Smith Ave Mascot"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536827",
+      "productname": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Sydney Residence to Sydney Airport"
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "18 Driftwood Drive, Glen Waverley, VIC 3150",
+      "city": "Melbourne",
+      "checkin": "2026-08-11",
+      "checkout": "2026-08-11",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Mercure Cairns",
+      "city": "Cairns",
+      "checkin": "2026-08-11",
+      "checkout": "2026-08-13",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Ibis Sydney Darling Harbour",
+      "city": "Sydney",
+      "checkin": "2026-08-13",
+      "checkout": "2026-08-15",
+      "source": "Self-Booked"
+    }
+  ]
+}

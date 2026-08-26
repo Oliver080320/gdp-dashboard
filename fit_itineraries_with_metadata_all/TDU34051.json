@@ -1,0 +1,99 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Auckland": "1"
+    },
+    {
+      "Franz Josef": "1"
+    },
+    {
+      "Queenstown": "2"
+    },
+    {
+      "Rotorua": "3"
+    }
+  ],
+  "states": [
+    {
+      "Bay of Plenty": "3"
+    },
+    {
+      "Otago": "2"
+    },
+    {
+      "Auckland": "1"
+    },
+    {
+      "West Coast": "1"
+    }
+  ],
+  "quote_no": "TDU34051",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547743",
+      "productname": "Auckland 10 hour charter - (Van max 4 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Auckland hotel - Whitanga hotel transfer on private basis (Enroute Visit Hunua, Hot Water Beach, Cathedral Cove Walk Shakespeare Cliff)"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102547759",
+      "productname": "Rotorua 12 hour charter - (Van max 4 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Whitanga hotel - Rotorua hotel transfer on private basis (Enroute Visit Hobbiton Movie Set, waitomo)\r\n\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102547755",
+      "productname": "Rotorua 10 hour charter - (Van max 4 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "full day trip to rotorua and wai o tapu on private transfer basis"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547755",
+      "productname": "Rotorua 10 hour charter - (Van max 4 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Rotorua hotel - Wellington hotel transfer on private basis (Enroute Visit Lake Taupo)"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102548045",
+      "productname": "VAN 4 seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Full day trip to lake tekapo on private transfer basis"
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102548045",
+      "productname": "VAN 4 seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Queenstown hotel - Franz josef hotel transfer on private basis (Enroute Visit lake wanaka, lavender farm)"
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "100795761",
+      "productname": "Franz Josef to Christchurch - One Way VV- ( Max - 6 Pax)",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": "franz josef hotel - Christchurch hotel transfer on private basis."
+    }
+  ],
+  "hotels": []
+}

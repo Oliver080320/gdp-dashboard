@@ -1,0 +1,63 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Adelaide": "4"
+    }
+  ],
+  "states": [
+    {
+      "South Australia": "4"
+    }
+  ],
+  "quote_no": "TDU36584",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537523",
+      "productname": "Executive sedan - Airport Transfers  ",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": "InterHotel Transfers from Ibis Hotel, Adelaide to Adabco Boutique Hotel, Adelaide"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100575866",
+      "productname": "AS18 - Full Day Victor Harbor and Southern Highlights (Without Lunch)",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100575861",
+      "productname": "AS12 - Full Day Ultimate Adelaide & Hahndorf",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102540092",
+      "productname": "90-minute Port River Dolphin & Ships Graveyard Cruise ",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537527",
+      "productname": "Executive sedan 6 hour charter",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

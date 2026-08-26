@@ -1,0 +1,218 @@
+{
+  "days": "10",
+  "citys": [
+    {
+      "Brisbane": "1"
+    },
+    {
+      "Cairns": "4"
+    },
+    {
+      "Gold Coast": "3"
+    },
+    {
+      "Melbourne": "2"
+    },
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "8"
+    },
+    {
+      "New South Wales": "3"
+    },
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU32873",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537032",
+      "productname": "Brisbane Airport to Surfers Paradise Hotel -  6 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "100004254",
+      "productname": "SIC - Return Transfer to Sea World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Pick up Time – Between 09:15 (09:15 AM) and 09:35 (09:35 AM)\r\nPick up Location – Breakfree Beachpoint pick up on the Cnr Staghorn Ave and the Esplanade Surfers Paradise\r\nDrop off Location – Sea World\r\n\r\nYour Pickup Location is 01 min (100 m) walk from your hotel !!\r\n\r\nPlease be waiting at the Pickup Location 10 mins before the Pickup Time !!\r\n\r\n*Return Transfer*\r\nPlease coordinate with the coach Driver/Representative and confirm your return pick up at the time of drop at Theme park\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Movie World \r\nOpening Hours - 10:00 AM - 05:00 PM\r\nAddress: Entertainment Rd, Oxenford QLD 4210, Australia\r\n\r\nENTERTAINMENT SCHEDULE:\r\n10:35 AM - Somewhere Over The Rainbow (Dorothy) at Main Street\r\n10:45 AM - Looney Tunes Dance Party at Main Street\r\n11:00 AM - Hollywood Stunt Driver 2 at Hollywood Stunt Driver 2 Arena\r\n11:55 AM - Shall We Dance at Main Street\r\n12:40 PM - The Good Citizens Awards at Main Street\r\n12:50 PM - Marilyn Live at Main Street at Main Street\r\n02:00 PM - Hollywood Stunt Driver 2 at Hollywood Stunt Driver 2 Arena\r\n02:50 PM - Wonder Woman Show at Main Street\r\n03:30 PM - Star Parade at Main Street\r\n------------------------------------------------\r\nSea World \r\nOpening Hours - 10:00 AM - 05:00 PM\r\nAddress: Seaworld Dr, Main Beach QLD 4217, Australia\r\n\r\nENTERTAINMENT SCHEDULE\r\n10:20 AM & 02:30 PM - Seal Guardians Presentation at Seal Stadium\r\n11:30 AM & 03:30 PM - Affinity Dolphin Presentation at Dolphin Beach Stadium\r\n10:45 AM & 03:00 PM - Little Penguin Educational Talk at Penguin Point\r\n01:15 PM & 04:15 PM - Thunder Lake Stunt Show at Sea World Lake\r\n12:00 PM - Turtle Power Live Show! at Nickelodeon Stage\r\n\r\nPlease Note: Show schedules subject to change, delay or cancellation without notice due to inclement weather, maintenance or other operational requirements. Shows start when venues are full or performance begins.\r\n\r\nEntry will be provided on showing the voucher. Please carry a print of the voucher - Voucher has been issued as a separate document\r\n\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100168033",
+      "productname": "Whale Watching Cruise (June-Nov)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Checkin Time - 02:30 PM\r\nTour Time - 03:00 PM\r\n\r\nAddress: Sea World Cruises Terminal, Seaworld Dr, Main Beach QLD 4217, Australia\r\n\r\nTour Duration - 2.5 Hrs \r\n\r\nNo Transfers - Kindly make your own way !!!\r\n\r\n"
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "100101246",
+      "productname": "SIC - Return Transfer to Movie World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Pick up Time – Between 09:15 (09:15 AM) and 09:35 (09:35 AM)\r\nPick up Location – Breakfree Beachpoint pick up on the Cnr Staghorn Ave and the Esplanade Surfers Paradise\r\nDrop off Location – Movie World\r\n\r\nYour Pickup Location is 01 min (100 m) walk from your hotel !!\r\n\r\nPlease be waiting at the Pickup Location 10 mins before the Pickup Time !!\r\n\r\n*Return Transfer*\r\nPlease coordinate with the coach Driver/Representative and confirm your return pick up at the time of drop at Theme park\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47543358",
+      "productname": "Gold coast 6 Hours charter - 6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "Customised",
+      "comment": "Pick up from Hotel at 11AM they will have have Lunch at friends place in Brisbane city and then Brisbane city tour and drop at the Airport at 4PM."
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536936",
+      "productname": "Exemplar (4-7 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100096423",
+      "productname": "FDBC PAK 4 with Transfers from Cairns - FULL DAY GREEN ISLAND REEF CRUISE (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Pick up Time - 08:00 AM \r\nPick Up Location - Rydges Esplanade\r\n\r\nYour Pick-up location is 04 mins (270 m) walk from your hotel.\r\n\r\nPlease be waiting at the Pickup Location 10 mins before the Pickup Time !!\r\n------------------------------------------------\r\nSCHEDULE:\r\n08:30 AM - Check in directly at Big Cat, located berth 4, marlin wharf\r\n10:15 AM - Walk the rainforest, visit Marineland and find a good spot to settle in\r\n10:30 AM - (Snorkeling or Glass Bottom Boat ) Snorkel right off the beach around the island! If you prefer a more adventurous learning experience,\r\n12:30 PM - Lunch\r\n02:30 PM - Snorkel Safari - Drift snorkel on the outer wall section of Green Island, famous for its extensive coral formations and schools of fish with a marine biologist commentary. **(Optional - Not Included)**\r\n03:15 PM - Relax and Shop - Green Island has various shops for that ice cream break or souvenirs. Showers etc are available too\r\n03:45 PM - Depart Green Island - Review photos, relax and cruise back to Cairns\r\n-------------------------------------------------\r\nInclusions:\r\n- Cruise to Green Island by catamaran\r\n- FREE choice of snorkelling gear or a glass bottom boat tour (excludes Transfer Only option). Please choose your preferred option at time of purchase. You are able to\r\nchange your chosen option free of charge prior to travel by calling 07 4231 9485 or also on the day of travel\r\n- Lycra suits and flotation vest (if choosing snorkelling gear as free option)\r\n- Snorkelling demonstration & reef presentation en route to Green Island\r\n- Use of Big Cat vessel during time at island as an air-conditioned base\r\n- sland rainforest boardwalks\r\n--------------------------------------------------\r\nWhat to Bring:\r\n-Towel\r\n-Hat\r\n-Sunglasses\r\n-Sunscreen\r\n-Change of clothes\r\n-Extra cash or credit card for onboard purchases\r\n--------------------------------------------------\r\nTour Duration - 10 Hrs "
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102537358",
+      "productname": "Grand Kuranda Ex Cairns CKBB",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Pick up Time - 07:40 AM\r\nPick Up Location - RYDGES ESPLANADE 209-217 Abbott street, Cairns 4870\r\n\r\nYour Pick-up location is 04 mins (270 m) walk from your hotel.\r\n\r\nPlease be waiting at the Pickup Location 10 mins before the Pickup Time !!\r\n----------------------------------------------\r\nINCLUSIONS:\r\n- Return transfers to and from Cairns Hotel Accommodation\r\n- 100% Electric Coach*\r\n- Kuranda Scenic Railway\r\n- Skyrail Rainforest Cableway\r\n- Entry to Australian Butterfly Sanctuary\r\n- Pamagirri Aboriginal Experience\r\n- Entry to Award Winning Rainforestation Nature Park\r\n- Aussie BBQ Lunch\r\n- Pamagirri Aboriginal Experience\r\n- Koala & Wildlife Park\r\n- Army Duck Rainforest Tour\r\n------------------------------------------------\r\nTour Duration - 10 Hrs \r\n\r\n\r\n"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536936",
+      "productname": "Exemplar (4-7 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536830",
+      "productname": "VAN (up to 6 pax) Sydney City Tour (Up to 4 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "CITY TOUR (RED ROUTE) \r\nStop No. 01 Address:- Circular Quay\r\nDistance - 188m \r\nFrequency - every 30 minutes \r\nFirst bus - 09:00\r\nLast bus - 16:00 \r\n\r\nCITY TOUR (RED ROUTE) \r\nStop No. 2 Address:- Macquarie Place Park\r\nDistance - 430m\r\nFrequency - every 30 minutes \r\nFirst bus - 09:05\r\nLast bus - 16:05\r\n\r\nFind a Bus Stop:\r\nhttps://www.bigbustours.com/en/sydney/find-a-bus-stop-sydney\r\n"
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Checkin Time - 11:30 AM\r\nTour Time - 12:00 PM\r\n\r\nAddress: Bennelong Point, Sydney NSW 2000, Australia\r\n\r\nMeeting Point  - Please Go to the Counter  at the Welcome Centre located on the Lower Concourse at least 15 minutes prior to the tour departure time.\r\n\r\n"
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536827",
+      "productname": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536787",
+      "productname": "Vehicle for 6 hours for Melbourne City tour VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pick up from airport - city tour - drop at the hotel"
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100004088",
+      "productname": "Melbourne Skydeck - General Admission (Entry ticket)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Opening Hours - 12:00 PM - 08:00 PM (Last Entry 07:30 PM)\r\n\r\nAddress: 7 Riverside Quay, Southbank VIC 3006, Australia\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "15",
+      "category": "Transfers",
+      "productid": "102536782",
+      "productname": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Meriton Suites Surfers Paradise, 86 The Esplanade, Surfers Paradise, QLD 4217  +61756200888",
+      "city": "Gold Coast",
+      "checkin": "2025-10-18",
+      "checkout": "2025-10-21",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Waters Edge Apartments 155 Esplanade, Cairns City Center, Cairns, Queensland, QLD 4870   +61740442300",
+      "city": "Cairns",
+      "checkin": "2025-10-21",
+      "checkout": "2025-10-24",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Shangri-La Sydney, 176 Cumberland St, The Rocks NSW 2000, Australia,   +61292506000",
+      "city": "Sydney",
+      "checkin": "2025-10-24",
+      "checkout": "2025-10-27",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Collins House Apartments by CLLIX, 464 Collins St, Melbourne VIC 3000, Australia,  +61473487464",
+      "city": "Melbourne",
+      "checkin": "2025-10-27",
+      "checkout": "2025-11-01",
+      "source": "Self-Booked"
+    }
+  ]
+}

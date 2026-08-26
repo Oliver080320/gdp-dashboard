@@ -1,0 +1,156 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Gold Coast": "3"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "4"
+    },
+    {
+      "New South Wales": "3"
+    },
+    {
+      "Queensland": "3"
+    }
+  ],
+  "quote_no": "TDU35571",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102171278",
+      "productname": "Car Hire - Melbourne",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Code ACRISS : CFAR\r\nClass : compact , suv , automatic\r\nExample : mazda cx3\r\n\r\nStation information\r\n\r\nPick-Up :\r\n03/06/2026 - 09:00\r\n\r\nMELBOURNE AIRPORT\r\nTERMINAL BUILDINGS\r\n3045 MELBOURNE,Australia\r\nContact: +61 (03) 92416800\r\n06:00 - 23:59\r\n\r\nReturn :\r\n07/06/2026 - 09:00\r\n\r\nMELBOURNE AIRPORT\r\nTERMINAL BUILDINGS\r\n3045 MELBOURNE,Australia\r\nContact: +61 (03) 92416800\r\n06:00 - 23:59\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 21 years old to rent selected vehicle\r\nTax 10.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\n\r\nTo be paid to the Tour Operator :\r\n\r\nBasic protection package. Excess amount : 6200.00 AUD\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\nWindscreen, lights and tyres cover 68.31 AUD for rental\r\ninsurance.SNOW-COV 142.32 AUD for rental\r\nRoad Side Assistance 54.08 AUD for rental\r\nPremium protection package 276.09 AUD for rental\r\nMedium protection package 224.85 AUD for rental. Excess amount : 1650.00 AUD"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102543351",
+      "productname": "MCG Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101774262",
+      "productname": "Melbourne Skydeck - Ultimate Skydeck (General Admission + VR Theatre + Edge + Digital Photo + $5 Bar Voucher)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100107201",
+      "productname": "Penguin Parade - Penguin Plus Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100544096",
+      "productname": "Puffing Billy Railway | Belgrave - Lakeside Return Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "47545781",
+      "productname": "Car Hire - Gold Coast",
+      "city": "Gold Coast",
+      "source": "Customised",
+      "comment": "Code ACRISS : CFAR\r\nClass : compact , suv , automatic\r\nExample : mazda cx3\r\n\r\nStation information\r\n\r\nPick-Up :\r\n07/06/2026 - 09:00\r\n\r\nGOLD COAST AIRPORT\r\nTERMINAL BUILDING\r\n4225 GOLD COAST,Australia\r\nContact: +61 (07) 55693370\r\n07:00 - 22:30\r\n\r\nReturn :\r\n10/06/2026 - 09:00\r\n\r\nGOLD COAST AIRPORT\r\nTERMINAL BUILDING\r\n4225 GOLD COAST,Australia\r\nContact: +61 (07) 55693370\r\n07:00 - 22:30\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 21 years old to rent selected vehicle\r\nTax 10.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\nBasic protection package. Excess amount : 6200.00 AUD\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\nWindscreen, lights and tyres cover 51.24 AUD for rental\r\nRoad Side Assistance 40.57 AUD for rental\r\nPremium protection package 207.06 AUD for rental\r\nMedium protection package 168.64 AUD for rental. Excess amount : 1650.00 AUD"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100004289",
+      "productname": "One Day Admission Ticket to SkyPoint Observation Deck",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "102549046",
+      "productname": "Currumbin Wildlife Sanctuary - ASTRA LUMINA",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100720696",
+      "productname": "Sea World Scenic Helicopter Ride (10 mins) – Coastal City Experience - Tour 2",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100092625",
+      "productname": "Sea World Admission (Ticket)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "100794887",
+      "productname": "Car Hire - Sydney",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Code ACRISS : CFAR\r\nClass : compact , suv , automatic\r\nExample : mazda cx3\r\n\r\nStation information\r\n\r\nPick-Up :\r\n10/06/2026 - 09:00\r\n\r\nSYDNEY AIRPORT\r\nALL TERMINAL BUILDINGS\r\n2020 SYDNEY,Australia\r\nContact: +61 (02) 92079400\r\n06:00 - 23:00\r\n\r\nReturn :\r\n13/06/2026 - 09:00\r\n\r\nSYDNEY AIRPORT\r\nALL TERMINAL BUILDINGS\r\n2020 SYDNEY,Australia\r\nContact: +61 (02) 92079400\r\n06:00 - 23:00\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 21 years old to rent selected vehicle\r\nTax 10.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\n\r\nBasic protection package. Excess amount : 6200.00 AUD\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\nWindscreen, lights and tyres cover 51.24 AUD for rental\r\ninsurance.SNOW-COV 106.74 AUD for rental\r\nRoad Side Assistance 40.57 AUD for rental\r\nPremium protection package 207.06 AUD for rental\r\nMedium protection package 168.64 AUD for rental. Excess amount : 1650.00 AUD"
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "102537190",
+      "productname": "Captain cook - Hop On Hop Off Harbour Explorer 1-Day Pass + Taronga Zoo Entry",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

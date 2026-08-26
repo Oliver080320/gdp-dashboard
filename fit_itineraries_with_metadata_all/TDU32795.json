@@ -1,0 +1,60 @@
+{
+  "days": "0",
+  "citys": [],
+  "states": [],
+  "quote_no": "TDU32795",
+  "quotestage": "Rejected After Confrmation QA completed",
+  "products": [],
+  "hotels": [
+    {
+      "checkin": "2025-10-24",
+      "checkout": "2025-10-25",
+      "category": "Hotel",
+      "productid": "102548453",
+      "productname": "Rydge's Latimer Christchurch with breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2025-10-25",
+      "checkout": "2025-10-27",
+      "category": "Hotel",
+      "productid": "101206495",
+      "productname": "Aoraki Court Motel | Executive Spa Studio - with Breakfast",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": "hermitage mount cook with breakfast"
+    },
+    {
+      "checkin": "2025-10-27",
+      "checkout": "2025-10-31",
+      "category": "Hotel",
+      "productid": "100997656",
+      "productname": "Millennium Hotel Queenstown with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2025-10-31",
+      "checkout": "2025-11-02",
+      "category": "Hotel",
+      "productid": "100729662",
+      "productname": "Scenic Hotel Group -  Scenic Hotel Franz Josef Glacier with Breakfast",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": "standard room with breakfast - Cancelled "
+    },
+    {
+      "checkin": "2025-11-02",
+      "checkout": "2025-11-04",
+      "category": "Hotel",
+      "productid": "102548453",
+      "productname": "Rydge's Latimer Christchurch with breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    }
+  ]
+}

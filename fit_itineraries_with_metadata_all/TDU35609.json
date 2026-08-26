@@ -1,0 +1,123 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Cairns": "3"
+    },
+    {
+      "Melbourne": "2"
+    },
+    {
+      "Port Douglas": "1"
+    },
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "4"
+    },
+    {
+      "New South Wales": "3"
+    },
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU35609",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536767",
+      "productname": "Melbourne Airport to Melbourne City Hotel SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536768",
+      "productname": "Melbourne City Hotel to Melbourne Airport SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "47545769",
+      "productname": "Cairns Airport to  Port Douglas Peninsula Boutique Hotel",
+      "city": "Cairns ",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "101872128",
+      "productname": "QUICKSILVER OUTER REEF CRUISE",
+      "city": "Port Douglas",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "101872131",
+      "productname": "COACH TRANSFERS (Optional) - From Port Douglas, Thala Beach and Silky Oaks – pick up and drop off",
+      "city": "Port Douglas",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "47545770",
+      "productname": "Port Douglas to Silky Oaks Lodge, Beckons",
+      "city": "Cairns",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "47545771",
+      "productname": "Silky Oaks Lodge, Beckons to Cairns Airport",
+      "city": "Cairns",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536818",
+      "productname": "SUV (up to 3 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "47545872",
+      "productname": "Transfers from Sydney Hotel to Blue Mountain Hotel",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "47545873",
+      "productname": "Transfers from Blue Mountain Hotel to Sydney Airport",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

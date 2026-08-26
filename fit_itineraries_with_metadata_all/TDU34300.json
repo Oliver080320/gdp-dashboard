@@ -1,0 +1,201 @@
+{
+  "days": "10",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Queenstown": "5"
+    },
+    {
+      "Rotorua": "4"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "5"
+    },
+    {
+      "Bay of Plenty": "4"
+    },
+    {
+      "Auckland": "3"
+    }
+  ],
+  "quote_no": "TDU34300",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547776",
+      "productname": "Auckland Airport to Auckland city - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47544360",
+      "productname": "Auckland - 6 Hours Coach",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "Auckland City Tour and Admission to Sky Tower Observation Deck - Coach for 06 Hrs"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47544366",
+      "productname": "Coach for 10 Hrs - Rotorua",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "Auckland to Rotorua via Waitomo"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47544361",
+      "productname": "Rotorua 06 hour charter - (Sedan 2 pax)",
+      "city": "Rotorua",
+      "source": "Customised",
+      "comment": "Rotoeua City and Lake Tour and Whaka village Guided Tour - Coach for 06 Hrs"
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "101354194",
+      "productname": "Rotorua City & Lakes Tour (90-105mins)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "101376966",
+      "productname": "WVTL # 1 - Iconic 'Whaka Village' Guided tour",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "47544362",
+      "productname": "Return transfers - (Sedan 2 pax)",
+      "city": "Rotorua",
+      "source": "Customised",
+      "comment": "Return transfer for Farm Show"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102547975",
+      "productname": "Agrodome Farm Show",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102547682",
+      "productname": "ROT AIRPORT - ROTO CBD (Sedan 2 pax)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548034",
+      "productname": "Queenstown Airport to Queenstown city - Sedan/SUV",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "47544363",
+      "productname": "Queenstown 06 hour charter - (Sedan 2 pax)",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": "QUeenstown City tour and Admission to Skyline Gondola"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "101541862",
+      "productname": "Skyline Gondola (Ticket only)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "47544364",
+      "productname": "Full Day Milford Sound Cruise - 12 Hrs",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "101814423",
+      "productname": "Gem of the Sound cruise + Picnic Lunch (No transfers)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "47544365",
+      "productname": "Return Transfers for Lord of the rings",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "101195253",
+      "productname": "LORD OF THE RINGS - Queenstown (tour A) - Max 6 per vehicle",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102548035",
+      "productname": "Queenstown city  to Queenstown Airport - Sedan/SUV",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

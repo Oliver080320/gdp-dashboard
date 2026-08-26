@@ -1,0 +1,195 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Christchurch": "2"
+    },
+    {
+      "Franz Josef": "1"
+    },
+    {
+      "Greymouth": "1"
+    },
+    {
+      "Lake Tekapo": "1"
+    },
+    {
+      "Queenstown": "3"
+    },
+    {
+      "Rotorua": "1"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Otago": "3"
+    },
+    {
+      "West Coast": "2"
+    },
+    {
+      "Western Australia": "2"
+    },
+    {
+      "Bay of Plenty": "1"
+    },
+    {
+      "New South Wales": "1"
+    }
+  ],
+  "quote_no": "TDU35085",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547776",
+      "productname": "Auckland Airport to Auckland city - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100509104",
+      "productname": "GS11HW: Hobbiton & Waitomo Experience (Auckland to Rotorua)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102544702",
+      "productname": "Agrodome Farm Experience",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "- NO TRANSFERS"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101551482",
+      "productname": "Redwood - Treewalk Day",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "- NO TRANSFERS"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101328850",
+      "productname": "Te Pō combo (Guided experience + Indigenous Evening Experience Guided Tour + Haka Dance + Hangi Dinner)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548385",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - Sedan/SUV",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Private Transfer from Christchurch Hotel to Christchurch Train station"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100728689",
+      "productname": "Kiwirailways - TranzAlpine Train : Scenic Train Christchurch - Greymouth",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "100509223",
+      "productname": "GSGRMWHO Greymouth to Franz Josef",
+      "city": "Greymouth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "47545273",
+      "productname": "Franz Josef to Queenstown via Wanaka",
+      "city": "Franz Josef",
+      "source": "Customised",
+      "comment": "Journey from the rugged West Coast to the alpine beauty of Queenstown on this small group, fully guided tour. Travel through ancient rainforests, glacial valleys, and over the dramatic Haast Pass, taking in some of the South Island’s most breathtaking scenery along the way. With passionate guides, comfortable transport, and a delicious included lunch, this is the ultimate way to experience New Zealand’s natural wonders.\n\nWhat’s included\nSmall group guided tour from Franz Josef to Queenstown\n\nDelicious lunch at Hard Antler, Haast\n\nSnacks and bottled water provided\n\nComfortable, air-conditioned transport\n\nExpert local guide"
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "101366204",
+      "productname": "Half Day Sightseeing- Glenorchy & Paradise Explorer Half Day",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "102548171",
+      "productname": "Real NZ - Doubtful Sound Cruise and Coach Queenstown Departure",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "SIC",
+      "productid": "102547911",
+      "productname": "Queenstown to Mt Cook (one way) Tour",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "SIC",
+      "productid": "102548106",
+      "productname": "Tekapo to to Queenstown SIC - One way",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": "Tekapo to Christchurch"
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102548385",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - Sedan/SUV",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102547776",
+      "productname": "Auckland Airport to Auckland city - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Transfers",
+      "productid": "102547777",
+      "productname": "Auckland city to Auckland Airport -Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

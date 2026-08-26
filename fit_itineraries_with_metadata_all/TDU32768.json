@@ -1,0 +1,42 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Christchurch": "1"
+    },
+    {
+      "Queenstown": "1"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "1"
+    },
+    {
+      "Western Australia": "1"
+    }
+  ],
+  "quote_no": "TDU32768",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548046",
+      "productname": "VAN 8-seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Queenstown to lake Tekapo"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102548397",
+      "productname": "Sprinter 8-seater 10 Hour South Island charter - Christchurch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "LakeTekapo to Christchurch"
+    }
+  ],
+  "hotels": []
+}

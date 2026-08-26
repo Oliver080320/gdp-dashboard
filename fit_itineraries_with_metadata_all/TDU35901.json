@@ -1,0 +1,84 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Gold Coast": "2"
+    },
+    {
+      "Melbourne": "1"
+    },
+    {
+      "Sydney": "1"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "2"
+    },
+    {
+      "New South Wales": "1"
+    },
+    {
+      "Victoria": "1"
+    }
+  ],
+  "quote_no": "TDU35901",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "100794887",
+      "productname": "Car Hire - Sydney",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Code ACRISS : PVAR\r\nClass : premium, van, automatic, a/c\r\nExample : kia carnival\r\n\r\nStation information\r\n\r\nPick-Up :\r\n05/06/2026 - 09:00\r\n\r\nSYDNEY CITY\r\nPULLMAN HOTEL / 26-36 COLLEGE ST\r\n2010 SYDNEY,Australia\r\nContact: +61 (02) 82559050\r\nEmail: scott.birchall@europcar.com\r\n08:00 - 17:00\r\n\r\nReturn :\r\n06/06/2026 - 09:00\r\n\r\nSYDNEY CITY\r\nPULLMAN HOTEL / 26-36 COLLEGE ST\r\n2010 SYDNEY,Australia\r\nContact: +61 (02) 82559050\r\nEmail: scott.birchall@europcar.com\r\n08:00 - 17:00\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 25 years old to rent selected vehicle\r\nTax 10.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\nPremium protection package. Excess amount : 825. AUD. Excess amount 58.61 AUD\r\nWindscreen, lights and tyres cover\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 30.75 AUD for rental\r\nRoad Side Assistance 12.30 AUD for rental\r\n\r\nNOTE : VEHICLE NEED TO DROP NEXT DAY MORNING"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Located at 1 Violet Street, Katoomba\r\n\r\nBy car\r\nWe are 90-minutes by car (around 100km) from the centre of Sydney (the M4 motorway and the Great Western Highway).\r\n\r\nPark in our free multi-storey car park. Please note that the maximum clearance is 2m.\r\n\r\n\r\nFor an adventure like nowhere else, experience Scenic World at your own pace. From the world's steepest railway to the iconic Scenic Skyway and Cableway, from sandstone cliff tops to lush rainforest, explore it all with an Unlimited Discovery Pass. Leave to explore the National Park and come back in.\r\n\r\nEpic rides, endless nature.\r\nDescend into the Jamison Valley on the world's steepest railway.\r\nWander along boardwalks through an ancient rainforest.\r\nTravel between the clifftops for one-of-a-kind views of the Three Sisters and Katoomba Falls.\r\nThen do it all again - your pass gives you unlimited rides before we close.\r\nExplore at your own pace - leave and come back on the same day!"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102537025",
+      "productname": "Surfers Paradise Hotel to Currumbin wildlife Sanctuary  (RETURN) -  6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "102536641",
+      "productname": "Currumbin Wildlife Sanctuary - GENERAL ADMISSION",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Opening Hours - 09:00 AM - 04:00 PM\r\n\r\nAddress: 28 Tomewin St, Currumbin QLD 4223, Australia"
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100004287",
+      "productname": "Dreamworld Admission | Dreamworld 1 Day Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Attraction",
+      "productid": "100004392",
+      "productname": "MCG Tour only",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Tennis Court Visit at Melbourne Park not included."
+    }
+  ],
+  "hotels": []
+}

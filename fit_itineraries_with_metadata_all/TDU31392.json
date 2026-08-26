@@ -1,0 +1,96 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Hobart": "4"
+    },
+    {
+      "Launceston": "2"
+    }
+  ],
+  "states": [
+    {
+      "Tasmania": "6"
+    }
+  ],
+  "quote_no": "TDU31392",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47539838",
+      "productname": "Private transfer from Airport to Hotel - Sedan (2 Pax)",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "47539840",
+      "productname": "Port Arthur & Lavender",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "47539841",
+      "productname": "Mt Field Wildlife & Mt Wellington",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "47539842",
+      "productname": "1 Day Hobart to Launceston",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "47539843",
+      "productname": "Cradle Mountain world Heritage",
+      "city": "Launceston",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "47539844",
+      "productname": "Private transfer from Hotel to Airport - Sedan (2 Pax)",
+      "city": "Launceston",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-06-28",
+      "checkout": "2025-07-01",
+      "category": "Hotel",
+      "productid": "100509642",
+      "productname": "Hotel Grand Chancelor Hoabrt/ Rydges Hobart with breakfast or similar",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-07-01",
+      "checkout": "2025-07-03",
+      "category": "Hotel",
+      "productid": "100509785",
+      "productname": "Hotel Grand Chancellor Launceston with Breakfast",
+      "city": "Launceston",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

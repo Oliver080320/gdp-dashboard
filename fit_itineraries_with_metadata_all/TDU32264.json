@@ -1,0 +1,65 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Hobart": "3"
+    }
+  ],
+  "states": [
+    {
+      "Tasmania": "3"
+    }
+  ],
+  "quote_no": "TDU32264",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "47542010",
+      "productname": "Apt - Hotel (Private)",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100172067",
+      "productname": "Tours Tasmania - Port Arthur, Richmond & Tasman Peninsula",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "47542009",
+      "productname": "Full Day Tour - Bruny Island Cruises",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": "Full Day Tour from Hobart for the ultimate Bruny Island Cruises experience includes return guided bus tour, SeaLink ferry crossing, 3 Hour Wilderness Cruise, morning tea, lunch and commentary from our local guides.\r\n\r\nItinerary\r\n07:45am - Departs from Pennicott Wilderness Journeys Booking Centre\r\n09:00am - SeaLink Ferry crossing \r\n10.30am - Morning Tea at Adventure Bay\r\n11:00am - 3 Hour Wilderness Cruise\r\n02:00pm - Cruise concludes, Lunch\r\n03:00pm - Bus departs for return journey\r\n04:30pm - Ferry crossing\r\n05:30pm - Arrive Hobart, hotel drop-off"
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "47542011",
+      "productname": "Hotel - Apt (Private)",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-03-10",
+      "checkout": "2026-03-12",
+      "category": "Hotel",
+      "productid": "100509642",
+      "productname": "Hotel Grand Chancelor Hoabrt/ Rydges Hobart with breakfast or similar",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

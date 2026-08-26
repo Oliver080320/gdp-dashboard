@@ -1,0 +1,223 @@
+{
+  "days": "10",
+  "citys": [
+    {
+      "Adelaide": "4"
+    },
+    {
+      "Perth": "4"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "South Australia": "4"
+    },
+    {
+      "Western Australia": "4"
+    }
+  ],
+  "quote_no": "TDU31554",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102286165",
+      "productname": "Private Transfer from Sydney Airport to Sydney CBD Hotel - Sedan (Upto 02 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102286226",
+      "productname": "City Tour - Vehicle for 08 Hours - SUV",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102537191",
+      "productname": "Captain cook - Whale Watching",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102286222",
+      "productname": "Blue Mountains - Upto 10 Hours - Sedan (Upto 02 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102286167",
+      "productname": "Private Transfer from Sydney CBD Hotel to Sydney Airport - Sedan (Upto 02 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "47540308",
+      "productname": "Airport Transfer from Perth Airport to CBD Hotel",
+      "city": "Perth",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "47540310",
+      "productname": "Return Transfers from CBD Hotel to Rottnest Jetty ( Sedan upto 2 pax) ",
+      "city": "Perth",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100164101",
+      "productname": "The Rottnest Grand Island Package - EX Perth",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "47540311",
+      "productname": "City tour & Fremantle tour for 8 hours Sedan ( Upto 2 Pax)",
+      "city": "Perth",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "47540309",
+      "productname": "Private Transfers from Perth Hotel to Perth Airport Sedan ( upto 2 Pax)",
+      "city": "Perth",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102537524",
+      "productname": "SUV - Airport Transfers  ",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": "Airport to CBD Hotel"
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "100575868",
+      "productname": "HTCC - Full Day Kangaroo Island Experience Ex  Adelaide",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "47540482",
+      "productname": "AS2 - Full Day Barossa Food & Wine Experience",
+      "city": "Adelaide",
+      "source": "Customised",
+      "comment": "8 hours vehicle"
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "47540483",
+      "productname": "AS2 - Full Day Barossa Food & Wine Experience",
+      "city": "Adelaide",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102537524",
+      "productname": "SUV - Airport Transfers  ",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": "CBD Hotel to Airport"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-09-26",
+      "checkout": "2025-09-30",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-09-30",
+      "checkout": "2025-10-03",
+      "category": "Hotel",
+      "productid": "100197682",
+      "productname": "Mercure Perth with Breakfast",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-10-03",
+      "checkout": "2025-10-06",
+      "category": "Hotel",
+      "productid": "100509635",
+      "productname": "Hotel Grand Chancellor Adelaide / Rydges Adelaide with Breakfast or similar",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

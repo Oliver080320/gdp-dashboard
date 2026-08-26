@@ -1,0 +1,42 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Auckland": "1"
+    },
+    {
+      "Queenstown": "1"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "1"
+    },
+    {
+      "Otago": "1"
+    }
+  ],
+  "quote_no": "TDU36616",
+  "quotestage": "Created",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547778",
+      "productname": "Auckland Airport to Auckland city - SUV",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102548037",
+      "productname": "Queenstown city  to Queenstown Airport - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

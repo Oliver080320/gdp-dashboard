@@ -1,0 +1,56 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Perth": "2"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "2"
+    }
+  ],
+  "quote_no": "TDU31487",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100164101",
+      "productname": "The Rottnest Grand Island Package - EX Perth",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100575207",
+      "productname": "PF -  Half Day Perth & Fremantle City Explorer  (AM)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100670373",
+      "productname": "The Perth Mint - General Admission",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-12-09",
+      "checkout": "2025-12-11",
+      "category": "Hotel",
+      "productid": "100197682",
+      "productname": "Mercure Perth with Breakfast",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

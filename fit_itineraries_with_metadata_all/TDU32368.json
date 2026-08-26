@@ -1,0 +1,91 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Rotorua": "1"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Bay of Plenty": "1"
+    }
+  ],
+  "quote_no": "TDU32368",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547776",
+      "productname": "Auckland Airport to Auckland city - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "102547908",
+      "productname": "Auckland To Rotorua via Waitomo (one way)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "47542232",
+      "productname": "Rotorua to Auckland: Hobbiton Movie Set Tour",
+      "city": "Rotorua",
+      "source": "Customised",
+      "comment": "What's Included =>\r\n\r\n* Operates daily\r\n* Guided tour of Hobbiton Movie Set\r\n* A banquet feast fit for a Hobbit served in the Party Marquee\r\n* Spacious and scenic coach travel with commentary\r\n* Complimentary hotel pick up/drop off available\r\n* Free Wi Fi on board coaches\r\n\r\nTentative Itinerary (subj. to changes) =>\r\n\r\n7:45AM Hotel pickups commence\r\n9:30AM Arrive at Hobbiton Movie Set for guided tour and lunch\r\n3:45PM Auckland hotel drop offs \r\n\r\nHotel Pickup/Drop-off => \r\n\r\n- Complimentary Hotel pick-up / drop-off available from selected inner-city hotels."
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547777",
+      "productname": "Auckland city to Auckland Airport -Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-03-10",
+      "checkout": "2026-03-11",
+      "category": "Hotel",
+      "productid": "102257136",
+      "productname": "Mercure Auckland with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-11",
+      "checkout": "2026-03-12",
+      "category": "Hotel",
+      "productid": "101406105",
+      "productname": "JetPark Hotel / Arawa Park Hotel Rotorua or similar with breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-12",
+      "checkout": "2026-03-13",
+      "category": "Hotel",
+      "productid": "102257136",
+      "productname": "Mercure Auckland with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

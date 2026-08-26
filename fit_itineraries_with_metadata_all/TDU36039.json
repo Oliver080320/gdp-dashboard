@@ -1,0 +1,35 @@
+{
+  "days": "1",
+  "citys": [
+    {
+      "Queenstown": "1"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "1"
+    }
+  ],
+  "quote_no": "TDU36039",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "101365401",
+      "productname": "Milford Sound Fly / Cruise / Fly - 11.30am includes picnic lunch",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "NAME: Mayank Tekriwal\r\n\r\nRESERVATION NUMBER: 51617\r\n\r\nACTIVITY: Milford Sound Fly / Nature Cruise / Fly\r\n\r\nDATE: Wednesday, June 24, 2026\r\n\r\nDEPARTURE TIME: 11:30AM\r\n\r\nPASSENGERS: 4 x Adult 13yr+, 2 x Child 2-12 yrs\r\n\r\nINCLUDES\r\nPicnic Lunch onboard the cruise\r\n[please advise us of any dietary requirements]."
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Novotel Queenstown Lakeside ",
+      "city": "Queenstown",
+      "checkin": "2026-06-24",
+      "checkout": "2026-06-25",
+      "source": "Self-Booked"
+    }
+  ]
+}

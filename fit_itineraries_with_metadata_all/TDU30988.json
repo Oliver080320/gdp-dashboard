@@ -1,0 +1,162 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Canberra": "7"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Canterbury": "7"
+    },
+    {
+      "New South Wales": "4"
+    }
+  ],
+  "quote_no": "TDU30988",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536026",
+      "productname": "Coach for 12 hours Full Day Tour SYD-CBR-SYD (21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102536550",
+      "productname": "Lunch at Indian Restaurant",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "100194786",
+      "productname": "Dinner at Dosa Hut Canberra",
+      "city": "Canberra",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "100194786",
+      "productname": "Dinner at Dosa Hut Canberra",
+      "city": "Canberra",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "100194786",
+      "productname": "Dinner at Dosa Hut Canberra",
+      "city": "Canberra",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Restaurant",
+      "productid": "100194786",
+      "productname": "Dinner at Dosa Hut Canberra",
+      "city": "Canberra",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536026",
+      "productname": "Coach for 12 hours Full Day Tour SYD-CBR-SYD (21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Restaurant",
+      "productid": "100194786",
+      "productname": "Dinner at Dosa Hut Canberra",
+      "city": "Canberra",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "7",
+      "category": "Restaurant",
+      "productid": "100194786",
+      "productname": "Dinner at Dosa Hut Canberra",
+      "city": "Canberra",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "8",
+      "category": "Restaurant",
+      "productid": "100194786",
+      "productname": "Dinner at Dosa Hut Canberra",
+      "city": "Canberra",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536026",
+      "productname": "Coach for 12 hours Full Day Tour SYD-CBR-SYD (21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "9",
+      "category": "Restaurant",
+      "productid": "102536555",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536032",
+      "productname": "Coach for Sydney Hotel to Airport(21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "102237762",
+      "productname": "Mercure Canberra with Breakfast",
+      "city": "Canberra",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100107267",
+      "productname": "Holiday Inn Potts Point with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    }
+  ]
+}

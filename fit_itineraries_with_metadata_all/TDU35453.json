@@ -1,0 +1,204 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Auckland": "2"
+    },
+    {
+      "Christchurch": "1"
+    },
+    {
+      "Lake Tekapo": "1"
+    },
+    {
+      "Mount Cook": "1"
+    },
+    {
+      "Queenstown": "3"
+    },
+    {
+      "Rotorua": "3"
+    },
+    {
+      "Wanaka": "1"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "5"
+    },
+    {
+      "Bay of Plenty": "3"
+    },
+    {
+      "Auckland": "2"
+    },
+    {
+      "Canterbury": "1"
+    },
+    {
+      "New South Wales": "1"
+    },
+    {
+      "Western Australia": "1"
+    }
+  ],
+  "quote_no": "TDU35453",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47545666",
+      "productname": "Queenstown Airport to Queenstown city - VAN 8-seater",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "9:00 AM"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102536532",
+      "productname": "60 MINUTE JET BOAT RIDE",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "3:00PM"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100734833",
+      "productname": "Puzzling World | Entry Tickets - illusion Room+ The Great Maze",
+      "city": "Wanaka",
+      "source": "TDU",
+      "comment": "11:00 AM"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "47545661",
+      "productname": " Lavender Farm Experience",
+      "city": "Wanaka",
+      "source": "Customised",
+      "comment": "3:30 PM\r\n\r\nParadise Valley Springs is located in a natural valley - Paradise Valley.  \r\n\r\nOnly 10-15 minutes drive from Rotorua city and many other Rotorua attractions."
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "101359749",
+      "productname": "Coach & Cruise Tour- dep. Queenstown (includes picnic lunch)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "08:15 am "
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "101385155",
+      "productname": "HCL5 -Alpine Vista",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": "slot: 2:30 PM"
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100870581",
+      "productname": "Tekapo Springs - STAR GAZING TOUR  (No Transfer)",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": "slot: 11:30 PM"
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "101269262",
+      "productname": "Christchurch Tram All-Day Pass",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "10:00 AM"
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "slot: 3:00 PM"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "47545667",
+      "productname": "Christchurch city/Hotel to Christchurch Airport - Sprinter 8-seater",
+      "city": "Christchurch",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "101551505",
+      "productname": "Nightlights",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "09:30 - 10PM"
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100815941",
+      "productname": "Te Ra + Haka (Guided Tour & Cultural performance) Day Time",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "slot : 3:00 PM"
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "47545662",
+      "productname": "Paradise Valley Springs - Admission Ticket",
+      "city": "Rotorua",
+      "source": "Customised",
+      "comment": "\r\n\r\nAdmission to Paradise Valley Springs includes seeing all of our Bird, Trout and Wildlife Park, Treetops Walk plus our Lion Pride.\r\n\r\nParadise Valley Springs is located in a natural valley - Paradise Valley.  Only 10-15 minutes drive from Rotorua city and many other Rotorua attractions."
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "slot : 12:20 PM"
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Attraction",
+      "productid": "102547986",
+      "productname": "Waiheke Wine & Dine",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Waiheke Island Tour with Heke lunch \t\r\n\r\n\r\nslot - 10:00 AM"
+    }
+  ],
+  "hotels": []
+}

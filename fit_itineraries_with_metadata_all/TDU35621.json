@@ -1,0 +1,74 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Perth": "5"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "5"
+    }
+  ],
+  "quote_no": "TDU35621",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102544932",
+      "productname": "Perth Airport to Perth City Hotel -  VAN (up to 5 pax)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100575224",
+      "productname": "P3L - Full Day Pinnacles, Koalas & Sand Boarding 4WD Adventure including 1/2 grilled lobster lover l",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": "Pickup: Four Points by Sheraton Perth @ 07:20 AM\r\n\r\nDeparting @ 08:00 AM\r\n\r\nStaying: Rydges Perth Kings Square Hotel\r\n\r\nPlease make your way to the front of the Four Points by Sheraton hotel on Wellington Street and be waiting for the coach at least 10 minutes prior to the stated pick up time."
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100575207",
+      "productname": "PF -  Half Day Perth & Fremantle City Explorer  (AM)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": "Staying: Rydges Perth Kings Square Hotel\r\n\r\nPickup: Four Points by Sheraton Perth @ 07:20 AM\r\n\r\nPlease make your way to the front of the Four Points by Sheraton hotel on Wellington Street and be waiting for the coach at least 10 minutes prior to the stated pick up time."
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100575232",
+      "productname": "RFF-DR-GIT - Full Day Rottnest Island Grand Island Tour from Perth including lunch (via Hillarys)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": "Pickup: Rydges Perth Kings Square Hotel @ 08:25 AM\r\nPlease wait outside, on Wellington Street.\r\n\r\nROTTNEST - ROTTNEST FAST FERRIES - Day Return from Hillarys - 10:00-16:30 (RFF-DRF)  \r\nDeparting @ 10:00 AM\r\n\r\nROTTNEST - Grand Island 11.30 Tour Train and Coach (GIT1130)  \r\nDeparting @ 11:30 AM\r\n\r\nPickup: Rottnest Island Settlement Railway Station @ 11:25 AM\r\n\r\nThis product is sold by Australian Pinnacle Tours on behalf of Rottnest Fast Ferries. Please refer to their terms and conditions of travel also.\r\n\r\nHAVE YOU BOOKED A COURTESY COACH PICK UP? Please ensure you check the time of your pick up AND drop off next to your ferry times above - if you do not have a pick up or drop off time and believe you have booked this in, please call 9246 1039 prior to the day of departure so we can confirm this with you. Please note courtesy drop off's operate after 4:00pm/4:30pm ferries only. There is no luggage storage area on the courtesy transfer vehicle - please bring hand luggage only if using the transfer service. Please ensure you are at the pick up location at least 5 minutes prior to your set pick up time, and make sure to look out for a bright blue and green bus! If you have been waiting 5 or more minutes past your pick up time and have not heard from us, please call us on 9246 1039."
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100575227",
+      "productname": "MR - Margaret River, Busselton Jetty & Cape Leeuwin Lighthouse Full Day Tour",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": "MARGARET RIVER - 1 Full Day Margaret River Cave Wine Cape Leeuwin Lighthouse & Busselton Jetty (MR)\r\n4 Adults\r\nDeparting @ 08:00 AM\r\n\r\nStaying: Rydges Perth Kings Square Hotel\r\nPickup: Four Points by Sheraton Perth @ 07:20 AM\r\nPlease make your way to the front of the Four Points by Sheraton hotel on Wellington Street and be waiting for the coach at least 10 minutes prior to the stated pick up time."
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-06-14",
+      "checkout": "2026-06-19",
+      "category": "Hotel",
+      "productid": "102548740",
+      "productname": "Rydges Perth Kings Square with Breakfast",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

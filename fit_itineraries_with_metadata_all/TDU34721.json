@@ -1,0 +1,40 @@
+{
+  "days": "0",
+  "citys": [],
+  "states": [],
+  "quote_no": "TDU34721",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [],
+  "hotels": [
+    {
+      "checkin": "2026-03-02",
+      "checkout": "2026-03-06",
+      "category": "Hotel",
+      "productid": "100867482",
+      "productname": "Heritage Queenstown with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "deluxe room with breakfast"
+    },
+    {
+      "checkin": "2026-03-06",
+      "checkout": "2026-03-07",
+      "category": "Hotel",
+      "productid": "100960640",
+      "productname": "Peppers Bluewater Resort Lake Tekapo with Breakfast",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2026-03-07",
+      "checkout": "2026-03-08",
+      "category": "Hotel",
+      "productid": "102279667",
+      "productname": "Haurapa PurePod",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    }
+  ]
+}

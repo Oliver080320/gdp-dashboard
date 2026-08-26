@@ -1,0 +1,86 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Hobart": "5"
+    },
+    {
+      "Tasmania": "1"
+    }
+  ],
+  "states": [
+    {
+      "Tasmania": "6"
+    }
+  ],
+  "quote_no": "TDU31042",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "101504227",
+      "productname": "Private Transfer from Hobart Airport to Hobart Hotel - 03 PAX",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536738",
+      "productname": "Pennicott Wilderness Journeys - Full Day Tour from Hobart ",
+      "city": "Tasmania",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100172067",
+      "productname": "Tours Tasmania - Port Arthur, Richmond & Tasman Peninsula",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100172066",
+      "productname": "Tours Tasmania - Wineglass Bay & Freycinet National Park",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100546036",
+      "productname": "Tours Tasmania - Mt. Field, Mt. Wellington & Wildlife",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "101504229",
+      "productname": "Private Transfers from Hobart Hotel to Hobart Airport - 03 PAX",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-04-12",
+      "checkout": "2025-04-19",
+      "category": "Hotel",
+      "productid": "100679280",
+      "productname": "Hotel Grand Chancellor Hobart with Breakfast",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

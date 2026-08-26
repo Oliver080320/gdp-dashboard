@@ -1,0 +1,124 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Hamilton Island": "1"
+    },
+    {
+      "Melbourne": "3"
+    },
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "3"
+    },
+    {
+      "Victoria": "3"
+    },
+    {
+      "Queensland": "1"
+    }
+  ],
+  "quote_no": "TDU31748",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100004357",
+      "productname": "Private Transfer from Melbourne Airport to Melbourne CBD Hotel - SUV (Upto 03 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100681248",
+      "productname": "GOR - Great Ocean Road Small Group Eco tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "100099562",
+      "productname": "Private Transfer from Melbourne CBD Hotel to Melbourne Airport - SUV (Upto 03 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100124340",
+      "productname": "HTI - Package - Cruise Whitsundays - GBR",
+      "city": "Hamilton Island",
+      "source": "TDU",
+      "comment": "client has to make their own way to reach cruise terminal to start the tour."
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102286254",
+      "productname": "Private Transfer from Sydney Dom Airport to Sydney CBD Hotel - SUV",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "102537105",
+      "productname": "Blue Mountain Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102286252",
+      "productname": "Private Transfer from Sydney CBD Hotel to Sydney Airport - SUV",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-07-07",
+      "checkout": "2025-07-10",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-07-10",
+      "checkout": "2025-07-12",
+      "category": "Hotel",
+      "productid": "100727517",
+      "productname": "Reef View Hotel - Garden View Room",
+      "city": "Hamilton Island",
+      "source": "TDU",
+      "comment": "Please note that the hotel provides complimentary return airport transfers as part of their service."
+    },
+    {
+      "checkin": "2025-07-12",
+      "checkout": "2025-07-14",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

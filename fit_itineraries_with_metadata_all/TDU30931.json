@@ -1,0 +1,69 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Cairns": "2"
+    },
+    {
+      "Gold Coast": "1"
+    },
+    {
+      "Hamilton Island": "2"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "5"
+    }
+  ],
+  "quote_no": "TDU30931",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100102961",
+      "productname": "Private Transfer from Cairns Airport to Hotel - VAN ( 4 - 7 PAX)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "100102963",
+      "productname": "Private Transfer from Cairns Hotel to Airport - VAN ( 4 - 7 PAX)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "100124339",
+      "productname": "HTI Package - Transfer from Hamilton Island Airport to Hotel",
+      "city": "Hamilton Island",
+      "source": "TDU",
+      "comment": "Private Transfer from Brisbane Airport to Brisbane Holt St Wharf - Van (Upto 06 Pax)"
+    },
+    {
+      "day": "8",
+      "category": "SIC",
+      "productid": "100124343",
+      "productname": "HTI - Package - Transfer from Hotel to Hamilton Island Airport",
+      "city": "Hamilton Island",
+      "source": "TDU",
+      "comment": "Private Transfer from Brisbane Holt St Wharf to Gold Coast Hotel  | Upto 4 Seater |"
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "101129734",
+      "productname": "Private Transfer from Gold Coast Hotel to Brisbane Airport | Upto 06 PAX |",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

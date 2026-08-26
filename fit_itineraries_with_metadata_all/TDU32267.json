@@ -1,0 +1,75 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Adelaide": "4"
+    }
+  ],
+  "states": [
+    {
+      "South Australia": "4"
+    }
+  ],
+  "quote_no": "TDU32267",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537524",
+      "productname": "SUV - Airport Transfers  ",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100575863",
+      "productname": "AS2 - Full Day Barossa Food & Wine Experience",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100670283",
+      "productname": "Sealink 2 Day Ultimate Kangaroo Island Tour - Aurora Ozone",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102537524",
+      "productname": "SUV - Airport Transfers  ",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-03-10",
+      "checkout": "2026-03-12",
+      "category": "Hotel",
+      "productid": "100679226",
+      "productname": "Hotel Grand Chancellor Adelaide with Breakfast",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-13",
+      "checkout": "2026-03-14",
+      "category": "Hotel",
+      "productid": "100679226",
+      "productname": "Hotel Grand Chancellor Adelaide with Breakfast",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

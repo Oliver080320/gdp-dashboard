@@ -1,0 +1,57 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Hamilton Island": "1"
+    },
+    {
+      "Whitsundays": "2"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "3"
+    }
+  ],
+  "quote_no": "TDU33807",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47543785",
+      "productname": "Whitsundays Airport to Airlie beach",
+      "city": "Whitsundays",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "102537261",
+      "productname": "POA - HTIA One Way",
+      "city": "Whitsundays",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102537248",
+      "productname": "Whitsunday Islands & Whitehaven Beach - AM or PM",
+      "city": "Whitsundays",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100172280",
+      "productname": "Hamilton Island Air - Reefworld Fly / Cruise OR Cruise / Fly",
+      "city": "Hamilton Island",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

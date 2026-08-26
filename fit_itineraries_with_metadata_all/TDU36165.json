@@ -1,0 +1,45 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "3"
+    }
+  ],
+  "quote_no": "TDU36165",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET\r\n\r\nCITY TOUR (RED ROUTE) \r\nStop No. 08 Address:- Central Station\r\nDistance - 185m\r\nFrequency -  every 30 minutes\r\nFirst bus - 09:47\r\nLast bus - 16:47\r\n\r\nCITY TOUR (RED ROUTE) \r\nStop No. 11 Address:- Chinese Gardens / Chinatown\r\nDistance -  every 30 minutes\r\nFrequency - 600m\r\nFirst bus - 10:02\r\nLast bus - 17:02\r\n\r\nBONDI BEACHES AND BAYS ( BLUE ROUTE) \r\nStop no. 16 Address:- Central Station\r\nDistance - 185m\r\nFrequency - every 35 - 45 minutes\r\nFirst bus - 09:30\r\nLast bus - 15:30\r\n\r\nFind a Bus Stop:\r\nhttps://www.bigbustours.com/en/sydney/find-a-bus-stop-sydney"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102537105",
+      "productname": "Blue Mountain Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Please arrive 15 minutes prior to departure time\r\nPick up location: Furama Darling Harbour\r\nTour Time: 08:00 AM - 06:45 PM\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102537106",
+      "productname": "Port Stephens Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Please arrive 15 minutes prior to departure time\r\nPick up location: Furama Darling Harbour\r\nTour Time: 06:45 AM - 06:45 PM\r\n"
+    }
+  ],
+  "hotels": []
+}

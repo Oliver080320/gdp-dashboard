@@ -1,0 +1,65 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Canberra": "4"
+    }
+  ],
+  "states": [
+    {
+      "Canterbury": "4"
+    }
+  ],
+  "quote_no": "TDU32043",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47541473",
+      "productname": "Airport to hotel transfers - Sedan car ",
+      "city": "Canberra",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47541472",
+      "productname": "Hotel to stadium return transfers - Sedan car ",
+      "city": "Canberra",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "47541646",
+      "productname": "The Highlights of Canberra Tour by Canberra Guided Tours is an approximately eight-hour full-day gui",
+      "city": "Canberra",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47541474",
+      "productname": "Hotel to Airport  transfers - Sedan car ",
+      "city": "Canberra",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-10-30",
+      "checkout": "2025-11-02",
+      "category": "Hotel",
+      "productid": "102237762",
+      "productname": "Mercure Canberra with Breakfast",
+      "city": "Canberra",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

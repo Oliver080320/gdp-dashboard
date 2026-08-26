@@ -1,0 +1,230 @@
+{
+  "days": "11",
+  "citys": [
+    {
+      "Brisbane": "1"
+    },
+    {
+      "Cairns": "3"
+    },
+    {
+      "Gold Coast": "3"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "7"
+    },
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU32242",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536826",
+      "productname": "VAN (up to 6 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "CITY TOUR (RED ROUTE) \r\nStop No. 11 Address:- Chinese Gardens / Chinatown\r\nDistance - 194m\r\nFrequency - every 30 minutes \r\nFirst bus - 10:02\r\nLast bus - 17:02\r\n\r\nCITY TOUR (RED ROUTE) \r\nStop No. 08 Address:- Central Station \r\nDistance - 501m\r\nFrequency - every 30 minutes \r\nFirst bus - 09:47 \r\nLast bus - 16:47\r\n\r\nBONDI BEACHES AND BAYS ( BLUE ROUTE) \r\nStop no. 16 Address:- Central Station\r\nDistance - 501m\r\nFrequency - every 35-45 minutes \r\nFirst bus - 09:30\r\nLast bus - 15:30\r\n\r\nFind a Bus Stop:\r\nhttps://www.bigbustours.com/en/sydney/find-a-bus-stop-sydney"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100004213",
+      "productname": "Cluster 3:3 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Visit any THREE attractions in the Sydney Cluster. One visit at each attraction.\r\n\r\nMadame Tussauds Sydney\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Sea Life Aquarium\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Wildlife Zoo\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Tower Eye\r\nAddress: Westfield Sydney, Level 5/108 Market St, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 07:00 PM\r\n\r\n\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102536966",
+      "productname": "Fantasea Cruising - Sightseeing Cruise - Circular Quay Departure",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Checkin Time - 01:30 PM\r\nDepature Time - 02:00 PM\r\nDeparture Location - Circular Quay Wharf 06\r\n\r\nKindly checkin 30 mins prior to your Departure !!!\r\n\r\nNo Transfers - Kindly make your own way !!!\r\n\r\nTour Duration - 01 Hour"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102537105",
+      "productname": "Blue Mountain Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Pick up Time - 08:00 AM \r\nPick Up Location - Furama Darling Harbour\r\n\r\nPlease be waiting outside the Hotel 10 mins before the Pickup Time !!\r\n----------------------------------------------------\r\nItinerary :\r\n8:00am – Pickup from your departure point in Sydney\r\n9:00am – Visit Sydney zoo, join Kangaroo Feeding activities and take photo with Koala\r\n10:00am – Depart Sydney Zoo\r\n11:00am – Stopover at Leura Village\r\n12:00pm – Arrive Echo Point lookout and the Three Sisters\r\n1:30pm – Scenic World Unlimited Discovery Pass\r\n5:45/6:00 pm – Arrive back in Sydney\r\n-----------------------------------------------------\r\nWhat to Bring :\r\n• Comfortable casual clothing & footwear\r\n• Sunglasses, hat & sun cream are recommended\r\n• Camera\r\n• Dress warmer for winter trips\r\n------------------------------------------------------\r\nInclusions :\r\n• Return coach transfer to Blue Mountains\r\n• 1 hr Visit to Sydney Zoo enroute to the Blue Mountains\r\n• Visit to Echo Point and the Three Sisters\r\n• Visit to Leura Village\r\n• 3 Scenic World Rides Ticket (Scenic Railway/Skyway/Cableway)\r\n• Morning refreshments\r\n• Complimentary bottled water\r\n• Tips for Driver\r\n-------------------------------------------------------\r\nTOur Duration - 10 Hrs \r\n"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536827",
+      "productname": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102537032",
+      "productname": "Brisbane Airport to Surfers Paradise Hotel -  6 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100004314",
+      "productname": "Southern Cross Tours (SIC) - Evening Rainforest & Glow Worm Experience -3.5 Hours",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Pick up Time - 06:15 PM\r\nPick Up Location - Aquaduck, Corner of Cavill Ave & Ferny Ave, Surfers Paradise QLD 4217 Australia\r\n\r\nYour Pick-up location is 03 mins (210 m) walk from your hotel.\r\n\r\nPlease be waiting at the Pickup Location 10 mins before the Pickup Time !!\r\n----------------------------------------------\r\nHighlights:\r\n- Scenic drive up the mountain and panoramic views across the Scenic Rim and Gold Coast.\r\n- Guided walk by torchlight with an expert local guide through the night time rainforest.\r\n- Along the walk see the nocturnal rainforest inhabitants that are unique to the region.\r\n- There is nothing quite as unique as the sounds and sights of the rainforest in the evening.\r\n- Our walk will take us down to Curtis Falls, a stunning waterfall that flows into a basalt rockpool.\r\n- Along the rock face we see the glowing lava which is Glow Worms, unique to the Australian east coast.\r\n- Learning about the local environment, history and the Tamborine township.\r\n- Enjoy the serenity of the forest as you breathe the fresh mountain on this unique and stunning experience.\r\n-----------------------------------------------\r\nTour Duration - 3.5 Hrs "
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102536612",
+      "productname": "Aquaduck Gold Coast - AQDGC 1 Hour",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "ChecK In time - 12:15 PM\r\nCheck In Location - Aquaduck Office, Circle on Cavill Shopping Centre, Cavill Avenue, Surfers Paradise\r\nTime slot: 12:15 PM\r\n\r\nYour Pickup location is 03 mins (210m) walk from your hotel !!\r\n\r\nPlease be wating at the pickup location 10 min prior to the check in time !!\r\n================================================================\r\nKey features:\r\n●1-hour tour begins in the heart of Surfers Paradise on Cavill Avenue.\r\n●Tour Guide delivers informative commentary on board.\r\n●Our safari includes a 20-minute city tour then a splash into the water for a 40 minutes river cruise.\r\n●See the highlights of the Gold Coast from the streets and the waterways.\r\n●All children can drive the Aquaduck and receive a license included in the ticket price.\r\n●Suitable for everyone from babies to seniors, this is a 'must-do' activity for the whole family.\r\n●Centrally located, a short walk from your Surfers Paradise hotel.\r\n\r\nBlock out Dates: Christmas Day 25th December\r\n\r\nCheck in time is 20 minutes prior to scheduled departure time.\r\nNo Transfers - Check in at Aquaduck office prior to boarding. (Pax to make their own \\way)\r\nAddress - Shop 34, Circle on Cavill Shopping centre, Cavill Avenue, Surfers Paradise QLD 4217\r\nFare Includes : Admission / Ticket for Aqua Duck Safaris Ride !"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102537033",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport  - 6 SEATER VAN",
+      "city": "Gold coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536936",
+      "productname": "Exemplar (4-7 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "100096423",
+      "productname": "FDBC PAK 4 with Transfers from Cairns - FULL DAY GREEN ISLAND REEF CRUISE (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Checkin Time - 08:15 AM\r\nCheckin Location - Reef Fleet Terminal\r\n\r\nYour Checkin Location 03 mins (190m) walk from your Hotel !!!\r\n\r\n4 x Full Day Green Island departing Cairns 9.00am with Boat Tranfers, Lunch, Semi-Submarine, Choice Glass Bottom Boat or Snorkel Gear\r\n---------------------------------------------------\r\nSCHEDULE:\r\n08:30 AM - Check in directly at Big Cat, located berth 4, marlin wharf\r\n10:15 AM - Walk the rainforest, visit Marineland and find a good spot to settle in\r\n10:30 AM - (Snorkeling or Glass Bottom Boat ) Snorkel right off the beach around the island! If you prefer a more adventurous learning experience,\r\n12:30 PM - Lunch\r\n02:30 PM - Snorkel Safari - Drift snorkel on the outer wall section of Green Island, famous for its extensive coral formations and schools of fish with a marine biologist commentary. **(Optional - Not Included)**\r\n03:15 PM - Relax and Shop - Green Island has various shops for that ice cream break or souvenirs. Showers etc are available too\r\n03:45 PM - Depart Green Island - Review photos, relax and cruise back to Cairns\r\n----------------------------------------------------\r\nInclusions:\r\n- Cruise to Green Island by catamaran\r\n- FREE choice of snorkelling gear or a glass bottom boat tour (excludes Transfer Only option). Please choose your preferred option at time of purchase. You are able to\r\nchange your chosen option free of charge prior to travel by calling 07 4231 9485 or also on the day of travel\r\n- Lycra suits and flotation vest (if choosing snorkelling gear as free option)\r\n- Snorkelling demonstration & reef presentation en route to Green Island\r\n- Use of Big Cat vessel during time at island as an air-conditioned base\r\n- sland rainforest boardwalks\r\n-------------------------------------------------------\r\nWhat to Bring:\r\n-Towel\r\n-Hat\r\n-Sunglasses\r\n-Sunscreen\r\n-Change of clothes\r\n-Extra cash or credit card for onboard purchases\r\n------------------------------------------------------\r\nTour Duration - 10 Hrs \r\n\r\n"
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536936",
+      "productname": "Exemplar (4-7 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536781",
+      "productname": "Melbourne Airport to Melbourne City Hotel VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102536725",
+      "productname": "Phillip Island Penguin Parade Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pick up Time - 10:50 AM \r\nPick Up Location - Rendezvous Hotel Melbourne\r\n\r\nYour Pick-up location is 05 mins (400 m) walk from your hotel.\r\n\r\nPlease be waiting at the Pickup Location 10 mins before the Pickup Time !!\r\n---------------------------------------------------\r\n***Tours Highlights***\r\n- A visit to the famous Brighton Beach boxes for a great photo opportunity\r\n- A guided tour at the award-winning Moonlit Sanctuary Wildlife Conservation Park\r\n- Meet and feed a wide range of Australian animals including kangaroos, wallabies & emus\r\n- View & learn about koalas, wombats, dingoes, and many more\r\n- Visit Point Grant to view the Nobbies and Seal Rock\r\n- Stroll the coastal boardwalks to enjoy amazing panoramic views\r\n- Watch the penguins waddle at the Phillip Island Penguin Parade at dusk\r\n----------------------------------------------------\r\nWhats Included :\r\nAll transfers in air-conditioned comfort\r\nExperienced and informative guide\r\nGeneral entry to both Moonlit Sanctuary and the Penguin Parade\r\nAccess to our free translation app\r\nFree onboard Wi-Fi\r\n---------------------------------------------------\r\nWhat to bring :\r\nDress appropriately for all weather conditions\r\nSnacks and a refillable water bottle\r\nWarm weather: sunscreen, a hat, and warm clothes for when the sun goes down\r\nWinter: warm clothes and layers as coastal winds can make conditions quite cold\r\n--------------------------------------------------\r\nTour Duration - 09 - 12 hours\r\n\r\n\r\n"
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "102536722",
+      "productname": "Great Ocean Road Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pick up Time - 07:50 AM \r\nPick Up Location - Rendezvous Hotel Melbourne\r\n\r\nYour Pick-up location is 05 mins (400 m) walk from your hotel.\r\n\r\nPlease be waiting at the Pickup Location 10 mins before the Pickup Time !!\r\n-------------------------------------------------------\r\n***Tours Highlights***\r\n- Enjoy a complimentary morning tea at a beachside location on Victoria’s Surf Coast\r\n- Scenic journey – with photo stops – along the spectacular Great Ocean Road\r\n- See koalas in their natural habitat in the eucalyptus forests of the Kennett River township\r\n- Lunch break (own expense) in the charming coastal township of Apollo Bay\r\n- Guided walk through the Otway Ranges ancient cool temperate rainforest\r\n- View the iconic Twelve Apostles in the Port Campbell National Park\r\n- Visit Loch Ard Gorge & hear the story of the tragic shipwreck of 1878\r\n- View the collapsed Island Archway & the Razorback\r\n- Descend to beach level at Gibsons Steps to view 2 awesome limestone stacks\r\n--------------------------------------------------------\r\nIncluded :\r\nFriendly, informative driver/guide\r\nWell-maintained, high-quality vehicles\r\nMorning tea at a beachside location\r\nAll transfers in air-conditioned comfort\r\nAll entry fees and taxes\r\nAccess to our free translation app\r\nFree onboard Wi-Fi\r\n---------------------------------------------------------\r\nWhat to bring :\r\nDress appropriately for all weather conditions\r\nSnacks and a refillable water bottle\r\nWarm weather: sunscreen and a hat\r\nWinter: warm clothes and layers as coastal winds can make conditions quite cold\r\nSwimming costume if you want to take a dip\r\n---------------------------------------------------------\r\nTour Duration - 10 - 12 Hours\r\n"
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102536782",
+      "productname": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-09-25",
+      "checkout": "2025-09-29",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "2 x Deluxe Room with Breakfast"
+    },
+    {
+      "checkin": "2025-09-29",
+      "checkout": "2025-10-01",
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "2 x Guest Room with Breakfast\r\n"
+    },
+    {
+      "checkin": "2025-10-01",
+      "checkout": "2025-10-03",
+      "category": "Hotel",
+      "productid": "100123958",
+      "productname": "Pacific Hotel Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "2 x Standard Rooms with Breakfast\r\n"
+    },
+    {
+      "checkin": "2025-10-03",
+      "checkout": "2025-10-06",
+      "category": "Hotel",
+      "productid": "100751534",
+      "productname": "Oaks on Market with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "2 Studio apartments with Breakfast "
+    }
+  ]
+}

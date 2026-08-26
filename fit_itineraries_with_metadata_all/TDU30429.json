@@ -1,0 +1,105 @@
+{
+  "days": "8",
+  "citys": [
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU30429",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102286237",
+      "productname": "Private Transfer from Sydney Int Airport to Sydney CBD Hotel - SUV",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "101223039",
+      "productname": "Port Stephens Experience - Full Day Tour",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Date - 05th April, 2025\r\n\r\nPick up Time - 06:45 AM\r\nPick up Location - Central Station Western Forecourt Coach Bay 9\r\n\r\nYour Pick up location is 05 mins (300 m) walk from your hotel.\r\n\r\nPlease be waiting at the pick-up location 10 mins before your pick-up time !!\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102286230",
+      "productname": "City Tour - Vehicle for 04 Hours - SUV",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100004148",
+      "productname": "Sydney Opera House Tour - 1 hour Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Date - 04th April, 2025\r\n\r\nTime Slot - 10:30 AM\r\n\r\nAddress: Bennelong Point, Sydney NSW 2000, Australia\r\nMeeting Point  - Please Go to the Counter  at the Welcome Centre located on the Lower Concourse at least 15 minutes prior to the tour departure time.\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102286252",
+      "productname": "Private Transfer from Sydney CBD Hotel to Sydney Airport - SUV",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "100004357",
+      "productname": "Private Transfer from Melbourne Airport to Melbourne CBD Hotel - SUV (Upto 03 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "101836189",
+      "productname": "Melbourne Magic: City Discovery + Penguin Parade Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pick up Time - 09:00 AM\r\nPick up Location - The corner of Market & Flinders Streets\r\nMelbourne, VIC 3000\r\n\r\nYour Pick up location is 11 mins (800 m) walk from your hotel.\r\n\r\nPlease be waiting at the pick-up location 10 mins before your pick-up time !!\r\n"
+    },
+    {
+      "day": "12",
+      "category": "Tour",
+      "productid": "100681248",
+      "productname": "GOR - Great Ocean Road Small Group Eco tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pick up Time - 7:55am\r\nPick up Location - Mercure Melbourne Southbank\r\n\r\nYour Pick up location is 03 mins (180 m) walk from your hotel.\r\n\r\nPlease be waiting at the pick-up location 10 mins before your pick-up time !!\r\n"
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "100099562",
+      "productname": "Private Transfer from Melbourne CBD Hotel to Melbourne Airport - SUV (Upto 03 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

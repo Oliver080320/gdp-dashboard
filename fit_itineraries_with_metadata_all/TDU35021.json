@@ -1,0 +1,255 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Gold Coast": "3"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "4"
+    },
+    {
+      "Queensland": "3"
+    }
+  ],
+  "quote_no": "TDU35021",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536753",
+      "productname": "Melbourne Airport to Melbourne City Hotel Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "AIRPORT TRANSFER ONLY"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536732",
+      "productname": "Melbourne Magic: City Discovery + Penguin Parade Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536764",
+      "productname": "Vehicle for 12 hours to Great Ocean Road Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Full day Great Ocean Road Tour - 12hrs car at disposal"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536754",
+      "productname": "Melbourne City Hotel to Melbourne Airport Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "AIRPORT TRANSFER ONLY"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536995",
+      "productname": "Gold coast Airport to Surfers Paradise Hotel - SEDAN ",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "AIRPORT TRANSFER ONLY"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536999",
+      "productname": "Surfers Paradise Hotel to Seaworld (RETURN) - SEDAN ",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Return PVT point to point transfers for 1.5-hour Surfers Paradise Sightseeing Sunset Cruise - "
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102267036",
+      "productname": "Surfers Paradise River Cruises",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "1.5-hour Surfers Paradise Sightseeing Sunset Cruise"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536999",
+      "productname": "Surfers Paradise Hotel to Seaworld (RETURN) - SEDAN ",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Return PVT point to point transfers for Sea World"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100092625",
+      "productname": "Sea World Admission (Ticket)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100720715",
+      "productname": "Sea World Scenic Helicopter Ride (15 mins) – Burleigh Heads & South Stradbroke Scenic - Tour 3",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536999",
+      "productname": "Surfers Paradise Hotel to Seaworld (RETURN) - SEDAN ",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Return PVT point to point transfers for  Aquaduck + Paradise Jet Boating 40min Jet Blast (Combo Ticket)"
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "47545185",
+      "productname": " Aquaduck + Paradise Jet Boating 40min Jet Blast (Combo Ticket)",
+      "city": "Gold Coast",
+      "source": "Customised",
+      "comment": "Checkin Time - 10:00 AM \r\nTour Time - 10:15 AM\r\n\r\nAddress: 58 Cavill Ave, Surfers Paradise QLD 4217, Australia\r\n\r\nTour Duration - 40 mins \r\n\r\n---------------------------------------------\r\nAQUADUCK (02 mins 88m walk from Paradise Jet Boating)\r\n\r\nCheckin Time - 11:30 AM \r\nTour Time - 11:45 AM \r\n\r\nAddress: Aquaduck Corner of Cavill Ave &, Ferny Ave, Surfers Paradise QLD 4217, Australia\r\n\r\nTour Duration - 01 hr\r\n\r\n\r\n\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536996",
+      "productname": " Surfers Paradise Hotel to Gold coast Airport - SEDAN ",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "AIRPORT TRANSFER ONLY"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536810",
+      "productname": "Sedan (up to 2 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "AIRPORT TRANSFER ONLY"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536817",
+      "productname": "Sedan (up to 2 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Full day Blue Mountains Tour with Sydney Zoo and Scenic World Tickets"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Time Slot - 11:00 AM\r\n\r\nAddress: Violet St &, Cliff Dr, Katoomba NSW 2780, Australia"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Park Timings - 09:00 AM to 05:00 PM\r\n\r\n\r\nAddress: 700 Great Western Hwy, Eastern Creek NSW 2766, Australia"
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Checkin Time - 11:30 AM\r\nTime Slot - 12:00 PM\r\n\r\nAddress: Bennelong Point, Sydney NSW 2000, Australia\r\n\r\nMeeting Point  - Please Go to the Counter  at the Welcome Centre located on the Lower Concourse at least 15 minutes prior to the tour departure time."
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Sydney Sea Life Aquarium\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Tower Eye\r\nAddress: Westfield Sydney, Level 5/108 Market St, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 07:00 PM"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536816",
+      "productname": "Sedan (up to 2 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": " 08hrs car at disposal\r\n\r\n2 Merlin attraction pass\r\n\r\n1hr Guided Tour of Sydney Opera House\r\n\r\n"
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102536622",
+      "productname": "SHOWBOAT DINNER CRUISE WITH 3-COURSE INDIAN SET MENU & SHOW",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "DEPARTURE DETAILS\nBoards: 19:00 | Departs: 19:30 | Returns: 22:00\nLocation: King Street Wharf - 5\n\nCRUISE INCLUSIONS\n- Popular 3hr cabaret dinner cruise on Sydney’s famous paddlewheeler\n- Enjoy a spectacular cabaret show ‘Voyage of Love’ by talented Aussie cast\n- Wrap-around verandahs and cathedral windows for unrivalled harbour views\n- 3-course seated and served dinner, freshly prepared on board\n- Individual reserved tables with attentive waiters at your service\n- Fully licensed bar with drinks and non-alcoholic beverages for purchase\n\nDress Code -\nSemi formal – Smart Casual attire acceptable for dining in a quality restaurant during dinner.\nShorts are discouraged.\nNOT PERMITTED: Beachwear, activewear, thongs and men’s singlets.\nSafe shoes are always recommended. For your own safety, stilettos are discouraged as there are stairs and wet decks.."
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "47545196",
+      "productname": "Sydney Showboat to Sydney Hotel (One Way)",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": "Showbaot to Sydney Hotel (PRIVATE)"
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102536627",
+      "productname": "Showboat VIP Seating ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "2x VIP Seating "
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "47545204",
+      "productname": "Welcome Drink - 01 Beer / Wine (Per Person)",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": "2x Welcome Drink - 01 Beer / Wine (Per Person)"
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536816",
+      "productname": "Sedan (up to 2 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Visit Bondi Beach & Free time for shopping - 08hrs car at disposal\r\n\r\nDrop at the airport in the evening"
+    }
+  ],
+  "hotels": []
+}

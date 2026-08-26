@@ -1,0 +1,291 @@
+{
+  "days": "16",
+  "citys": [
+    {
+      "Auckland": "5"
+    },
+    {
+      "Christchurch": "3"
+    },
+    {
+      "Franz Josef": "3"
+    },
+    {
+      "Mount Cook": "2"
+    },
+    {
+      "Paihia": "2"
+    },
+    {
+      "Queenstown": "4"
+    },
+    {
+      "Rotorua": "2"
+    },
+    {
+      "Wanaka": "1"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "5"
+    },
+    {
+      "Otago": "5"
+    },
+    {
+      "West Coast": "3"
+    },
+    {
+      "Western Australia": "3"
+    },
+    {
+      "Bay of Plenty": "2"
+    },
+    {
+      "Canterbury": "2"
+    },
+    {
+      "Northland": "2"
+    }
+  ],
+  "quote_no": "TDU35596",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547780",
+      "productname": "Auckland Airport to Auckland city - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102547747",
+      "productname": "Auckland 12 hour charter - (Van max 4 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Auckland to Paihia amd Admission to Hole in the Rock Cruise"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100728030",
+      "productname": "Fullers GreatSights - Hole in the Rock Dolphin Cruise Ticket",
+      "city": "Paihia",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102547790",
+      "productname": " Auckland 10 hour private charter - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Kauri Museum & Waitangi Admission\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "47545761",
+      "productname": "The Kauri Museum",
+      "city": "Paihia",
+      "source": "Customised",
+      "comment": "The Kauri Museum in Matakohe, Northland, New Zealand is roughly midway between Auckland (New Zealand's largest city) and the beautiful Bay of Islands. It is just one hour from the end of the Auckland motorway - take the turn off at the Brynderwyn Hills (State Highway 1) onto State Highway 12 (towards Dargaville). The Kauri Museum is 20 minutes up the road from the turn off."
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "47545762",
+      "productname": "Waitangi Admission - Guided Tour",
+      "city": "Paihia",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547793",
+      "productname": " Auckland 12 hour private charter - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Paihia to Auckland"
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100509104",
+      "productname": "GS11HW: Hobbiton & Waitomo Experience (Auckland to Rotorua)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100898542",
+      "productname": "Thermal Park & Lady Knox Geyser - Wai O Tapu - (Ticket)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "101780824",
+      "productname": "Redwood - Nightlights (Fast Pass)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102547696",
+      "productname": "ROT AIRPORT - ROTO CBD (Van max 4 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548386",
+      "productname": "Christchurch Airport to Christchurch city/Hotel - VAN 4 Seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102548387",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - VAN 4 Seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Christchurch City Hotel to Christchurch Train station"
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100728689",
+      "productname": "Kiwirailways - TranzAlpine Train : Scenic Train Christchurch - Greymouth",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "100960260",
+      "productname": "South Island Coach - Disposal",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": "Private Transfer from Greymouth to Franz josef"
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "101385293",
+      "productname": "HLF5- Neve Discoverer",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "100960260",
+      "productname": "South Island Coach - Disposal",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": "Priavate Transfer from Franz josef to Queenstown via Wanaka"
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100734833",
+      "productname": "Puzzling World | Entry Tickets - illusion Room+ The Great Maze",
+      "city": "Wanaka",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "101541862",
+      "productname": "Skyline Gondola (Ticket only)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Tour",
+      "productid": "101366204",
+      "productname": "Half Day Sightseeing- Glenorchy & Paradise Explorer Half Day",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Attraction",
+      "productid": "101365407",
+      "productname": "Milford Sound Flights: Southern Discoveries Coach /Cruise/ Fly incl. picnic lunch",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "SIC",
+      "productid": "102547911",
+      "productname": "Queenstown to Mt Cook (one way) Tour",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Attraction",
+      "productid": "101447176",
+      "productname": "Big Star Gazing - Under the Stars- Admission Ticket",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "15",
+      "category": "Transfers",
+      "productid": "101129805",
+      "productname": "South Island Coach at Disposal",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": "Private Transfer from mount cook to Christchurch "
+    },
+    {
+      "day": "16",
+      "category": "Transfers",
+      "productid": "102548395",
+      "productname": "VAN 4 seater 10 Hour South Island charter - Christchurch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Christchurch City Tour and Admission to International antartic Centre + Airport transfer"
+    },
+    {
+      "day": "16",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

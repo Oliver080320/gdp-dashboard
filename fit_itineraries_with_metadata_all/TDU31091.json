@@ -1,0 +1,84 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Adelaide": "2"
+    },
+    {
+      "Melbourne": "3"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "3"
+    },
+    {
+      "South Australia": "2"
+    }
+  ],
+  "quote_no": "TDU31091",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100575868",
+      "productname": "HTCC - Full Day Kangaroo Island Experience Ex  Adelaide",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": "Confirmed #(Not Available informed to TA)\r\n\r\nPickup Time - \r\nPickup Location - \r\n\r\nYour Pickup Location is 00 mins (000m) walk from your Hotel !!\r\n\r\nPlease be waitng at your Pickup Location 10 mins prior your Pickup Time !!"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100575860",
+      "productname": "AS13 - Half Day Adelaide Hills and Hahndorf",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": "Confirmed #2WT39T \r\n\r\nPickup Time - 01:00 PM\r\nPickup Location - entrance to the bus bays inside the Adelaide Central Bus Station,83-85 Franklin Street, Adelaide\r\n\r\nYour Pickup Location is 08 mins (550m) walk from your Hotel !!\r\n\r\nPlease be waitng at your Pickup Location 10 mins prior your Pickup Time !!\r\n\r\n\r\n**RETURN TRANSFERS***\r\nDrop off Location - : Hilton Adelaide\r\nDesignated drop off point: 233 Victoria Square, Adelaide\r\n\r\nINCLUSIONS & HIGHLIGHTS\r\nAfternoon pick up and evening set down at selected Adelaide Hotels\r\nHalf day guided coach tour including;\r\nMount Lofty Summit Lookout\r\nDrive past Bridgewater Mill water wheel and the villages of Crafers, Stirling and Aldgate\r\nStop at Beerenberg Farm Shop\r\nFree time in the German village of Hahndorf with afternoon tea or beer tastings\r\nExpert commentary by local driver guide\r\n\r\n"
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100501271",
+      "productname": "PI - Phillip Island Penguin Parade Small Group Eco Tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Confirmed #275653964\r\n\r\nPickup Time - 10:45 AM \r\nPickup Location - The Great Southern Hotel Melbourne \r\n\r\nYour Pickup Location is 05 mins (290m) walk from your Hotel !!\r\n\r\nPlease be waitng at your Pickup Location 10 mins prior your Pickup Time !!"
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102536722",
+      "productname": "Great Ocean Road Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Confirmed #275654454\r\n\r\nPickup Time - 07:45 AM \r\nPickup Location - The Great Southern Hotel Melbourne \r\n\r\nYour Pickup Location is 05 mins (290m) walk from your Hotel !!\r\n\r\nPlease be waitng at your Pickup Location 10 mins prior your Pickup Time !!"
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "100575714",
+      "productname": "Yarra Valley Winery Tour With Lunch",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Cancelled #R3NGFKY\r\n\r\nPickup Time - 09:30 AM \r\nPickup Location - Crowne Plaza Melbourne, an IHG Hotel\r\n\r\nPlease be waitng outside the Hotel 10 mins prior your Pickup Time !!\r\n\r\n=======================================================================\r\nMelbourne City Discovery TOur \r\nConfirmed #277762307\r\n\r\nPickup Time - 09:00 AM \r\nPickup Location - The corner of Flinders & Market Streets, next to the Immigration Museum\r\n\r\nYour Pickup Location is 11 mins (650m) walk from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!!"
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Hilton Adelaide",
+      "city": "Adelaide",
+      "checkin": "2025-04-04",
+      "checkout": "2025-04-07",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Crowne Plaza Melbourne",
+      "city": "Melbourne",
+      "checkin": "2025-04-07",
+      "checkout": "2025-04-12",
+      "source": "Self-Booked"
+    }
+  ]
+}

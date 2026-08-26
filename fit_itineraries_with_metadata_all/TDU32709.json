@@ -1,0 +1,222 @@
+{
+  "days": "11",
+  "citys": [
+    {
+      "Cairns": "3"
+    },
+    {
+      "Gold Coast": "3"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "6"
+    },
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU32709",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536795",
+      "productname": "Melbourne Airport to Melbourne City Hotel Minibus(Up to 11 pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "8 Sep: Delhi Melbourne (AI308 | 01:15 17:55)"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536806",
+      "productname": "Vehicle for 12 hours to Great Ocean Road Minibus ( Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Melbourne marriott hotel "
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536802",
+      "productname": "Vehicle for 8 hours for Melbourne City tour Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "\r\nMelbourne marriott hotel \r\n\r\n\r\nRoyal Botanic Gardens (easy walk).\r\nMCG Tour\r\nQueen Victoria Market (souvenirs).\r\nHosier Lane street art & laneways."
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102543351",
+      "productname": "MCG Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Gate 3, Melbourne Cricket Ground, East Melbourne Victoria 3002 Australia"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536796",
+      "productname": "Melbourne City Hotel to Melbourne International Airport Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "11 Sep: Melbourne Gold Coast (VA741 | 12:10 14:15)"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537061",
+      "productname": "Gold coast Airport to Surfers Paradise Hotel - 14 SEATER MINI BUS",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "11 Sep: Melbourne Gold Coast (VA741 | 12:10 14:15)"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102537044",
+      "productname": "Surfers Paradise Hotel to Movie world (RETURN) - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100062480",
+      "productname": "Warner Bros. Movie World Admission Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102537062",
+      "productname": " Surfers Paradise Hotel to Gold coast Airport - 14 SEATER MINI BUS",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "14 Sep: Gold Coast Cairns (VA | 06:40 09:10)"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536946",
+      "productname": "Exemplar (8-13 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "14 Sep: Gold Coast Cairns (VA | 06:40 09:10)"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102547669",
+      "productname": "Exemplar 13 seater - 8 hour charter (private)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "100096776",
+      "productname": "One Way Skyrail Experience (No Transfers) OWSKY",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Skyrail one way departing Smithfield 11:15 AM \r\n\r\nDownload the Skyrail Audio Guide App\r\n\r\nDiscover the World's Oldest Rainforest Story, an exciting collaboration between Buda:dji, the Djabugay Peoples and Skyrail Rainforest Cableway. Hear the dreamtime stories of the Djabuganjdji bama, the traditional custodians of this land. The Story to Country weaves history, language, culture, traditions, and nature. Enhance your experience with in-gondola commentary and more, download free from your preferred app store -available in English, Japanese, Chinese and German."
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536946",
+      "productname": "Exemplar (8-13 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "16 Sep: Cairns Sydney (VA | 13:40 16:35)"
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536834",
+      "productname": "Minibus (up to 11 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "16 Sep: Cairns Sydney (VA | 13:40 16:35)"
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536840",
+      "productname": "Minibus (up to 11 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Morning: Sydney Opera House Inside Tour.\r\n\r\nMidday: The Rocks historic area & Sydney City Tour with Bondi Beach \r\n\r\nEvening: Sydney Tower Eye Dinner at SkyFeast revolving restaurant."
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Restaurant",
+      "productid": "100194848",
+      "productname": "SkyFeast at Sydney Tower (Buffet Dinner Premium)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Time Slot: 07:00 PM to 08:30 PM\r\n\r\nAddress: Level 4/108 Market St, Sydney NSW 2000, Australia\r\nPhone: +61 1300 391 808"
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102536841",
+      "productname": "Minibus (up to 11 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102536835",
+      "productname": "Minibus (up to 11 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "19 Sep: Sydney Delhi (AI301 | 19:30 03:55, 20 Sep)"
+    }
+  ],
+  "hotels": []
+}

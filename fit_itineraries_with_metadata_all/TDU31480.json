@@ -1,0 +1,108 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Melbourne": "3"
+    },
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "3"
+    },
+    {
+      "Victoria": "3"
+    }
+  ],
+  "quote_no": "TDU31480",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536810",
+      "productname": "Sedan (up to 2 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536629",
+      "productname": "BIG BUS SYDNEY - ESSENTIAL: 48 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "14th August & 15th August"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47540116",
+      "productname": "City tour vehicle for 11 hours ( Sedan )",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": "Night surcharge included\r\n\r\n2 Pm to 1 Am (midnight)"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536760",
+      "productname": "Vehicle for 8 hours for Melbourne City tour Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Airport Pic up plus Transfer for below activities\r\n\r\n\r\nMelbourne Cricket Ground Tour\r\n\r\nNational Gallery of arts Victoria\r\n\r\nACMI (Australian Centre for the Moving Image) Interactive Museum about film, TV, and gaming. "
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100004392",
+      "productname": "MCG Tour only",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "47540117",
+      "productname": "Puffing Billy and Phillip Island Penguin Parade Bus Tour",
+      "city": "Melbourne",
+      "source": "Customised",
+      "comment": "Ride the iconic Puffing Billy steam train through the glorious Dandenong Ranges, enjoy the scenic route to Phillip Island where you can take a coastal walk, explore the Nobbies, see Seal Rock and the Blowhole, then finish the day with the world famous Phillip Island Penguin Parade.\r\n\r\nAfter being picked up from a convenient central Melbourne CBD location in air-conditioned comfort on this full-day tour, your first stop will be in the beautiful Dandenong Ranges to ride the world-famous Puffing Billy steam train. Next stop is The Nobbies Lookout via the scenic route through the Dandenong Ranges. You will see Seal Rock and the Blowhole, then it’s off to watch the penguins emerge from the rolling waves and make their way home into their burrows.\r\n\r\n \r\n\r\nEmerald Lake and Lunch: Take a leisurely walk around the picturesque Emerald Lake where you will have the opportunity to purchase your own lunch.\r\n\r\nPuffing Billy: All aboard this historic steam train for a ride on Puffing Billy from Emerald to Belgrave. Enjoy this iconic ride through the glorious Dandenong Ranges, one of the most popular tourist destinations in Victoria.\r\n\r\nNobbies Tourist Information Centre: Here you will be able to find out all you need to know about the Nobbies Blowhole and Seal Rock precinct.\r\n\r\nNobbies Lookout And Boardwalk: Take on the glorious views of the Nobbies and Seal Rock region from this spectacular lookout. Then walk the boardwalk with ocean views to the Nobbies blowhole and Seal Rock and enjoy the stunning surrounds.\r\n\r\nPhillip Island Penguin Parade And Dinner: After purchasing your dinner at the venue you will be ready to witness the world-famous Penguin Parade. Watch the penguins emerge from the rolling waves and make their way across the sand to their burrows.\r\n\r\n \r\n\r\nAll the above is included in ticket price except lunch and dinner.\r\n\r\nWe will pick you up from The Hotel Windsor, 111 Spring Street, Melbourne, This will be confirmed 24 hours prior to departure.\r\n\r\nAll tours return in time before public transport stops."
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536754",
+      "productname": "Melbourne City Hotel to Melbourne Airport Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-08-13",
+      "checkout": "2025-08-18",
+      "category": "Hotel",
+      "productid": "101107199",
+      "productname": "Ibis Styles Sydney Central with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-08-20",
+      "checkout": "2025-08-22",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

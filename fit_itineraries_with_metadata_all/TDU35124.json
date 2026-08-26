@@ -1,0 +1,84 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Auckland": "1"
+    },
+    {
+      "Rotorua": "1"
+    },
+    {
+      "Wanaka": "1"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "2"
+    },
+    {
+      "Auckland": "1"
+    },
+    {
+      "Bay of Plenty": "1"
+    }
+  ],
+  "quote_no": "TDU35124",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47545526",
+      "productname": "VAN 8-seater 08 Hour South Island Charter",
+      "city": "Wanaka",
+      "source": "Customised",
+      "comment": "Wanaka Day Trip for 05 Pax\r\n\r\nCovering: Arrowtown & Wanaka\r\n\r\nNo luggage\r\n\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "102544968",
+      "productname": "Lunch at Indian restaurant",
+      "city": "Wanaka",
+      "source": "TDU",
+      "comment": "Meal: Pure Vegetarian Set Menu\r\nNumber of Passengers: 5 adults, 0 children\r\nPassenger Details:\r\nAjay Kumar Agarwal\r\nTanuja Agarwal\r\nParesh Jariwala\r\nKokila Jariwala\r\nSaurabh Jariwala\r\n\r\nBombay Palace, Wanaka with a pure vegetarian set menu for 05 guests."
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "47545527",
+      "productname": "VAN 8-seater Auckland airport to Rotorua CBD ",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "Transfer: Auckland Airport to Rotorua CBD\r\n\r\n05 Pax with luggage (05 big bags + 05 small bags)\r\n\r\n"
+    },
+    {
+      "day": "8",
+      "category": "Restaurant",
+      "productid": "102544964",
+      "productname": "Lunch at Indian restaurant",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Booking confirmed for 5 Adults (Pure Vegetarian Packed Lunch) on 18-Apr-2026 at 12:00 Hrs.\r\n\r\nWe will provide Veg biryani and Dessert for them\r\n\r\nPACKED LUNCH"
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "47545664",
+      "productname": "VAN 8-seater 08 Hour North Island Charter",
+      "city": "Rotorua",
+      "source": "Customised",
+      "comment": "Rotorua to Auckland via Waitomo for 05 guests, with a lunch stop at Roselands Waitomo\r\n\r\nWaitomo Slot Confirmed at 12:00 PM"
+    },
+    {
+      "day": "11",
+      "category": "Restaurant",
+      "productid": "102544965",
+      "productname": "Lunch at Indian restaurant",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "lunch at Roselands Waitomo pure vegetarian menu for 05 guests\r\n"
+    }
+  ],
+  "hotels": []
+}

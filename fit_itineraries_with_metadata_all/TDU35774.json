@@ -1,0 +1,269 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Cairns": "4"
+    },
+    {
+      "Gold Coast": "4"
+    },
+    {
+      "Melbourne": "3"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "8"
+    },
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "3"
+    }
+  ],
+  "quote_no": "TDU35774",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536781",
+      "productname": "Melbourne Airport to Melbourne City Hotel VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100004088",
+      "productname": "Melbourne Skydeck - General Admission (Entry ticket)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Opening Hours - 12:00 PM - 07:00 PM\r\n\r\nAddress: 7 Riverside Quay, Southbank VIC 3006, Australia"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "100718259",
+      "productname": "1 Day Car Hire Melbourne (Self Drive)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Code ACRISS : SFAH\r\nClass : standard , suv, automat hy\r\nExample : toyota rav4 hybrid\r\n\r\nStation information\r\n\r\nPick-Up :\r\n09/06/2026 - 09:00\r\n\r\nMELBOURNE CITY\r\n89 FRANKLIN STREET\r\n3000 MELBOURNE,Australia\r\nContact: +61 (03) 86330000\r\n08:00 - 17:00\r\n\r\nReturn :\r\n10/06/2026 - 09:00\r\n\r\nMELBOURNE CITY\r\n89 FRANKLIN STREET\r\n3000 MELBOURNE,Australia\r\nContact: +61 (03) 86330000\r\n08:00 - 17:00\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 21 years old to rent selected vehicle\r\nTax 10.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\nPremium protection package\r\nWindscreen, lights and tyres cover\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 30.75 AUD for rental\r\nRoad Side Assistance 12.30 AUD for rental\r\ninsurance.PREMPLUS 79.93 AUD for rental"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536729",
+      "productname": "Penguins Express tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536782",
+      "productname": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537017",
+      "productname": "Gold coast Airport to Surfers Paradise Hotel - 6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100004314",
+      "productname": "Southern Cross Tours (SIC) - Evening Rainforest & Glow Worm Experience -3.5 Hours",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101243453",
+      "productname": "All Park 5 Days (Movie World, Sea World, Wet n Wild + Paradise Country)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Movie World\r\nOpening Hours - 10:00 AM - 05:00 PM\r\nAddress: Pacific Mwy, Oxenford QLD 4210, Australia\r\n\r\n--------------------------------------------------------\r\nSea World \r\nOpening Hours - 10:00 AM - 05:00 PM\r\nAddress: Seaworld Dr, Main Beach QLD 4217, Australia\r\n\r\n---------------------------------------------------------\r\nWet N Wild/ Paradise Country (No Transfers - Kindly make your own way !!)\r\n\r\nPlease Note: Show schedules subject to change, delay or cancellation without notice due to inclement weather, maintenance or other operational requirements. Shows start when venues are full or performance begins."
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100734897",
+      "productname": "2 Day Combo : Dreamworld + Skypoint",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102537033",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport  - 6 SEATER VAN",
+      "city": "Gold coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102549507",
+      "productname": "Cairns Airport to Cairns Hotel - VAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "100096406",
+      "productname": "FULL DAY GREEN ISLAND REEF CRUISE - FDBC PAK 4 CRUISE - Admission ticket only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "and spend hours exploring the beautiful coral cay with a full-day cruise from Cairns. On board the 'Big Cat', a luxury 35-metre catamaran, you'll be comfortably transported to the island to enjoy a total of 5hrs 30mins exploring the island and enjoying some of its best attractions.\r\n\r\nWith the choice of snorkelling equipment hire OR a glass bottom boat tour (except if the Transfer only option is selected), you'll be able to see the beautiful reef from either the water or from the dry and comfortable seat of the glass bottom boat. While on Green Island you can also enjoy the various walking trails through the rainforest to see the other side of this tropical paradise. Tours return back to Cairns by ."
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102549508",
+      "productname": "Cairns Hotel to Cairns Airport - VAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102536826",
+      "productname": "VAN (up to 6 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Address: Bennelong Point, Sydney NSW 2000, Australia\r\n\r\nMeeting Point  - Please Go to the Counter  at the Welcome Centre located on the Lower Concourse at least 15 minutes prior to the tour departure time."
+    },
+    {
+      "day": "12",
+      "category": "Tour",
+      "productid": "102537105",
+      "productname": "Blue Mountain Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Confirmation Number: #356023565\r\n--- --- ---\r\n\r\nduration: 10.5 Hours \r\nmeeting_point: Sydney Central Station ( Bay No.8 on the Western Concourse)\r\nmax_age: 99\r\ngroup_size: Maximum 35 people\r\ndescription: Travel in ultimate comfort as small groups enjoy the spacious luxury of our large premium coaches where comfort and space redefined, as part of a small group experience of no more than 35 guests. Just 1.5 hours to the west of Sydney to experience nature on a grand scale in the UNESCO World Heritage listed Blue Mountains. Characterised by towering sandstone cliffs, waterfalls and lush valleys this stunning area has long been a favourite destination for Sydneysiders and visitors alike. \r\n\r\nOur first stop is at Sydney Zoo for a close-up encounter with Australia’s unique fauna and the chance to feed the Roos and have a FREE photo with a Koala. \r\n\r\nOnce in the Blue Mountains you will marvel at the never-ending panoramic views across the valleys along with the mythical Three Sisters rock formation.\r\n\r\nAfter a lunch stop in the picturesque village of Leura we visit Visit Scenic World and journey to the floor of the Jamison Valley onboard the world’s steepest railway. Enjoy a guided stroll along the boardwalk in a sub-tropical rainforest before gliding over the Katoomba Falls on the scenic Skyway.  \r\n\r\nHopefully see you next time on our coast wonderland tour of Port Stephens ‘One Perfect Day’, our Hunter Valley Wine tour or on our ‘Canberra Day Tour”.\r\nwhat_is_included:  * Full Day touring in the Blue Mountains including premium round-trip coach transfers\r\n*  Sydney Zoo Admission including Roo feeding and a FREE digital photo with a Koala (Valued at $55)\r\n* Visit to Echo Point and the Three Sisters Rock Formation\r\n* Scenic World Unlimited Rides Pass(Valued at $61)\r\n* Lunch time visit and free time in Leura Village\r\n* Complimentary bottled water\r\n* Tips for the driver guide/tour guide\r\n\r\nwhat_is_not_included:  •\tMeals and any personal expense\r\nitinerary: • 7:45am/8:00am Pick up customers and depart from Sydney \r\n• 9:00am Visit Sydney zoo, join Kangaroo Feeding activities and take photo with Koala\r\n• 11:00 am Leura Village\r\n• 12:00 Echo point and three sisters\r\n• 13:30 Scenic world 3 rides\r\n• 17:45/18:00 drop off at city CBD"
+    },
+    {
+      "day": "13",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Tour",
+      "productid": "102536622",
+      "productname": "SHOWBOAT DINNER CRUISE WITH 3-COURSE INDIAN SET MENU & SHOW",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "SHOWBOAT DINNER CRUISE WITH 3-COURSE INDIAN SET MENU & SHOW\r\n\r\nCRUISE DETAILS\r\n\r\n-Popular 3hr cabaret dinner cruise on Sydney′s famous paddlewheeler (including boarding)\r\n-Enjoy a spectacular cabaret show ‘Voyage of Love′ by talented Aussie cast\r\n-Wrap-around verandahs and cathedral windows for unrivalled harbour views\r\n-3-course seated and served dinner (Indian Set Menu)\r\n-Restaurant-quality dining with reserved seating and waiter service\r\n-Fully licensed bar with drinks and non-alcoholic beverages for purchase"
+    },
+    {
+      "day": "14",
+      "category": "Transfers",
+      "productid": "102536827",
+      "productname": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102543351",
+      "productname": "MCG Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102537130",
+      "productname": "Return  Skyrail  Experience  (no transfers) RTNSKY",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102549529",
+      "productname": "Cairns City to Freshwater Station / Smithfield Terminal v.v. - VAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102549529",
+      "productname": "Cairns City to Freshwater Station / Smithfield Terminal v.v. - VAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Melbourne Private Apartments - Collins Wharf Waterfront, Docklands,883-889 Collins Street, Docklands, 3008 Melbourne, Australia",
+      "city": "Melbourne",
+      "checkin": "2026-06-08",
+      "checkout": "2026-06-11",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Peppers Soul Surfers Paradise",
+      "city": "Gold Coast",
+      "checkin": "2026-06-11",
+      "checkout": "2026-06-15",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "DoubleTree by Hilton Hotel Cairns",
+      "city": "Cairns",
+      "checkin": "2026-06-15",
+      "checkout": "2026-06-18",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Rydges World Square Hotel",
+      "city": "Sydney",
+      "checkin": "2026-06-18",
+      "checkout": "2026-06-21",
+      "source": "Self-Booked"
+    }
+  ]
+}

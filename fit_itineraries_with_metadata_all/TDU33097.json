@@ -1,0 +1,129 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Hobart": "3"
+    },
+    {
+      "Launceston": "2"
+    },
+    {
+      "Melbourne": "3"
+    }
+  ],
+  "states": [
+    {
+      "Tasmania": "5"
+    },
+    {
+      "Victoria": "3"
+    }
+  ],
+  "quote_no": "TDU33097",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536767",
+      "productname": "Melbourne Airport to Melbourne City Hotel SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536722",
+      "productname": "Great Ocean Road Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536768",
+      "productname": "Melbourne City Hotel to Melbourne Airport SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "47543113",
+      "productname": "Overnight Ferry from Geelong to Devonport",
+      "city": "Melbourne",
+      "source": "Customised",
+      "comment": "Departing from Geelong, Saturday 7 February, 2026 at 6:45 PM\r\nArrive to Devonport, Sunday 8 February, 2026 at 6:00 AM\r\nDisembarking from 6:30 AM\r\n \r\nAccommodation : 1 x Four Bed Porthole Cabin\r\n\r\nFour Bed\r\nPorthole Cabin\r\nOur Four Bed Porthole Cabins, offer comfortable bunk beds for up to four people. Enjoy the fresh, bright, and colourful interiors designed for a relaxing journey.offer comfortable bunk beds for up to four people, making them perfect for families or groups of friends. Each cabin features two single beds, adjustable air-conditioning, wall-mounted reading lights, a desk and chair, wall mirror, hanging space, and a power point. Indulge in the views through your private porthole as you travel on board Spirit of Tasmania.\r\n\r\nKey cabin features\r\nAir-conditioning with adjustable controls\r\nWall-mounted reading lights\r\nDesk and chair\r\nWall mirror\r\n \r\nHanging space\r\nPower point\r\nEnsuite with toilet, shower and basin"
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100546877",
+      "productname": "Tours Tasmania - Cradle Mountain National Park",
+      "city": "Launceston",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100547212",
+      "productname": "Tours Tasmania - Launceston to Hobart via Wineglass Bay",
+      "city": "Launceston",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "100730339",
+      "productname": "Private Transfer from Hobart Airport to Hobart Hotel - 12 Seater",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": "Hobart drop Location / Bus station to Hotel"
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "100546036",
+      "productname": "Tours Tasmania - Mt. Field, Mt. Wellington & Wildlife",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "100730344",
+      "productname": "Private Transfer from Hobart Hotel to Hobart Airport - 12 Seater",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-02-05",
+      "checkout": "2026-02-07",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-02-08",
+      "checkout": "2026-02-10",
+      "category": "Hotel",
+      "productid": "100509785",
+      "productname": "Hotel Grand Chancellor Launceston with Breakfast",
+      "city": "Launceston",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

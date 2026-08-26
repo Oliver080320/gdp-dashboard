@@ -1,0 +1,149 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Auckland": "2"
+    },
+    {
+      "Napier": "1"
+    },
+    {
+      "Rotorua": "3"
+    },
+    {
+      "Wellington": "1"
+    }
+  ],
+  "states": [
+    {
+      "Bay of Plenty": "3"
+    },
+    {
+      "Auckland": "2"
+    },
+    {
+      "Hawke's Bay": "1"
+    },
+    {
+      "Wellington": "1"
+    }
+  ],
+  "quote_no": "TDU32387",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547776",
+      "productname": "Auckland Airport to Auckland city - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "102547907",
+      "productname": "Auckland to Rotorua via Hobbiton (one way)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "No Transfers - Make your own way!!\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100898542",
+      "productname": "Thermal Park & Lady Knox Geyser - Wai O Tapu - (Ticket)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "No Transfers - Make your own way!!\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102536528",
+      "productname": "Mitai Maori Cultural Village - Rotorua",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "No Transfers - Make your own way!!\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "47542256",
+      "productname": "Rotorua to Napier SIC - One way",
+      "city": "Rotorua",
+      "source": "Customised",
+      "comment": "Tentative timings:\r\n\r\nDeparts: 1:05 pm  \r\nArrives: 5:19 pm\r\n"
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "47542257",
+      "productname": "Napier to Wellington SIC - One way",
+      "city": "Napier",
+      "source": "Customised",
+      "comment": "Tentative Timings:\r\n\r\nDeparts: 9:15 am \r\nArrives: 3:45 pm"
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "100729539",
+      "productname": "SIC - SuperShuttle Wellington Airport Transfer one way",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-03-10",
+      "checkout": "2026-03-11",
+      "category": "Hotel",
+      "productid": "102257136",
+      "productname": "Mercure Auckland with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-11",
+      "checkout": "2026-03-13",
+      "category": "Hotel",
+      "productid": "101406105",
+      "productname": "JetPark Hotel / Arawa Park Hotel Rotorua or similar with breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-13",
+      "checkout": "2026-03-14",
+      "category": "Hotel",
+      "productid": "100922238",
+      "productname": "The Nautilus Napier - Ocean View Executive Suite with Spa",
+      "city": "Napier",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-14",
+      "checkout": "2026-03-15",
+      "category": "Hotel",
+      "productid": "102484950",
+      "productname": "ibis Wellington with breakfast",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

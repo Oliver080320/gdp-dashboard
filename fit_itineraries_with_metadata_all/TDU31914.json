@@ -1,0 +1,83 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Perth": "6"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "6"
+    }
+  ],
+  "quote_no": "TDU31914",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102544928",
+      "productname": "Perth Airport to Perth City Hotel -  Sedan (up to 2 pax)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": "Surcharges apply:\r\n\r\n* Transfers between 21:00 (9pm) to 07:00 (7am)\r\n* Transfers involving non-CBD areas\r\n* Baby/Booster seat (0-8yrs)"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100575207",
+      "productname": "PF -  Half Day Perth & Fremantle City Explorer  (AM)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100575234",
+      "productname": "RFF-BF - Full Day Rottnest Island Bike and Ferry Combo from Perth (via Hillarys) (lunch not included",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100575229",
+      "productname": "PSG - Full Day Pinnacles Sunset and Night time Stargazing tour with Dinner",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100575226",
+      "productname": "WR - Full Day  Wave Rock, York, Aboriginal Culture & seasonal Wildflowers including rustic lunch",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102544929",
+      "productname": "Perth City Hotel to Perth Airport -  Sedan (up to 2 pax)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": "Surcharges apply:\r\n\r\n* Transfers between 21:00 (9pm) to 07:00 (7am)\r\n* Transfers involving non-CBD areas\r\n* Baby/Booster seat (0-8yrs)"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-02-23",
+      "checkout": "2026-02-28",
+      "category": "Hotel",
+      "productid": "100197682",
+      "productname": "Mercure Perth with Breakfast",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

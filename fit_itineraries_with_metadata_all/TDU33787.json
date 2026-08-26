@@ -1,0 +1,63 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Perth": "5"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "5"
+    }
+  ],
+  "quote_no": "TDU33787",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102544928",
+      "productname": "Perth Airport to Perth City Hotel -  Sedan (up to 2 pax)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100164101",
+      "productname": "The Rottnest Grand Island Package - EX Perth",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100575227",
+      "productname": "MR - Margaret River, Busselton Jetty & Cape Leeuwin Lighthouse Full Day Tour",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100575229",
+      "productname": "PSG - Full Day Pinnacles Sunset and Night time Stargazing tour with Dinner",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102544929",
+      "productname": "Perth City Hotel to Perth Airport -  Sedan (up to 2 pax)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

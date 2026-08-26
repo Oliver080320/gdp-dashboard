@@ -1,0 +1,51 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Auckland": "2"
+    },
+    {
+      "Rotorua": "1"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "2"
+    },
+    {
+      "Bay of Plenty": "1"
+    }
+  ],
+  "quote_no": "TDU33930",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547780",
+      "productname": "Auckland Airport to Auckland city - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100509104",
+      "productname": "GS11HW: Hobbiton & Waitomo Experience (Auckland to Rotorua)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Service GA7659\r\n\r\nPickup Time - 07:20 AM \r\nPickup Location - JW Marriott Auckland (formerly Stamford Plaza) OUtside the Hotel\r\n\r\nYour Pickup Location is 02 mins (180m) walk from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!!!\r\n\r\nArrives \r\nHobbiton Movie Set at 02:00 PM\r\nLocation - The Shire's Rest Cafe 501 Buckland Cafe 501 Buckland\r\n===================================================\r\nExtras\r\nWaitomo Caves Picnic lunch \r\nWaitomo Glowworm Caves Guided Tour (10:45am-12:00pm) \r\nHobbiton Movie Set Tour (PM)\r\n===================================================\r\nDeparts \r\nHobbiton Movie Set at 05:00 PM\r\nLocation - The Shire's Rest Cafe 501 Buckland Cafe 501 Buckland\r\n\r\nArrives \r\nRotorua at 06:30 PM\r\nLocation - Novotel Rotorua (Outside the Hotel "
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547696",
+      "productname": "ROT AIRPORT - ROTO CBD (Van max 4 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

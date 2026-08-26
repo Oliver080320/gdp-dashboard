@@ -1,0 +1,84 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Brisbane": "2"
+    },
+    {
+      "Gold Coast": "2"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "4"
+    }
+  ],
+  "quote_no": "TDU36442",
+  "quotestage": "Accepted",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537015",
+      "productname": "Brisbane Airport to Surfers Paradise (4 HRS INC)- SEDAN ",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": "19 July 2026: \r\nPickup at 10 AM\r\nBrisbane Marriott Hotel → Hilton Surfers Paradise (If possible, we do the\r\nkoala sanctuary during inter-hotel transfers) (02 pax)\r\n\r\nMercedes SUV"
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100702890",
+      "productname": "Lone Pine Koala Sanctuary - General Admission",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536999",
+      "productname": "Surfers Paradise Hotel to Seaworld (RETURN) - SEDAN ",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "20 July 2026: Sea World with Helicopter with Pickup & Drop (02 Pax)\r\nEntrance - Sea World\r\nReturn Private transfer to Sea World by Mercedes SUV"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100092625",
+      "productname": "Sea World Admission (Ticket)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100720696",
+      "productname": "Sea World Scenic Helicopter Ride (10 mins) – Coastal City Experience - Tour 2",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102537011",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport - SEDAN ",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "21 July 2026: Hilton Surfers Paradise  → Brisbane Marriott Hotel (02 Pax) Mercedes SUV\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537009",
+      "productname": "Brisbane Hotel to Brisbane Airport - SEDAN ",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": "22 July 2026: Brisbane Marriott Hotel → Brisbane Airport (02 Pax) Mercedes SUV"
+    }
+  ],
+  "hotels": []
+}

@@ -1,0 +1,309 @@
+{
+  "days": "23",
+  "citys": [
+    {
+      "Adelaide": "3"
+    },
+    {
+      "Brisbane": "1"
+    },
+    {
+      "Cairns": "2"
+    },
+    {
+      "Darwin": "3"
+    },
+    {
+      "Gold Coast": "7"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "6"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "10"
+    },
+    {
+      "New South Wales": "6"
+    },
+    {
+      "Victoria": "4"
+    },
+    {
+      "Northern Territory": "3"
+    },
+    {
+      "South Australia": "3"
+    }
+  ],
+  "quote_no": "TDU30125",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100019154",
+      "productname": "Big Bus Discover - 24 hour Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100004148",
+      "productname": "Sydney Opera House Tour - 1 hour Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "101265963",
+      "productname": "Blue Mountain Experience - Full Day Tour (SIC)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "101223039",
+      "productname": "Port Stephens Experience - Full Day Tour",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "100004236",
+      "productname": "ROO Pass - Return Brisbane Airport Transfers with 2 Theme Park",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100004288",
+      "productname": "I009 - BOT - Pass :Dream world + Sky Point",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "101450711",
+      "productname": "Movie World + Sea World + Paradise Country Combo",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100004288",
+      "productname": "I009 - BOT - Pass :Dream world + Sky Point",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "100004314",
+      "productname": "Southern Cross Tours (SIC) - Evening Rainforest & Glow Worm Experience -3.5 Hours",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "14",
+      "category": "SIC",
+      "productid": "100004239",
+      "productname": "Return Brisbane Airport Transfers to Gold Coast with No Theme Parks",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "16",
+      "category": "Tour",
+      "productid": "101594258",
+      "productname": "SUNLOVER - FITZROY ISLAND FULL DAY PACKAGE - INCLUDING SNORKELING EQUIPMENT & GLASS BOTTOM BOAT",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "18",
+      "category": "SIC",
+      "productid": "100096957",
+      "productname": "SIC - Cairns Airport to Cairns Hotel",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "21",
+      "category": "Tour",
+      "productid": "100711610",
+      "productname": "Autopia Tours - Jumping Crocodile Cruise from Darwin | Half Day Tours",
+      "city": "Darwin",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "22",
+      "category": "Tour",
+      "productid": "100711554",
+      "productname": "Autopia Tours - Litchfield National Park + Croc Cruise from Darwin | Full Day Tours",
+      "city": "Darwin",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "23",
+      "category": "Tour",
+      "productid": "100711554",
+      "productname": "Autopia Tours - Litchfield National Park + Croc Cruise from Darwin | Full Day Tours",
+      "city": "Darwin",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "24",
+      "category": "SIC",
+      "productid": "100733317",
+      "productname": "SIC - 1Way Transfers from Brisbane Airport to Holt Street Wharf",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "24",
+      "category": "Attraction",
+      "productid": "100703648",
+      "productname": "Adelaide Oval - Public Stadium Tour",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "25",
+      "category": "Tour",
+      "productid": "100873711",
+      "productname": "Full Day Kangaroo Island Sip & See Day Tour Ex  Adelaide",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "26",
+      "category": "Tour",
+      "productid": "100710844",
+      "productname": "Trailhopper Tours - Barossa Valley Hop On Hop Off Tour – In Region Pick Up 10.50am",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "26",
+      "category": "SIC",
+      "productid": "100100309",
+      "productname": "SIC - Transfer from Melbourne Airport to Melbourne CBD Hotel",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "27",
+      "category": "Tour",
+      "productid": "100681248",
+      "productname": "GOR - Great Ocean Road Small Group Eco tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "28",
+      "category": "Attraction",
+      "productid": "100096076",
+      "productname": "Melbourne Skydeck - Edge Experience (General Admission + Edge + Digital Photo)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "28",
+      "category": "Attraction",
+      "productid": "100004392",
+      "productname": "MCG Tour only",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "30",
+      "category": "Tour",
+      "productid": "100501271",
+      "productname": "PI - Phillip Island Penguin Parade Small Group Eco Tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "30",
+      "category": "SIC",
+      "productid": "100100309",
+      "productname": "SIC - Transfer from Melbourne Airport to Melbourne CBD Hotel",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

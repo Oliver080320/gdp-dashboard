@@ -1,0 +1,93 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Adelaide": "6"
+    }
+  ],
+  "states": [
+    {
+      "South Australia": "6"
+    }
+  ],
+  "quote_no": "TDU33657",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537524",
+      "productname": "SUV - Airport Transfers  ",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100575863",
+      "productname": "AS2 - Full Day Barossa Food & Wine Experience",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100670283",
+      "productname": "Sealink 2 Day Ultimate Kangaroo Island Tour - Aurora Ozone",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100575860",
+      "productname": "AS13 - Half Day Adelaide Hills and Hahndorf",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "100721356",
+      "productname": "Penfolds Magill Estate Cellar Door - Penfolds Magill Estate Iconic Experience",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102537524",
+      "productname": "SUV - Airport Transfers  ",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-08-08",
+      "checkout": "2026-08-10",
+      "category": "Hotel",
+      "productid": "100679226",
+      "productname": "Hotel Grand Chancellor Adelaide with Breakfast",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-08-11",
+      "checkout": "2026-08-15",
+      "category": "Hotel",
+      "productid": "100679226",
+      "productname": "Hotel Grand Chancellor Adelaide with Breakfast",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

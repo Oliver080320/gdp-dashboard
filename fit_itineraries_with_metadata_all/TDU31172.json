@@ -1,0 +1,175 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Cairns": "3"
+    },
+    {
+      "Gold Coast": "4"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "7"
+    },
+    {
+      "New South Wales": "4"
+    }
+  ],
+  "quote_no": "TDU31172",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102440362",
+      "productname": "Private Transfer from Sydney Intl / Dom Airport to CBD Hotel - Minibus (Max 11 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "101265963",
+      "productname": "Blue Mountain Experience - Full Day Tour (SIC)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "47539180",
+      "productname": "AM - Panoramic Sydney Sights Tour",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": "Your informative and knowledgeable guide will collect you from your Sydney hotel as we commence our private journey of Sydney city and the Eastern Suburbs Region.\r\n\r\nWe begin in the Sydney old town (The Rocks) and CBD (Central Business District) for you to learn about the settling of Sydney, colonial convict history and the modern financially focussed skyscrapers. We visit Macquarie St, where some of Sydney’s most historic sites and buildings are located as well as Mrs Macquarie’s Chair for prime views of Sydney Opera House and Sydney Harbour Bridge.\r\n\r\nWe journey around the southern shores, bays and coves of Sydney Harbour for breath-taking views over one of the most beautiful natural harbours in the world. We take a break at Watsons Bay and The Gap at the entrance of Sydney Harbour – one of the most captivating Panoramic Views in Sydney. Here we offer a morning tea, coffee or hot chocolate with Tim Tams at this stunning harbour-side location.\r\n\r\nThen travelling through Dover Heights, we move on to the famous Bondi Beach where guests can enjoy a stroll along the beach promenade and see bronzed Aussie lifesavers.\r\n\r\nReturning to the city via Tamarama and Bronte beaches, Bondi Junction, Centennial Park, Paddington, Darlinghurst and China-Town we pause at Darling Harbour and Barangaroo, the newest urban and entertainment area on the western edge of the city of Sydney.\r\n\r\nNext, we drive past the restored finger wharves of Walsh Bay and, driving directly underneath the Sydney Harbour Bridge, we finish the tour back in old town of The Rocks near Circular Quay.\r\n\r\nGuests can join Sydney Harbour cruises at Circular Quay or be dropped back to their hotels.\r\n\r\nInclusions: Hotel pickup and drop off, private touring as per itinerary, morning tea.\r\n\r\nDepartures: Daily from Sydney City Hotels.\r\n\r\nAM Charter Pick up at 8:00am and returns to hotel 12 noon.\r\n\r\nPM Charter Pick up at 1.00pmand returns to hotel 5.00pm"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100004213",
+      "productname": "Cluster 3:3 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102382186",
+      "productname": "Private Transfer from CBD Hotel to Sydney Intl / Dom Airport - Minibus (Max 11 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "100421297",
+      "productname": "Private Transfer from Cairns Airport to Hotel - Minibus (Upto 8-13 Pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100096423",
+      "productname": "FDBC PAK 4 with Transfers from Cairns - FULL DAY GREEN ISLAND REEF CRUISE (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "100102962",
+      "productname": "Private Transfer from Cairns Hotel to Airport - Minibus (8 - 13 Pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "100004250",
+      "productname": "Private Transfer from Brisbane Airport to Gold Coast Hotel (Upto 8-13 PAX )",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "100004254",
+      "productname": "SIC - Return Transfer to Sea World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "SIC",
+      "productid": "100101246",
+      "productname": "SIC - Return Transfer to Movie World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "100004336",
+      "productname": "Private Transfer from Gold Coast Hotel to Brisbane Airport (Upto 8-13 PAX)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-05-25",
+      "checkout": "2025-05-28",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-05-28",
+      "checkout": "2025-05-30",
+      "category": "Hotel",
+      "productid": "100894022",
+      "productname": "Mercure Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-05-30",
+      "checkout": "2025-06-02",
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

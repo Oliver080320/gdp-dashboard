@@ -1,0 +1,108 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Christchurch": "2"
+    },
+    {
+      "Queenstown": "5"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "5"
+    },
+    {
+      "Western Australia": "2"
+    }
+  ],
+  "quote_no": "TDU35916",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548036",
+      "productname": "Queenstown Airport to Queenstown city - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101541862",
+      "productname": "Skyline Gondola (Ticket only)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Address\r\n53 Brecon Street, Queenstown Otago 9300 New Zealand\r\n\r\n3 x Gondola - Agent // Monday, June 22, 2026\r\nItem Summary\r\n3 Adults (15+ Years)\r\n\r\nFirst Name: PALANISAMY\r\nLast Name: VENGEDESON\r\nFirst Name: THILAGAWATHI\r\nLast Name: BALAKRISHNAN\r\nFirst Name: SELVANESH\r\nLast Name: VENGEDESON\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102548022",
+      "productname": "Queenstown Highlights Tour SIC - QHT ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Your Pickup Time 9:15 AM\r\nYour Pickup Address Rendezvous Heritage Hotel, 91 Fernhill Road, Queenstown, New Zealand\r\n\r\nQueenstown Highlights Tour (PEVCAM)\r\nMonday, June 22, 2026 9:30 AM"
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "101359749",
+      "productname": "Coach & Cruise Tour- dep. Queenstown (includes picnic lunch)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Pickup Hotel:\t\r\n\r\nPickup at Bus Stop in front of QT Queenstown Hotels, 38/54 Lake Esplanade (called Rydges Hotel Bus Stop on Google Maps). Please be ready 10 minutes before departure time.\r\n\r\n\r\nCoach & Cruise Tour dep. Queenstown (includes picnic lunch)\r\nDate: 23-Jun-2026\r\nNumber of Passengers: 3 adults, 0 children\r\n\r\nPassenger Details:\r\nPALANISAMY VENGEDESON +91 9789919180\r\nTHILAGAWATHI BALAKRISHNAN +91 9789919180\r\nSELVANESH VENGEDESON +91 9789919180"
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100509165",
+      "productname": "GS83 Mount Cook Day Tour: Queenstown to Christchurch",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "GS83 Mount Cook Day Tour: Queenstown to Christchurch\r\nConfirmed: 19847E4\r\n\r\nService GA9662\r\n\r\nPickup Time - 07:45 AM\r\nPickup Location - Athol St in the middle of the carpark (all-day parking is NOT available at this Carpark)\r\n\r\nSupplier Call: +64 9583 5790\r\n\r\nPlease be waiting at your Pickup Location 10 minutes before your Pickup Time!!!\r\n----------------------------------------------------\r\nArrives\r\nChristchurch at 7:00 PM\r\nLocation - Outside Bus Interchange on Lichfield Street, near Colombo Street, Christchurch\r\n\r\n\r\nTravelling on GreatSights Grey Line GA9662\r\nTour: Queenstown - Mount Cook - Christchurch\r\nDuration: 11Hr 15min\r\n\r\nNo Transfers - Kindly make your own way to your Accommodation!!!"
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Date: 25-Jun-2026\r\nTime: 12:00\r\n\r\nNumber of Passengers: 3 adults, 0 children\r\n\r\nPassenger Details:\r\nPALANISAMY VENGEDESON +91 9789919180\r\nTHILAGAWATHI BALAKRISHNAN +91 9789919180\r\nSELVANESH VENGEDESON +91 9789919180\r\n\r\nOPTIONS: 3 x Adults\r\nIncludes Storm Experience, Penguin Rescue, 4D Theatre, Antarctic Gallery, HD Theatre & Hägglunds Field Trip.\r\nPlease allow for 2-3 hours to explore the entire centre"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102549598",
+      "productname": "Christchurch city/Hotel to Christchurch Airport - VAN 4 Seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-06-20",
+      "checkout": "2026-06-24",
+      "category": "Hotel",
+      "productid": "102548631",
+      "productname": "Rendezvous Heritage Hotel Queenstown with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Premier Room with breakfast"
+    },
+    {
+      "checkin": "2026-06-24",
+      "checkout": "2026-06-26",
+      "category": "Hotel",
+      "productid": "101357096",
+      "productname": "Fable Christchurch Hotel with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "1x Superior twin + rollaway"
+    }
+  ]
+}

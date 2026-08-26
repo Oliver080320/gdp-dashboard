@@ -1,0 +1,116 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Cairns": "2"
+    },
+    {
+      "Gold Coast": "1"
+    },
+    {
+      "Melbourne": "1"
+    },
+    {
+      "Sydney": "2"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "3"
+    },
+    {
+      "New South Wales": "2"
+    },
+    {
+      "Victoria": "1"
+    }
+  ],
+  "quote_no": "TDU30783",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100100310",
+      "productname": "SIC - Transfer from CBD Hotel to Melbourne Airport",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Confirmed #3725483 \r\n\r\nFlight Details - JQ440 14MAR MEL OOL 16:05 17:10\r\n\r\n\r\nPick up Time - 12:30 (12:30 PM)\r\nPick up Location - Mercure Melbourne Southbank \r\nDrop off Location - Melbourne DOmestic Airport\r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!!\r\n\r\nMelbourne Departure Procedure\r\nPlease be ready, inside your hotel or other address at least 10 mins before your nominated pick up time.\r\n\r\nYour driver or our office will message you with any instructions as required on the day. (for example, a street closure may mean a different pick up spot will be required).\r\n\r\nDo not wait on the street, or go with any Taxi or Uber driver unless you have been advised by our office .Only go with whom you have been texting with!\r\n\r\nWe use private chauffeur cars, vans and mini buses, or Uber only in rare occasions during emergencies.\r\n\r\nBut, for emergencies. Please ring our office (5:00am-10:00pm) at 0399757819  / WhatsApp: +61 481 952 003 (preferred method) / Local Texting: 0481 952 003 (texting purposes only)"
+    },
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100004239",
+      "productname": "Return Brisbane Airport Transfers to Gold Coast with No Theme Parks",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "               *Airport Arrival Transfer*\r\n\r\nDate - 14th March, 2025\r\n\r\nConfirmed #3725545 \r\n\r\nFlight Details - JQ440 14MAR MEL OOL 16:05 17:10\r\n\r\n\r\nPick up Time - 06:00 PM\r\nPick up Location - Gold Coast DOmestic Airport\r\nDrop off Location - Vibe Hotel, 42 Ferny Avenue, Surfers Paradise, QLD\r\n\r\n—------------------------------------------------------------------------------------------------------------------\r\n                         * Airport Departure Transfer*\r\nDate - 17th March, 2025\r\n\r\nConfirmed #3725545 \r\n\r\nFlight Details - JQ892 17MAR OOL CNS 06:40 09:05\r\n\r\nPick up Time - Between 02:50 (02:50 AM) and 03:10 (03:10 AM)\r\nPick up Location - Vibe Hotel, 42 Ferny Avenue, Surfers Paradise, QLD \r\nDrop off Location - Gold Coast Domestic Airport\r\n\r\nPlease be waiting at the Pickup Location 10 mins before the Pickup Time !!\r\n\r\n"
+    },
+    {
+      "day": "4",
+      "category": "SIC",
+      "productid": "100096957",
+      "productname": "SIC - Cairns Airport to Cairns Hotel",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Confirmed #1174059\r\n\r\nFlight Details - JQ892 17MAR OOL CNS 06:40 09:05\r\n\r\nPick up Time - 09:05 AM \r\nPick up Location - Cairns DOmestiC Airport\r\nDrop off Location - Mercure Cairns\r\n\r\n\r\nSeat in Coach Domestic Arrivals\r\nIf you have an Australian capable phone, turn it on as soon as possible. (Please provide us with your number at time of booking).\r\nOn arrival, walk directly to the Arrivals Hall.\r\nYou will find the Exemplar Transfer Desk immediately to your left as you enter the hall.\r\nCheck in with our staff.  (Please do this prior to collecting luggage.)\r\nOur staff will offer guidance on where to meet your driver and vehicle."
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "100096960",
+      "productname": "SIC - Cairns Hotel to Cairns Airport",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Confirmed #1174060\r\n\r\nFlight Details - JQ953 19MAR CNS SYD 09:10 13:05\r\n\r\n\r\nPick up Time - 07:00 AM \r\nPick up Location - Mercure Cairns \r\nDrop off Location - Cairns Domestic Airport\r\n"
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Confirmed #3725487 \r\n\r\nFlight Details - JQ953 19MAR CNS SYD 09:10 13:05\r\n\r\nPick up Time -  13:35 (01:35 PM)\r\nPick up Location - Sydney Domestic Airport\r\nDrop off Location - CrossFit, 36-38 Wentworth Ave, Surry Hills NSW 2010, Australia\r\n\r\n"
+    },
+    {
+      "day": "9",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Confirmed #36600 (Go Sydney Shuttle)\r\n\r\nFlight Details - CX110 22MAR SYD HKG 08:45 15:10\r\n\r\n\r\nPick up Time - 05:00 AM \r\nPick up Location - Ibis Styles Sydney Central \r\nDrop off Location - Sydney Domestic Airport \r\n"
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Mercure Melbourne Southbank",
+      "city": "Melbourne",
+      "checkin": "2025-03-14",
+      "checkout": "2025-03-14",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Vibe hotel Gold coast",
+      "city": "Gold Coast",
+      "checkin": "2025-03-14",
+      "checkout": "2025-03-14",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Mercure Cairns",
+      "city": "Cairns",
+      "checkin": "2025-03-17",
+      "checkout": "2025-03-19",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Ibis styles sydney central",
+      "city": "Sydney",
+      "checkin": "2025-03-19",
+      "checkout": "2025-03-22",
+      "source": "Self-Booked"
+    }
+  ]
+}

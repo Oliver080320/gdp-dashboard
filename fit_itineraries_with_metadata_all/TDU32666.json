@@ -1,0 +1,208 @@
+{
+  "days": "10",
+  "citys": [
+    {
+      "Brisbane": "1"
+    },
+    {
+      "Cairns": "4"
+    },
+    {
+      "Gold Coast": "4"
+    },
+    {
+      "Melbourne": "1"
+    },
+    {
+      "Tangalooma Island": "2"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "11"
+    },
+    {
+      "Victoria": "1"
+    }
+  ],
+  "quote_no": "TDU32666",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100733317",
+      "productname": "SIC - 1Way Transfers from Brisbane Airport to Holt Street Wharf",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "102547992",
+      "productname": "Return BOAT TRANSFERS - Brisbane to Tangalooma / Tangalooma to Brisbane",
+      "city": "Tangalooma Island",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "47542737",
+      "productname": "Snorkel the Tangalooma Wrecks",
+      "city": "Tangalooma Island",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102547996",
+      "productname": "Desert Safari Tour",
+      "city": "Tangalooma Island",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102537057",
+      "productname": "Holt Street Wharf to Surfers Paradise 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "SIC",
+      "productid": "100101246",
+      "productname": "SIC - Return Transfer to Movie World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100197436",
+      "productname": "Topgolf Bay Hire Voucher (Mon-Thu)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "SIC",
+      "productid": "100004254",
+      "productname": "SIC - Return Transfer to Sea World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100172338",
+      "productname": "iFLY Gold Coast - Basic (2 flights per person)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "102534997",
+      "productname": "SIC - 1Way Transfers from Gold Coast Hotel to Gold coast  Airport",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "102536958",
+      "productname": "Exemplar SIC Cairns Airport to Cairns City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "100096423",
+      "productname": "FDBC PAK 4 with Transfers from Cairns - FULL DAY GREEN ISLAND REEF CRUISE (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102537361",
+      "productname": "Classic Kuranda Ex Cairns CKB",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "SIC",
+      "productid": "102536961",
+      "productname": "Exemplar SIC Cairns City to Cairns Airport",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102537580",
+      "productname": "Yarra Valley Afternoon Cellar Door Winery Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-09-30",
+      "checkout": "2025-10-02",
+      "category": "Hotel",
+      "productid": "102547990",
+      "productname": "TANGALOOMA ISLAND RESORT - Standard Hotel room (No breakfast)",
+      "city": "Tangalooma Island",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-10-02",
+      "checkout": "2025-10-05",
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-10-05",
+      "checkout": "2025-10-08",
+      "category": "Hotel",
+      "productid": "100794390",
+      "productname": "Bay Village / Coral tree Inn or  similar with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

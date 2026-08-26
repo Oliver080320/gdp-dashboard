@@ -1,0 +1,40 @@
+{
+  "days": "0",
+  "citys": [],
+  "states": [],
+  "quote_no": "TDU31390",
+  "quotestage": "Rejected",
+  "products": [],
+  "hotels": [
+    {
+      "checkin": "2025-06-11",
+      "checkout": "2025-06-16",
+      "category": "Hotel",
+      "productid": "100951984",
+      "productname": "Grand Hyatt Melbourne with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-06-16",
+      "checkout": "2025-06-20",
+      "category": "Hotel",
+      "productid": "100108232",
+      "productname": "Hilton Surfers Paradise Hotel & Residences with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-06-20",
+      "checkout": "2025-06-25",
+      "category": "Hotel",
+      "productid": "100107265",
+      "productname": "Hyatt Regency with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

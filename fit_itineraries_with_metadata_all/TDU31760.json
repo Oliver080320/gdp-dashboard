@@ -1,0 +1,131 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Brisbane": "1"
+    },
+    {
+      "Gold Coast": "3"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "4"
+    }
+  ],
+  "quote_no": "TDU31760",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537054",
+      "productname": "Brisbane Airport  to Surfers Paradise Hotel - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102536428",
+      "productname": "Dinner at Sankalp Gold Coast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102537050",
+      "productname": "Gold coast  8 Hours charter - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "AT 9.30 AM :  Pick up for Visit School / University \r\nSchool / University visits to be arranged on own \r\n1 PM : Lunch at Indian restaurant \r\n2 PM Visit Movie world \r\n5 PM : Pick uo from Movie World and drop to Hotel \r\n"
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "102536425",
+      "productname": "Lunch at Tandoori Place",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100062480",
+      "productname": "Warner Bros. Movie World Admission Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "102536430",
+      "productname": "Dinner at Delhi Darbar",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102537050",
+      "productname": "Gold coast  8 Hours charter - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "09:00 AM : Pick up for Currumbin Wild life Sanctuary\r\n\r\n1 PM : Lunch at Indian restaurant\r\n2 PM : University Visit\r\n5 PM : Pick up from University and drop to hotel\r\n\r\nKindly note University / School visit to be arranged on own \r\n\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "102536431",
+      "productname": "Lunch at Spice Venue",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100004304",
+      "productname": "Currumbin Wildlife Sanctuary -  General Admission Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "102536430",
+      "productname": "Dinner at Delhi Darbar",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537060",
+      "productname": "Brisbane Airport to Surfers Paradise (8 HRS INC)- 10 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": "9 AM : Pick up from the hotel and drop to University \r\n2.30 PM : Pick up from University and drop to Brisbane Airport "
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-10-05",
+      "checkout": "2025-10-08",
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Melbourne": "3"
+    },
+    {
+      "Sydney": "5"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "5"
+    },
+    {
+      "Victoria": "3"
+    }
+  ],
+  "quote_no": "TDU31265",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536810",
+      "productname": "Sedan (up to 2 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536816",
+      "productname": "Sedan (up to 2 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Sydney Sea Life Aquarium\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nTimings - 10:00 AM to 03:00 PM\r\n\r\nSydney Tower Eye\r\nAddress: Westfield Sydney, Level 5/108 Market St, Sydney NSW 2000, Australia\r\nTimings - 10:00 AM to 05:00 PM\r\n\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536817",
+      "productname": "Sedan (up to 2 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Time Slot - 11:00 AM \r\n\r\nAddress: Violet St &, Cliff Dr, Katoomba NSW 2780, Australia\r\n\r\n\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Park Timings - 09:00 AM to 05:00 PM\r\n\r\n\r\nAddress: 700 Great Western Hwy, Eastern Creek NSW 2766, Australia\r\n"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536979",
+      "productname": "Sedan (up to 2 pax) Port stephen tour - 12 hour",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102537111",
+      "productname": "Beach & Dune Tour with Sandboarding",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Time Slot - 10:00 AM - 11:15 AM\r\n\r\nPlease meet us at:\r\nPort Stephens 4WD Tours James Paterson St Anna Bay, NSW 2316\r\n\r\nWhat to Bring\r\n1. Casual Clothing (no skirts!)\r\n2. Hat, sunscreen and sunglasses, Water"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100107843",
+      "productname": "DWC - 1.5 Hour dolphin discover cruise",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Checkin Time - 01:00 PM \r\nTime Slot - 01:30 PM\r\n\r\nVessel name: Moonshadow IV\r\nDeparting from Wharf 1, Cruise Passenger Terminal, 40 Victoria Parade, Nelson Bay\r\n\r\nPassengers are required to be on dock ready for boarding 30 minutes prior to departure time\r\n\r\n\r\n"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536811",
+      "productname": "Sedan (up to 2 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536753",
+      "productname": "Melbourne Airport to Melbourne City Hotel Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536764",
+      "productname": "Vehicle for 12 hours to Great Ocean Road Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536754",
+      "productname": "Melbourne City Hotel to Melbourne Airport Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-11-08",
+      "checkout": "2025-11-13",
+      "category": "Hotel",
+      "productid": "100194025",
+      "productname": "Ibis Sydney World Square with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2025-11-13",
+      "checkout": "2025-11-16",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    }
+  ]
+}

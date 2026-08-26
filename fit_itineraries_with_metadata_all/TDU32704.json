@@ -1,0 +1,214 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Queenstown": "5"
+    },
+    {
+      "Rotorua": "3"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "5"
+    },
+    {
+      "Auckland": "3"
+    },
+    {
+      "Bay of Plenty": "3"
+    }
+  ],
+  "quote_no": "TDU32704",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547780",
+      "productname": "Auckland Airport to Auckland city - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102547743",
+      "productname": "Auckland 10 hour charter - (Van max 4 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Winter Opening hours (May - September)\r\nMonday – Thursday 9.30am – 8pm (last entry 7.30pm)\r\nFriday – Sunday 9.30am – 8.30pm (last entry 8pm)\r\n\r\n\r\nSummer Opening hours (October - April)\r\nMonday – Thursday 9.30am – 8pm (last entry 7.30pm)\r\nFriday – Sunday 9.30am – 10pm (last entry 9.30pm)\r\n\r\nSky Tower will be closing at 8pm (last entry 7.30pm) on Saturday 29 June for the Matariki Night Yoga in the Sky.\r\nPlease be advised that the Sky Tower may be closed from time to time due to adverse weather conditions.\r\n\r\nAddress: Victoria Street West, Auckland CBD, Auckland 1010, New Zealand\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102547747",
+      "productname": "Auckland 12 hour charter - (Van max 4 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Checkin Time - 11:30 AM \r\nTour Time - 11:50 AM\r\nAddress: 39 Waitomo Village Road, Waitomo Caves 3977, New Zealand\r\n\r\nYou must Check in 30 minutes prior to your tour departure.\r\n\r\nKindly Note - The Waitomo Glowworm Cave is accessible to those with reasonable mobility, with good handrails and paths.\r\nPlease wear a warm jacket & comfortable footwear suitable for walking. Some areas of the cave can be wet and slippery.\r\nPlease note: the Waitomo Glowworm Cave does not have wheelchair access\r\n\r\nTour Duration - 45 minutes \r\n"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101433452",
+      "productname": "Hobbiton Movie Set Tour - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Checkin Time - 03:30 PM\r\nTour Time - Shire's Rest - 04:10 PM\r\n\r\nYour guided tour is set to depart from The Shire's Rest located at 501 Buckland Road, Hinuera, Matamata, 3472.\r\n\r\nPlease check in at The Shire's Rest Ticketing office no later than 20 minutes before your tour is due to depart, check-in for all tours closes 5 minutes prior to your scheduled departure time. Our tours depart on schedule and our buses cannot be held.\r\n\r\n\r\nTour Duration - 02 Hours \r\n"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547755",
+      "productname": "Rotorua 10 hour charter - (Van max 4 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Checkin Time - 09:30 AM \r\nTour time - 10:00 AM\r\n\r\nAddress: Hemo Road, Tihiotonga, Rotorua 3040, New Zealand\r\n\r\nA day of excitement, culture, kai and connection…\r\n\r\nFor generations, Te Puia has welcomed manuhiri (visitors) from all over the world to explore the magic hidden within Te Whakarewarewa Thermal Valley.\r\n\r\nCome face to face with the biggest, naturally active geyser in the Southern Hemisphere Pōhutu Geyser, and enjoy the up-close experience with the New Zealand Kiwi, in our brand-new Kiwi Conservation Centre. Be mesmerized by exploding mud pools all throughout the valley and gaze at beautifully crafted Māori-made artwork and sculptures visible throughout Te Puia.\r\n\r\nWatch carvers and weavers demonstrate their skills at the New Zealand Māori Arts and Crafts Institute, and hear our guides share stories passed down from their ancestors. Our wānanga (school) is a lighthouse for indigenous culture, worldwide. We are honoured to open the doors to our wānanga and show you the work of internationally recognised artists\r\n\r\nTour Duration - 90 minutes \r\n\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102547975",
+      "productname": "Agrodome Farm Show",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Checkin Time - 02:00 PM\r\nFarm Show Time - 02:30 PM\r\n\r\nAllow 2.5 hours to complete the Farm Experience\r\nAddress: 141 Western Road, Ngongotahā, Rotorua 3010, New Zealand\r\n\r\nTour Duration - 90 minutes \r\n\r\n"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102547696",
+      "productname": "ROT AIRPORT - ROTO CBD (Van max 4 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548036",
+      "productname": "Queenstown Airport to Queenstown city - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548045",
+      "productname": "VAN 4 seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102548123",
+      "productname": "Milford Sound Nature Cruise with Picnic lunch (no transfer)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Checkin Time  12:45 PM\r\nCruise Time: 01:15 PM \r\n\r\n04 x Picnic Lunch \r\n\r\nDeparture location: Milford Sound Visitor Terminal\r\n\r\nAddress: Freshwater Basin, Milford Sound Highway 94, Milford Sound 9679, New Zealand\r\n\r\nUp to 2-hour cruise\r\nSpacious cabins and unobstructed views through full-height windows\r\nCommentary from our passionate skippers\r\nKeep an eye out for seals on the rocks, or if you are lucky, dolphins and\r\npenguins in the water\r\nIncludes FREE tea and coffee\r\nLicenced bar on board\r\n\r\nPlease allow 5 hours to get to Milford Sound from Queenstown and 2.5 hours from Te Anau.\r\nPlease park close to the designated paying parking area near the Discover Milford Sound café and make your way about 10-15mins to the Milford Sound Terminal for your check-in. Alternatively, FREE parking is available at Deepwater Basin Road, and you will need a 25-30 mins walk to the Milford Sound Terminal.\r\n"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548045",
+      "productname": "VAN 4 seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Address - 53 Brecon Street, Queenstown\r\n\r\nOperating Hours -\r\nGondola - 09:30 AM to 09:00 PM\r\nLuge - 10:00 AM to 07:00 PM\r\n\r\nGondola: The closing time above indicates latest time guests can board the Gondola allowing 1 hour at the top before returning back down.\r\n\r\nLuge: The closing time above indicates the latest time guests can begin their last run of the day.\r\n\r\nLuge tickets must be collected at least 1 hour before Luge tracks close. Please advise guests to ensure they have sufficient time to complete all activities within the same day of visit.\r\n\r\n"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Check In Time - 12:00 PM\r\nTour Time - 12:30 PM\r\n\r\nAddress - 3 Arthurs Point Road \r\n\r\nLife Jackets are supplied and are mandatory on the jet boat.\r\nWarm clothing (jackets, beanies and gloves) essential in the winter, and a warm layer recommended during the summer and shoulder months. If you do have a Go Pro or similar-style camera, we allow head-mounted cameras only.\r\n\r\nThe only way to experience our Canyons, see their beauty and feel their power, is to come on a journey with us, the world’s most exciting jet boat ride. A unique combination of beauty and power, it’s an experience like no other, blending pristine natural landscape with wall to wall canyon action from start to finish!\r\n\r\nProudly owned by Ngāi Tahu, the Māori people of this land, our connection to the Kimiākau (Shotover River) goes back centuries. As the home of our tīpuna (ancestors), this place is part of us. Only we have access to the spectacular Shotover Canyons and no one knows this area like we do!\r\n\r\nTour Duration - 30 minutes \r\n\r\n"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102548045",
+      "productname": "VAN 4 seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102548037",
+      "productname": "Queenstown city  to Queenstown Airport - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "VR Queen Street Hotel and Suites",
+      "city": "Auckland",
+      "checkin": "2025-10-29",
+      "checkout": "2025-10-31",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Rydges Rotorua",
+      "city": "Rotorua",
+      "checkin": "2025-10-31",
+      "checkout": "2025-11-02",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Heritage Queenstown",
+      "city": "Queensland",
+      "checkin": "2025-11-02",
+      "checkout": "2025-11-06",
+      "source": "Self-Booked"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Gold Coast": "3"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "3"
+    }
+  ],
+  "quote_no": "TDU32039",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100004236",
+      "productname": "ROO Pass - Return Brisbane Airport Transfers with 2 Theme Park",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47541648",
+      "productname": "Return stadium transfers to and from hotel",
+      "city": "Gold Coast",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Day 3 : Movie world \r\nDay 4 : Sea World\r\nDay 5 : Transfer to BNE airport "
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-11-05",
+      "checkout": "2025-11-09",
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

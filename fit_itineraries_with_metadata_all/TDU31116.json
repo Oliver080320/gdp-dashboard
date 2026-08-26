@@ -1,0 +1,127 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Cairns": "4"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Queensland": "4"
+    }
+  ],
+  "quote_no": "TDU31116",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536936",
+      "productname": "Exemplar (4-7 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "100096423",
+      "productname": "FDBC PAK 4 with Transfers from Cairns - FULL DAY GREEN ISLAND REEF CRUISE (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Confirmed #36453219\r\n\r\nCheckin Time - 08:15 AM \r\nCheckin Location - Reef Fleet Terminal \r\n\r\nYour Checkin Location is 03 mins (190m) walk from your Hotel !!\r\n\r\nPlease Checkin 15-20 mins prior your Checkin Time !!\r\n\r\n3 x Full Day Green Island departing Cairns 9.00am with Boat Tranfers, Lunch, Semi-Submarine, Choice Glass Bottom Boat or Snorkel Gear"
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "100096836",
+      "productname": "CKB or 484 - Classic Kuranda ex Cairns (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Confirmed #14831609\r\n\r\nPickup Time - 07:25 AM \r\nPickup Location -  CAIRNS CASINO ENTRANCE - Wharf Street Side\r\n \r\nYour Pickup Location is 03 mins (220m) walk from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!"
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536936",
+      "productname": "Exemplar (4-7 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536826",
+      "productname": "VAN (up to 6 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "101265963",
+      "productname": "Blue Mountain Experience - Full Day Tour (SIC)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Confirmed #277616042\r\n\r\nPickup Time - 08:00 AM \r\nPickup Location - Furama Darling Harbour \r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!"
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "CITY TOUR (RED ROUTE) \r\nStop No. 12 Address:- Central Station\r\nDistance - 185m\r\nFrequency - every 30–45 minutes\r\nFirst bus -09:00\r\nLast bus - 17:25\r\n\r\nCITY TOUR (RED ROUTE) \r\nStop No. 13 Address:- Power House Museum\r\nDistance - 185m\r\nFrequency - every 35 minutes\r\nFirst bus - 09:30\r\nLast bus - 16:00\r\n\r\nBONDI BEACHES AND BAYS ( BLUE ROUTE) \r\nStop no. 24 Address:- Central Station\r\nDistance - 185m\r\nFrequency - every 35 minutes\r\nFirst bus - 09:30\r\nLast bus - 16:00\r\n\r\n\r\nFind a Bus Stop:\r\nhttps://www.bigbustours.com/en/sydney/find-a-bus-stop-sydney\r\n\r\n\r\n"
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102536827",
+      "productname": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-04-22",
+      "checkout": "2025-04-27",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Standard Room with Breakfast"
+    },
+    {
+      "checkin": "2025-04-27",
+      "checkout": "2025-04-30",
+      "category": "Hotel",
+      "productid": "100123958",
+      "productname": "Pacific Hotel Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Standard Room with Breakfast"
+    },
+    {
+      "checkin": "2025-04-30",
+      "checkout": "2025-05-03",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Deluxe King Room with Breakfast"
+    }
+  ]
+}

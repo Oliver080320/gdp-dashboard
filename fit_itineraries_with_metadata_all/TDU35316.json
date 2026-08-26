@@ -1,0 +1,80 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    }
+  ],
+  "quote_no": "TDU35316",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536810",
+      "productname": "Sedan (up to 2 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Date - 22nd April, 2026\r\n\r\nNearest pickup from Mercure Sydney \r\n\r\nRed Route: Stop No 08\r\nCentral Station\r\nEddy Avenue (Exit) outside of Central Railway Station\r\nFirst Stop: 09:46\r\nLast Stop: 17:46\r\n\r\n\r\nFOR SEA LIFE AQUARIUM / Madame Tussauds Sydney /  WILD LIFE Sydney Zoo: \r\nStop no 12: King St Wharf (Red Route)\r\nKing Street between Shelley and Lime Streets (Next to the Sydney Sealife Aquarium)\r\nFirst Stop 10:10\r\nLast Stop 18:10\r\n\r\nFor Sydney Tower Eye: \r\nStop no 16: Queen Victoria Building (Blue Route)\r\nYork Street, near Market Street (Near the corner of Market Street, outside of the Queen Victoria Building)\r\nFirst Stop 09:40\r\nLast Stop 16:57\r\n\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Date - 22nd April, 2026\r\nNo Transfers - Kindly make your own way !!\r\n\r\nChoose any 2 Attractions:\r\n\r\nSEA LIFE Sydney Aquarium\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nTime: 10 am – 4 pm (Last Entry 03:00 PM)\r\n\r\nMadame Tussauds Sydney\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nTime: 10 am – 4 pm (Last Entry 03:00 PM)\r\n\r\nWILD LIFE Sydney Zoo\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nTime: 10 am – 4 pm (Last Entry 03:00 PM)\r\n\r\n\r\nSydney Tower Eye\r\nAddress: Westfield Sydney, Level 5/108 Market St, Sydney NSW 2000, Australia\r\nTime: 11 am – 7 pm (Last Entry 06:00 PM)\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536622",
+      "productname": "SHOWBOAT DINNER CRUISE WITH 3-COURSE INDIAN SET MENU & SHOW",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Date - 22nd April, 2026"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102537105",
+      "productname": "Blue Mountain Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Guide: Tom\nMobile: +61 0416 199 022\nCoach: TV321B\n\nYour 7:55AM pick up location is:\nCentral Station Western Forecourt, Coach Bay # 8\n\nPlease exit the station next to Platform # 1 and go to the opposite side of the square to the bus bays. A bus with \"Brighton Tours\" on the side will arrive at this location at 7:45AM for a 7:55AM Departure.\n\nPick up time: 7:55AM Please be ready a few minutes early.\nIf you are running late or cannot make it please phone your guide.\n\nTour Drop Off Point is either Central Station Western Forecourt, Coach Bay # 8, or Furama Darling Harbour.\n\nPlease arrive 15 minutes earlier before departure"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536811",
+      "productname": "Sedan (up to 2 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Mercure sydney",
+      "city": "Sydney",
+      "checkin": "2026-04-21",
+      "checkout": "2026-04-24",
+      "source": "Self-Booked"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU36026",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536795",
+      "productname": "Melbourne Airport to Melbourne City Hotel Minibus(Up to 11 pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "PR209 12 Jun 2030 0630"
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536806",
+      "productname": "Vehicle for 12 hours to Great Ocean Road Minibus ( Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536804",
+      "productname": "Vehicle for 12 hours Melbourne City tour & Phillip Island Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Address: 2115 Phillip Island Rd, Cowes VIC 3922, Australia"
+    },
+    {
+      "day": "16",
+      "category": "Transfers",
+      "productid": "102536796",
+      "productname": "Melbourne City Hotel to Melbourne International Airport Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "QF410 27 Jun 0700 0840"
+    },
+    {
+      "day": "17",
+      "category": "Transfers",
+      "productid": "102536840",
+      "productname": "Minibus (up to 11 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "18",
+      "category": "Transfers",
+      "productid": "102536841",
+      "productname": "Minibus (up to 11 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "18",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Located at 1 Violet Street, Katoomba\r\n\r\nBy car\r\nWe are 90-minutes by car (around 100km) from the centre of Sydney (the M4 motorway and the Great Western Highway).\r\n\r\nPark in our free multi-storey car park. Please note that the maximum clearance is 2m.\r\n\r\n\r\nFor an adventure like nowhere else, experience Scenic World at your own pace. From the world's steepest railway to the iconic Scenic Skyway and Cableway, from sandstone cliff tops to lush rainforest, explore it all with an Unlimited Discovery Pass. Leave to explore the National Park and come back in.\r\n\r\nEpic rides, endless nature.\r\nDescend into the Jamison Valley on the world's steepest railway.\r\nWander along boardwalks through an ancient rainforest.\r\nTravel between the clifftops for one-of-a-kind views of the Three Sisters and Katoomba Falls.\r\nThen do it all again - your pass gives you unlimited rides before we close.\r\nExplore at your own pace - leave and come back on the same day!"
+    },
+    {
+      "day": "18",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Park Timings - 09:00 AM to 04:00 PM\r\n\r\nAddress: 700 Great Western Hwy, Eastern Creek NSW 2766, Australia"
+    },
+    {
+      "day": "19",
+      "category": "Transfers",
+      "productid": "102536835",
+      "productname": "Minibus (up to 11 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "PR212 30 Jun 1015 1640"
+    },
+    {
+      "day": "17",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "*UPDATE FOR 28 JUNE 2026*\r\n\r\n*Sydney Opera House - 1 HOUR GUIDED TOUR*\r\n*Confirmned:53479690*\r\n\r\nPlease meet at the Welcome Centre at least 15 minutes prior to tour departure time. The Welcome Centre is situated on the Lower Concourse level, near House Canteen.\r\n\r\nPerformance: Sydney Opera House Tour\r\nDate: 28 June 2026 11:15 AM \r\nTour: 11:15 AM \r\n\r\nGENERAL INFORMATION:\r\n\r\nLatecomers will not be able to be caught up to the tour once it has departed. If you miss your tour, we will do our best to re-book you on to an alternate tour time however we are unable to offer a refund if you miss your tour departure time.\r\n\r\nTo ensure you have a great experience, please take the time to read the important https://www.sydneyoperahouse.com/visit-us/plan-your-visit.html/ information and share this with your guests.\r\n\r\nThe health and wellbeing of everyone attending the Opera House is our top priority. We encourage you to wear a mask in indoor settings or when physical distancing can't be maintained, and please stay home if you feel unwell.\r\n\r\nSupplier Call: 1300764849"
+    },
+    {
+      "day": "16",
+      "category": "Transfers",
+      "productid": "102536834",
+      "productname": "Minibus (up to 11 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-06-27",
+      "checkout": "2026-06-30",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "deluxe room with breakfast"
+    }
+  ]
+}

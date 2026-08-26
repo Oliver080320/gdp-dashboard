@@ -1,0 +1,53 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Melbourne": "2"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU35765",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536781",
+      "productname": "Melbourne Airport to Melbourne City Hotel VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102536556",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Time Slot - 08:30 PM\nDietary - Jain\nAddress: 238 Flinders St, Melbourne VIC 3000, Australia\n\nNo. of Pax - 04 Adults \nLead Pax Name - Mr. Vikram Sumatibhai Sheth\nContact: +91 9821341057\nDate - 03rd May, 2026\nService - Indian Dinner"
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "102536556",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Time Slot - 08:30 PM\nDietary - Jain\nAddress: 238 Flinders St, Melbourne VIC 3000, Australia\n\nNo. of Pax - 04 Adults \nLead Pax Name - Mr. Vikram Sumatibhai Sheth\nContact: +91 9821341057\nDate - 04th May, 2026\nService - Indian Dinner"
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "The Victoria Hotel Melbourne",
+      "city": "Melbourne",
+      "checkin": "2026-05-03",
+      "checkout": "2026-05-07",
+      "source": "Self-Booked"
+    }
+  ]
+}

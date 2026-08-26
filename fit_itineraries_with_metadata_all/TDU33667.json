@@ -1,0 +1,77 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Queenstown": "1"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Otago": "1"
+    }
+  ],
+  "quote_no": "TDU33667",
+  "quotestage": "Rejected After Confrmation QA pending",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547778",
+      "productname": "Auckland Airport to Auckland city - SUV",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "102547884",
+      "productname": "BB1 Auckland City Revealed",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Pickup Time - 08:30 AM \r\nPickup Location - JW Marriott Auckland\t\r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!!\r\n\r\nHighlights\r\nOur Auckland city tour shows you the highlights of the city of Auckland and takes you on a journey to explore the history and sights as well as to see how Aucklanders live and play. Our small group tour gives you insights into the Māori history of the area and the legends and stories behind some of the place names.\r\n\r\nYour guide will talk about Auckland’s history and take you to some of the most photogenic parts of the city.\r\n\r\nAfter we pick you up from your city accommodation we travel up the main shopping area of Queen St, past Auckland University and through Auckland’s historic areas and into the city park known as The Domain where there are some great photo opportunities.\r\n\r\nWe continue on through the picturesque suburb of Ponsonby, known for its historic buildings, before heading over the Harbour Bridge to the North Shore. Here you can stroll on a beautiful beach with views out across the Waitemata harbour to Rangitoto Island. There is also a small local cafe here if you want to try some local baking and coffee.\r\n\r\nNext there is a short drive through historic Devonport to get to the panoramic views over Auckland that you can only get from the extinct Devonport volcanoes – often considered the best views of Auckland city and harbour.\r\n\r\nThen travel back over the Harbour Bridge to stop at Westhaven Marina, one of the largest marinas in the Southern Hemisphere.\r\n\r\nTour Duration - 03 Hrs "
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102543761",
+      "productname": "Day Tour to Rangitoto",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Pickup Time - 08:00 AM \r\nPickup Location - Auckland War Memorial Museum\r\n\r\nYour Pickup Location is 11 mins (3.3km) drive from your Hotel\r\n\r\nPlease be at your Pickup Location 10 mins prior your Pickup Time !!!\r\n\r\nWhat to Bring\r\nCamera\r\nWater Bottle\r\nSun Protection\r\nT- Shirt (no cotton)\r\nSun glassed and hat \r\nShorts or leggings to kayak in (no cotton)\r\n\r\nTour Duration - 06 Hrs\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102547779",
+      "productname": "Auckland city to Auckland Airport - SUV",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100958900",
+      "productname": "Skyline Gondola & Premium Dinner",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Dinner Time - 08:00 PM (Stratosphere Restaurant)\r\n\r\nOperating Hours -\r\nGondola - 09:30 AM to 09:00 PM\r\n\r\nGondola: The closing time above indicates latest time guests can board the Gondola allowing 1 hour at the top before returning back down.\r\n\r\nNo Transfers - Kindly make your own way !!!\r\n\r\n\r\n\r\n"
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "JW Marriott Auckland",
+      "city": "Auckland",
+      "checkin": "2025-12-29",
+      "checkout": "2026-01-03",
+      "source": "Self-Booked"
+    }
+  ]
+}

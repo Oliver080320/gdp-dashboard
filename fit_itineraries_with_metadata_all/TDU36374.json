@@ -1,0 +1,45 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Adelaide": "3"
+    }
+  ],
+  "states": [
+    {
+      "South Australia": "3"
+    }
+  ],
+  "quote_no": "TDU36374",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537525",
+      "productname": "Van - Airport Transfers  ",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": "Adelaide Airport Ferry Port"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102537525",
+      "productname": "Van - Airport Transfers  ",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": "Ferry Port Adelaide Hotel"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102537525",
+      "productname": "Van - Airport Transfers  ",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": "Adelaide Hotel Airport"
+    }
+  ],
+  "hotels": []
+}

@@ -1,0 +1,114 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Brisbane": "1"
+    },
+    {
+      "Gold Coast": "1"
+    },
+    {
+      "Melbourne": "2"
+    },
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "3"
+    },
+    {
+      "Queensland": "2"
+    },
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU36088",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102171278",
+      "productname": "Car Hire - Melbourne",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Code ACRISS : SFAH\r\nClass : standard , suv, automat hy\r\nExample : Toyota Rav4 Hybrid\r\n\r\nStation information\r\n\r\nPick-Up :\r\n18/06/2026 - 09:00\r\n\r\nMELBOURNE AIRPORT\r\nTERMINAL BUILDINGS\r\n3045 MELBOURNE,Australia\r\nContact: +61 (03) 92416800\r\n06:00 - 23:59\r\n\r\nReturn :\r\n21/06/2026 - 09:00\r\n\r\nMELBOURNE AIRPORT\r\nTERMINAL BUILDINGS\r\n3045 MELBOURNE,Australia\r\nContact: +61 (03) 92416800\r\n06:00 - 23:59\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 21 years old to rent selected vehicle\r\nTax 10.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\nPremium protection package\r\nWindscreen, lights and tyres cover\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 106.74 AUD for rental\r\nRoad Side Assistance 40.57 AUD for rental\r\ninsurance.PREMPLUS 263.85 AUD for rental"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47546087",
+      "productname": "Car Hire - Brisbane",
+      "city": "Brisbane",
+      "source": "Customised",
+      "comment": "Code ACRISS : SFAH\r\nClass : standard , suv, automat hy\r\nExample : toyota rav4 hybrid\r\n\r\nStation information\r\n\r\nPick-Up :\r\n21/06/2026 - 09:00\r\n\r\nBRISBANE AIRPORT\r\nTERMINAL BUILDING\r\n4007 BRISBANE,Australia\r\nContact: +61 (07) 38748150\r\n05:00 - 06:29 - With after hour charge\r\n06:30 - 23:59\r\n\r\nReturn :\r\n24/06/2026 - 09:00\r\n\r\nBRISBANE AIRPORT\r\nTERMINAL BUILDING\r\n4007 BRISBANE,Australia\r\nContact: +61 (07) 38748150\r\n05:00 - 06:29 - With after hour charge\r\n06:30 - 23:59\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 21 years old to rent selected vehicle\r\nTax 10.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\nPremium protection package\r\nWindscreen, lights and tyres cover\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\nRoad Side Assistance 40.57 AUD for rental\r\ninsurance.PREMPLUS 263.85 AUD for rental"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "100794887",
+      "productname": "Car Hire - Sydney",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Code ACRISS : SFAH\r\nClass : standard , suv, automat hy\r\nExample : toyota rav4 hybrid\r\n\r\nStation information\r\n\r\nPick-Up :\r\n24/06/2026 - 09:00\r\n\r\nSYDNEY AIRPORT\r\nALL TERMINAL BUILDINGS\r\n2020 SYDNEY,Australia\r\nContact: +61 (02) 92079400\r\n06:00 - 23:00\r\n\r\nReturn :\r\n27/06/2026 - 09:00\r\n\r\nSYDNEY AIRPORT\r\nALL TERMINAL BUILDINGS\r\n2020 SYDNEY,Australia\r\nContact: +61 (02) 92079400\r\n06:00 - 23:00\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 21 years old to rent selected vehicle\r\nTax 10.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\nPremium protection package\r\nWindscreen, lights and tyres cover\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 106.74 AUD for rental\r\nRoad Side Assistance 40.57 AUD for rental\r\ninsurance.PREMPLUS 263.85 AUD for rental"
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

@@ -1,0 +1,150 @@
+{
+  "days": "8",
+  "citys": [
+    {
+      "Perth": "4"
+    },
+    {
+      "Sydney": "5"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "5"
+    },
+    {
+      "Western Australia": "4"
+    }
+  ],
+  "quote_no": "TDU31524",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536818",
+      "productname": "SUV (up to 3 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536825",
+      "productname": "SUV (up to 3 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102286226",
+      "productname": "City Tour - Vehicle for 08 Hours - SUV",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100004213",
+      "productname": "Cluster 3:3 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536980",
+      "productname": "SUV (up to 3 pax) Port stephen tour - 10 hour",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100107847",
+      "productname": "DCDUPACK - 1.5 Hour dolphin discover cruise with 1 Hour Sandboarding Package",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536819",
+      "productname": "SUV (up to 3 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "47540208",
+      "productname": "Private transfer from Perth Airport to Perth Hotel - SUV (Upto 3 pax)",
+      "city": "Perth",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "47540256",
+      "productname": "City tour & Fremantle tour for 8 hours ( Upto 2 Pax)",
+      "city": "Perth",
+      "source": "Customised",
+      "comment": "Perth & Fremantle Tours\r\nA fantastic tour taking in Perth and Fremantle, the city and the alfresco lifestyle that Perth people enjoy. Kings Park Botanical Gardens, Perth City, Cottesloe Beach and Fremantle.\r\n\r\nLocations visited:\r\n\r\nKings Park Botanic Gardens\r\nOptus Stadium precinct\r\nElizabeth Quay and Barrack Street Jetty\r\nVisit the historical port of Fremantle\r\n\r\n"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "47540257",
+      "productname": "Return Transfer from Hotel to Rottnest Jetty ( Upto 2 Pax)",
+      "city": "Perth",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "100575232",
+      "productname": "RFF-DR-GIT - Full Day Rottnest Island Grand Island Tour from Perth including lunch (via Hillarys)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "47540209",
+      "productname": "Private transfer from Perth Hotel to Perth Airport - SUV (Upto 3 pax)",
+      "city": "Perth",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

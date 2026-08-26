@@ -1,0 +1,85 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Auckland": "4"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "4"
+    }
+  ],
+  "quote_no": "TDU32370",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547776",
+      "productname": "Auckland Airport to Auckland city - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "47542224",
+      "productname": "Hobbiton & Waitomo Caves Small Group Tour from Auckland",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "Duration: 12 Hours (approx.)\r\nLocation: Auckland\r\n\r\nHighlights:\r\n\r\n* Explore Middle‑Earth on a 2.5-hour guided Hobbiton tour. Wander past 44 hobbit holes, the Mill, the Party Tree, and enjoy a complimentary drink at The Green Dragon Inn.\r\n* Cruise beneath a galaxy of glowworms in the world-famous Waitomo Caves — an experience like no other.\r\n* Secret animal viewing stops and photo opportunities along the way\r\n* Travel through the rolling Waikato countryside, one of the world’s richest farming regions.\r\n\r\nInclusions:\r\n\r\n- Small Group Tour\r\n- Lunch (savoury item, sweet treat & a drink)\r\n- Fully Guided\r\n- Entry Tickets\r\n- Water available & snacks provided"
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "102547902",
+      "productname": "Bay of Islands (2 Day) - Excluding Accomodation",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Highlights =>\r\n\r\nDay 1:\r\n* Kauri Museum, Matakohe\r\n* Tāne Mahuta, Waipoua Forest\r\n* Lunch at Opononi Beach\r\n* Treaty of Waitangi Grounds, Waitangi\r\n\r\nDay 2:\r\n* Bay of Islands Cruise\r\n* Hole in the Rock, Cape Brett\r\n* Otehei Bay on Urupukapuka Island\r\n\r\nDepart/Arrive: Auckland"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102547777",
+      "productname": "Auckland city to Auckland Airport -Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-03-10",
+      "checkout": "2026-03-12",
+      "category": "Hotel",
+      "productid": "102257136",
+      "productname": "Mercure Auckland with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-12",
+      "checkout": "2026-03-13",
+      "category": "Hotel",
+      "productid": "100836236",
+      "productname": "Paihia Pacific Resort - Premier Room - Continental Breakfast",
+      "city": "Paihia",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-13",
+      "checkout": "2026-03-14",
+      "category": "Hotel",
+      "productid": "102257136",
+      "productname": "Mercure Auckland with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Cairns": "2"
+    },
+    {
+      "Melbourne": "1"
+    },
+    {
+      "Sydney": "2"
+    },
+    {
+      "Uluru": "1"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "2"
+    },
+    {
+      "Queensland": "2"
+    },
+    {
+      "Victoria": "1"
+    }
+  ],
+  "quote_no": "TDU35991",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47546040",
+      "productname": "Car Hire - Cairns",
+      "city": "Cairns",
+      "source": "Customised",
+      "comment": "Code ACRISS : FFBR\r\nClass : fullsize,suv,4wd,auto,a/c\r\nExample : ford everest or similiar\r\n\r\nPick-Up :\r\n02/08/2026 - 09:00\r\nCAIRNS AIRPORT\r\nTERMINAL BUILDING\r\n4870 CAIRNS,Australia\r\nContact: +61 (07) 40349088\r\n08:00 - 23:30\r\n\r\nReturn :\r\n06/08/2026 - 09:00\r\nCAIRNS AIRPORT\r\nTERMINAL BUILDING\r\n4870 CAIRNS,Australia\r\nContact: +61 (07) 40349088\r\n08:00 - 23:30\r\n\r\nIncluded in the price (2) :\r\nPremium protection package. Excess amount : 1100. AUD. Excess amount 197.70 AUD\r\nWindscreen, lights and tyres cover\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\nRoad Side Assistance 53.65 AUD for rental\r\nUnsealed Road Cover: Allows the use of all wheel drive vehicles to be driven on gazetted roads. 112.94 AUD for rental\r\n\r\n\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536707",
+      "productname": "Cairns Classic Ballooning ",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "100725890",
+      "productname": "National Park Fee",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102171278",
+      "productname": "Car Hire - Melbourne",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Code ACRISS : FFBR\r\nClass : fullsize,suv,4wd,auto,a/c\r\nExample : ford everest or similiar\r\n\r\nPick-Up :\r\n12/08/2026 - 09:00\r\nMELBOURNE AIRPORT\r\nTERMINAL BUILDINGS\r\n3045 MELBOURNE,Australia\r\nContact: +61 (03) 92416800\r\n06:00 - 23:59\r\n\r\nReturn :\r\n14/08/2026 - 09:00\r\nMELBOURNE AIRPORT\r\nTERMINAL BUILDINGS\r\n3045 MELBOURNE,Australia\r\nContact: +61 (03) 92416800\r\n06:00 - 23:59\r\n\r\nIncluded in the price (2) :\r\nPremium protection package. Excess amount : 1100. AUD. Excess amount 112.23 AUD\r\nWindscreen, lights and tyres cover\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\ninsurance.SNOW-COV 71.16 AUD for rental\r\nRoad Side Assistance 28.47 AUD for rental\r\nUnsealed Road Cover: Allows the use of all wheel drive vehicles to be driven on gazetted roads. 56.93 AUD for rental"
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "100794887",
+      "productname": "Car Hire - Sydney",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Code ACRISS : FFBR\r\nClass : fullsize,suv,4wd,auto,a/c\r\nExample : ford everest or similiar \r\n\r\nPick-Up :\r\n14/08/2026 - 09:00\r\n\r\nSYDNEY AIRPORT\r\nALL TERMINAL BUILDINGS\r\n2020 SYDNEY,Australia\r\nContact: +61 (02) 92079400\r\n06:00 - 23:00\r\n\r\nReturn :\r\n18/08/2026 - 09:00\r\n\r\nSYDNEY AIRPORT\r\nALL TERMINAL BUILDINGS\r\n2020 SYDNEY,Australia\r\nContact: +61 (02) 92079400\r\n06:00 - 23:00\r\n\r\nIncluded in the price (2) :\r\n\r\nPremium protection package. Excess amount : 1100. AUD. Excess amount 197.70 AUD\r\nWindscreen, lights and tyres cover\r\nLicenses and Fees (L.A.F)\r\nAdministration fee\r\nAirport Surcharge\r\nUnlimited mileage\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 142.32 AUD for rental\r\nRoad Side Assistance 54.08 AUD for rental\r\nUnsealed Road Cover: Allows the use of all wheel drive vehicles to be driven on gazetted roads. 113.85 AUD for rental"
+    },
+    {
+      "day": "14",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-08-11",
+      "checkout": "2026-08-12",
+      "category": "Hotel",
+      "productid": "100509637",
+      "productname": "Voyages Desert Gardens Hotel - Garden View Room",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-08-12",
+      "checkout": "2026-08-14",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-08-14",
+      "checkout": "2026-08-18",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

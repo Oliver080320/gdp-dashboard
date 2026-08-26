@@ -1,0 +1,264 @@
+{
+  "days": "11",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Christchurch": "2"
+    },
+    {
+      "Franz Josef": "1"
+    },
+    {
+      "Queenstown": "4"
+    },
+    {
+      "Rotorua": "3"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "4"
+    },
+    {
+      "Auckland": "3"
+    },
+    {
+      "Bay of Plenty": "3"
+    },
+    {
+      "Western Australia": "2"
+    },
+    {
+      "West Coast": "1"
+    }
+  ],
+  "quote_no": "TDU34454",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547776",
+      "productname": "Auckland Airport to Auckland city - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102547782",
+      "productname": " Auckland 6 hour private charter - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Auckland City Tour with Admission to Sky tower Observation Deck"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Summer Opening hours (October - April)\r\nMonday – Thursday 9.30am – 8pm (last entry 7.30pm)\r\nFriday – Sunday 9.30am – 10pm (last entry 9.30pm)\r\n\r\nSky Tower will be closing at 8pm (last entry 7.30pm) on Saturday 29 June for the Matariki Night Yoga in the Sky.\r\nPlease be advised that the Sky Tower may be closed from time to time due to adverse weather conditions.\r\n\r\nAddress: Victoria Street West, Auckland CBD, Auckland 1010, New Zealand"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102547788",
+      "productname": "Auckland 10 hour private charter - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Auckland to Rotorua via Waitomo"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Checkin Time - 12:00 PM\r\nTour Time - 12:40 PM\r\n\r\nAddress: 39 Waitomo Village Road, Waitomo Caves 3977, New Zealand\r\n\r\nYou must Check in 30-40 minutes prior to your tour departure.\r\n\r\nKindly Note - The Waitomo Glowworm Cave is accessible to those with reasonable mobility, with good handrails and paths.\r\nPlease wear a warm jacket & comfortable footwear suitable for walking. Some areas of the cave can be wet and slippery.\r\nPlease note: the Waitomo Glowworm Cave does not have wheelchair access"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547750",
+      "productname": "Rotorua 8 hour charter - (Sedan 2 pax)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Te Puia and Farm Tour from Rotorua"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Checkin time - 10:30 AM\r\nTour Time - 11:00 AM\r\n\r\nPlease arrive 30 minutes before your experience time.\r\n\r\nAddress: Hemo Road, Tihiotonga, Rotorua 3040, New Zealand\r\n\r\nA day of excitement, culture, kai and connection…\r\n\r\nFor generations, Te Puia has welcomed manuhiri (visitors) from all over the world to explore the magic hidden within Te Whakarewarewa Thermal Valley.\r\n\r\nCome face to face with the biggest, naturally active geyser in the Southern Hemisphere Pōhutu Geyser, and enjoy the up-close experience with the New Zealand Kiwi, in our brand-new Kiwi Conservation Centre. Be mesmerized by exploding mud pools all throughout the valley and gaze at beautifully crafted Māori-made artwork and sculptures visible throughout Te Puia.\r\n\r\nWatch carvers and weavers demonstrate their skills at the New Zealand Māori Arts and Crafts Institute, and hear our guides share stories passed down from their ancestors. Our wānanga (school) is a lighthouse for indigenous culture, worldwide. We are honoured to open the doors to our wānanga and show you the work of internationally recognised artists"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102547976",
+      "productname": "Agrodome Farm Tour",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Checkin Time - 01:00 PM\r\nFarm Show Time - 01:30 PM\r\n\r\n(Kindly Check In 30 Mins Prior)\r\n\r\nAllow 1.5 hours to complete the Farm Experience\r\n\r\nAddress: 141 Western Road, Ngongotahā, Rotorua 3010, New Zealand\r\n\r\nTour Duration - 90 Minutes"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102547682",
+      "productname": "ROT AIRPORT - ROTO CBD (Sedan 2 pax)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548034",
+      "productname": "Queenstown Airport to Queenstown city - Sedan/SUV",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548044",
+      "productname": "Sedan/SUV 10 Hour South Island charter - Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Gondola with Luge rides and Jet Boating"
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Address - 53 Brecon Street, Queenstown\r\n\r\nOperating Hours -\r\nGondola - 09:30 AM to 09:00 PM\r\nLuge - 10:00 AM to 07:00 PM\r\n\r\nGondola: The closing time above indicates latest time guests can board the Gondola allowing 1 hour at the top before returning back down.\r\n\r\nLuge: The closing time above indicates the latest time guests can begin their last run of the day.\r\n\r\nLuge tickets must be collected at least 1 hour before Luge tracks close. Please advise guests to ensure they have sufficient time to complete all activities within the same day of visit."
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "102536532",
+      "productname": "60 MINUTE JET BOAT RIDE",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Checkin Time - 11:30 AM \r\nTour Time - 12:00 PM\r\n\r\nAddress: Main Town Pier, Marine Parade, Queenstown 9348, New Zealand\r\n\r\nTour Duration - 60 minutes"
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "102547865",
+      "productname": "Air Milford - Fly/Cruise/Fly with Picnic Lunch",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Pickup Time - 09:00 AM \r\nPickup Location - Heritage Queenstown\r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!!\r\n------------------------------------------------\r\nIMPORTANT INFORMATION\r\nPlease call Air Milford 1 hour 15minutes prior to the flight on the day of travel for the final weather check. Air Milford freecall 0800-46-22-52 or local 03-442-2351\r\n------------------------------------------------\r\nWhat to Bring\r\nInsect Repelient\r\nSunscreen Lotion\r\nCamera\r\nNon Slip Shoes\r\nWam Waterproof Jacket"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102548044",
+      "productname": "Sedan/SUV 10 Hour South Island charter - Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Queenstown to Franz Josef"
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "100960260",
+      "productname": "South Island Coach - Disposal",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": "franz Josef to Christchurch"
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102548394",
+      "productname": "Sedan/SUV 10 Hour South Island charter - Christchurch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Christchurch City Tour and Admission to Antartic Centre"
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Operating Hours - Between 09:00 Hrs - 16:30 Hrs\r\n\r\nAddress: 38 Orchard Road, International Antarctic Centre, Christchurch Airport 8053\r\n\r\nThe International Antarctic Centre is open from 9am till 4:30pm, your arrival can be anytime between our opening hours. We recommend 2 – 3 hours for General Admission."
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102548387",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - VAN 4 Seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-02-16",
+      "checkout": "2026-02-18",
+      "category": "Hotel",
+      "productid": "100761500",
+      "productname": "VR Queen Street Hotel & Suites with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Standard room with breakfast"
+    },
+    {
+      "checkin": "2026-02-18",
+      "checkout": "2026-02-20",
+      "category": "Hotel",
+      "productid": "100894470",
+      "productname": "Rydges Rotorua with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Standard room with breakfast"
+    },
+    {
+      "checkin": "2026-02-20",
+      "checkout": "2026-02-23",
+      "category": "Hotel",
+      "productid": "101469825",
+      "productname": "Heritage Queenstown /  Copthorne Queenstown Lakeview or similar with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "deluxe room with breakfast"
+    },
+    {
+      "checkin": "2026-02-23",
+      "checkout": "2026-02-24",
+      "category": "Hotel",
+      "productid": "100997657",
+      "productname": "Heartland Hotel Fox Glacier with breakfast",
+      "city": "Fox Glacier",
+      "source": "TDU",
+      "comment": "Standard room with breakfast"
+    },
+    {
+      "checkin": "2026-02-24",
+      "checkout": "2026-02-26",
+      "category": "Hotel",
+      "productid": "102454160",
+      "productname": "BreakFree on Cashel Christchurch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Standard room with breakfast"
+    }
+  ]
+}

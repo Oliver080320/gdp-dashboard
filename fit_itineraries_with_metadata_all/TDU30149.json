@@ -1,0 +1,175 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU30149",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100100309",
+      "productname": "SIC - Transfer from Melbourne Airport to Melbourne CBD Hotel",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Please co-ordinate with driver at the time of arrival.\r\n\r\nContact no : 123456789"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100681248",
+      "productname": "GOR - Great Ocean Road Small Group Eco tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Please be ready at 07:30 AM.\r\nPick location :"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100096026",
+      "productname": "Melbourne River CruisEes - MELBOURNE CITY SIGHTSEEING - Cruise A",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "SIC",
+      "productid": "100100310",
+      "productname": "SIC - Transfer from CBD Hotel to Melbourne Airport",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Please co-ordinate with your driver at the time of check out from your hotel on given time.\r\n\r\nContact no : 123456789"
+    },
+    {
+      "day": "4",
+      "category": "SIC",
+      "productid": "101425476",
+      "productname": "Sydney Airport to Sydney CBD Hotel SIC Transfers (Max - 03 PAX)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Please co-ordinate with driver at the time of arrival.\r\n\r\nContact no : 123456789"
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "102269415",
+      "productname": "Combo Blue Mountains Tour + Big Bus Discover 24hr hop-on hop-off",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100019154",
+      "productname": "Big Bus Discover - 24 hour Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "This is your ticket with Blue mountain Pick up & Drop off from any nearest bus stops from your hotel.\r\nMake your own way."
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100004213",
+      "productname": "Cluster 3:3 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100004148",
+      "productname": "Sydney Opera House Tour - 1 hour Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Subject to availability, we'll update the time slot at the time of confirmation."
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "101425829",
+      "productname": "Sydney CBD Hotel to Sydney Airport SIC Transfers (Max 03 PAX)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Please co-ordinate with your driver at the time of check out from your hotel on given time.\r\n\r\nContact no : 123456789"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100097535",
+      "productname": "Hotel Grand Chancellor / Mercure Southbank or similar with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Standard check-in time in hotel is 03:00 PM ( 1500 hrs )"
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100097535",
+      "productname": "Hotel Grand Chancellor / Mercure Southbank or similar with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Standard check-in time in hotel is 03:00 PM ( 1500 hrs )"
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100097535",
+      "productname": "Hotel Grand Chancellor / Mercure Southbank or similar with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Standard check-in time in hotel is 03:00 PM ( 1500 hrs )"
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Standard check-in time in hotel is 03:00 PM ( 1500 hrs )"
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Standard check-in time in hotel is 03:00 PM ( 1500 hrs )"
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Standard check-in time in hotel is 03:00 PM ( 1500 hrs )"
+    }
+  ]
+}

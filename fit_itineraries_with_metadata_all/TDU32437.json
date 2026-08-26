@@ -1,0 +1,74 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Hobart": "5"
+    }
+  ],
+  "states": [
+    {
+      "Tasmania": "5"
+    }
+  ],
+  "quote_no": "TDU32437",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47542395",
+      "productname": "Hobart Airport to Hobart City Hotel (Upto 03 PAX)",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47542398",
+      "productname": "Hobart City Tour (10 Hours) Upto 03 PAX",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47542399",
+      "productname": "Hobart City Tour (10 Hours) Upto 03 PAX",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47542400",
+      "productname": "Hobart City Tour (10 Hours) Upto 03 PAX",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "47542396",
+      "productname": "Hobart City Hotel to Hobart Airport  (Upto 03 PAX)",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-08-30",
+      "checkout": "2025-09-03",
+      "category": "Hotel",
+      "productid": "100679280",
+      "productname": "Hotel Grand Chancellor Hobart with Breakfast",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "days": "0",
+  "citys": [],
+  "states": [],
+  "quote_no": "TDU31285",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [],
+  "hotels": [
+    {
+      "checkin": "2025-08-26",
+      "checkout": "2025-08-29",
+      "category": "Hotel",
+      "productid": "100107263",
+      "productname": "Rendezvous Melbourne with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Standard Room with Breakfast"
+    },
+    {
+      "checkin": "2025-08-29",
+      "checkout": "2025-09-01",
+      "category": "Hotel",
+      "productid": "100123958",
+      "productname": "Pacific Hotel Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Standard Room with Breakfast"
+    },
+    {
+      "checkin": "2025-09-01",
+      "checkout": "2025-09-06",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Superior Room with Breakfast"
+    }
+  ]
+}

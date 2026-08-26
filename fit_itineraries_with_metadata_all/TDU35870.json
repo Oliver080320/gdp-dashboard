@@ -1,0 +1,36 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Rotorua": "2"
+    }
+  ],
+  "states": [
+    {
+      "Bay of Plenty": "2"
+    }
+  ],
+  "quote_no": "TDU35870",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "101433452",
+      "productname": "Hobbiton Movie Set Tour - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Please arrive 30 mins prior to departure at 39 Waitomo Village Road, Waitomo Caves"
+    }
+  ],
+  "hotels": []
+}

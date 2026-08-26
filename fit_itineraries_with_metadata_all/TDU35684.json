@@ -1,0 +1,81 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Brisbane": "1"
+    },
+    {
+      "Cairns": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "5"
+    }
+  ],
+  "quote_no": "TDU35684",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102549507",
+      "productname": "Cairns Airport to Cairns Hotel - VAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102537375",
+      "productname": "STAR Ex. Cairns Only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "*UPDATE FOR 14 JUNE 2026*\r\n\r\n*STAR Ex. Cairns Only*\r\n\r\n*Confirmation number is 17412574*\r\nYour Reference: 21-414949\r\n\r\n4 passenger(s) staying at CAIRNS HARBOURSIDE- will be picked up from *** Actual Pick Up Location - CAIRNS QUEENSLANDER *** at 11:05 am on Sunday 14 June 2026 for Sky rail & Kuranda Scenic Railway (Standard/1145 Sky rail | 1530 Train)\r\n\r\nWe will drop you back at the end of the day.\r\n\r\n*TROPIC WINGS: +61 74041 9400*"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100096423",
+      "productname": "FDBC PAK 4 with Transfers from Cairns - FULL DAY GREEN ISLAND REEF CRUISE (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102549508",
+      "productname": "Cairns Hotel to Cairns Airport - VAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102537031",
+      "productname": "Brisbane Hotel to Brisbane Airport - 6 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Cairns Harbouside Hotel",
+      "city": "Cairns",
+      "checkin": "2026-06-13",
+      "checkout": "2026-06-16",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Pegasus Motor Inn and Serviced Apartments",
+      "city": "Brisbane",
+      "checkin": "2026-06-18",
+      "checkout": "2026-06-19",
+      "source": "Self-Booked"
+    }
+  ]
+}

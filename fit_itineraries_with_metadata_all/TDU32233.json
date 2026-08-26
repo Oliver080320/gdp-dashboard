@@ -1,0 +1,47 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Hobart": "2"
+    }
+  ],
+  "states": [
+    {
+      "Tasmania": "2"
+    }
+  ],
+  "quote_no": "TDU32233",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "47541905",
+      "productname": "Private Airport to City Transfers - oneway",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "47541906",
+      "productname": "Private City to Airport Transfers - oneway",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-03-10",
+      "checkout": "2026-03-13",
+      "category": "Hotel",
+      "productid": "100509642",
+      "productname": "Hotel Grand Chancelor Hoabrt/ Rydges Hobart with breakfast or similar",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

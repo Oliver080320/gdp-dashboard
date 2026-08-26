@@ -1,0 +1,42 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Auckland": "1"
+    },
+    {
+      "Queenstown": "1"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "1"
+    },
+    {
+      "Otago": "1"
+    }
+  ],
+  "quote_no": "TDU33556",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Summer Opening hours (October - April)\r\nMonday – Thursday 9.30am – 5pm (last entry 4.30pm)\r\nFriday – Sunday 9.30am – 10pm (last entry 9.30pm)\r\n\r\nSky Tower will be closing at 8pm (last entry 7.30pm) on Saturday 29 June for the Matariki Night Yoga in the Sky.\r\nPlease be advised that the Sky Tower may be closed from time to time due to adverse weather conditions.\r\n\r\nAddress: Victoria Street West, Auckland CBD, Auckland 1010, New Zealand\r\n\r\nNo Transfers - Kindly make your own way !!!\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "101541862",
+      "productname": "Skyline Gondola (Ticket only)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Address - 53 Brecon Street, Queenstown\r\n\r\nOperating Hours -\r\nGondola - 09:30 AM to 09:00 PM\r\n\r\nGondola: The closing time above indicates latest time guests can board the Gondola allowing 1 hour at the top before returning back down.\r\n\r\nNo Transfers - Kindly make your own way !!!\r\n\r\n\r\n"
+    }
+  ],
+  "hotels": []
+}

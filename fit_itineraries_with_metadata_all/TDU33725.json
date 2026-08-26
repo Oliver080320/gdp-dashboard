@@ -1,0 +1,234 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Christchurch": "2"
+    },
+    {
+      "Franz Josef": "1"
+    },
+    {
+      "Queenstown": "4"
+    },
+    {
+      "Rotorua": "2"
+    },
+    {
+      "Wanaka": "1"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "5"
+    },
+    {
+      "Auckland": "4"
+    },
+    {
+      "Bay of Plenty": "2"
+    },
+    {
+      "Western Australia": "2"
+    },
+    {
+      "West Coast": "1"
+    }
+  ],
+  "quote_no": "TDU33725",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47544536",
+      "productname": "Private Transfer from Auckland Airport to Auckland CBD Hotel - 16 seater",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "Pick Up : 01 : 03 JAN 2026 - (2 PAX)\r\nPick up : 02 : 03 JAN 2026  (2 Pax)\r\nPick up 03 : 03 JAN 2026 (2 Pax)"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47544535",
+      "productname": "Auckland 6 hour private charter - VAN",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "Auckland sightseeing including Sky Tower- Private transfers"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Summer Opening hours (October - April)\r\nMonday – Thursday 9.30am – 8pm (last entry 7.30pm)\r\nFriday – Sunday 9.30am – 10pm (last entry 9.30pm)\r\n\r\nSky Tower will be closing at 8pm (last entry 7.30pm) on Saturday 29 June for the Matariki Night Yoga in the Sky.\r\nPlease be advised that the Sky Tower may be closed from time to time due to adverse weather conditions.\r\n\r\nAddress: Victoria Street West, Auckland CBD, Auckland 1010, New Zealand"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102547790",
+      "productname": " Auckland 10 hour private charter - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "AUCKLAND - ROTORUA\r\nSightseeing on the way (Hamilton)\r\n\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47543937",
+      "productname": "Rotorua 10 hour charter - 7 Seater ",
+      "city": "Rotorua",
+      "source": "Customised",
+      "comment": "TE RA + AGRODOME + POLYNESIAN SPA"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Checkin Time - 10:30 AM \r\nTour time - 11:00 AM\r\n\r\nAddress: Hemo Road, Tihiotonga, Rotorua 3040, New Zealand\r\n\r\nA day of excitement, culture, kai and connection…\r\n\r\nFor generations, Te Puia has welcomed manuhiri (visitors) from all over the world to explore the magic hidden within Te Whakarewarewa Thermal Valley.\r\n\r\nCome face to face with the biggest, naturally active geyser in the Southern Hemisphere Pōhutu Geyser, and enjoy the up-close experience with the New Zealand Kiwi, in our brand-new Kiwi Conservation Centre. Be mesmerized by exploding mud pools all throughout the valley and gaze at beautifully crafted Māori-made artwork and sculptures visible throughout Te Puia.\r\n\r\nWatch carvers and weavers demonstrate their skills at the New Zealand Māori Arts and Crafts Institute, and hear our guides share stories passed down from their ancestors. Our wānanga (school) is a lighthouse for indigenous culture, worldwide. We are honoured to open the doors to our wānanga and show you the work of internationally recognised artists\r\n\r\nTour Duration - 90 minutes"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102547975",
+      "productname": "Agrodome Farm Show",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Checkin Time - 02:00 PM\r\nFarm Show Time - 02:30 PM\r\n\r\n(Kindly Check In 30 Mins Prior)\r\n\r\nAllow 1.5 hours to complete the Farm Experience\r\n\r\nAddress: 141 Western Road, Ngongotahā, Rotorua 3010, New Zealand\r\n\r\nTour Duration - 90 Minutes "
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102547811",
+      "productname": "Polynesian spa - Sky View Private Pool",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Checkin Time - 05:00 PM\r\nTour Time - 05:30 PM\r\n\r\nSuppllier Contact - 1000 Hinemoa Street, Rotorua\r\n\r\nContact - +64 7 348 1328"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "47544534",
+      "productname": "Private Transfer from Rotorua to Auckland Hotel",
+      "city": "Rotorua",
+      "source": "Customised",
+      "comment": "Rotorua-Auckland -- Private transfer"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "47543939",
+      "productname": "Auckland city to Auckland Airport to  - 7 Seater",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "AIRPORT TRANSFER "
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548038",
+      "productname": "Queenstown Airport to Queenstown city - VAN 8-seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "AIRPORT TRANSFER "
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548046",
+      "productname": "VAN 8-seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "12 Hours Charter"
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "102548125",
+      "productname": "Milford Sound Nature Cruise with Indian Buffet (no transfer)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "\r\nCheckin Time - 01:10 PM\r\nCruise Time - 01:30 PM\r\nPlease check in 15 minutes prior to your departure time.\r\n\r\nCheck In Location - Milford Sound Visitor Terminal, Southland 9679\r\n5 X Buffet Veg Lunch Included"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102548046",
+      "productname": "VAN 8-seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Queenstown sightseeing including Arrowtown, Bungy Bridge and visit to Skyline Gondola - Private Transfer"
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "101541862",
+      "productname": "Skyline Gondola (Ticket only)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Address - 53 Brecon Street, Queenstown\r\n\r\nOperating Hours -\r\nGondola - 09:30 AM to 09:00 PM\r\n\r\nGondola: The closing time above indicates latest time guests can board the Gondola allowing 1 hour at the top before returning back down."
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102548046",
+      "productname": "VAN 8-seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Queenstown - Frans Josef via Wanaka Puzzling World"
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100734833",
+      "productname": "Puzzling World | Entry Tickets - illusion Room+ The Great Maze",
+      "city": "Wanaka",
+      "source": "TDU",
+      "comment": "Opening Hours - 09:00 AM - 04:30 PM (Last Entry 04:00 PM)\r\n\r\nAddress: 188 Wanaka-Luggate Highway, Wānaka 9382, New Zealand"
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "100795761",
+      "productname": "Franz Josef to Christchurch - One Way VV- ( Max - 6 Pax)",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": "Franz Josef-Christchurch Full Day - Private transfer"
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102548396",
+      "productname": "VAN 8-seater 10 Hour South Island charter - Christchurch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Christchurch Sightseeing including visit to International Antarctic Centre-Free time for Shopping - Private transfer"
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Operating Hours - Between 09:00 Hrs - 16:30 Hrs\r\n\r\nAddress: 38 Orchard Road, International Antarctic Centre, Christchurch Airport 8053\r\n\r\nThe International Antarctic Centre is open from 9am till 4:30pm, your arrival can be anytime between our opening hours. We recommend 2 – 3 hours for General Admission."
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102548389",
+      "productname": "Christchurch city/Hotel to Christchurch Airport - Sprinter 8-seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "AIRPORT TRANSFER"
+    }
+  ],
+  "hotels": []
+}

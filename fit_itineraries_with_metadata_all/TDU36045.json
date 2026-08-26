@@ -1,0 +1,115 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Hobart": "6"
+    },
+    {
+      "Launceston": "1"
+    }
+  ],
+  "states": [
+    {
+      "Tasmania": "7"
+    }
+  ],
+  "quote_no": "TDU36045",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102549666",
+      "productname": "Vehicle for Hobart Airport to Hobart Hotel - Van",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102539013",
+      "productname": "Bruny Island Day Tour",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": "YHA Backpackers"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100172067",
+      "productname": "Tours Tasmania - Port Arthur, Richmond & Tasman Peninsula",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": "hobart information centre20 devay street"
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102549679",
+      "productname": "Mt. Field, Mt. Wellington & Wildlife (Half Day Tour) ",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "102538997",
+      "productname": "Cradle Mountain Explorer: Hobart to Launceston",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100547212",
+      "productname": "Tours Tasmania - Launceston to Hobart via Wineglass Bay",
+      "city": "Launceston",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102549667",
+      "productname": "Vehicle for Hobart Hotel to Hobart Airport - Van",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-06-10",
+      "checkout": "2026-06-14",
+      "category": "Hotel",
+      "productid": "100751322",
+      "productname": "Vibe Hotel Hobart  with Breakfast",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2026-06-14",
+      "checkout": "2026-06-15",
+      "category": "Hotel",
+      "productid": "100509785",
+      "productname": "Hotel Grand Chancellor Launceston with Breakfast",
+      "city": "Launceston",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2026-06-15",
+      "checkout": "2026-06-16",
+      "category": "Hotel",
+      "productid": "100751322",
+      "productname": "Vibe Hotel Hobart  with Breakfast",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    }
+  ]
+}

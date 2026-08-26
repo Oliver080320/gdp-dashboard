@@ -1,0 +1,208 @@
+{
+  "days": "8",
+  "citys": [
+    {
+      "Brisbane": "4"
+    },
+    {
+      "Canberra": "1"
+    },
+    {
+      "Gold Coast": "1"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "5"
+    },
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Canterbury": "1"
+    }
+  ],
+  "quote_no": "TDU32563",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537052",
+      "productname": "Brisbane Airport to Brisbane Hotel - 10 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102544956",
+      "productname": "Brisbane Hotel to Mirimar Cruise Terminal return -  10 seater van",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102544956",
+      "productname": "Brisbane Hotel to Mirimar Cruise Terminal return -  10 seater van",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100702890",
+      "productname": "Lone Pine Koala Sanctuary - General Admission",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": "Opening Hours: 09:00 AM – 5:00 PM\r\n\r\nAddress: 708 Jesmond Rd, Fig Tree Pocket QLD 4069, Australia\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102537060",
+      "productname": "Brisbane Airport to Surfers Paradise (8 HRS INC)- 10 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100062480",
+      "productname": "Warner Bros. Movie World Admission Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Opening Hours - 10:00 AM - 05:00 PM\r\nAddress: Pacific Mwy, Oxenford QLD 4210, Australia\r\n\r\nENTERTAINMENT SCHEDULE:\r\n10:35 AM - Somewhere Over The Rainbow (Dorothy) at Main Street\r\n10:45 AM - Looney Tunes Dance Party at Main Street\r\n11:00 AM - Hollywood Stunt Driver 2 at Hollywood Stunt Driver 2 Arena\r\n11:55 AM - Shall We Dance at Main Street\r\n12:40 PM - The Good Citizens Awards at Main Street\r\n12:50 PM - Marilyn Live at Main Street at Main Street\r\n02:00 PM - Hollywood Stunt Driver 2 at Hollywood Stunt Driver 2 Arena\r\n02:50 PM - Wonder Woman Show at Main Street\r\n03:30 PM - Star Parade at Main Street\r\n\r\nPlease Note: Show schedules subject to change, delay or cancellation without notice due to inclement weather, maintenance or other operational requirements. Shows start when venues are full or performance begins.\r\n\r\nEntry will be provided on showing the voucher. Please carry a print of the voucher - Voucher has been issued as a separate document\r\n\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100609913",
+      "productname": "Sunset Safaris - Moreton Island Get Wrecked 1-Day Tour Ex Brisbane (No park tickets included)",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": "Pickup Time - 07:00 AM \r\nPickup Location - Brisbane Coach Terminal (Bus Stop E), Parkland\r\nCrescent Roma St\r\n\r\nYour Pickup Location is 13 mins (850m) walk from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!!\r\n\r\nItinerary\r\nDeparts 7am Brisbane Coach Terminal, Parkland Crescent QLD 4000\r\nDeparts 7:30am Port of Brisbane (14 Howard Smith Dr, Port of Brisbane QLD 4178)\r\nEnjoy a beautiful cruise across the magnificent Moreton Bay on the MiCat Ferry with air-conditioned comfort with cafe and bar facilities\r\nRelax on the beach at the Tangalooma Wrecks and have fun in the sun\r\nEnjoy a fully guided snorkeling tour of the Tangalooma Wrecks (weather, wind & tidal conditions apply)\r\nSee turtles, dolphins, coral and thousands of beautiful reef fish\r\nDiscover the hidden underwater wonders of the Tangalooma Wrecks with our fully guided Transparent Kayaks (weather, wind & tidal conditions apply)\r\nExperience the awesome FISH FRENZY in the Transparent Kayaks\r\nFeel the exhilaration of sand tobogganing at speeds of up to 70km/h\r\nExperience a 4WD adventure in our 4WD “Tough Bus” as we travel the rugged 4WD tracks of Moreton Island to “The Desert”\r\nSwim the crystal-clear beaches of Tangalooma Beach\r\n5.30pm Brisbane*"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537053",
+      "productname": "Brisbane Hotel to Brisbane Airport  - 10 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536834",
+      "productname": "Minibus (up to 11 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102547679",
+      "productname": "Transfer from Canberra to Sydney VAN (Up to 06 Pax)",
+      "city": "Canberra",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536840",
+      "productname": "Minibus (up to 11 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Address: Bennelong Point, Sydney NSW 2000, Australia\r\n\r\nMeeting Point  - Please Go to the Counter  at the Welcome Centre located on the Lower Concourse at least 15 minutes prior to the tour departure time.\r\n"
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "102536966",
+      "productname": "Fantasea Cruising - Sightseeing Cruise - Circular Quay Departure",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Checkin Time - 01:30 PM\r\nDeparture Time - 02:00 PM\r\n\r\nCircular Quay – Wharf 6 – 60min duration"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536841",
+      "productname": "Minibus (up to 11 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Park Timings - 09:00 AM to 05:00 PM\r\n\r\n\r\nAddress: 700 Great Western Hwy, Eastern Creek NSW 2766, Australia\r\n\r\n\r\n"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Time Slot - 11:00 AM \r\n\r\nAddress: Violet St &, Cliff Dr, Katoomba NSW 2780, Australia\r\n\r\n\r\n"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536835",
+      "productname": "Minibus (up to 11 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Pullman Brisbane King George",
+      "city": "Brisbane",
+      "checkin": "2025-09-09",
+      "checkout": "2025-09-12",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Hyatt Canbera",
+      "city": "Canberra",
+      "checkin": "2025-09-12",
+      "checkout": "2025-09-13",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "W Sydney",
+      "city": "Sydney",
+      "checkin": "2025-09-13",
+      "checkout": "2025-09-16",
+      "source": "Self-Booked"
+    }
+  ]
+}

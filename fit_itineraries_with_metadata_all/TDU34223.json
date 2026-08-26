@@ -1,0 +1,127 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Brisbane": "3"
+    },
+    {
+      "Gold Coast": "3"
+    },
+    {
+      "Sunshine Coast": "1"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "6"
+    }
+  ],
+  "quote_no": "TDU34223",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537010",
+      "productname": "Brisbane Airport to Surfers Paradise Hotel - SEDAN ",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "100101246",
+      "productname": "SIC - Return Transfer to Movie World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101451921",
+      "productname": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "100004254",
+      "productname": "SIC - Return Transfer to Sea World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537006",
+      "productname": "Gold coast  8 Hours charter - SEDAN ",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Gold Coast to Sunshine Coast and Explore"
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102539454",
+      "productname": "Segway Tour (Afternoon)",
+      "city": "Sunshine Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102537016",
+      "productname": "BrisbaneAirport to Surfers Paradise (8 HRS INC)- SEDAN ",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": "Sunshine Coast to Brisbane Hotel"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102537009",
+      "productname": "Brisbane Hotel to Brisbane Airport - SEDAN ",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-01-10",
+      "checkout": "2026-01-13",
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-01-13",
+      "checkout": "2026-01-14",
+      "category": "Hotel",
+      "productid": "100665508",
+      "productname": "Oaks Sunshine Coast Oasis Resort",
+      "city": "Sunshine Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-01-14",
+      "checkout": "2026-01-15",
+      "category": "Hotel",
+      "productid": "100248380",
+      "productname": "Hotel Grand Chancellor Brisbane with Breakfast",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "days": "0",
+  "citys": [],
+  "states": [],
+  "quote_no": "TDU31804",
+  "quotestage": "Rejected",
+  "products": [],
+  "hotels": [
+    {
+      "checkin": "2025-12-18",
+      "checkout": "2025-12-21",
+      "category": "Hotel",
+      "productid": "100868195",
+      "productname": "Holiday Inn Express Melbourne Little Collins with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-21",
+      "checkout": "2025-12-23",
+      "category": "Hotel",
+      "productid": "100700839",
+      "productname": "GOR Resort - Studio Suite",
+      "city": "Great Ocean Road - Anglesea",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-23",
+      "checkout": "2025-12-25",
+      "category": "Hotel",
+      "productid": "100509635",
+      "productname": "Hotel Grand Chancellor Adelaide / Rydges Adelaide with Breakfast or similar",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-25",
+      "checkout": "2025-12-28",
+      "category": "Hotel",
+      "productid": "100097448",
+      "productname": "Mercure Cairns /Rydges Esplanade or similar with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-28",
+      "checkout": "2025-12-31",
+      "category": "Hotel",
+      "productid": "100107275",
+      "productname": "Novotel Surfers Paradise with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-12-31",
+      "checkout": "2026-01-03",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

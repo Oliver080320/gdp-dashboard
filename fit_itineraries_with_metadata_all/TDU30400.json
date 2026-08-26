@@ -1,0 +1,315 @@
+{
+  "days": "11",
+  "citys": [
+    {
+      "Cairns": "3"
+    },
+    {
+      "Gold Coast": "3"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "6"
+    },
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU30400",
+  "quotestage": "Completed (Accounts)",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100004357",
+      "productname": "Private Transfer from Melbourne Airport to Melbourne CBD Hotel - SUV (Upto 03 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100501271",
+      "productname": "PI - Phillip Island Penguin Parade Small Group Eco Tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pick up Time - 11:55am\r\nPick up Location - Mercure Melbourne Southbank\r\n\r\nPlease be waiting outsiide of Hotel 10 mins before your pick-up time !!"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100681248",
+      "productname": "GOR - Great Ocean Road Small Group Eco tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pick up Time - 07:55am\r\nPick up Location - Mercure Melbourne Southbank\r\n\r\nPlease be waiting outsiide of Hotel 10 mins before your pick-up time !!"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "100099562",
+      "productname": "Private Transfer from Melbourne CBD Hotel to Melbourne Airport - SUV (Upto 03 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "100844406",
+      "productname": "Brisbane Airport to Half Day Sightseeing (4 Hours) to Gold Coast Hotel | Upto 11 Seater |",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100004289",
+      "productname": "One Day Admission Ticket to SkyPoint Observation Deck",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Operating Hours - 07:30 AM - 09:00 PM\r\n\r\nAddress: Dreamworld Pkwy, Coomera QLD 4209, Australia\r\n\r\nKindly note transfers are not included\r\n"
+    },
+    {
+      "day": "5",
+      "category": "SIC",
+      "productid": "100004254",
+      "productname": "SIC - Return Transfer to Sea World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100092625",
+      "productname": "Sea World Admission (Ticket)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "ingle-day entry entitlement to MW and SW only, valid over 5 day period\r\n\r\n19/02/2025 - Sea World (Transfers Included)\r\n------------------------------------------------------------------------------------------------\r\n\r\nENTERTAINMENT SCHEDULE:\r\n10:20 AM & 02:30 PM - Seal Guardians Presentation at Seal Stadium\r\n11:30 AM & 03:30 PM - Affinity Dolphin Presentation at Dolphin Beach Stadium\r\n10:45 AM & 03:00 PM - Little Penguin Educational Talk at Penguin Point\r\n01:15 PM & 04:15 PM - Thunder Lake Stunt Show at Sea World Lake\r\n12:00 PM - Turtle Power Live Show! at Nickelodeon Stage\r\n\r\nPlease Note: Show schedules subject to change, delay or cancellation without notice due to inclement weather, maintenance or other operational requirements. Shows start when venues are full or performance begins."
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "100745840",
+      "productname": "SIC - 1Way Transfers from Gold Coast Hotel to Brisbane Airport",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "100096957",
+      "productname": "SIC - Cairns Airport to Cairns Hotel",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536372",
+      "productname": "Private Return transfers from Hotel to Great Barrier reef Cruise terminal | (1-3 pax) ",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "101594258",
+      "productname": "SUNLOVER - FITZROY ISLAND FULL DAY PACKAGE - INCLUDING SNORKELING EQUIPMENT & GLASS BOTTOM BOAT",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Check in time - 07:30 AM\r\nCheck in location - Reef Fleet Terminal\r\n\r\nPlease be check in 10 mins prior to your check in time !!\r\n\r\nCheck-in & collection of boarding passes must be completed 07:30 – 08:30 at the Sunlover Cruises desk inside the Reef Terminal at Cairns Marina (located corner of Spence St & Pier Point Road). Passengers failing to check-in by 08:30 may miss final boarding."
+    },
+    {
+      "day": "9",
+      "category": "SIC",
+      "productid": "100096957",
+      "productname": "SIC - Cairns Airport to Cairns Hotel",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "9",
+      "category": "SIC",
+      "productid": "102399183",
+      "productname": "SIC - Return Transfer - Sydney airport to/from CBD hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102269415",
+      "productname": "Combo Blue Mountains Tour + Big Bus Discover 24hr hop-on hop-off",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Visit any attractions in the Sydney Cluster. One visit at each attraction.\r\n\r\nMadame Tussauds Sydney\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\n\r\nSydney Sea Life Aquarium\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\n\r\nSydney Wildlife Zoo\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\n\r\nSydney Tower Eye\r\nAddress: Westfield Sydney, Level 5/108 Market St, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 07:00 PM"
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "101222888",
+      "productname": "Thunder Thrill Jetboating Ride - 30 Mins Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "100004179",
+      "productname": "SHOWBOAT DINNER CRUISE WITH INDIAN SET MENU & SHOW (STANDARD SEATING)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Dieatry - Indian Veg meal\r\n\r\n-------------------------------------------------------------------------------------------------------\r\nDEPARTURE DETAILS\r\nBoards: 19:00 | Departs: 19:30 | Returns: 22:00\r\nLocation: King Street Wharf - 5\r\n\r\nNo Transfers Included !!\r\n\r\n**AVAILABLE UPGRADES**\r\nShowboat VIP Seating $ 30.00\r\nGlenfiddich 12 Year Single Malt Whiskey | Bacardi White Bundaberg Dark Rum Wines Orange Juice Coke Lemonade $ 102.00\r\nBeer, Wine & Soft Drink Package $ 53.00\r\nJuice & Soft Drink Package $ 32.00\r\n\r\nDress Code -\r\nSemi formal – Smart Casual attire acceptable for dining in a quality restaurant during dinner.\r\nShorts are discouraged.\r\nNOT PERMITTED: Beachwear, activewear, thongs and men’s singlets.\r\nSafe shoes are always recommended. For your own safety, stilettos are discouraged as there are stairs and wet decks.."
+    },
+    {
+      "day": "12",
+      "category": "SIC",
+      "productid": "101425819",
+      "productname": "Sydney CBD Hotel to Sydney Airport SIC Transfers (Max 02 PAX)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-02-15",
+      "checkout": "2025-02-18",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Room Type - Superior Queen Room"
+    },
+    {
+      "checkin": "2025-02-15",
+      "checkout": "2025-02-18",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Room Type - Superior Queen Room"
+    },
+    {
+      "checkin": "2025-02-15",
+      "checkout": "2025-02-18",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Room Type - Superior Queen Room"
+    },
+    {
+      "checkin": "2025-02-18",
+      "checkout": "2025-02-20",
+      "category": "Hotel",
+      "productid": "100107275",
+      "productname": "Novotel Surfers Paradise with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Room Type - Superior Double Room"
+    },
+    {
+      "checkin": "2025-02-18",
+      "checkout": "2025-02-20",
+      "category": "Hotel",
+      "productid": "100107275",
+      "productname": "Novotel Surfers Paradise with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Room Type - Superior Double Room"
+    },
+    {
+      "checkin": "2025-02-20",
+      "checkout": "2025-02-23",
+      "category": "Hotel",
+      "productid": "100894022",
+      "productname": "Mercure Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Room Type - Standard Room"
+    },
+    {
+      "checkin": "2025-02-20",
+      "checkout": "2025-02-23",
+      "category": "Hotel",
+      "productid": "100894022",
+      "productname": "Mercure Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Room Type - Standard Room"
+    },
+    {
+      "checkin": "2025-02-20",
+      "checkout": "2025-02-23",
+      "category": "Hotel",
+      "productid": "100894022",
+      "productname": "Mercure Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Room Type - Standard Room"
+    },
+    {
+      "checkin": "2025-02-23",
+      "checkout": "2025-02-26",
+      "category": "Hotel",
+      "productid": "101107199",
+      "productname": "Ibis Styles Sydney Central with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Room Type - Standard Room"
+    },
+    {
+      "checkin": "2025-02-23",
+      "checkout": "2025-02-26",
+      "category": "Hotel",
+      "productid": "101107199",
+      "productname": "Ibis Styles Sydney Central with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Room Type - Standard Room"
+    },
+    {
+      "checkin": "2025-02-23",
+      "checkout": "2025-02-26",
+      "category": "Hotel",
+      "productid": "101107199",
+      "productname": "Ibis Styles Sydney Central with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Room Type - Standard Room"
+    }
+  ]
+}

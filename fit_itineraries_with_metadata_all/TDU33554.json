@@ -1,0 +1,42 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Auckland": "1"
+    },
+    {
+      "Picton": "1"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "1"
+    },
+    {
+      "Western Australia": "1"
+    }
+  ],
+  "quote_no": "TDU33554",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47545186",
+      "productname": "Car Hire",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": "Car Hire - Auckland \r\n\r\nEuropcar \r\nCode ACRISS : PFAR\r\nClass : premium , 4-wheel drive , automatic\r\nExample : ford everest\r\n\r\n\r\nPick-Up :\r\n21/02/2026 - 09:00\r\n\r\nAUCKLAND AIRPORT\r\nAUCKLAND INTERNATIONAL TERMINAL\r\n2150 AUCKLAND,New Zealand\r\nContact: +64 (09) 2750066\r\n00:00 - 02:00\r\n06:00 - 23:59\r\n\r\nReturn :\r\n28/02/2026 - 09:00\r\n\r\nWELLINGTON FERRY TERMINAL\r\nWELLINGTON FERRY - 1 AOTEA QUAY\r\n6011 WELLINGTON,New Zealand\r\nContact: +64 (04) 4730480\r\nEmail: ecnz-wlgp01-ul@europcar.com\r\n08:00 - 17:00\r\n17:01 - 18:00 - With after hour charge\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 25 years old to rent selected vehicle\r\nTax 15.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\nWindscreen, lights and tyres cover\r\nPremium protection package. Excess amount : 991.88 NZD\r\nOne way\r\nUnlimited mileage\r\n\r\nTo be paid locally upon arrival :\r\n\r\nPremium Station Surcharge (example: Airport station) (free of charge)\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 56.35 NZD for rental\r\nRoad Side Assistance 72.45 NZD for rental"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "47545187",
+      "productname": "Car Hire",
+      "city": "Picton",
+      "source": "Customised",
+      "comment": "Code ACRISS : PFAR\r\nClass : premium , 4-wheel drive , automatic\r\nExample : ford everest\r\n\r\nPick-Up :\r\n28/02/2026 - 09:00\r\n\r\nPICTON CITY\r\nINTERISLAND FERRY TERMINAL\r\n7220 PICTON,New Zealand\r\nContact: +64 (03) 5738800\r\n08:00 - 18:00\r\n\r\nReturn :\r\n12/03/2026 - 09:00\r\n\r\nCHRISTCHURCH AIRPORT\r\nCHRISTCHURCH INTERNATIONAL TERMINAL\r\n1225 CHRISTCHURCH,New Zealand\r\nContact: +64 (03) 3579202\r\n00:00 - 01:30\r\n07:00 - 23:59\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 25 years old to rent selected vehicle\r\nTax 15.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\nWindscreen, lights and tyres cover\r\nPremium protection package. Excess amount : 991.88 NZD\r\nOne way\r\nUnlimited mileage\r\n\r\nTo be paid locally upon arrival :\r\n\r\nLocation Surcharge (free of charge)\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 96.60 NZD for rental\r\nRoad Side Assistance 117.30 NZD for rental"
+    }
+  ],
+  "hotels": []
+}

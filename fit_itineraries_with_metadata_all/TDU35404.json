@@ -1,0 +1,38 @@
+{
+  "days": "1",
+  "citys": [
+    {
+      "Auckland": "1"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "1"
+    }
+  ],
+  "quote_no": "TDU35404",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547780",
+      "productname": "Auckland Airport to Auckland city - VAN",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100761500",
+      "productname": "VR Queen Street Hotel & Suites with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    }
+  ]
+}

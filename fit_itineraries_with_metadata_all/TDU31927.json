@@ -1,0 +1,50 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Brisbane": "1"
+    },
+    {
+      "Gold Coast": "1"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "2"
+    }
+  ],
+  "quote_no": "TDU31927",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537059",
+      "productname": "Brisbane Airport to Surfers Paradise (4 HRS INC)- 10 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": "Tentative Flight Details:\r\n\r\nSQ255 SIN BNE 0045: 10:20\r\n\r\nTentative Itinerary (based on 4hrs charter):\r\n\r\n11:30 Pick up from Airport\r\n13:00 Reach Southport Spit Main Beach\r\n13:55 Depart from Beach for transfers to HOTA\r\n14:15 Reach HOTA\r\n15:10 Depart from HOTA for transfers to Hotel\r\n15:30 Reach Hotel\r\n\r\n\r\nDay 01 : Arrival Brisbane BNE Airport\r\n\t\t\t\t\t\t\t\r\n·       Surfer Paradise beach, 2 kilometres of golden sand (passby)\t\t\r\n·       The Spit, is a sandy strip at the northern end of Main Beach\r\n·       HOTA ((Home of the Arts).\r\n\r\n* Above places to visit/passby (subject to time permits).\r\n* Activities at own expenses.\r\n* No Entrance Fees included.\r\n* All transfers are subjected to traffic conditions.\r\n* Additional hourly rate @ $152 per hour\r\n* Surcharges apply:\r\n- Transfers between 22:00 (10pm) to 06:00 (6am)\r\n- Transfers involving non CBD areas"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537055",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport  -10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Tentative Flight Details:\r\n\r\nSQ266 BNE SIN 18:10 0010+1\r\n\r\nSurcharges apply:\r\n\r\n* Transfers between 22:00 (10pm) to 06:00 (6am)\r\n* Transfers involving non CBD areas"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-08-12",
+      "checkout": "2025-08-15",
+      "category": "Hotel",
+      "productid": "100377457",
+      "productname": "Voco Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

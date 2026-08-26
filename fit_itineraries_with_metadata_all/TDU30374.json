@@ -1,0 +1,157 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Melbourne": "3"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "3"
+    }
+  ],
+  "quote_no": "TDU30374",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100100309",
+      "productname": "SIC - Transfer from Melbourne Airport to Melbourne CBD Hotel",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Flight details - QF36 28JAN SIN MEL 1940 0610\r\n\r\nPickup time - 09:00 AM\r\nPickup location - Melboourne International Airport\r\nDrop off location - Mercure Melbourne Southbank\r\nPhone: 1300 266 946\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100681248",
+      "productname": "GOR - Great Ocean Road Small Group Eco tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pickup time - 07:20 AM\r\nPickup location - Mercure Melbourne Southbank\r\n\r\nPlease be waiting outside the hotel 10 mins prior to your pickup time!!\r\n\r\nDuration - 12 - 13 Hours\r\n"
+    },
+    {
+      "day": "4",
+      "category": "SIC",
+      "productid": "100100310",
+      "productname": "SIC - Transfer from CBD Hotel to Melbourne Airport",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Flight details - QF440 01FEB MEL SYD 1200 1325\r\n\r\nPickup time - 08:45 AM\r\nPickup location - Mercure Melbourne Southbank\r\nDrop off location - Melbourne Domestic Airport\r\nPhone: 1300 266 946\r\n"
+    },
+    {
+      "day": "4",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Flight details - QF440 01FEB MEL SYD 1200 1325\r\n\r\nPIckup time - 01:55 PM\r\nPickup location - Sydney Domestic AIrport\r\nDrop off location - Furama Darling Harbour (Formly Holiday Inn-Darling Harbour, 68 Harbour St, Haymarket NSW 2000, Australia)\r\nPhone: 1300 266 946\r\n"
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100019154",
+      "productname": "Big Bus Discover - 24 hour Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "CITY TOUR (RED ROUTE)\r\nStop No. 18 Address:- Chinese Gardens / Chinatown\r\nDistance - 194m\r\nFrequency - every 30–45 minutes\r\nFirst bus -09:24\r\nLast bus - 16:49\r\n\r\nCITY TOUR (RED ROUTE)\r\nStop No. 13 Address:- Power House Museum\r\nDistance - 389m\r\nFrequency - every 30–45 minutes\r\nFirst bus - 09:05\r\nLast bus -16:30\r\n\r\nBONDI BEACHES AND BAYS ( BLUE ROUTE)\r\nStop no. 24 Address:-Central Station\r\nDistance - 501m\r\nFrequency - every 45–60 minutes\r\nFirst bus - 09:30\r\nLast bus - 14:45\r\n\r\nFind a Bus Stop:\r\nhttps://www.bigbustours.com/en/sydney/find-a-bus-stop-sydney"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100004214",
+      "productname": "Cluster 4:4 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Visit any attractions in the Sydney Cluster. One visit at each attraction.\r\n\r\nNo Transfers Please Make Your Own Way !!\r\n\r\nMadame Tussauds Sydney\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Sea Life Aquarium\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Wildlife Zoo\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Tower Eye\r\nAddress: Westfield Sydney, Level 5/108 Market St, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 07:00 PM"
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "101265963",
+      "productname": "Blue Mountain Experience - Full Day Tour (SIC)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Pickup time - 08:00 AM\r\nPickup location - Furama Darling Harbour\r\n\r\nPlease be waiting outside the hotel 10 mins prior to your pickup time !!"
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "101425819",
+      "productname": "Sydney CBD Hotel to Sydney Airport SIC Transfers (Max 02 PAX)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Flight details - QF291 04FEB SYD SIN 1100 1630\r\n\r\nPickup time - 07:30 AM\r\nPickup location - Furama Daling Harbour\r\nDrop off location - Sydney International Airport\r\n\r\nPlease be waiting outside the hotels 10 mins prior to your pickup time !!"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-01-29",
+      "checkout": "2025-02-01",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Room Type - Standard Room"
+    },
+    {
+      "checkin": "2025-01-29",
+      "checkout": "2025-02-01",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Room Type - Standard Room"
+    },
+    {
+      "checkin": "2025-01-29",
+      "checkout": "2025-02-01",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Room Type - Standard Room"
+    },
+    {
+      "checkin": "2025-02-01",
+      "checkout": "2025-01-04",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Room Type - Standard Room "
+    },
+    {
+      "checkin": "2025-02-01",
+      "checkout": "2025-01-04",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Room Type - Standard Room "
+    },
+    {
+      "checkin": "2025-02-01",
+      "checkout": "2025-01-04",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Room Type - Standard Room "
+    }
+  ]
+}

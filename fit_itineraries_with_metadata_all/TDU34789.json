@@ -1,0 +1,60 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Melbourne": "1"
+    },
+    {
+      "Sydney": "2"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "2"
+    },
+    {
+      "Victoria": "1"
+    }
+  ],
+  "quote_no": "TDU34789",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536838",
+      "productname": "Minibus (up to 11 pax) Sydney City Tour (Up to 4 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "102536966",
+      "productname": "Fantasea Cruising - Sightseeing Cruise - Circular Quay Departure",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Checkin Time - 04:30 PM\r\nCruise Time - 04:55 PM\r\n\r\nDeparture Location - Circular Quay Wharf 06\r\n\r\nTour Duration - 01 Hour"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536839",
+      "productname": "Minibus (up to 11 pax) Sydney City Tour (Up to 6 hrs )",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "The Rocks Area Places to visit -\r\n\r\nPick up -09.00 AM \r\n\r\n1 – The Rocks Walking \r\n2 – Observatory Hill\r\n3 – Hickson Road Reserve\r\n4 – The Rocks Markets (Playfair Street)\r\n5 – The Glenmore\r\n6 – MCA\r\n7 – Fortune of War\r\n8 – Pylon Lookout"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536806",
+      "productname": "Vehicle for 12 hours to Great Ocean Road Minibus ( Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

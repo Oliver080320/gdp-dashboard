@@ -1,0 +1,35 @@
+{
+  "days": "1",
+  "citys": [
+    {
+      "Perth": "1"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "1"
+    }
+  ],
+  "quote_no": "TDU31546",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47540255",
+      "productname": "Perth International Airport to City Hotel - Upto 6 pax ",
+      "city": "Perth",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "RYDGES PERTH KINGS SQUARE",
+      "city": "Perth",
+      "checkin": "2025-05-14",
+      "checkout": "2025-05-18",
+      "source": "Self-Booked"
+    }
+  ]
+}

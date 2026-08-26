@@ -1,0 +1,116 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Melbourne": "9"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "9"
+    }
+  ],
+  "quote_no": "TDU36031",
+  "quotestage": "Rejected After Confrmation QA pending",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536795",
+      "productname": "Melbourne Airport to Melbourne City Hotel Minibus(Up to 11 pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "102536728",
+      "productname": "Melbourne City Discovery tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pickup time: 9:00 am\r\nPickup location: Corner of Market and Flinders Streets, next to the Immigration Museum (400 Flinders Street)"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537165",
+      "productname": "Vehicle for 8 hours for Puffing Billy VAN(Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "102536722",
+      "productname": "Great Ocean Road Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pickup time: 7:50 am\r\nPickup location: Rendezvous Hotel, 328 Flinders Street"
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102536725",
+      "productname": "Phillip Island Penguin Parade Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pickup time: 10:50 am\r\nPickup location: Rendezvous Hotel, 328 Flinders Street\r\n--- --- ---\r\n\r\nduration: 11 - 13 hours\r\ncancellation_summary: Cancellations made at least 24 hours before the tour receive a full refund\r\nmeeting_point: Selected hotels in Melbourne\r\nmax_age: 99\r\ngroup_size: Maximum 24 people\r\naccessibility: There is only a small amount of walking involved in this tour, so no significant level of fitness is required\r\npricing: General viewing\r\nFrom $159 Adult\r\nFrom $139 Chid\r\ndescription: The best way to explore one of Australia’s most popular holiday destinations. On our Phillip Island Penguin Parade day tour, visit the colourful Brighton Beach Boxes and then meet & view native wildlife at a multi-award-winning Wildlife Conservation Park before reaching the highlight of the tour – the nightly Penguin Parade.\r\nwhat_is_included: - Hotel pickup & vehicle transfers\r\n- Complimentary onboard Wi-Fi\r\n- Friendly & informative professional tour guide\r\n- All standard entry fees and taxes\r\n- Access to our free translation app\r\nwhat_is_not_included: Optional Upgrades (at additional expense):\r\n- Penguins Plus: Exclusive up-close viewing area with a maximum capacity of 200 guests.\r\n- Penguins Plus Underground Upgrade: Enjoy up-close viewing of the Little Penguins through an underground viewing window, with the comfort & convenience of being indoors, undercover and out of the elements.\r\n\r\n- Meals & beverages\r\n\r\nhighlights: - Visit the colourful Brighton Beach boxes\r\n- Guided tour of the exhibits at Moonlit Sanctuary Wildlife Conservation Park\r\n- Spectacular coastal views at The Nobbies & Seal Rocks\r\n- Experience the incredible nightly arrival of the Little Penguins at sunset\r\ncheck_in_details: Your pickup details will appear on the confirmation email sent instantly after booking. Please arrive 10 minutes early at the designated pickup location.\r\nwhat_to_bring: - Comfortable walking shoes\r\n- Snacks & a refillable water bottle\r\n- Spending money for lunch & dinner\r\n- Appropriate clothing for the weather, we recommend layers"
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102536796",
+      "productname": "Melbourne City Hotel to Melbourne International Airport Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "102543351",
+      "productname": "MCG Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100681272",
+      "productname": "Yarra Valley Grazing tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pickup time: 8:50 am\r\nPickup location: Rendezvous Hotel, 328 Flinders Street"
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "100544869",
+      "productname": "SOV - Sovereign Hill & Ballarat Wildlife Park",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Updated pickup Location: Flinders Street station, Eilzabeth Street entrance opposite the Double Tree Hotel."
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102549668",
+      "productname": "One Day Mount Buller Snow Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "88 park street, south Melbourne, VIC",
+      "city": "Melbourne",
+      "checkin": "2026-06-12",
+      "checkout": "2026-06-22",
+      "source": "Self-Booked"
+    }
+  ]
+}

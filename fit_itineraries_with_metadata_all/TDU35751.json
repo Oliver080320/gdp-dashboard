@@ -1,0 +1,465 @@
+{
+  "days": "11",
+  "citys": [
+    {
+      "Brisbane": "1"
+    },
+    {
+      "Cairns": "3"
+    },
+    {
+      "Canberra": "2"
+    },
+    {
+      "Gold Coast": "3"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "7"
+    },
+    {
+      "Victoria": "4"
+    },
+    {
+      "New South Wales": "3"
+    },
+    {
+      "Canterbury": "2"
+    }
+  ],
+  "quote_no": "TDU35751",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47545864",
+      "productname": "Vehicle for 10 Hours (VAN )",
+      "city": "Melbourne",
+      "source": "Customised",
+      "comment": "Arrive in Melbourne. On arrival, orientation tour includes Town hall and the Old Parliament house. Visit St. Patrick cathedral, Captain Cooks cottage. Visit the world famous Casinos in the evening. Enjoy shopping if time permits."
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102536556",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536790",
+      "productname": "Vehicle for 12 hours Melbourne City tour & Phillip Island Van (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Visit Melbourne Cricket Ground from inside (subject to operation), followed by the Fitzroy garden Enjoy the city tram ride. Proceed to Philip Island. En-route visit the Shrine of remembrance.\r\n\r\nWitness the spectacular world famous Penguin Parade in the evening in Philip Island."
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102543351",
+      "productname": "MCG Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "102536551",
+      "productname": "Lunch at Indian Restaurant",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "102537219",
+      "productname": "Dinner at Shearwater Restaurant",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536792",
+      "productname": "Vehicle for 12 hours to Great Ocean Road VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Experience one of the world's finest coastal drives at Great Ocean Road, see the famous 12 Apostles rock formations including the Lock Ard Gorge. Enjoy a scenic helicopter ride. Later drive through the Port Campbell National Park."
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "102536394",
+      "productname": "Lunch at George's Restaurant",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102536719",
+      "productname": "12 Apostles London Bridge (45 km 16 minutes)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "102536556",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536782",
+      "productname": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47545865",
+      "productname": "Vehicle for 08 Hours (VAN ) ",
+      "city": "Cairns",
+      "source": "Customised",
+      "comment": "On arrival Experience the Army Duck Tour. On arrival enjoy 'Pamagirri Aboriginal Experience' to discover authentic Indigenous Australian culture. Enjoy Sky-Rail cable car ride through tropical wonderlands and Kuranda Rain Forest."
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102537148",
+      "productname": "Package B - Pamagirri Aboriginal Experience, Army Duck Rainforest Tour",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Restaurant",
+      "productid": "102536497",
+      "productname": "Lunch at Frogs Restaurant",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100096776",
+      "productname": "One Way Skyrail Experience (No Transfers) OWSKY",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Restaurant",
+      "productid": "102536496",
+      "productname": "Dinner at Spicy Bite Fusion",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102549513",
+      "productname": "Cairns Inner City Transfer / Dinner Transfer (One-Way) - VAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "TRANSFER FOR BIG CAT - HOTEL TO REEF FLEET TERMINAL"
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100096406",
+      "productname": "FULL DAY GREEN ISLAND REEF CRUISE - FDBC PAK 4 CRUISE - Admission ticket only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102549513",
+      "productname": "Cairns Inner City Transfer / Dinner Transfer (One-Way) - VAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "TRANSFER FOR BIG CAT -  REEF FLEET TERMINAL TO HOTEL "
+    },
+    {
+      "day": "5",
+      "category": "Restaurant",
+      "productid": "102536488",
+      "productname": "Dinner at Tandoori Nights",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102549508",
+      "productname": "Cairns Hotel to Cairns Airport - VAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102537038",
+      "productname": "Brisbane Airport to Surfers Paradise (8 HRS INC) -   6 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": " \r\n10 Hours Coach \r\n\r\nOn arrival, enjoy city orientation tour includes Town Hall, Kangaroo Point and the South bank waterfront. Proceed to Gold Coast. Upon arrival, experience exciting 360 spins, High-speed drifting on the unique Jet Boat ride."
+    },
+    {
+      "day": "6",
+      "category": "Restaurant",
+      "productid": "102536479",
+      "productname": "Lunch at Sardar G",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "101953062",
+      "productname": "Arro Jet Experience (45 Minutes)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Restaurant",
+      "productid": "102536426",
+      "productname": "Dinner at Tandoori Place",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102537029",
+      "productname": "Gold coast  10 Hours charter -  6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Visit the famous Currumbin Bird Sanctuary, see Kangaroos, Koalas and hand feed the Lorikeet Birds. Enjoy various shows at Sea World like Ski Challenge, Sea Lion, Live Sharks, Dolphin, Polar Bear, Sea world eye ride and 40 Planet show. Enjoy walk on the waterfront in the evening."
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "102536641",
+      "productname": "Currumbin Wildlife Sanctuary - GENERAL ADMISSION",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Restaurant",
+      "productid": "102549039",
+      "productname": "Currumbin Wildlife Sanctuary - Lunch Box",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Restaurant",
+      "productid": "102549041",
+      "productname": "Currumbin Wildlife Sanctuary - Post Mix Soft Drink",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100092625",
+      "productname": "Sea World Admission (Ticket)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Restaurant",
+      "productid": "102536428",
+      "productname": "Dinner at Sankalp Gold Coast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102537033",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport  - 6 SEATER VAN",
+      "city": "Gold coast",
+      "source": "TDU",
+      "comment": "Proceed to Brisbane Airport "
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102547681",
+      "productname": "Vehicle for 10 hours Canberra City Tour VAN (Up to 6 Pax)",
+      "city": "Canberra",
+      "source": "TDU",
+      "comment": ". On arrival, enjoy a city tour covering Embassy Road, Mt. Ainslie, the Australian War Memorial, and the National Capital Exhibition Centre. Visit the Australian National University and explore the New Parliament House with a guided tour of this iconic \"High on Capitol Hill\" building. Later, enjoy a guided tour of the Royal Australian Mint, a heritage site and multi-award-winning cultural attraction where you can learn about coin making and see Australia's currency production (subject to operational hours)."
+    },
+    {
+      "day": "8",
+      "category": "Restaurant",
+      "productid": "102548834",
+      "productname": "Lunch at Dosa Hut Canberra",
+      "city": "Canberra",
+      "source": "TDU",
+      "comment": "ICE CREAM INCLUDED"
+    },
+    {
+      "day": "8",
+      "category": "Restaurant",
+      "productid": "100194786",
+      "productname": "Dinner at Dosa Hut Canberra",
+      "city": "Canberra",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102547679",
+      "productname": "Transfer from Canberra to Sydney VAN (Up to 06 Pax)",
+      "city": "Canberra",
+      "source": "TDU",
+      "comment": "Proceed to Sydney- A city of iconic attractions and brilliant beaches, Sydney is a destination you'll never forget. On arrival, Enjoy magnificent views from Sydney Tower Observatory deck and the Virtual Sky Tour."
+    },
+    {
+      "day": "9",
+      "category": "Restaurant",
+      "productid": "102536550",
+      "productname": "Lunch at Indian Restaurant",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Attraction",
+      "productid": "100004216",
+      "productname": "Sydney Towe Eye - General Admission Ticket (Valid for one day only)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Restaurant",
+      "productid": "102536555",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "47545866",
+      "productname": "VAN (up to 6 pax) Sydney City Tour (Up to 10 hrs)",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": "Take a guided tour of Opera House - a multi-venue performing arts center in Sydney followed by a panoramic city tour which includes Bondi Beach, the Harbor Bridge, McQuarrie's Point and drive through King's Cross. Later enjoy visit to Sea Life Aquarium must-visit family attraction for an underwater adventure. Then explore Wild Life Sydney Zoo to see Australia's famous animals. Later enjoy panoramic tour of Bondi Beach and the GAP. Also visit Darling Harbor. Later enjoy Sydney Harbour cruise to enjoy the spectacular view of the Sydney city Skyline."
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Restaurant",
+      "productid": "102536407",
+      "productname": "Lunch at The Grand Palace",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "102536622",
+      "productname": "SHOWBOAT DINNER CRUISE WITH 3-COURSE INDIAN SET MENU & SHOW",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536828",
+      "productname": "VAN (up to 6 pax) Sydney Showboat return ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102536827",
+      "productname": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

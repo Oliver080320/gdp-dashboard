@@ -1,0 +1,117 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Adelaide": "4"
+    },
+    {
+      "Melbourne": "3"
+    }
+  ],
+  "states": [
+    {
+      "South Australia": "4"
+    },
+    {
+      "Victoria": "3"
+    }
+  ],
+  "quote_no": "TDU35076",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537525",
+      "productname": "Van - Airport Transfers  ",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47545262",
+      "productname": "Vehicle for 12 Hrs - van",
+      "city": "Adelaide",
+      "source": "Customised",
+      "comment": "Visit the Adelaide Hills, Mt Lofty, Beerenberg and Hahndorf.\r\n\r\n- Visit Mount Lofty Summit lookout\r\n- Visit Mount Lofty Botanic Garden\r\n- Visit Beerenberg Farm Shop\r\n- Hahndorf Village\r\n- NO ADMISSION TICKET INCL."
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47545263",
+      "productname": "Vehicle for 12 Hrs - van",
+      "city": "Adelaide",
+      "source": "Customised",
+      "comment": "Wine and Food Lover’s Barossa Valley Tour\r\n\r\n- Visit Town visit at Tanunda\r\n- Visit Lookout stops (scenic views)\r\n- Cellar door wine tastings at wineries\r\n- Wine tastings (3 stops)\r\n- Platter lunch"
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "47545264",
+      "productname": "Wine tastings at multiple wineries and Platter-style lunch",
+      "city": "Adelaide",
+      "source": "Customised",
+      "comment": "- Wine tastings (3 stops)\r\n- Platter lunch"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537525",
+      "productname": "Van - Airport Transfers  ",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102536781",
+      "productname": "Melbourne Airport to Melbourne City Hotel VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102536792",
+      "productname": "Vehicle for 12 hours to Great Ocean Road VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Transfers",
+      "productid": "102536782",
+      "productname": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-03-22",
+      "checkout": "2026-03-25",
+      "category": "Hotel",
+      "productid": "100679226",
+      "productname": "Hotel Grand Chancellor Adelaide with Breakfast",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-04-02",
+      "checkout": "2026-04-04",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

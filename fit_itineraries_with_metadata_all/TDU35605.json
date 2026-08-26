@@ -1,0 +1,96 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Auckland": "1"
+    },
+    {
+      "Franz Josef": "2"
+    },
+    {
+      "Mount Cook": "1"
+    },
+    {
+      "Queenstown": "1"
+    },
+    {
+      "Rotorua": "1"
+    }
+  ],
+  "states": [
+    {
+      "West Coast": "2"
+    },
+    {
+      "Auckland": "1"
+    },
+    {
+      "Bay of Plenty": "1"
+    },
+    {
+      "Canterbury": "1"
+    },
+    {
+      "Otago": "1"
+    }
+  ],
+  "quote_no": "TDU35605",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547712",
+      "productname": "AUCKLAND CBD TO ROTORUA CBD  (Van max 10 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Auckland Rotorua"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47545765",
+      "productname": "Private Transfer from Rotorua to Auckland Hotel",
+      "city": "Rotorua",
+      "source": "Customised",
+      "comment": "Rotorua Auckland"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102548046",
+      "productname": "VAN 8-seater 10 Hour South Island charter-Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Queenstown Mt Cook"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "101129805",
+      "productname": "South Island Coach at Disposal",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": "Mt Cook Wanaka"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "100960260",
+      "productname": "South Island Coach - Disposal",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": "Wanaka Franz Josef"
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "100960260",
+      "productname": "South Island Coach - Disposal",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": "Franz Josef Queenstown\r\n"
+    }
+  ],
+  "hotels": []
+}

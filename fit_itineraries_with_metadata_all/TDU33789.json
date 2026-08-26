@@ -1,0 +1,115 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Cairns": "2"
+    },
+    {
+      "Melbourne": "2"
+    },
+    {
+      "Sydney": "2"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "2"
+    },
+    {
+      "Queensland": "2"
+    },
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU33789",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536946",
+      "productname": "Exemplar (8-13 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Flight Details : Jetstar Airways JQ136 10DEC CHC CNS 0820 1055\r\nPick up Time : 1120 hrs\r\nPick up : Cairns Airport\r\nDrop to : DOUBLETREE BY HILTON CAIRNS, 121-123 Esplanade, Cairns City QLD 4870, Australia\r\n\r\nNo of Pax -06 "
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536946",
+      "productname": "Exemplar (8-13 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Flight Details : Jetstar Airways JQ941 14DEC CNS MEL 0745 1210\r\nPick up time : 0530 hrs \r\nPick up : DOUBLETREE BY HILTON CAIRNS,121-123 Esplanade, Cairns City QLD 4870, Australia\r\nDrop to : Cairns Airport\r\n\r\nNo of Pax -06"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536795",
+      "productname": "Melbourne Airport to Melbourne City Hotel Minibus(Up to 11 pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Flight Details : Jetstar Airways JQ941 14DEC CNS MEL 0745 1210\r\nPick up time : 1210 hrs \r\nPick up : Melbourne Airport  \r\nDrop to : RADISSON ON FLAGSTAFF GARDENS MELBOURNE, 380 William St, Melbourne VIC 3000, Australia\r\n\r\nNo of pax -06"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "47544152",
+      "productname": "Private Transfer to MCG - one Way ",
+      "city": "Melbourne",
+      "source": "Customised",
+      "comment": "One Way Transfer to MCG 1.30 pm "
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536796",
+      "productname": "Melbourne City Hotel to Melbourne International Airport Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Flight Details : 16th December 2025\r\nUnited Airlines UA 99 16 DEC MEL LAX 1130 0650 ( Melbourne Terminal 2 )- 2 Pax\r\nJetstar Airways JQ 512 16DEC MEL SYD 1105 1230- 4 Pax\r\n\r\n06 Pax together "
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536826",
+      "productname": "VAN (up to 6 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Flight Details : Jetstar Airways JQ 512 16DEC MEL SYD 1105 1230\r\nPick up time :  1250  hrs \r\nPick up : Sydney Airport  \r\nDrop to : PARKROYAL DARLING HARBOUR, 150 Day St, Sydney NSW 2000, Australia\r\n(** 4 pax ONLY )"
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536827",
+      "productname": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Flight Details : Qantas Airlines QF 67 19 DEC SYD BLR 0930\r\nPick up time :  0600 hrs \r\nPick up : PARKROYAL DARLING HARBOUR   \r\nDrop to : Sydney Airport  \r\n(** 4 pax ONLY )"
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Double Tree by Hilton Cairns",
+      "city": "Cairns",
+      "checkin": "2025-12-10",
+      "checkout": "2025-12-14",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Radisson On Flagstaff Gardens",
+      "city": "Melbourne",
+      "checkin": "2025-12-14",
+      "checkout": "2025-12-16",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "PARK ROYAL DARLING HARBOR ",
+      "city": "Sydney",
+      "checkin": "2025-12-16",
+      "checkout": "2025-12-19",
+      "source": "Self-Booked"
+    }
+  ]
+}

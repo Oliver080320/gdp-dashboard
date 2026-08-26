@@ -1,0 +1,60 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Gold Coast": "1"
+    },
+    {
+      "Sydney": "2"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "2"
+    },
+    {
+      "Queensland": "1"
+    }
+  ],
+  "quote_no": "TDU35648",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100720696",
+      "productname": "Sea World Scenic Helicopter Ride (10 mins) – Coastal City Experience - Tour 2",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100703553",
+      "productname": "Jet Ski Safaris Gold Coast - 55 Min Thrill Jet Boat Ride",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102537199",
+      "productname": "Captain cook - Sunset Dinner",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100004190",
+      "productname": "Oz Jet Boating Sydney Thrill Ride- 30 Mins Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

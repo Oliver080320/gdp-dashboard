@@ -1,0 +1,329 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Christchurch": "2"
+    },
+    {
+      "Queenstown": "4"
+    },
+    {
+      "Rotorua": "4"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Bay of Plenty": "4"
+    },
+    {
+      "Otago": "4"
+    },
+    {
+      "Western Australia": "2"
+    }
+  ],
+  "quote_no": "TDU32936",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548386",
+      "productname": "Christchurch Airport to Christchurch city/Hotel - VAN 4 Seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47543024",
+      "productname": "Return Dinner Transfers ",
+      "city": "Christchurch",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "101194578",
+      "productname": "Dinner at Indian restaurant",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Mumbaiwala Christchurch\r\n\r\nAddress: BNZ CENTRE 120 Hereford Street, Christchurch Central City, Christchurch 8011, New Zealand\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100509147",
+      "productname": "GS62 Mount Cook Day Tour: Christchurch to Queenstown",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Service - GA9661\r\n\r\nPickup Time - 07:20 AM \r\nPickup Location - Outside Bus Interchange on Lichfield Street, near Colombo Street\r\n\r\nYour Pickup Location is 09 mins (2.5km) drive from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!\r\n-------------------------------------------------\r\nArrive\r\nQueenstown at 06:25 PM\r\nLocation - Athol St in the middle of the carpark (all-day parking is NOT available at this carpark)\r\n\r\nNo Transfers - Kindly make your own way to your Accomodation !!!"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47543022",
+      "productname": "Return Dinner Transfers ",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "47544655",
+      "productname": "Dinner at Indian restaurant",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": "Bombay Palace ZQN"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Pickup Time - 08:15 AM\r\nPick up Location - Heritage Queenstown (outside the main entrance)\r\n\r\n\r\nPlease be ready at reception 10 minutes before your pick up time listed above.\r\n\r\nFood x  Picnic Lunch\r\n\r\nPICK-UP DETAILS:\r\nA taxi will collect you from your accommodation and take you to the Southern Discoveries - Queenstown Visitor Centre, where you will be collected by your coach.\r\n\r\n\r\nMULTI-LANGUAGE COACH COMMENTARY\r\nWe offer a free Multi-Language commentary app for your coach journey. This is available in the following languages: English, Chinese (Simplified), French, German, Japanese, Korean (South Korea), Portuguese, Spanish.\r\n\r\nPlease download this app prior to your booking by visiting the App store or Google Play and searching for Southern Discoveries.\r\n\r\n\r\nPlease note that to use this app, you MUST use it with headphones. Our coach captains will continue to offer English commentary for those who do not wish to use the app so we must avoid disturbance to this commentary.\r\n\r\n\r\nIMPORTANT INFORMATION\r\nIn accordance with New Zealand Law, all infants and children aged under 7 years must be correctly secured in an approved child seat while travelling in any Southern Discoveries coach. If you need to hire an approved child seat, we recommend you contact Tots on Tour on +64 3 442 0409.\r\n\r\n\r\n**WHAT TO BRING**\r\nInsect Repellent\r\nSunscreen Lotion\r\nCamera\r\nShoes\r\nJacket\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47543019",
+      "productname": "Return Dinner Transfers ",
+      "city": "Rotorua",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "47544656",
+      "productname": "Dinner at Indian restaurant",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": "Bombay Palace ZQN"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102548037",
+      "productname": "Queenstown city  to Queenstown Airport - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547696",
+      "productname": "ROT AIRPORT - ROTO CBD (Van max 4 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47543020",
+      "productname": "Return Dinner Transfers ",
+      "city": "Rotorua",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Restaurant",
+      "productid": "101194581",
+      "productname": "Dinner at Indian restaurant",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "The Moon Indian Eatery\r\n\r\nAddress: 1191 Amohau Street, Rotorua 3010, New Zealand\r\n"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Checkin Time - 10:30  AM\r\nTour time - 11:00 AM\r\n\r\nPlease arrive 30 minutes before your experience time.\r\n\r\nAddress: Hemo Road, Tihiotonga, Rotorua 3040, New Zealand\r\n\r\nA day of excitement, culture, kai and connection…\r\n\r\nFor generations, Te Puia has welcomed manuhiri (visitors) from all over the world to explore the magic hidden within Te Whakarewarewa Thermal Valley.\r\n\r\n\r\nCome face to face with the biggest, naturally active geyser in the Southern Hemisphere Pōhutu Geyser, and enjoy the up-close experience with the New Zealand Kiwi, in our brand-new Kiwi Conservation Centre. Be mesmerized by exploding mud pools all throughout the valley and gaze at beautifully crafted Māori-made artwork and sculptures visible throughout Te Puia.\r\n\r\n\r\nWatch carvers and weavers demonstrate their skills at the New Zealand Māori Arts and Crafts Institute, and hear our guides share stories passed down from their ancestors. Our wānanga (school) is a lighthouse for indigenous culture, worldwide. We are honoured to open the doors to our wānanga and show you the work of internationally recognised artists\r\n"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102547976",
+      "productname": "Agrodome Farm Tour",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Checkin Time - 01:00 PM\r\nFarm Tour Time Slot - 01:30 PM\r\n\r\n(Kindly Check In 30 Mins Prior)\r\n\r\nAllow 2.5 hours to complete the Farm Experience\r\nAddress: 141 Western Road, Ngongotahā, Rotorua 3010, New Zealand\r\n"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "47543021",
+      "productname": "Return Dinner Transfers ",
+      "city": "Queenstown",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Restaurant",
+      "productid": "101194569",
+      "productname": "Dinner at Indian restaurant",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "The Moon Indian Eatery\r\n\r\nAddress: 1191 Amohau Street, Rotorua 3010, New Zealand\r\n"
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "47543408",
+      "productname": "Rotorua to Auckland - Central",
+      "city": "Rotorua",
+      "source": "Customised",
+      "comment": "Service IC6210\r\n\r\nPickup Time - 07:40 AM\r\nPickup Location - Tourism Rotorua, 1167 Fenton St\r\n\r\nYour Pickup Location is 06 mins (3.0km) drive from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!\r\n----------------------------------------------\r\nArrives\r\nAuckland - Central at 11:55 AM \r\nLocation - Sky City Bus Terminal, 102 Hobson St Auckland\r\n\r\nNo Transfers - Kindly make your own way to your Accomodation !!!\r\n\r\n"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "47543017",
+      "productname": "Return Dinner Transfers",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Restaurant",
+      "productid": "101194567",
+      "productname": "Dinner at Indian restaurant",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Paradise Auckland\r\n\r\nAddress: 591 Sandringham Road, Sandringham, Auckland 1025, New Zealand\r\n"
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "102547931",
+      "productname": "GL16WH Waitomo Caves & Hobbiton Movie Set Tour with Picnic Lunch (AKL return) ",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Service GA7659\r\n\r\nPickup Time - 07:45 AM \r\nPickup Location - Sky City Bus Terminal, 102 Hobson St,Auckland\r\n\r\nYour Pickup Location is 10 mins (1.5km) drive from your Hotel !!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!!\r\n------------------------------------------\r\nIncusions:\r\nWaitomo Caves Picnic lunch \r\nWaitomo Glowworm Caves Guided Tour (10:45am-12:00pm) \r\nHobbiton Movie Set Tour (PM)\r\n-----------------------------------------\r\nArrives\r\nAuckland - Central at 07:15 PM\r\nLocation - Sky City Bus Terminal, 102 Hobson St,Auckland\r\n\r\nNo Transfers - Kindly make your own way to your Accomodation !!!"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "47543016",
+      "productname": "Return Dinner Transfers",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Restaurant",
+      "productid": "101194567",
+      "productname": "Dinner at Indian restaurant",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Paradise Auckland\r\n\r\nAddress: 591 Sandringham Road, Sandringham, Auckland 1025, New Zealand\r\n"
+    },
+    {
+      "day": "8",
+      "category": "SIC",
+      "productid": "102547927",
+      "productname": "24RED Explorer Bus 24-hour Hop On/Hop Off Pass ",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Our tour departs regularly throughout the day, every 30 minutes from all stops*.\r\n\r\nFirst bus departs 9 am from Downtown Auckland stop (Stop 1)\r\nLast bus departs 4 pm from Downtown Auckland stop (Stop 1)\r\nLast tour terminates at 5 pm\r\n\r\nStaying in the CBD?\r\nThe first bus from Stop 2 is at 9.05 am, and the first bus from Stop 3 is at 9.10 am.\r\n\r\n*timings may vary due to traffic conditions\r\n\r\nStop 01 - Downtown Auckland\r\nStop B, 23 Customs Street East\r\n\r\nStop 02 - Sky City\r\nStop outside Corner Hobson Street & Victoria Street W\r\n\r\nStop 03 - Art Gallery & Queen Street\r\nWellesley Street East\r\n\r\nBefore boarding, clients will need to be at the stop 15 minutes prior to departure time. "
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Summer Opening hours (October - April)\r\nMonday – Thursday 9.30am – 8pm (last entry 7.30pm)\r\nFriday – Sunday 9.30am – 10pm (last entry 9.30pm)\r\n\r\nSky Tower will be closing at 8pm (last entry 7.30pm) on Saturday 29 June for the Matariki Night Yoga in the Sky.\r\nPlease be advised that the Sky Tower may be closed from time to time due to adverse weather conditions.\r\n\r\nAddress: Victoria Street West, Auckland CBD, Auckland 1010, New Zealand\r\n"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "47543917",
+      "productname": "AnyTime Travels ",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Restaurant",
+      "productid": "101194567",
+      "productname": "Dinner at Indian restaurant",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Paradise Auckland\r\n\r\nAddress: 591 Sandringham Road, Sandringham, Auckland 1025, New Zealand"
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "47544700",
+      "productname": "Auckland city to Auckland Airport - VAN",
+      "city": "Auckland",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-12-26",
+      "checkout": "2025-12-27",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2025-12-27",
+      "checkout": "2025-12-29",
+      "category": "Hotel",
+      "productid": "100867482",
+      "productname": "Heritage Queenstown with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "deluxe room with breakfast"
+    },
+    {
+      "checkin": "2025-12-29",
+      "checkout": "2025-12-31",
+      "category": "Hotel",
+      "productid": "100894470",
+      "productname": "Rydges Rotorua with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2025-12-31",
+      "checkout": "2026-01-03",
+      "category": "Hotel",
+      "productid": "100761500",
+      "productname": "VR Queen Street Hotel & Suites with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    }
+  ]
+}

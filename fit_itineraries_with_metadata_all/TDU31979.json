@@ -1,0 +1,65 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    }
+  ],
+  "quote_no": "TDU31979",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536834",
+      "productname": "Minibus (up to 11 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Surcharges apply:\r\n\r\n* Transfers between 21:00 (9pm) to 07:00 (7am)\r\n* Transfers involving non CBD areas\r\n* Baby/Booster seat (0-8yrs)\r\n* Extra hour @ $135 / hour"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47541292",
+      "productname": "Optional Add Ons",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": "Suggested:\r\n\r\n1. Blue Mountain Experience + Sydney Zoo SIC Full Day Tour (operated by Brighton Tours) =>  Add on $160 per Adult or $143 Per Child\r\n\r\nor\r\n\t\t\t\t\t\t\r\n2. Port Stephens Experience + Stephens Koala Sanctuary + 4WD adventure SIC Full Day Tour (operated by Brighton Tours) => Add on $185 per Adult or $160 Per Child\r\n\r\nor\r\n\r\n3. Hunter Valley + Lunch SIC Full Day Tour (operated by Brighton Tours) => Add on $185 per Adult / $168 Per Child"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47541291",
+      "productname": "Free & Easy Day",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": "Suggested Optional Activities/Tours:\r\n\t\t\t\t\r\n1. Merlin Entertainment 4 Attraction Tickets - Pax Own Way Add on $68 per Adult / $51 Per Child\t\t\t\t\t\t\r\n\r\n2. Big Bus for 24 hours Add on $62 per Adult / $45 Per Child\t\t\t\t\t\t\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536835",
+      "productname": "Minibus (up to 11 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Surcharges apply:\r\n\r\n* Transfers between 21:00 (9pm) to 07:00 (7am)\r\n* Transfers involving non CBD areas\r\n* Baby/Booster seat (0-8yrs)"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-02-02",
+      "checkout": "2026-02-05",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "days": "11",
+  "citys": [
+    {
+      "Brisbane": "2"
+    },
+    {
+      "Cairns": "3"
+    },
+    {
+      "Gold Coast": "3"
+    },
+    {
+      "Melbourne": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "8"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU30104",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100100309",
+      "productname": "SIC - Transfer from Melbourne Airport to Melbourne CBD Hotel",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100681248",
+      "productname": "GOR - Great Ocean Road Small Group Eco tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100681264",
+      "productname": "CITY -  Melbourne City Discovery Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100004392",
+      "productname": "MCG Tour only",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "SIC",
+      "productid": "100100309",
+      "productname": "SIC - Transfer from Melbourne Airport to Melbourne CBD Hotel",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "100096957",
+      "productname": "SIC - Cairns Airport to Cairns Hotel",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100096836",
+      "productname": "CKB or 484 - Classic Kuranda ex Cairns (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100096423",
+      "productname": "FDBC PAK 4 with Transfers from Cairns - FULL DAY GREEN ISLAND REEF CRUISE (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Pickup and Drop from Centrally Located Hotels ! Duration: Approx 8 Hrs ! Fare Includes cruise to Green Island by catamaran , FREE choice of snorkelling gear or a glass bottom boat tour , Snorkelling demonstration & reef presentation en route to Green Island , Use of Big Cat vessel during time at island as an air-conditioned base , Island rainforest boardwalks buffet lunch & semi-submarine tour !\r\n\r\n\r\nPax to join the cruise from Reef Fleet Terminal | Duration : Approx 8 Hrs ! Tour Includes cruise to Green Island by catamaran , FREE choice of snorkelling gear or a glass bottom boat tour , Snorkelling demonstration & reef presentation en route to Green Island , Use of Big Cat vessel during time at island as an air-conditioned base , Island rainforest boardwalks buffet lunch & semi-submarine tour !\r\n\r\nSCHEDULE:\r\n08:30 AM - Check in directly at Big Cat, located berth 4, marlin wharf\r\n10:15 AM - Walk the rainforest, visit Marineland and find a good spot to settle in\r\n10:30 AM - (Snorkeling or Glass Bottom Boat ) Snorkel right off the beach around the island! If you prefer a more adventurous learning experience,\r\n12:30 PM - Lunch\r\n02:30 PM - Snorkel Safari - Drift snorkel on the outer wall section of Green Island, famous for its extensive coral formations and schools of fish with a marine biologist commentary. **(Optional - Not Included)**\r\n03:15 PM - Relax and Shop - Green Island has various shops for that ice cream break or souvenirs. Showers etc are available too\r\n03:45 PM - Depart Green Island - Review photos, relax and cruise back to Cairns\r\n\r\nTime:\r\n- Boarding commences at 8.15am with final boarding at 8.45am from Cairns Reef Fleet Terminal and tour returns at 5pm\r\n- Guests will receive a text message the afternoon prior to departure with berth number and vessel as well as a link to a map directing them to the correct location\r\n\r\nInclusions:\r\n- Cruise to Green Island by catamaran\r\n- FREE choice of snorkelling gear or a glass bottom boat tour (excludes Transfer Only option). Please choose your preferred option at time of purchase. You are able to\r\nchange your chosen option free of charge prior to travel by calling 07 4231 9485 or also on the day of travel\r\n- Lycra suits and flotation vest (if choosing snorkelling gear as free option)\r\n- Snorkelling demonstration & reef presentation en route to Green Island\r\n- Use of Big Cat vessel during time at island as an air-conditioned base\r\n- sland rainforest boardwalks\r\n\r\nWhat to Bring:\r\n-Towel\r\n-Hat\r\n-Sunglasses\r\n-Sunscreen\r\n-Change of clothes\r\n-Extra cash or credit card for onboard purchases"
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "100096960",
+      "productname": "SIC - Cairns Hotel to Cairns Airport",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "100665408",
+      "productname": "SIC - 1Way Transfers from Brisbane Airport to Brisbane City Hotel",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "100545056",
+      "productname": "Croc Tours - SIC Transfer & Entry Package Ex Brisbane",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "100937412",
+      "productname": "Private Transfer from Gold Coast Hotel to Brisbane Hotel | Upto 05 Seater |",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "SIC",
+      "productid": "100101246",
+      "productname": "SIC - Return Transfer to Movie World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100062480",
+      "productname": "Warner Bros. Movie World Admission Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "SIC",
+      "productid": "100004239",
+      "productname": "Return Brisbane Airport Transfers to Gold Coast with No Theme Parks",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100097535",
+      "productname": "Hotel Grand Chancellor / Mercure Southbank or similar with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100097535",
+      "productname": "Hotel Grand Chancellor / Mercure Southbank or similar with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100097535",
+      "productname": "Hotel Grand Chancellor / Mercure Southbank or similar with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100894022",
+      "productname": "Mercure Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100894022",
+      "productname": "Mercure Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100894022",
+      "productname": "Mercure Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100248380",
+      "productname": "Hotel Grand Chancellor Brisbane with Breakfast",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100248380",
+      "productname": "Hotel Grand Chancellor Brisbane with Breakfast",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": null,
+      "checkout": null,
+      "category": "Hotel",
+      "productid": "100402684",
+      "productname": "Vibe Hotel Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

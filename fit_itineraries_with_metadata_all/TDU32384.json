@@ -1,0 +1,243 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Cairns": "2"
+    },
+    {
+      "Gold Coast": "4"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Port Douglas": "1"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "7"
+    },
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU32384",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536826",
+      "productname": "VAN (up to 6 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536831",
+      "productname": "VAN (up to 6 pax) Sydney City Tour (Up to 6 hrs )",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536833",
+      "productname": "VAN (up to 6 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Time Slot - 10:45 AM\r\n\r\nAddress: Violet St &, Cliff Dr, Katoomba NSW 2780, Australia\r\n \r\n\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Park Timings - 09:00 AM to 05:00 PM\r\n\r\n\r\nAddress: 700 Great Western Hwy, Eastern Creek NSW 2766, Australia\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536832",
+      "productname": "VAN (up to 6 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Checkin Time - 10:30 AM \r\nTime Slot - 11:00 AM \r\n\r\nAddress: Bennelong Point, Sydney NSW 2000, Australia\r\n\r\nMeeting Point  - Please Go to the Counter  at the Welcome Centre located on the Lower Concourse at least 15 minutes prior to the tour departure time.\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100004212",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Sydney Sea Life Aquarium\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Tower Eye\r\nAddress: Westfield Sydney, Level 5/108 Market St, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 07:00 PM\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536827",
+      "productname": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536787",
+      "productname": "Vehicle for 6 hours for Melbourne City tour VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536791",
+      "productname": "Vehicle for 10 hours to Phillip Island VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Approx Penguin Arrival - 08:15 PM - 08:30 PM\r\n\r\nAddress: 1019 Ventnor Rd, Summerlands VIC 3922, Australia\r\n\r\n"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536792",
+      "productname": "Vehicle for 12 hours to Great Ocean Road VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536782",
+      "productname": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536931",
+      "productname": "Exemplar (4-7 pax) Cairns Airport / City to Port Douglas",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "47544540",
+      "productname": "Exemplar (4-7 pax) Return Port Douglas City to Marina Port Douglas",
+      "city": "Port Douglas",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "101872128",
+      "productname": "QUICKSILVER OUTER REEF CRUISE",
+      "city": "Port Douglas",
+      "source": "TDU",
+      "comment": "Checkin Time - 09:00 AM \r\nCheckin Location - Quicksilver office, Crystalbrook Superyacht Marina, Port Douglas \r\n\r\nKindly checkin 30 mins prior your Checkin Time !!!\r\n------------------------------------\r\nINCLUSIONS\r\nMorning and afternoon teas on board.\r\nReef presentation by marine biologist.\r\nHot and cold tropical smorgasbord lunch.\r\nAll snorkelling equipment provided.\r\nStinger/Lycra Suits & Buoyancy Aids provided.\r\nReturn Wavepiercer cruise from Port Douglas\r\nQualified lifeguard supervision\r\nUnderwater observatory fish & coral viewing\r\nCoral viewing by semi-submersible vessels\r\nFish feeding [conducted by crew\r\n\r\n"
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536886",
+      "productname": "Exemplar (4-7 pax) Port Douglas to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102537017",
+      "productname": "Gold coast Airport to Surfers Paradise Hotel - 6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102537022",
+      "productname": "Surfers Paradise Hotel to Movie world (RETURN) -  6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100062480",
+      "productname": "Warner Bros. Movie World Admission Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Opening Hours - 10:00 AM - 05:00 PM\r\nAddress: Entertainment Rd, Oxenford QLD 4210, Australia\r\n\r\nENTERTAINMENT SCHEDULE:\r\n10:35 AM - Somewhere Over The Rainbow (Dorothy) at Main Street\r\n10:45 AM - Looney Tunes Dance Party at Main Street\r\n11:00 AM - Hollywood Stunt Driver 2 at Hollywood Stunt Driver 2 Arena\r\n11:55 AM - Shall We Dance at Main Street\r\n12:40 PM - The Good Citizens Awards at Main Street\r\n12:50 PM - Marilyn Live at Main Street at Main Street\r\n02:00 PM - Hollywood Stunt Driver 2 at Hollywood Stunt Driver 2 Arena\r\n02:50 PM - Wonder Woman Show at Main Street\r\n03:30 PM - Star Parade at Main Street\r\n\r\nPlease Note: Show schedules subject to change, delay or cancellation without notice due to inclement weather, maintenance or other operational requirements. Shows start when venues are full or performance begins.\r\n\r\nEntry will be provided on showing the voucher. Please carry a print of the voucher - Voucher has been issued as a separate document\r\n\r\n\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "100004317",
+      "productname": "Southern Cross Tours (SIC) - Lamington National Park, O’Reillys & Vineyard - 7 Hours",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Pick up time: 09:00 AM\r\nPick up Location: Aquaduck & Southern Cross Tours Office, Circle on Cavill, Cavill Avenue, Surfers Paradise QLD 4217\r\n\r\nYour pick up location is 06 Mins (2.2km) drive from your hotel\r\n\r\nPlease be waiting at the pick up location 15mins prior to your pick up time!!\r\n---------------------------------------------------\r\nHighlights\r\nAs we leave the Gold Coast, we drive west to the Scenic Rim, through the hills and on to the town of Canungra.\r\nAlong the journey your expert local guide shares the history, culture and stories of the townships and regions we pass through.\r\nOnce we reach the top of the Tamborine mountain we are greeted by O’Reilly’s Rainforest Retreat. Here we enjoy a guided rainforest tour along the rainforest floor and high into the trees on the treetop walk.\r\nWe spot unique wildlife and amazing bird life while on the walk and have the opportunity to feed wild crimson rosellas.\r\nBefore we head back down the mountain we stop to see the panoramic 360 degree view across the Scenic Rim and Lamington National Park.\r\nEnjoy a glass of the local Picnic Bubbles at Canungra Valley Vineyard, see the peacocks and meet the Alpacas. (optional feeding and walking experience)"
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102537018",
+      "productname": "Surfers Paradise Hotel to Gold coast Airport - 6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

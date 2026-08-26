@@ -1,0 +1,52 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Uluru": "2"
+    }
+  ],
+  "states": [],
+  "quote_no": "TDU31092",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100176756",
+      "productname": "Y14* - Uluru Sunrise & Kata Tjuta",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": "Confirmed #2982071\r\n\r\nPickup Time - 05:15 AM \r\nPickup Location - Desert Garden Hotel (Front of Hotel)\r\n\r\nPlease be waiting outside the Hotel  10 mins prior your Pickup Time !!!"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "101144488",
+      "productname": "Field of Light General Admission",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": "Confirmed #2005383\r\n\r\nPickup Time - 07:30 PM\r\nPickup Location - Dessert Garden Hotel \r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!!"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100176760",
+      "productname": "Y17* - Uluru Sacred Sites & Sunset",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": "Confirmed #2982071\r\n\r\nPickup Time - 02:45 PM\r\nPickup Location - Desert Garden Hotel (Front of Hotel)\r\n\r\nPlease be waiting outside the Hotel  10 mins prior your Pickup Time !!!"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-09-24",
+      "checkout": "2025-09-27",
+      "category": "Hotel",
+      "productid": "100509637",
+      "productname": "Voyages Desert Gardens Hotel - Garden View Room",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": "Garden View Room - Two Double Beds with Breakfast"
+    }
+  ]
+}

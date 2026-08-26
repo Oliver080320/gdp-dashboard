@@ -1,0 +1,76 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Sydney": "2"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "2"
+    }
+  ],
+  "quote_no": "TDU33461",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536834",
+      "productname": "Minibus (up to 11 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536840",
+      "productname": "Minibus (up to 11 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Vehicle for 08 housr will cover \r\n- Sydney Opera house tour \r\n- 3 Attraction pass & City Tour\r\n(Lunch On Own)"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Checkin Time - 11:30 AM \r\nTour Time - 12:00 PM\r\n\r\nAddress: Bennelong Point, Sydney NSW 2000, Australia\r\n\r\nMeeting Point  - Please Go to the Counter  at the Welcome Centre located on the Lower Concourse at least 15 minutes prior to the tour departure time.\r\n\r\n\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100004213",
+      "productname": "Cluster 3:3 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Madame Tussauds Sydney\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Sea Life Aquarium\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Tower Eye\r\nAddress: Westfield Sydney, Level 5/108 Market St, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 07:00 PM\r\n\r\n"
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Pullman Sydney Hyde Park",
+      "city": "Sydney",
+      "checkin": "2025-10-12",
+      "checkout": "2025-10-17",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": " Meriton Suites Surfers Paradise",
+      "city": "Gold Coast",
+      "checkin": "2025-10-20",
+      "checkout": "2025-10-22",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Sheraton Grand Mirage Resort",
+      "city": "Gold Coast",
+      "checkin": "2025-10-22",
+      "checkout": "2025-10-25",
+      "source": "Self-Booked"
+    }
+  ]
+}

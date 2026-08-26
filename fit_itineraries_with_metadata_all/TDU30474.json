@@ -1,0 +1,234 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Brisbane": "3"
+    },
+    {
+      "Cairns": "4"
+    },
+    {
+      "Melbourne": "3"
+    },
+    {
+      "Sydney": "4"
+    },
+    {
+      "Uluru": "2"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "7"
+    },
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "3"
+    }
+  ],
+  "quote_no": "TDU30474",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100776961",
+      "productname": "Private Transfer from Brisbane Airport to Brisbane Hotel | Upto 05 PAX |",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "100776961",
+      "productname": "Private Transfer from Brisbane Airport to Brisbane Hotel | Upto 05 PAX |",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47539025",
+      "productname": "PVT Transfer from Whitsunday Coast Airport to Airlie Beach Hotel",
+      "city": "Brisbane",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "47539027",
+      "productname": "PVT Transfer from Airlie Beach Hotel to Whitsunday Coast Airport",
+      "city": "Brisbane",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102286291",
+      "productname": "Private Transfer from Sydney Dom Airport to Sydney CBD Hotel - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100756231",
+      "productname": "Blue Mountains tour with Scenic Rides, Featherdale & Cruise",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Confirmation #296315175\r\n\r\nPickup Time - 07:00 AM \r\nPickup Location - Ibis Sydney Darling Harbour\r\n\r\nYour Pickup Location is 01 min (66m) walk from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!!\r\n-------------------------------------------------------\r\nINCLUDES:\r\nEntry into Featherdale Wildlife Park\r\n3 rides at Scenic World - Cableway, Skyway and Railway\r\nRiver Cruise\r\n-------------------------------------------------------\r\nNOTES:\r\nLunch is not included, however there are cafe's and a bakery where you can buy your own lunch.\r\n\r\nThe tour finishes with a Ferry ride along Parramatta River into Circular Quay. You will arrive at Circular Quay, Wharf 5 at approx 6.30pm (18:30)\r\n\r\nPrams, Strollers and Mobility scooters are not permitted on the Scenic Railway\r\n------------------------------------------------------\r\nTOur Duration - 10 - 12 Hrs\r\n"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536824",
+      "productname": "SUV (up to 3 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "City Tour itinerary and highlights:\r\nKings Cross, Double Bay\r\nWatsons Bay Visit\r\nBondi Beach 30-Minute Stop\r\nTamarama and Bronte Beaches\r\nReturn via Centennial Park, Paddington\r\nDepart Hotel for City Tour\r\nExplore Historic Rocks Area\r\nCBD and Macquarie Street\r\nViews at Mrs Macquaries Point\r\nEastern Suburbs Drive\r\nPhoto Stops, Sydney Skyline\r\n\r\nClsuter 2 & Opera House "
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100004148",
+      "productname": "Sydney Opera House Tour - 1 hour Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Time Slot - 11:15 AM \r\n\r\nAddress: Bennelong Point, Sydney NSW 2000, Australia\r\n\r\nMeeting Point  - Please Go to the Counter  at the Welcome Centre located on the Lower Concourse at least 15 minutes prior to the tour departure time\r\n\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "102268734",
+      "productname": "Cluster 2: 2 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Sydney Sea Life Aquarium\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Tower Eye\r\nAddress: Westfield Sydney, Level 5/108 Market St, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 07:00 PM\r\n\r\n"
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102286289",
+      "productname": "Private Transfer from Sydney CBD Hotel to Sydney Airport - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536936",
+      "productname": "Exemplar (4-7 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "47539028",
+      "productname": "Night Rainforest wildlife tour",
+      "city": "Cairns",
+      "source": "Customised",
+      "comment": "https://www.waitawhile.com.au/\r\n\r\nTour Details:\r\nDeparts Cairns around 13:30, Northern Beaches 13:00\r\nReturn to Cairns by 21:30 hours (hotel drop off)\r\nComfortable, fully air-conditioned van\r\nMaximum 11 people\r\nAfternoon Tea and Dinner included\r\nLearn about the tropical rainforest around the Cairns Tablelands\r\n90% success rate for platypus sightings\r\nEasy walking. Suitable for children.\r\n\r\n"
+    },
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "100096836",
+      "productname": "CKB or 484 - Classic Kuranda ex Cairns (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Confirmation #15260047\r\n\r\nPickup Time - 07:30 AM \r\nPickup Location - DOUBLETREE BY HILTON - 102 ABBOTT ST SIDE\r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!!\r\n---------------------------------------------\r\nCLASSIC KURANDA – TOUR INCLUDES\r\n• Return transfers to and from Centrally Located Hotels (Ex cairns)\r\n• 100% Electric Coach*\r\n• Kuranda Scenic Railway\r\n• Free time in Kuranda Village\r\n• Entry to Award Winning Rainforestation Nature Park\r\n• Aussie BBQ Lunch\r\n• Pamagirri Aboriginal Experience\r\n• Koala & Wildlife Park\r\n• Army Duck Rainforest Tour\r\n• Skyrail Rainforest Cableway\r\n----------------------------------------------\r\nTour Duration - 10 Hrs \r\n\r\n\r\n"
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "100102963",
+      "productname": "Private Transfer from Cairns Hotel to Airport - VAN ( 4 - 7 PAX)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "100176759",
+      "productname": "Y11B* - Uluru Sunset with BBQ dinner",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": "Pickup Time - 05:40 PM\r\nPickup Location - Desert Gardens Hotel (Front of Hotel) \r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!!"
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "101144488",
+      "productname": "Field of Light General Admission",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": "Pickup Time - 07:35 PM\r\nPickup Location - Desert Gardens Hotel (Front of Hotel) \r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!!"
+    },
+    {
+      "day": "12",
+      "category": "Attraction",
+      "productid": "47539029",
+      "productname": "36 minute - Uluru & Kata Tjuta Sunset Grand View Experiences",
+      "city": "Cairns",
+      "source": "Customised",
+      "comment": "Pickup Time - 05:40 PM\r\nPickup Location - Desert Gardens Hotel.\r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!!"
+    },
+    {
+      "day": "12",
+      "category": "Tour",
+      "productid": "100176756",
+      "productname": "Y14* - Uluru Sunrise & Kata Tjuta",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": "Pickup Time - 05:00 AM\r\nPickup Location - Desert Gardens Hotel (Front of Hotel) \r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!!\r\n"
+    },
+    {
+      "day": "13",
+      "category": "Transfers",
+      "productid": "102536786",
+      "productname": "Vehicle for 5 hours for Melbourne City tour VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Tour",
+      "productid": "102536726",
+      "productname": "Phillip Island Penguin Parade Small Group Eco tour Penguins Plus Upgrade",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "confirmation #282758455\r\n\r\nPickup Time - 11:20 AM \r\nPickup Location - Radisson on Flagstaff Gardens Melbourne\r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickuip Time !!!\r\n------------------------------------------------------\r\n***Tours Highlights***\r\n- A visit to the famous Brighton Beach boxes for a great photo opportunity\r\n- A guided tour at the award-winning Moonlit Sanctuary Wildlife Conservation Park\r\n- Meet and feed a wide range of Australian animals including kangaroos, wallabies & emus\r\n- View & learn about koalas, wombats, dingoes, and many more\r\n- Visit Point Grant to view the Nobbies and Seal Rock\r\n- Stroll the coastal boardwalks to enjoy amazing panoramic views\r\n- Watch the penguins waddle at the Phillip Island Penguin Parade at dusk\r\n-------------------------------------------------------\r\nWhats Included :\r\nAll transfers in air-conditioned comfort\r\nExperienced and informative guide\r\nGeneral entry to both Moonlit Sanctuary and the Penguin Parade\r\nAccess to our free translation app\r\nFree onboard Wi-Fi\r\n--------------------------------------------------------\r\nWhats Included :\r\nAll transfers in air-conditioned comfort\r\nExperienced and informative guide\r\nGeneral entry to both Moonlit Sanctuary and the Penguin Parade\r\nAccess to our free translation app\r\nFree onboard Wi-Fi\r\n---------------------------------------------------------\r\nTOur Duration - 10 -12 Hrs \r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "16",
+      "category": "Tour",
+      "productid": "100681248",
+      "productname": "GOR - Great Ocean Road Small Group Eco tour (SIC)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Confirmation #282758335\r\n\r\nPickup Time - 07:20 AM \r\nPickup Location - Radisson on Flagstaff Gardens Melbourne\r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!!!\r\n--------------------------------------------\r\n***Tours Highlights***\r\n- Enjoy a complimentary morning tea at a beachside location on Victoria’s Surf Coast\r\n- Scenic journey – with photo stops – along the spectacular Great Ocean Road\r\n- See koalas in their natural habitat in the eucalyptus forests of the Kennett River township\r\n- Lunch break (own expense) in the charming coastal township of Apollo Bay\r\n- Guided walk through the Otway Ranges ancient cool temperate rainforest\r\n- View the iconic Twelve Apostles in the Port Campbell National Park\r\n- Visit Loch Ard Gorge & hear the story of the tragic shipwreck of 1878\r\n- View the collapsed Island Archway & the Razorback\r\n- Descend to beach level at Gibsons Steps to view 2 awesome limestone stacks\r\n-----------------------------------------------\r\nIncluded :\r\nFriendly, informative driver/guide\r\nWell-maintained, high-quality vehicles\r\nMorning tea at a beachside location\r\nAll transfers in air-conditioned comfort\r\nAll entry fees and taxes\r\nAccess to our free translation app\r\nFree onboard Wi-Fi\r\n-------------------------------------------------\r\nWhat to bring :\r\nDress appropriately for all weather conditions\r\nSnacks and a refillable water bottle\r\nWarm weather: sunscreen and a hat\r\nWinter: warm clothes and layers as coastal winds can make conditions quite cold\r\nSwimming costume if you want to take a dip\r\n------------------------------------------------\r\nTour Duration - 10 - 12 Hrs\r\n\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "16",
+      "category": "Transfers",
+      "productid": "100099563",
+      "productname": "Private Transfer from Melbourne CBD Hotel to Melbourne Airport - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

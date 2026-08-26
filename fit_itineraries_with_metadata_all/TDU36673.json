@@ -1,0 +1,38 @@
+{
+  "days": "1",
+  "citys": [
+    {
+      "Whitsundays": "1"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "1"
+    }
+  ],
+  "quote_no": "TDU36673",
+  "quotestage": "Created",
+  "products": [
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102000277",
+      "productname": "Great Barrier Reef - Full Day",
+      "city": "Whitsundays",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-08-29",
+      "checkout": "2026-08-31",
+      "category": "Hotel",
+      "productid": "100727517",
+      "productname": "Reef View Hotel - Garden View Room",
+      "city": "Hamilton Island",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

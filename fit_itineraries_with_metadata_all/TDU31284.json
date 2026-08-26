@@ -1,0 +1,65 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Hobart": "4"
+    }
+  ],
+  "states": [
+    {
+      "Tasmania": "4"
+    }
+  ],
+  "quote_no": "TDU31284",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47539423",
+      "productname": "Private transfers from Hobart Airport to Hobart Hotel - 07 Pax",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100708558",
+      "productname": "Bruny Island Safaris - PRJUS6 - Bruny Island Foods, Sightseeing And Lighthouse Tour - Includes Lunch",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "47539686",
+      "productname": "Tasman Island Cruises - Full Day Tour with Port Arthur Historic Site",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "47539426",
+      "productname": "Private transfers from Hobart Hotel to Hobart Airport  - 07 Pax",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-06-23",
+      "checkout": "2025-06-27",
+      "category": "Hotel",
+      "productid": "100509642",
+      "productname": "Hotel Grand Chancelor Hoabrt/ Rydges Hobart with breakfast or similar",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

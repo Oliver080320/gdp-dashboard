@@ -1,0 +1,128 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Gold Coast": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "4"
+    }
+  ],
+  "quote_no": "TDU35969",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537076",
+      "productname": "Brisbane Airport to Surfers Paradise Hotel - 14 SEATER MINI BUS",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102536552",
+      "productname": "Lunch at Indian Restaurant",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102536557",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102537066",
+      "productname": "Surfers Paradise Hotel to Movie world (RETURN) - 14 SEATER MINI BUS",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Return Transfer to CARRARA STADIUM, Gold coast, QLD"
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "102536552",
+      "productname": "Lunch at Indian Restaurant",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Packed Lunch"
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "102536557",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102537066",
+      "productname": "Surfers Paradise Hotel to Movie world (RETURN) - 14 SEATER MINI BUS",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Return Transfer to CARRARA STADIUM, Gold coast, QLD"
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "102536552",
+      "productname": "Lunch at Indian Restaurant",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Packed Lunch"
+    },
+    {
+      "day": "3",
+      "category": "Restaurant",
+      "productid": "102536557",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Restaurant",
+      "productid": "102536552",
+      "productname": "Lunch at Indian Restaurant",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537077",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport - 14 SEATER MINI BUS",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-06-19",
+      "checkout": "2026-06-22",
+      "category": "Hotel",
+      "productid": "100377457",
+      "productname": "Voco Gold Coast with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

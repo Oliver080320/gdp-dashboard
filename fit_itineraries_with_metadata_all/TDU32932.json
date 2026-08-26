@@ -1,0 +1,93 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Auckland": "1"
+    },
+    {
+      "Rotorua": "2"
+    },
+    {
+      "Wellington": "2"
+    }
+  ],
+  "states": [
+    {
+      "Bay of Plenty": "2"
+    },
+    {
+      "Wellington": "2"
+    },
+    {
+      "Auckland": "1"
+    }
+  ],
+  "quote_no": "TDU32932",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102546254",
+      "productname": "Private Transfer",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47543273",
+      "productname": "Car Hire - Wellington",
+      "city": "Wellington",
+      "source": "Customised",
+      "comment": "Code ACRISS : PFAR\r\nClass : premium , 4-wheel drive , automatic\r\nExample : ford everest or similar x 02\r\n\r\nPick-Up :\r\n28/12/2025 - 09:00\r\n\r\nWELLINGTON FERRY TERMINAL\r\nWELLINGTON FERRY - 1 AOTEA QUAY\r\n6011 WELLINGTON,New Zealand\r\nContact: +64 (04) 4730480\r\nEmail: ecnz-wlgp01-ul@europcar.com\r\n08:00 - 17:00\r\n17:01 - 18:00 - With after hour charge\r\n\r\nReturn :\r\n01/01/2026 - 09:00\r\n\r\nAUCKLAND AIRPORT\r\nAUCKLAND INTERNATIONAL TERMINAL\r\n2150 AUCKLAND,New Zealand\r\nContact: +64 (09) 2750066\r\n00:00 - 02:00\r\n06:00 - 23:59\r\n\r\nRate conditions : (1)\r\n\r\nDriver must be at least 25 years old to rent selected vehicle\r\nTax 15.00% INCLUDED (VAT)\r\n\r\nIncluded in the price (2) :\r\n\r\n\r\nTo be paid to the Tour Operator :\r\n\r\nWindscreen, lights and tyres cover\r\nPremium protection package. Excess amount : 991.88 NZD\r\nMedium protection package. Excess amount : 991.88 NZD\r\nBasic protection package. Excess amount : 991.88 NZD\r\nOne way\r\nUnlimited mileage\r\n\r\nTo be paid locally upon arrival :\r\n\r\nLocation Surcharge (free of charge)\r\n\r\nOptional, to be paid locally upon arrival (2) :\r\n\r\ninsurance.SNOW-COV 32.20 NZD for rental\r\nRoad Side Assistance 43.70 NZD for rental"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102547808",
+      "productname": "Polynesian spa -Family Pools",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "101433452",
+      "productname": "Hobbiton Movie Set Tour - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

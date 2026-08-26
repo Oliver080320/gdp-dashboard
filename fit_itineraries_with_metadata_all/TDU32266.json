@@ -1,0 +1,54 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Adelaide": "4"
+    }
+  ],
+  "states": [
+    {
+      "South Australia": "4"
+    }
+  ],
+  "quote_no": "TDU32266",
+  "quotestage": "Rejected After Confrmation QA completed",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102537525",
+      "productname": "Van - Airport Transfers  ",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100575863",
+      "productname": "AS2 - Full Day Barossa Food & Wine Experience",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100575868",
+      "productname": "HTCC - Full Day Kangaroo Island Experience Ex  Adelaide",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102537525",
+      "productname": "Van - Airport Transfers  ",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

@@ -1,0 +1,54 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Perth": "3"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "3"
+    }
+  ],
+  "quote_no": "TDU35171",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102544938",
+      "productname": "Perth Charter 8 hours -  VAN (up to 5 pax)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100693444",
+      "productname": "Caversham Wildlife Park - General Admission",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100575224",
+      "productname": "P3L - Full Day Pinnacles, Koalas & Sand Boarding 4WD Adventure including 1/2 grilled lobster lover l",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100575232",
+      "productname": "RFF-DR-GIT - Full Day Rottnest Island Grand Island Tour from Perth including lunch (via Hillarys)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

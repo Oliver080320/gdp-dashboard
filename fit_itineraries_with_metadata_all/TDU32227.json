@@ -1,0 +1,92 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Melbourne": "7"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "7"
+    }
+  ],
+  "quote_no": "TDU32227",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100100310",
+      "productname": "SIC - Transfer from CBD Hotel to Melbourne Airport",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "10/8 TR25 SIN/MEL 1100/2015PM"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536725",
+      "productname": "Phillip Island Penguin Parade Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102537598",
+      "productname": "Puffing Billy Rainforest Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102536722",
+      "productname": "Great Ocean Road Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100681272",
+      "productname": "Yarra Valley Grazing tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Departs Thursdays & Fridays only."
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102536724",
+      "productname": "Grampians National Park day tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Departs: Mon, Wed, Fri & Sat only"
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "100100310",
+      "productname": "SIC - Transfer from CBD Hotel to Melbourne Airport",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "16/8 TR24 MEL/SIN 2130/0330AM/+1"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-08-10",
+      "checkout": "2025-08-16",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

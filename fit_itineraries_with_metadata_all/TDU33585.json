@@ -1,0 +1,259 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Gold Coast": "5"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "5"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "5"
+    },
+    {
+      "Queensland": "5"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU33585",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536795",
+      "productname": "Melbourne Airport to Melbourne City Hotel Minibus(Up to 11 pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536804",
+      "productname": "Vehicle for 12 hours Melbourne City tour & Phillip Island Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100107235",
+      "productname": "3 Parks pass - Penguin (General Viewing) / Koala Centre / Churchill Island",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Date - 04th November, 2025"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536806",
+      "productname": "Vehicle for 12 hours to Great Ocean Road Minibus ( Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536801",
+      "productname": "Vehicle for 6 hours for Melbourne City tour Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Restaurant",
+      "productid": "102536388",
+      "productname": "Lunch at Flora Indian Restaurant",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Time Slot - 02:30 PM\r\n\r\nAddress: 238 Flinders St, Melbourne VIC 3000, Australia\r\n\r\n\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537039",
+      "productname": "Gold coast Airport to Surfers Paradise Hotel - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102537043",
+      "productname": "Surfers Paradise Hotel to Seaworld (RETURN) - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100092625",
+      "productname": "Sea World Admission (Ticket)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "opening Hours - 10:00 AM - 05:00 PM\r\nAddress: Seaworld Dr, Main Beach QLD 4217, Australia\r\n\r\nENTERTAINMENT SCHEDULE \r\n10:20 AM & 02:30 PM - Seal Guardians Presentation at Seal Stadium\r\n11:30 AM & 03:30 PM - Affinity Dolphin Presentation at Dolphin Beach Stadium\r\n10:45 AM & 03:00 PM - Little Penguin Educational Talk at Penguin Point\r\n01:15 PM & 04:15 PM - Thunder Lake Stunt Show at Sea World Lake\r\n12:00 PM - Turtle Power Live Show! at Nickelodeon Stage\r\n\r\nPlease Note: Show schedules subject to change, delay or cancellation without notice due to inclement weather, maintenance or other operational requirements. Shows start when venues are full or performance begins.\r\n\r\nEntry will be provided on showing the voucher. Please carry a print of the voucher - Voucher has been issued as a separate document\r\n\r\n\r\n\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102533167",
+      "productname": "Gold Coast Hot Air Balloon Flight (No Breakfast)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Departure Time: 3:00 AM sharp - (please note we will confirm final meeting time based on final numbers and weather at approximately 7pm the night before via text message)"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102537047",
+      "productname": "Surfers Paradise Hotel to Currumbin wildlife Sanctuary  (RETURN) - 10 SEATER VAN)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "102536641",
+      "productname": "Currumbin Wildlife Sanctuary - GENERAL ADMISSION",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Opening Hours - 09:00 AM - 04:00 PM\r\n\r\nAddress: 28 Tomewin St, Currumbin QLD 4223, Australia\r\n\r\n\r\n"
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "100004316",
+      "productname": "Southern Cross Tours (SIC) - Springbrook, Natural Bridge & Purlingbrook Falls - 5 Hours",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Pickup Time - 08:45 AM\r\nPickup Location - Aquaduck, Corner of Cavill Ave & Ferny Ave, Surfers Paradise QLD 4217\r\n\r\nYour Pickup Location is 05 mins (850m) walk from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!\r\n\r\n"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102537040",
+      "productname": " Surfers Paradise Hotel to Gold coast Airport - 10 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536834",
+      "productname": "Minibus (up to 11 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536841",
+      "productname": "Minibus (up to 11 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "102540216",
+      "productname": "Stargazing Tour in the Blue Mountains",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Checkin Time - 08:00 PM\r\nTour Time - 08:30 PM\r\nLocation - Wentworth Falls lookout at Wentworth Falls picnic area.\r\n\r\nTour Duration - 1.5Hrs \r\n\r\n"
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "102537522",
+      "productname": "Whale Watching - 2hr Express Cruise from Circular Quay",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Checkin Time - 02:30 PM\r\nDeparture Time - 03:00 PM\r\nDeparture Location - Circular Quay Wharf 06\r\n\r\nCruise Details\r\n• 2hr whale watching without all the bells and whistles at a great price.\r\n• Modern 23m catamaran with three outside viewing areas over two levels.\r\n• Travel to the open ocean in 20 minutes. Minimal time in the harbour, maximum time with whales.\r\n• Informative commentary is provided by marine biologist or naturalists.\r\n• Drinks and snacks are available for purchase at onboard bar.\r\n• Whales Guaranteed: If no whales are seen on first cruise, a free return voucher is issued. Conditions apply."
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536836",
+      "productname": "Minibus (up to 11 pax) Sydney Showboat return ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102536839",
+      "productname": "Minibus (up to 11 pax) Sydney City Tour (Up to 6 hrs )",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "102536966",
+      "productname": "Fantasea Cruising - Sightseeing Cruise - Circular Quay Departure",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Checkin Time - 12:00 PM\r\nDeparture Time - 12:20 PM\r\nDeparture Location - Circular Quay Wharf 06\r\n\r\nSee Sydney Harbour’s iconic destinations & discover its hidden gems. Welcome to one of the world’s most beautiful natural harbours! Sparkling blue waters, iconic tourist attractions, hidden beaches, pristine bushlands, pretty botanic gardens brimming with native flora and charming islands that are made for exploring. Sydney Harbour has it all!\r\n\r\nTour Duration - 01 Hour\r\n\r\n"
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102536835",
+      "productname": "Minibus (up to 11 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Crowne Plaza Melbourne",
+      "city": "Melbourne",
+      "checkin": "2025-11-02",
+      "checkout": "2025-11-05",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Novotel Surfers Paradise",
+      "city": "Gold Coast",
+      "checkin": "2025-11-05",
+      "checkout": "2025-11-09",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Vibe Hotel Sydney",
+      "city": "Sydney",
+      "checkin": "2025-11-09",
+      "checkout": "2025-11-13",
+      "source": "Self-Booked"
+    }
+  ]
+}

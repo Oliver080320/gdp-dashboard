@@ -1,0 +1,74 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Melbourne": "4"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU35726",
+  "quotestage": "Rejected After Confrmation QA pending",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536753",
+      "productname": "Melbourne Airport to Melbourne City Hotel Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100004088",
+      "productname": "Melbourne Skydeck - General Admission (Entry ticket)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536722",
+      "productname": "Great Ocean Road Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "✅ Your correct pickup is:\r\n- N/A\r\n- N/A\r\n- N/A\r\nSee pickup location on a map \r\nN/A\r\n\r\nYour booking details:\r\n? Pickup time: N/A\r\n?Location: N/A, N/A\r\n\r\n??CAUTION??\r\nPlease disregard the pickup time shown on your agent's voucher, app or reminder emails. These may ask you to arrive at the incorrect time.\r\n\r\n?Confirmation number: 345984957\r\n?Date: Mon Jun 01 2026\r\n?‍?‍?‍? Guests: 2 Adults\r\n\r\n? Need tour commentary in a different language?\r\nOur tours are guided in English. To access commentary in other languages, please download our free Language App before your tour.\r\nhttps://itunes.apple.com/au/app/go-west-tours/id1397169660?mt=8\r\nhttps://play.google.com/store/apps/details?id=com.gowest&hl=en_AU\r\n\r\n?What should I bring?\r\n- Appropriate clothing for all weather conditions\r\n- Refillable water bottle\r\n- Snacks\r\n- Sun protection (sunscreen, sunglasses, hat)\r\n- Small bag that can be carried on your lap or under the seat\r\n\r\n? What can’t I bring?\r\n- Luggage/suitcases (all sizes)\r\n- Prams, strollers, baby capsules (including foldable items)\r\n- Wheelchairs (all types, including foldable)\r\n- Other large mobility aids\r\n\r\nduration: 12-13 hours\r\ncancellation_summary: Cancellations made at least 24 hours before the tour receive a full refund\r\nmeeting_point: Selected hotels in Melbourne\r\nmax_age: 99\r\ngroup_size: Maximum 24 people\r\naccessibility: Recommended for guests with a moderate level of mobility/fitness\r\ndescription: Come and explore Victoria’s Surf Coast and the extraordinary scenery of the Great Ocean Road. Visit picturesque townships & stunning beaches along this world-famous coastline. Soak up the history of the Shipwreck Coast at Loch Ard Gorge & wonder at the majesty of the 12 Apostles. There’s so much more to the Great Ocean Road than just the photo opportunities. Come and see for yourself!\r\nhighlights: - Scenic drive along the Great Ocean Road & charming coastal towns\r\n- See koalas in their natural habitat\r\n- Rainforest tour in the Great Otway National Park\r\n-  The Twelve Apostles & Loch Ard Gorge in Port Campbell National Park\r\ncheck_in_details: Your pickup details will appear on the confirmation email sent instantly after booking. Please arrive 10 minutes early at the designated pickup location."
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102536725",
+      "productname": "Phillip Island Penguin Parade Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Confirmation Number: #345984964\r\n--- --- ---\r\n\r\nduration: 11 - 13 hours\r\ncancellation_summary: Cancellations made at least 24 hours before the tour receive a full refund\r\nmeeting_point: Selected hotels in Melbourne\r\nmax_age: 99\r\ngroup_size: Maximum 24 people\r\naccessibility: There is only a small amount of walking involved in this tour, so no significant level of fitness is required\r\npricing: General viewing\r\nFrom $159 Adult\r\nFrom $139 Chid\r\ndescription: The best way to explore one of Australia’s most popular holiday destinations. On our Phillip Island Penguin Parade day tour, visit the colourful Brighton Beach Boxes and then meet & view native wildlife at a multi-award-winning Wildlife Conservation Park before reaching the highlight of the tour – the nightly Penguin Parade.\r\nwhat_is_included: - Hotel pickup & vehicle transfers\r\n- Complimentary onboard Wi-Fi\r\n- Friendly & informative professional tour guide\r\n- All standard entry fees and taxes\r\n- Access to our free translation app\r\nwhat_is_not_included: Optional Upgrades (at additional expense):\r\n- Penguins Plus: Exclusive up-close viewing area with a maximum capacity of 200 guests.\r\n- Penguins Plus Underground Upgrade: Enjoy up-close viewing of the Little Penguins through an underground viewing window, with the comfort & convenience of being indoors, undercover and out of the elements.\r\n\r\n- Meals & beverages\r\n\r\nhighlights: - Visit the colourful Brighton Beach boxes\r\n- Guided tour of the exhibits at Moonlit Sanctuary Wildlife Conservation Park\r\n- Spectacular coastal views at The Nobbies & Seal Rocks\r\n- Experience the incredible nightly arrival of the Little Penguins at sunset\r\ncheck_in_details: Your pickup details will appear on the confirmation email sent instantly after booking. Please arrive 10 minutes early at the designated pickup location.\r\nwhat_to_bring: - Comfortable walking shoes\r\n- Snacks & a refillable water bottle\r\n- Spending money for lunch & dinner\r\n- Appropriate clothing for the weather, we recommend layers"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536754",
+      "productname": "Melbourne City Hotel to Melbourne Airport Sedan (Up to 2 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-05-31",
+      "checkout": "2026-06-03",
+      "category": "Hotel",
+      "productid": "100107263",
+      "productname": "Rendezvous Melbourne with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    }
+  ]
+}

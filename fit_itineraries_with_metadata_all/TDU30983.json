@@ -1,0 +1,47 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Adelaide": "2"
+    }
+  ],
+  "states": [
+    {
+      "South Australia": "2"
+    }
+  ],
+  "quote_no": "TDU30983",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "10",
+      "category": "Tour",
+      "productid": "100575864",
+      "productname": "AS5 - Full Day McLaren Vale & The Cube Experience",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "100575868",
+      "productname": "HTCC - Full Day Kangaroo Island Experience Ex  Adelaide",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-11-15",
+      "checkout": "2025-11-18",
+      "category": "Hotel",
+      "productid": "100679226",
+      "productname": "Hotel Grand Chancellor Adelaide with Breakfast",
+      "city": "Adelaide",
+      "source": "TDU",
+      "comment": null
+    }
+  ]
+}

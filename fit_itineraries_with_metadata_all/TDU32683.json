@@ -1,0 +1,227 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Christchurch": "3"
+    },
+    {
+      "Queenstown": "4"
+    },
+    {
+      "Rotorua": "1"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "4"
+    },
+    {
+      "Auckland": "3"
+    },
+    {
+      "Bay of Plenty": "1"
+    }
+  ],
+  "quote_no": "TDU32683",
+  "quotestage": "Created",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548233",
+      "productname": "Auckland Airport to Auckland Hotel - 22 Seater coach",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Quote sent as 16 seater\r\n\r\nKULSIN SQ121 1840-1955\r\nSINAKL SQ285 2250-1220+1"
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "No Transfers - Kindly make your own way!!"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102547745",
+      "productname": "Auckland 10 hour charter - (Sprinter 16 seater)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Route: Auckland to Rotorua - Auckland"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101377661",
+      "productname": "Hobbiton - Tour and Lunch Combo rates",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102548234",
+      "productname": "Auckland Hotel to Auckland Airport - 22 Seater coach",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Quote sent as 16 seater\r\n\r\nNZ637 AKLZQN 1225-1420"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102548042",
+      "productname": "Queenstown Airport to Queenstown city - Sprinter 14-seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "NZ637 AKLZQN 1225-1420"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102548047",
+      "productname": "Sprinter 14-seater 10 Hour South Island charter- Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100958900",
+      "productname": "Skyline Gondola & Premium Dinner",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548308",
+      "productname": "12 Hour coach charter queenstown including milford sound - 22 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Quote sent as 16 seater"
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "102548123",
+      "productname": "Milford Sound Nature Cruise with Picnic lunch (no transfer)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548047",
+      "productname": "Sprinter 14-seater 10 Hour South Island charter- Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Route: Queenstown to Lake Tekapo\r\n\r\nSuggested Itinerary (subj. to changes): \r\n\r\n1. Queenstown to Wanaka:\r\nDrive from Queenstown via the Crown Range Road. This is a scenic drive with stops like the Crown Range Scenic Lookout. \r\n\r\n2. Wanaka to Lindis Pass:\r\nFrom Wanaka, you'll head towards the Lindis Pass, a dramatic mountain pass between Canterbury and Central Otago. \r\n\r\n3. Lindis Pass to Lake Tekapo:\r\nContinue through the Lindis Pass, passing Omarama and its attractions like the Clay Cliffs and hot tubs, to reach Lake Tekapo in the Mackenzie Basin. \r\n\r\n"
+    },
+    {
+      "day": "6",
+      "category": "Restaurant",
+      "productid": "47542773",
+      "productname": "Lunch (2-course Asian/Western/Chinese meal)",
+      "city": "Christchurch",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548398",
+      "productname": "Sprinter 14 seater 10 Hour South Island charter-  - Christchurch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Route: Lake Tekapo to Christchurch"
+    },
+    {
+      "day": "7",
+      "category": "Restaurant",
+      "productid": "47542774",
+      "productname": "Lunch (2-course Asian/Western/Chinese meal)",
+      "city": "Christchurch",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102548393",
+      "productname": "Christchurch city/Hotel to Christchurch Airport - Sprinter 14-seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "CHCSIN SQ298 1150-1740"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-12-21",
+      "checkout": "2026-12-23",
+      "category": "Hotel",
+      "productid": "102257136",
+      "productname": "Mercure Auckland with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-12-23",
+      "checkout": "2026-12-26",
+      "category": "Hotel",
+      "productid": "101469825",
+      "productname": "Heritage Queenstown /  Copthorne Queenstown Lakeview or similar with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-12-26",
+      "checkout": "2026-12-27",
+      "category": "Hotel",
+      "productid": "100982905",
+      "productname": "Lake Tekapo Village Motel- Studio Room + BF",
+      "city": "Lake Tekapo",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-12-27",
+      "checkout": "2026-12-28",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

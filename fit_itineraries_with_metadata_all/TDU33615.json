@@ -1,0 +1,42 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Auckland": "1"
+    },
+    {
+      "Queenstown": "1"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "1"
+    },
+    {
+      "Otago": "1"
+    }
+  ],
+  "quote_no": "TDU33615",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "102544441",
+      "productname": "Waitomo Glowworm Caves Tour",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102547818",
+      "productname": "Milford Sound Nature Cruise (No lunch & Transfers)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

@@ -1,0 +1,92 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Auckland": "4"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "4"
+    }
+  ],
+  "quote_no": "TDU33304",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547778",
+      "productname": "Auckland Airport to Auckland city - SUV",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102547789",
+      "productname": " Auckland 10 hour private charter - SUV",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Summer Opening hours (October - April)\r\nMonday – Thursday 9.30am – 8pm (last entry 7.30pm)\r\nFriday – Sunday 9.30am – 10pm (last entry 9.30pm)\r\n\r\nSky Tower will be closing at 8pm (last entry 7.30pm) on Saturday 29 June for the Matariki Night Yoga in the Sky.\r\nPlease be advised that the Sky Tower may be closed from time to time due to adverse weather conditions.\r\n\r\nAddress: Victoria Street West, Auckland CBD, Auckland 1010, New Zealand\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547778",
+      "productname": "Auckland Airport to Auckland city - SUV",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "One Way Transfer to Ferry Terminal"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102547986",
+      "productname": "Waiheke Wine & Dine",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "SERVICE: Waiheke Wine and Dine Lunch experience in Batch Winery with Explorer Hop on Hop off bus tour and Waiheke Island Walk Up return ferry tickets included\r\n\r\nCheck in Location : Fullers360, 99 Quay Street, Auckland Central, Auckland 1010, New Zealand\r\nCheck in Time : 09:00 AM\r\n\r\nFerry terminal is at 24 mins Drive from your Accomodation !!\r\n\r\n- The Waiheke Walk-up ferry will depart from piers 11 and 12 at the Auckland Ferry Terminal. Walk-up sailings operate on a first come, first served basis.\r\n\r\n- Upon arrival, exit Waiheke Island’s Matiatia Ferry Terminal and catch the Hop-On Hop-Off Explorer Bus.\r\n- Hop off along the way at to Stonyridge Vineyard for lunch and a glass of wine.\r\n\r\n- After lunch make the most of your time on the island using the Hop-On Hop-Off Explorer Bus for the rest of the day or head straight back back to Matiatia Ferry Terminal and catch your return Fullers360 ferry back to the city.\r\n\r\n\r\nWestern Explorer Hop-On Hop-Off Bus Timetable - https://www.fullers.co.nz/western-explorer-hop-on-hop-off-bus-timetable/\r\n\r\nFerry Timetable - https://www.fullers.co.nz/timetables-and-fares/?from=AUCK&to=WAIH\r\n\r\n\r\nThe customer will enjoy a seasonal multi-course lunch and glass of wine at Stonyridge before or after exploring the island on a Hop-On Hop-Off Explorer Bus. Please remind the customers to take note of the vineyard's opening hours to avoid disappointment. We recommend allowing at least a half day for this experience including the return ferry trip.\r\n\r\nOur Waiheke Walk up ferry tickets included in this booking are sold as open tickets and the ferry is boarded on a first come first served basis and so we strongly recommend that you advise guests to arrive at least 30 minutes prior to the departure of their preferred ferry schedule. We have the timetable information available here for your reference.\r\n\r\nThe Waiheke Explorer bus tour which is part of this experience starts at 10am and goes around 15 stops in the island on either a 30-minute or 60-minute interval.\r\n\r\n\r\nPlease advise guests to report to the Fullers360 ticket office, the small brick building located roadside next to the Ferry Building at 99 Quay Street, Auckland City (operating Monday to Sunday including public holidays, from 7am 6pm) prior to departure and to quote the above booking number to receive their tickets."
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547779",
+      "productname": "Auckland city to Auckland Airport - SUV",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "One Way Transfer to Hotel from Ferry Terminal"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102547779",
+      "productname": "Auckland city to Auckland Airport - SUV",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-11-16",
+      "checkout": "2025-11-20",
+      "category": "Hotel",
+      "productid": "100855754",
+      "productname": "Sudima Auckland Airport With Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Standard room with breakfast"
+    }
+  ]
+}

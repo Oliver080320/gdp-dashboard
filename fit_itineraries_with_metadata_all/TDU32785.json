@@ -1,0 +1,150 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Christchurch": "3"
+    },
+    {
+      "Franz Josef": "1"
+    },
+    {
+      "Greymouth": "1"
+    },
+    {
+      "Queenstown": "2"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "2"
+    }
+  ],
+  "quote_no": "TDU32785",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "102548414",
+      "productname": "Christchurch Airport to Christchurch Hotel - One way SIC Transfer",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "100734738",
+      "productname": "SIC - 1Way Transfers from Christchurch City Central Hotel - Christchurch  Train Station",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Route: Christchurch CBD Hotel - Christchurch Railway Station Addington\r\n\r\nPickup from Hotel: 07:30 AM (TBC)\r\n\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100728689",
+      "productname": "Kiwirailways - TranzAlpine Train : Scenic Train Christchurch - Greymouth",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Tentative timings (subj. to changes):\r\n\r\n08:15 Depart Christchurch Railway Station in Addington\r\n13:10 Arrives Greymouth Station on MacKay Street\r\n\r\nApprox. 4h 55m journey experience"
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "100509223",
+      "productname": "GSGRMWHO Greymouth to Franz Josef",
+      "city": "Greymouth",
+      "source": "TDU",
+      "comment": "*** Grayline NZ or InterCity NZ or GreatSights or similar *** \r\n  \r\nYour journey will take approximately 3 hour and 34 minutes. \r\n \r\nTentative schedule (subj. to changes): \r\n \r\n1:30 pm Departs Greymouth Railway Station, 164 MacKay St \r\n5:04 pm Arrives Franz Josef Bus Stop, Main Rd\r\n\r\nMaximum two medium-size bags/suitcases (max 20kg each) per person.\r\n\r\nBicycles can be accepted as baggage, only if they are in a cardboard box or bag designed for bicycles."
+    },
+    {
+      "day": "4",
+      "category": "SIC",
+      "productid": "100509225",
+      "productname": "GSWHOZQN Franz Josef to Queenstown | SIC | O/W",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": "*** Grayline NZ or InterCity NZ or GreatSights or similar *** \r\n  \r\nYour journey will take approximately 8 hour and 30 minutes. \r\n \r\nTentative schedule (subj. to changes): \r\n \r\n8:00 am Departs Franz Josef Bus Stop, Main Rd \r\n4:30 pm Arrives Athol St in the middle of the carpark\r\n\r\nMaximum two medium-size bags/suitcases (max 20kg each) per person.\r\n\r\nBicycles can be accepted as baggage, only if they are in a cardboard box or bag designed for bicycles."
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "102547910",
+      "productname": "Queenstown to Christchurch Via Mt Cook (one way)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "102548413",
+      "productname": "Christchurch Hotel to Christchurch Airport - One way SIC Transfer",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-03-16",
+      "checkout": "2026-03-17",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-17",
+      "checkout": "2026-03-18",
+      "category": "Hotel",
+      "productid": "100989492",
+      "productname": "Copthorne Hotel Greymouth with breakfast",
+      "city": "Greymouth",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-18",
+      "checkout": "2026-03-19",
+      "category": "Hotel",
+      "productid": "102548383",
+      "productname": "Legacy Te Waonui Hotel Franz Josef with breakfast",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-19",
+      "checkout": "2026-03-21",
+      "category": "Hotel",
+      "productid": "101469825",
+      "productname": "Heritage Queenstown /  Copthorne Queenstown Lakeview or similar with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2026-03-21",
+      "checkout": "2026-03-22",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

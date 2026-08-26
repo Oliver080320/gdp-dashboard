@@ -1,0 +1,224 @@
+{
+  "days": "10",
+  "citys": [
+    {
+      "Cairns": "4"
+    },
+    {
+      "Melbourne": "3"
+    },
+    {
+      "Sydney": "6"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "6"
+    },
+    {
+      "Queensland": "4"
+    },
+    {
+      "Victoria": "3"
+    }
+  ],
+  "quote_no": "TDU35039",
+  "quotestage": "Rejected After Confrmation QA pending",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "102537167",
+      "productname": "Sydney Cricket Ground - Entry ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Checkin Time - 01:30 PM\r\nTour Time - 02:00 PM\r\n\r\nAddress: Gate A, Sydney Cricket Ground, Driver Ave, Moore Park NSW 2021 Australia\r\n\r\nNo Transfers - Kindly make your own way !!!\r\n\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102537105",
+      "productname": "Blue Mountain Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Pick up Time - 08:00 AM \r\nPick Up Location - Furama Darling Harbour \r\n\r\nPlease be waiting outside the Hotel 10 mins before your Pickup Time !!\r\n------------------------------------------\r\nITINERARY\r\n8:00 am – Pickup from your departure point in Sydney\r\n9:00 am – Visit Sydney Zoo, join Kangaroo Feeding activities and take a photo with a Koala\r\n10:00 am – Depart Sydney Zoo\r\n11:00 am – Stopover at Leura Village\r\n12:00 pm – Arrive at Echo Point lookout and the Three Sisters\r\n1:30 pm – Scenic World Unlimited Discovery Pass\r\n5:45/6:00 pm – Arrive back in Sydney\r\n-----------------------------------------\r\nWhat to Bring :\r\n* Comfortable casual clothing & footwear\r\n* Sunglasses, hat & sun cream are recommended\r\n* Camera\r\n* Dress warmer for winter trips\r\n------------------------------------------\r\nInclusions :\r\n* Return coach transfer to the Blue Mountains\r\n* 1 hr Visit to Sydney Zoo enroute to the Blue Mountains\r\n* Visit to Echo Point and the Three Sisters\r\n* Visit to Leura Village\r\n* Scenic World Rides Ticket\r\n* Tips for the Driver\r\n-----------------------------------------\r\nTour Duration - 10 Hrs"
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "102399181",
+      "productname": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "102536958",
+      "productname": "Exemplar SIC Cairns Airport to Cairns City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100096406",
+      "productname": "FULL DAY GREEN ISLAND REEF CRUISE - FDBC PAK 4 CRUISE - Admission ticket only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Checkin Time - 08:15 AM \r\nCheckin Location - Reef Fleet Terminal \r\n\r\nYour Checkin Location is 03 mins (210m) walk from your Hotel !!\r\n\r\n2 x Full Day Green Island departing Cairns 9.00am with Boat Tranfers, Lunch, Semi-Submarine, Glass Bottom Boat\r\n--------------------------------------------\r\nSCHEDULE:\r\n08:30 AM - Check in directly at Big Cat, located berth 4, marlin wharf\r\n10:15 AM - Walk the rainforest, visit Marineland and find a good spot to settle in\r\n10:30 AM - (Snorkeling or Glass Bottom Boat ) Snorkel right off the beach around the island! If you prefer a more adventurous learning experience,\r\n12:30 PM - Lunch\r\n02:30 PM - Snorkel Safari - Drift snorkel on the outer wall section of Green Island, famous for its extensive coral formations and schools of fish with a marine biologist commentary. *(Optional - Not Included)*\r\n03:15 PM - Relax and Shop - Green Island has various shops for that ice cream break or souvenirs. Showers etc are available too\r\n03:45 PM - Depart Green Island - Review photos, relax and cruise back to Cairns\r\n---------------------------------------------\r\nInclusions:\r\n- Cruise to Green Island by catamaran\r\n- FREE choice of snorkelling gear or a glass bottom boat tour (excludes Transfer Only option). Please choose your preferred option at time of purchase. You are able to\r\nchange your chosen option free of charge prior to travel by calling 07 4231 9485 or also on the day of travel\r\n- Lycra suits and flotation vest (if choosing snorkelling gear as free option)\r\n- Snorkelling demonstration & reef presentation en route to Green Island\r\n- Use of Big Cat vessel during time at island as an air-conditioned base\r\n- sland rainforest boardwalks\r\n---------------------------------------------\r\nWhat to Bring:\r\n-Towel\r\n-Hat\r\n-Sunglasses\r\n-Sunscreen\r\n-Change of clothes\r\n-Extra cash or credit card for onboard purchases\r\n---------------------------------------------\r\nTour Duration - 10 Hrs"
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "102537375",
+      "productname": "STAR Ex. Cairns Only",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "102536961",
+      "productname": "Exemplar SIC Cairns City to Cairns Airport",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "SIC",
+      "productid": "100100309",
+      "productname": "SIC - Transfer from Melbourne Airport to Melbourne CBD Hotel",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100004088",
+      "productname": "Melbourne Skydeck - General Admission (Entry ticket)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "102536732",
+      "productname": "Melbourne Magic: City Discovery + Penguin Parade Tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Confirmation Number: #337483970\r\n--- --- ---\r\n\r\nduration: 12-14 hours\r\ncancellation_summary: Cancellations made at least 24 hours before the tour receive a full refund\r\nmeeting_point: The corner of Market & Flinders Streets, Melbourne VIC 3000\r\nmax_age: 99\r\ngroup_size: Maximum 24 people\r\naccessibility: There is only a small amount of walking involved in this tour, so no significant level of fitness is required\r\npricing: $209 / adult\r\n$189 / child (0-15 years old)\r\ndescription: Discover Melbourne, a city of enchanting gardens, lively eateries, captivating arcades, and a thriving arts scene. Immerse yourself in the elegant charm and relaxed ambience of this vibrant city. You'll have the opportunity to visit some of Melbourne's most iconic sites for photo opportunities including the MCG forecourt, Fitzroy Gardens, Old Melbourne Gaol and the Shrine of Remembrance.\r\n\r\nAfter experiencing the hustle and bustle of Melbourne we will head down to Phillip Island to immerse yourself in nature. Enjoy a stroll along the coastal boardwalks at The Nobbies, keeping an eye out for the resident Fur Seals! At sunset witness the magical Penguin Parade and watch as adorable little penguins emerge from the sea and waddle their way to their nests.\r\nwhat_is_included: - All transfers in air-conditioned comfort\r\n- Complimentary onboard Wi-Fi\r\n- Friendly & informative professional tour guide\r\n- All standard entry fees and taxes\r\nwhat_is_not_included: - Meals & beverages\r\nhighlights: - City icons: St Patrick's Cathedral, MCG forecourt, Fitzroy Gardens, Hosier Lane, Old Melbourne Gaol, the Shrine of Remembrance\r\n- Spectacular coastal views at The Nobbies & Seal Rocks\r\n- Guided visit at the world-famous Penguin Parade\r\ncheck_in_details: Your pickup details will appear on the confirmation email sent instantly after booking. Please arrive 10 minutes early at the designated pickup location.\r\nwhat_to_bring: - Comfortable walking shoes\r\n- Snacks & a refillable water bottle\r\n- Spending money for lunch & dinner\r\n- Appropriate clothing for the weather, we recommend layers"
+    },
+    {
+      "day": "8",
+      "category": "SIC",
+      "productid": "100100310",
+      "productname": "SIC - Transfer from CBD Hotel to Melbourne Airport",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "SIC",
+      "productid": "101425474",
+      "productname": "Sydney Airport to Sydney CBD Hotel SIC Transfers (Max - 02 PAX)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "47545395",
+      "productname": "Vivid Sydney Dinner Cruise",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": "This relaxed Vivid dinner cruise offers amazing value-for-money. Quality contemporary Australian 3-course dining and live entertainment all set against the spectacular backdrop of Vivid Sydney lights. Expansive windows throughout the vessel offer superb views no matter where you are seated.\r\n\r\nInclusions\r\nThe full canvas of Vivid Lights from the water\r\n3-course menu\r\nLive music nightly\r\nIndividual restaurant seating\r\nUp to 3 hours of relaxed cruising onboard your air-conditioned cruiser from the Captain Cook fleet with expansive windows and outdoor decks\r\nA photographer’s and Instagrammer’s dream with spacious outdoor open leisure decks to capture Sydney’s iconic Sydney Opera House and Harbour Bridge by night\r\n7.00pm-10.00pm from Darling Harbour King St Wharf No.1\r\nOptional disembarkation at Circular Quay 9.30pm excluding Sat & Sun 7Jun26\r\n\r\n"
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "102536628",
+      "productname": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536811",
+      "productname": "Sedan (up to 2 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-05-16",
+      "checkout": "2026-05-18",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "deluxe room with breakfast"
+    },
+    {
+      "checkin": "2026-05-18",
+      "checkout": "2026-05-21",
+      "category": "Hotel",
+      "productid": "100123958",
+      "productname": "Pacific Hotel Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2026-05-21",
+      "checkout": "2026-05-23",
+      "category": "Hotel",
+      "productid": "102548805",
+      "productname": "Quincy Hotel Melbourne with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2026-05-23",
+      "checkout": "2026-05-25",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "deluxe room with breakfast"
+    }
+  ]
+}

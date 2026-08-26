@@ -1,0 +1,70 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Uluru": "3"
+    }
+  ],
+  "states": [],
+  "quote_no": "TDU35861",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102549004",
+      "productname": "Inbound AAT KINGS - Uluru Sunrise & Kata Tjuta",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100725890",
+      "productname": "National Park Fee",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "101144488",
+      "productname": "Field of Light General Admission",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "47546028",
+      "productname": "Transfer from Ayers Rock Airport to Uluru Hotel",
+      "city": "Uluru",
+      "source": "Customised",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "SIC",
+      "productid": "47546029",
+      "productname": "Transfer from Uluru Hotel to Ayers Rock Airport",
+      "city": "Uluru",
+      "source": "Customised",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-06-01",
+      "checkout": "2026-06-04",
+      "category": "Hotel",
+      "productid": "100509637",
+      "productname": "Voyages Desert Gardens Hotel - Garden View Room",
+      "city": "Uluru",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

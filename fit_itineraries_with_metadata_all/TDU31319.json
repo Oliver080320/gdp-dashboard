@@ -1,0 +1,74 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Cairns": "5"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "5"
+    }
+  ],
+  "quote_no": "TDU31319",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100102961",
+      "productname": "Private Transfer from Cairns Airport to Hotel - VAN ( 4 - 7 PAX)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100173085",
+      "productname": "STAR or 414 - Skyrail & Train ex. Cairns Only (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "20 MAY 2025\r\n\r\nConfirmed #14944488\r\n\r\nPickup time - 08:10 AM \r\nPickup Location - NOVOTEL OASIS (122 Lake Steet, Cairns 4870)\r\n\r\nYour Pickup Location is 02 min 160 m Walk from your hotel !!\r\n\r\nPlease be waiting at the pickup location 10 min prior to the pickup time !!\r\n===============================================================\r\n**INCLUSIONS**\r\n\r\n- Coach transfers to and from accommodation\r\n\r\n- Skyrail Rainforest Cableway\r\n\r\n- Approximately 4 hours of free time in Kuranda Village\r\n\r\n- Kuranda Scenic Railway\r\n\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100096423",
+      "productname": "FDBC PAK 4 with Transfers from Cairns - FULL DAY GREEN ISLAND REEF CRUISE (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Cofirmed #40041224\r\n\r\nPickup Tme - 08:15 AM \r\nPickup location - Mercure Cairns (formerly Ibis Cairns)\r\n\r\nPlease be waiting outside the hotel 10 min prior to the pickup time !!\r\n\r\n4 x Full Day Green Island departing Cairns 9.00am with Boat Tranfers, Lunch, Semi-Submarine, Choice Glass Bottom Boat or Snorkel Gear\r\n\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100096865",
+      "productname": "TCT or 488 - Cape Tribulation & Daintree Wilderness ex. Cairns / Beaches / Port Douglas - [SIC]",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "18 MAY 2025\r\n\r\nConfirmed #14944500\r\n\r\nPickup Time - 07:05 AM \r\nPickup Location - NOVOTEL OASIS (122 Lake Steet, Cairns 4870)\r\n\r\nYour Pickup Location is 02 min 160 m Walk from your hotel !!\r\n\r\nPlease be waiting at the pickup location 10 min prior to the pickup time !!\r\n\r\n\r\n\r\n\r\n\r\n========================================================\r\n**INCLUSIONS**\r\n\r\n- Scenic coastal views on the Great Barrier Reef Drive\r\n\r\n- Through a partnership with Reforest, we will plant trees on your behalf.\r\n\r\n- Private tour of Wildlife Habitat Port Douglas\r\n\r\n- Cafe style morning tea\r\n\r\n- Cable-driven ferry\r\n\r\n- Picture opportunity at Alexandra Lookout\r\n\r\n- Local Lunch in tropical setting\r\n\r\n- Swim at Freshwater Swimming Hole\r\n\r\n- Rainforest walk with knowledgeable local guide\r\n\r\n- Free time at Cape Tribulation Beach\r\n\r\n- Delicious ice-cream at Daintree Ice Cream Company\r\n\r\n- Daintree River Cruise to spot crocodiles and other wildlife in their natural habitat\r\n\r\n"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "100102963",
+      "productname": "Private Transfer from Cairns Hotel to Airport - VAN ( 4 - 7 PAX)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-05-17",
+      "checkout": "2025-05-21",
+      "category": "Hotel",
+      "productid": "100894022",
+      "productname": "Mercure Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Family Room with breakfast"
+    }
+  ]
+}

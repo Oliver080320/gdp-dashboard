@@ -1,0 +1,98 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Melbourne": "5"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "5"
+    }
+  ],
+  "quote_no": "TDU36143",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536781",
+      "productname": "Melbourne Airport to Melbourne City Hotel VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536782",
+      "productname": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536791",
+      "productname": "Vehicle for 10 hours to Phillip Island VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100543905",
+      "productname": "Maru Koala and Animal Park - COMBINED : ALL DAY PASS ENTRY TICKET",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Confirmation Number: #365061599\r\n--- --- ---\r\n\r\ndescription: #Maru Entry Ticket (Animal Park Entry + complimentary Mini-Golf)                                                                      \r\n#*Get in touch with wildlife at Maru Koala & Animal Park.*\r\n___________________________________\r\n\r\n##Schedule\r\n9:30am-5:00pm\r\nLast Entry one hour before closing time.\r\nClosed Christmas Day.\r\n\r\n##About\r\nIncluded as a part of your ticket is;\r\n- Entry to the Animal Park and complimentary Mini-Golf\r\n- Kangaroo Food.\r\n- Wildlife Show and Keeper Presentations.\r\n- Sheep Shearing Show (Monday - Friday Only).\r\n\r\n**Other Information**\r\nAll tickets require the Credit/Debit Card along with photo ID and signature of the purchaser, or a valid company email/voucher to be presented upon arrival, otherwise entry will be refused."
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536792",
+      "productname": "Vehicle for 12 hours to Great Ocean Road VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536794",
+      "productname": "VAN (up to 6 pax) Ballarat 8hrs",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100759853",
+      "productname": "Sovereign Hill - General Admission",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "*UPDATE FOR 28 JULY 2026*\r\n\r\n*Sovereign Hill - General Admission*\r\n\r\n*Confirmed:1422607260168*\r\n\r\nSupplier Call: +61 35337 1100\r\n\r\nLocation: 39 Magpie Street, Ballarat Victoria 3350\r\n\r\n\r\n"
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Ibis Melbourne Central",
+      "city": "Melbourne",
+      "checkin": "2026-07-23",
+      "checkout": "2026-07-29",
+      "source": "Self-Booked"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Gold Coast": "1"
+    },
+    {
+      "Hobart": "1"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "1"
+    },
+    {
+      "Tasmania": "1"
+    }
+  ],
+  "quote_no": "TDU31133",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "101504227",
+      "productname": "Private Transfer from Hobart Airport to Hobart Hotel - 03 PAX",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100004288",
+      "productname": "I009 - BOT - Pass :Dream world + Sky Point",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "100099580",
+      "productname": "Private Return Transfer from Gold Coast Hotel to Dreamworld (Upto 11 PAX)",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "101504229",
+      "productname": "Private Transfers from Hobart Hotel to Hobart Airport - 03 PAX",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-04-05",
+      "checkout": "2025-04-08",
+      "category": "Hotel",
+      "productid": "100679280",
+      "productname": "Hotel Grand Chancellor Hobart with Breakfast",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU35172",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536138",
+      "productname": "Airport to Hotel Including City tour 10 hours(21-25 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "MELBOURNE CITY TOUR (PARLIAMENT HOUSE, PRNCESS THEATRE, ROYAL EXHIBITION BUILDING, MELBOURNE\r\nUNIVERSITY, ST. PATRICK'S CATHEDRAL, FITZROY GARDENS, YARRA RIVER AND FEDERATION SQUARE"
+    },
+    {
+      "day": "1",
+      "category": "Guide",
+      "productid": "102536545",
+      "productname": "Guide for the day",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Name and Contact: To Be Advised"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536129",
+      "productname": "Coach for 12 hours to Phillip Island (21-25 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "HOTEL BREAKFAST\r\nBRIGHTON BEACH BOXES MOONLIT SANCTUARY WILDLIFE CONSERVATION PARK* PENGUIN PARADE "
+    },
+    {
+      "day": "2",
+      "category": "Guide",
+      "productid": "102536545",
+      "productname": "Guide for the day",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Name and Contact: To Be Advised"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Address: 2115 Phillip Island Rd, Cowes VIC 3922, Australia"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102537169",
+      "productname": "Moonlit Sanctuary - ADMISSION",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Address: 550 Tyabb-Tooradin Rd, Pearcedale VIC 3912, Australia"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536134",
+      "productname": "Coach for 12 hours to Great Ocean Road(21-25 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "HOTEL BREAKFAST EXPLORE THE MOST FAMOUS\r\nGREAT OCEAN ROAD (TOUOIJAY SURF BEACH, LOCH ARD GORGE, THE RAZORBACK,\r\nISLAND ARCHWAY, GIBSON STEPS AND THE 12 APOSTLES"
+    },
+    {
+      "day": "3",
+      "category": "Guide",
+      "productid": "102536545",
+      "productname": "Guide for the day",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Name and Contact: To Be Advised"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536282",
+      "productname": "Melbourne Hotel to Airport Transfer(21-25 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536033",
+      "productname": "Private transfer from Airport to Hotel including City tour 10 hours (21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "SYDNEY CITY TOUR (SYDNEY OPERA HOUSE, MACQUARIE NSW PARLIAMENT, HYDPE PARK, ST. MARY'S CATHEDRAL, MRS MACQUARIES POINT, BONDI BEACH  HARBOUR LUNCHEON CRUISE SYDNEY EYE TOWER BUFFET DINNER"
+    },
+    {
+      "day": "7",
+      "category": "Guide",
+      "productid": "102536544",
+      "productname": "Guide for the day",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Name and Contact: To Be Advised"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "102537201",
+      "productname": "Captain cook - Harbour View Lunch 2-course",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Restaurant",
+      "productid": "100194848",
+      "productname": "SkyFeast at Sydney Tower (Buffet Dinner Premium)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Address: Level 4/108 Market St, Sydney NSW 2000, Australia"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536854",
+      "productname": "Coach for 12 hours for Blue Mountains(21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "HOTEL BREAKFAST\r\nBLUE MOUNTAINS WITH SCENIC WORLD RIDES CLUB LUNCH ECHO POINT THREE SISTERS\r\nSYDNEY ZOO WILDLIFE EXPERIENCE  PARAMATTA RIVER FERRY TRIP\r\n2-COURSE DINNER"
+    },
+    {
+      "day": "6",
+      "category": "Guide",
+      "productid": "102536544",
+      "productname": "Guide for the day",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Name and Contact: To Be Advised"
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Located at 1 Violet Street, Katoomba\r\n\r\nBy car\r\nWe are 90-minutes by car (around 100km) from the centre of Sydney (the M4 motorway and the Great Western Highway).\r\n\r\nPark in our free multi-storey car park. Please note that the maximum clearance is 2m.\r\n\r\n\r\nFor an adventure like nowhere else, experience Scenic World at your own pace. From the world's steepest railway to the iconic Scenic Skyway and Cableway, from sandstone cliff tops to lush rainforest, explore it all with an Unlimited Discovery Pass. Leave to explore the National Park and come back in.\r\n\r\nEpic rides, endless nature.\r\nDescend into the Jamison Valley on the world's steepest railway.\r\nWander along boardwalks through an ancient rainforest.\r\nTravel between the clifftops for one-of-a-kind views of the Three Sisters and Katoomba Falls.\r\nThen do it all again - your pass gives you unlimited rides before we close.\r\nExplore at your own pace - leave and come back on the same day!"
+    },
+    {
+      "day": "6",
+      "category": "Restaurant",
+      "productid": "102536423",
+      "productname": "Lunch at Eats270 ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "10+01"
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Park Timings - 09:00 AM to 05:00 PM\r\n\r\nAddress: 700 Great Western Hwy, Eastern Creek NSW 2766, Australia"
+    },
+    {
+      "day": "6",
+      "category": "Restaurant",
+      "productid": "102537223",
+      "productname": "Sienna Marina Bar & Restaurant",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536032",
+      "productname": "Coach for Sydney Hotel to Airport(21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "HOTEL BREAKFAST\r\nAIRPORT TRANSFER\r\nFLIGHT DEPARTURE"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536031",
+      "productname": "Coach for Sydney Airport to Hotel(21 Pax)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-06-22",
+      "checkout": "2026-06-26",
+      "category": "Hotel",
+      "productid": "100107263",
+      "productname": "Rendezvous Melbourne with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2026-06-26",
+      "checkout": "2026-06-29",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Standard room with breakfast"
+    }
+  ]
+}

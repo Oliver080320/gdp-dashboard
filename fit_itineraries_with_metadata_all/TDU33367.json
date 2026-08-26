@@ -1,0 +1,83 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Cairns": "3"
+    },
+    {
+      "Port Douglas": "1"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "5"
+    }
+  ],
+  "quote_no": "TDU33367",
+  "quotestage": "Rejected After Confrmation QA pending",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536916",
+      "productname": "Exemplar (1-2 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102537358",
+      "productname": "Grand Kuranda Ex Cairns CKBB",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Pickup Time - 07:25 AM \r\nPickup Location - CAIRNS CASINO ENTRANCE - Wharf Street Side\r\n\r\nYour Pickup Location is 05 mins (400m) walk from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!!\r\n-------------------------------------------------\r\nINCLUSIONS\r\n- 100% Electric Coach*\r\n- Kuranda Scenic Railway\r\n- Skyrail Rainforest Cableway\r\n- Entry to Australian Butterfly Sanctuary\r\n- Pamagirri Aboriginal Experience\r\n- Entry to Award Winning Rainforestation Nature Park\r\n- Aussie BBQ Lunch\r\n- Pamagirri Aboriginal Experience\r\n- Koala & Wildlife Park\r\n- Army Duck Rainforest Tour\r\n-------------------------------------------------\r\nTour Duration - 10 Hrs "
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "101872132",
+      "productname": "COACH TRANSFERS (Optional) - From Cairns and Northern Beaches – pick up and drop off",
+      "city": "Port Douglas",
+      "source": "TDU",
+      "comment": "Pickup Time - 07:55 AM \r\nPickup Location - HILTON CAIRNS\r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!!"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "101872128",
+      "productname": "QUICKSILVER OUTER REEF CRUISE",
+      "city": "Port Douglas",
+      "source": "TDU",
+      "comment": "Checkin Time - 09:00 AM \r\nCheckin Location - Reef Fleet Terminal "
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "47543906",
+      "productname": "Certified Scuba Diving - Two 40 minute dives (includes wetsuit)",
+      "city": "Port Douglas",
+      "source": "Customised",
+      "comment": "ONLY 01 PAX - Mr KALPESH JAYANTILAL SHAH"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536916",
+      "productname": "Exemplar (1-2 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Hilton Cairns",
+      "city": "Cairns",
+      "checkin": "2025-11-25",
+      "checkout": "2025-11-28",
+      "source": "Self-Booked"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Melbourne": "3"
+    },
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "3"
+    },
+    {
+      "Victoria": "3"
+    }
+  ],
+  "quote_no": "TDU32256",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536826",
+      "productname": "VAN (up to 6 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "102537105",
+      "productname": "Blue Mountain Experience",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Pick up Time - 08:00 AM \r\nPick Up Location - Furama Darling Harbour\r\n\r\nPlease be waiting outside the Hotel 10 mins before the Pickup Time !!\r\n---------------------------------------------\r\nItinerary :\r\n8:00am – Pickup from your departure point in Sydney\r\n9:00am – Visit Sydney zoo, join Kangaroo Feeding activities and take photo with Koala\r\n10:00am – Depart Sydney Zoo\r\n11:00am – Stopover at Leura Village\r\n12:00pm – Arrive Echo Point lookout and the Three Sisters\r\n1:30pm – Scenic World Unlimited Discovery Pass\r\n5:45/6:00 pm – Arrive back in Sydney\r\n--------------------------------------------\r\nInclusions :\r\n• Return coach transfer to Blue Mountains\r\n• 1 hr Visit to Sydney Zoo enroute to the Blue Mountains\r\n• Visit to Echo Point and the Three Sisters\r\n• Visit to Leura Village\r\n• 3 Scenic World Rides Ticket (Scenic Railway/Skyway/Cableway)\r\n• Morning refreshments\r\n• Complimentary bottled water\r\n• Tips for Driver\r\n---------------------------------------------\r\nWhat to Bring :\r\n• Comfortable casual clothing & footwear\r\n• Sunglasses, hat & sun cream are recommended\r\n• Camera\r\n• Dress warmer for winter trips\r\n--------------------------------------------\r\nTour Duration - 10 Hrs \r\n\r\n\r\n"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536827",
+      "productname": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536781",
+      "productname": "Melbourne Airport to Melbourne City Hotel VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102536725",
+      "productname": "Phillip Island Penguin Parade Small Group Eco tour",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pick up Time - 10:55 AM \r\nPick Up Location - Mercure Melbourne Southbank\r\n\r\nPlease be waiting outside the Hotel 10 mins before the Pickup Time !!\r\n\r\nDriver & Coach Details \r\nGuide: Ricardo\r\nMobile: +61 466 075 907\r\nCoach: TV321B\r\n------------------------------------------\r\n***Tours Highlights***\r\n- A visit to the famous Brighton Beach boxes for a great photo opportunity\r\n- A guided tour at the award-winning Moonlit Sanctuary Wildlife Conservation Park\r\n- Meet and feed a wide range of Australian animals including kangaroos, wallabies & emus\r\n- View & learn about koalas, wombats, dingoes, and many more\r\n- Visit Point Grant to view the Nobbies and Seal Rock\r\n- Stroll the coastal boardwalks to enjoy amazing panoramic views\r\n- Watch the penguins waddle at the Phillip Island Penguin Parade at dusk\r\n------------------------------------------\r\nWhats Included :\r\nAll transfers in air-conditioned comfort\r\nExperienced and informative guide\r\nGeneral entry to both Moonlit Sanctuary and the Penguin Parade\r\nAccess to our free translation app\r\nFree onboard Wi-Fi\r\n-----------------------------------------\r\nWhat to bring :\r\nDress appropriately for all weather conditions\r\nSnacks and a refillable water bottle\r\nWarm weather: sunscreen, a hat, and warm clothes for when the sun goes down\r\nWinter: warm clothes and layers as coastal winds can make conditions quite cold\r\n-----------------------------------------\r\nTour Duration -  09 - 12 hours\r\n"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536782",
+      "productname": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Furama Darling Harbour",
+      "city": "Sydney",
+      "checkin": "2025-08-10",
+      "checkout": "2025-08-14",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Mercure Melbourne Southbank",
+      "city": "Melbourne",
+      "checkin": "2025-08-14",
+      "checkout": "2025-08-16",
+      "source": "Self-Booked"
+    }
+  ]
+}

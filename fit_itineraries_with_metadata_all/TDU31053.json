@@ -1,0 +1,69 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Gold Coast": "2"
+    },
+    {
+      "Sydney": "2"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "2"
+    },
+    {
+      "Queensland": "2"
+    }
+  ],
+  "quote_no": "TDU31053",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100004249",
+      "productname": "Private Transfer from Brisbane Airport to Gold Coast Hotel | Upto 06 PAX |",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Transfers taken from Brisbane hotel (Mercure Brisbane King George Square) to Gold Coast hotel (Crowne Plaza Surfers Paradise in Gold Coast)"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47538989",
+      "productname": "Surfers Paradise Hotel to Gold coast Airport - 6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47538991",
+      "productname": "Surcharge for Sydney North hotel transfers",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102286287",
+      "productname": "Private Transfer from Sydney Int Airport to Sydney CBD Hotel - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "transfer taken from Sydney Airport to Vibe hotel North Sydney"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102286289",
+      "productname": "Private Transfer from Sydney CBD Hotel to Sydney Airport - VAN",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Transfer taken from Vibe hotel North Sydney to Sydney Airport"
+    }
+  ],
+  "hotels": []
+}

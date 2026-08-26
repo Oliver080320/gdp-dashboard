@@ -1,0 +1,50 @@
+{
+  "days": "0",
+  "citys": [],
+  "states": [],
+  "quote_no": "TDU32834",
+  "quotestage": "Rejected After Confrmation QA completed",
+  "products": [],
+  "hotels": [
+    {
+      "checkin": "2025-11-03",
+      "checkout": "2025-11-04",
+      "category": "Hotel",
+      "productid": "100813351",
+      "productname": "Distinction Rotorua Hotel & Conference Centre with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Wild Canvas Otorohanga"
+    },
+    {
+      "checkin": "2025-11-04",
+      "checkout": "2025-11-07",
+      "category": "Hotel",
+      "productid": "102548454",
+      "productname": "Arawa Park Hotel Rotorua with breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2025-11-08",
+      "checkout": "2025-11-10",
+      "category": "Hotel",
+      "productid": "101811703",
+      "productname": "Mt Cook Lodge & Motels with Breakfast",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2025-11-10",
+      "checkout": "2025-11-11",
+      "category": "Hotel",
+      "productid": "100734796",
+      "productname": "Edgewater Hotel - Lake Wanaka, New Zealand  with Breakfast",
+      "city": "Wanaka",
+      "source": "TDU",
+      "comment": "suite room with breakfast"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Auckland": "2"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "2"
+    }
+  ],
+  "quote_no": "TDU35658",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "102548409",
+      "productname": "Auckland Airport to Auckland Hotel - One way SIC Transfer",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Uplift From:\r\nAirport - Auckland Domestic\r\n1 Ray Emery Drive, Auckland Airport\r\nPickup Time: Tuesday, April 21, 2026 3:21 PM\r\nThis is your flight ETA - we will adjust your pickup time accordingly.\r\nWhen you have come off your flight and collected any checked luggage please proceed to the SuperShuttle rank outside door 4.\r\nDropoff To:\r\nM Social Auckland\r\n196 QUAY STREET, Auckland Central\r\n\r\nBooking Reference: 9865370\r\nfor Abhishesk Sonthalia\r\nSurname: Sonthalia\r\nPassenger(s): 1\r\nTask#: 1\r\nDeparture Time: Tuesday, April 21, 2026 3:21 PM\r\nFlight Number: QF153\r\nService Type: Per Person\r\nNotes:\r\nClient Reference: TDU35658\r\nContact Number: +61430442201\r\nOur terms and conditions: https://supershuttle.co.nz/Terms/\r\nAirport maps: https://supershuttle.co.nz/Airports/?buc=AKL&term=domestic\r\nAny Questions or Changes?\r\nPlease free-phone Super Shuttle on 0800-SHUTTLE (0800-748-885) from a New Zealand landline, 09-522-5100 from a New Zealand cellphone or +64-9-522-5100 from an International phone.\r\nWhen do I need to be ready for my pickup?\r\nAt least 10 minutes before pickup time - your driver will pick you up plus or minus 10 minutes from your pickup time.\r\nYou must be contactable by phone within 2 hours of your scheduled pickup time for any notifications of any pickup time changes.\r\nAirport Pickup Procedure\r\nShared Ride Service: When you have collected your bags, follow the airport signs to the Shuttle rank immediately outside the terminal main exit, where your Shuttle driver will be waiting for you.\r\nExclusive Use Service: Please proceed to the Super Shuttle rank on the airport forecourt to meet your driver.\r\nOutsized Luggage Items?\r\nOutsized/extra luggage items (bikes, more than 2 bags, skis, surfboards etc) will incur an additional charge of $10 per item.\r\n\r\nDropoff Location: M Social Hotel Auckland\r\nAddress:196/200 Quay Street, Auckland CBD, Auckland 1010, New Zealand\r\n\r\nFlight Details: QF153 MEL- AUK 09:25- 15:05"
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "102548410",
+      "productname": "Auckland Hotel to Auckland Airport - One way SIC Transfer",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Uplift From: Rydges Auckland\n59 FEDERAL STREET, Auckland Central\nPickup Time: Friday, May 22, 2026 5:40 PM\n\nDropoff To: Airport - Auckland International\n2 Ray Emery Drive, Auckland Airport\n\nBooking Reference: 9882312\nfor Maharshi Mankodi\nSurname: Mankodi\nPassenger(s): 1\nTask#: 1\nDeparture Time: Friday, May 22, 2026 8:40 PM\nFlight Number: JQ216\nService Type: Per Person\nNotes:\nClient Reference: TDU35658\nContact Number: +61406760558\nOur terms and conditions: https://supershuttle.co.nz/Terms/\nAirport maps: https://supershuttle.co.nz/Airports/?buc=AKL&term=international\nAny Questions or Changes?\nPlease free-phone Super Shuttle on 0800-SHUTTLE (0800-748-885) from a New Zealand landline, 09-522-5100 from a New Zealand cellphone or +64-9-522-5100 from an International phone.\nWhen do I need to be ready for my pickup?\nAt least 10 minutes before pickup time - your driver will pick you up plus or minus 10 minutes from your pickup time.\nYou must be contactable by phone within 2 hours of your scheduled pickup time for any notifications of any pickup time changes.\nAirport Pickup Procedure\nShared Ride Service: When you have collected your bags, follow the airport signs to the Shuttle rank immediately outside the terminal main exit, where your Shuttle driver will be waiting for you.\nExclusive Use Service: Please proceed to the Super Shuttle rank on the airport forecourt to meet your driver.\nOutsized Luggage Items?\nOutsized/extra luggage items (bikes, more than 2 bags, skis, surfboards etc) will incur an additional charge of $10 per item.\n\nUplift From: M Social Auckland\n196 QUAY STREET, Auckland Central\n\nBooking Reference: 9866334\nfor Abhishesk Sonthalia\nSurname: Sonthalia\nPassenger(s): 1\nTask#: 1\nDeparture Time: Thursday, April 23, 2026 8:35 PM\nFlight Number: QF158\nService Type: Per Person\nNotes:\nContact Number: +61430442201\n\nReference   : Turtle Down Under"
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "M Social",
+      "city": "Auckland",
+      "checkin": "2026-04-21",
+      "checkout": "2026-04-22",
+      "source": "Self-Booked"
+    }
+  ]
+}

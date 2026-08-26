@@ -1,0 +1,137 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Christchurch": "1"
+    },
+    {
+      "Mount Cook": "1"
+    },
+    {
+      "Queenstown": "2"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Canterbury": "2"
+    },
+    {
+      "Otago": "2"
+    },
+    {
+      "Western Australia": "1"
+    }
+  ],
+  "quote_no": "TDU32744",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547776",
+      "productname": "Auckland Airport to Auckland city - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "102547931",
+      "productname": "GL16WH Waitomo Caves & Hobbiton Movie Set Tour with Picnic Lunch (AKL return) ",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Service GA7659\r\n\r\nAuckland - Central > Auckland\r\nDeparts\r\nAuckland - Central at 07:45 AM \r\nLocation - Sky City Bus Terminal, 102 Hobson St, Auckland\r\n\r\nYour Depature Location is 08 mins (1.8km) drive from your Hotel !!!\r\n\r\nPlease be waiting at your Departure Location 10 mins prior your Departure Time !!\r\n--------------------------------------------------\r\nInclusions:\r\nWaitomo Caves Picnic lunch\r\nWaitomo Glowworm Caves Guided Tour (10:45am-12:00pm)\r\nHobbiton Movie Set Tour (PM)\r\n--------------------------------------------------\r\nArrives \r\nAuckland - Central at 19:15\r\nLocation - Sky City Bus Terminal, 102 Hobson St, Auckland\r\n\r\nNo Transfers - Kindly make your own way back to your Accomodation !!"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102547777",
+      "productname": "Auckland city to Auckland Airport -Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102548034",
+      "productname": "Queenstown Airport to Queenstown city - Sedan/SUV",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "SIC",
+      "productid": "102547911",
+      "productname": "Queenstown to Mt Cook (one way) Tour",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Pickup Time - 06:30 AM \r\nPickup Location - Wyndham Garden Queenstown, 32 Red Oaks Drive, Frankton, Queenstown 9300, New Zealand\r\n\r\nPlease be waitng outside the Hotel 10 mins prior your Pickup Time !!\r\n------------------------------\r\nHighlights:\r\nMt Cook & Aoraki National Park\r\nLake Pukaki\r\nKawarau Gorge, Lindis Pass and the Southern Alps\r\n------------------------------\r\nInclusions:\r\nSmall Group\r\nFully Guided Tour\r\nWater available & snacks provided\r\n-------------------------------\r\nTOur Duration - 05 Hrs \r\n"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "101373899",
+      "productname": "Big Star Gazing - Mount Cook Hermitage",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": "Indoor Planetarium Star Gazzing \r\n\r\nCheckin Time - 07:30 PM\r\nTour Time - 08:00 PM\r\n\r\nAdrress: Terrace Road, Aoraki Mount Cook 7946, New Zealand      \r\n\r\nNo Transfers - Kindly make your own way !!   \r\n\r\n\r\n"
+    },
+    {
+      "day": "8",
+      "category": "SIC",
+      "productid": "102547946",
+      "productname": "GL72 Mount Cook-Tekapo-Christchurch",
+      "city": "Mount Cook",
+      "source": "TDU",
+      "comment": "Service GA9662\r\n\r\nDeparts \r\nMt Cook (Aoraki) at 02:00 PM\r\nLocation - Aoraki Hermitage Hotel, Level 2 Rear of Building Coach Park\r\n\r\nYour Departure Location 02 mins (1.0 km) drive from your Hotel !!!\r\n\r\nPlease be waiting at your Departure Location 10 mins prior your Pickup Time !!!\r\n------------------------------------------\r\nArrives\r\nChristchurch at 07:00 PM\r\nLocation - Outside Bus Interchange on Lichfield Street, near Colombo Street\r\n\r\nNo Transfers - Kindly make your own way to your Accomodation !!!\r\n\r\nYour Hotel is 08 mins (500m) walk from your Hotel !!!\r\n"
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102548385",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - Sedan/SUV",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Mercure Auckland",
+      "city": "Auckland",
+      "checkin": "2025-11-14",
+      "checkout": "2025-11-16",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Queenstown by Wyndham ",
+      "city": "Queenstown",
+      "checkin": "2025-11-16",
+      "checkout": "2025-11-20",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Mount Cook Motels ",
+      "city": "Mount Cook",
+      "checkin": "2025-11-20",
+      "checkout": "2025-11-21",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Ramada Suites CHC city Centre ",
+      "city": "Christchurch",
+      "checkin": "2025-11-21",
+      "checkout": "2025-11-24",
+      "source": "Self-Booked"
+    }
+  ]
+}

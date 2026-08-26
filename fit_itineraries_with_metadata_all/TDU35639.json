@@ -1,0 +1,116 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Rotorua": "1"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Bay of Plenty": "1"
+    }
+  ],
+  "quote_no": "TDU35639",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547778",
+      "productname": "Auckland Airport to Auckland city - SUV",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102547786",
+      "productname": " Auckland 8 hour private charter - SUV",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Auckland City Tour and Admission to Sky Tower Observation Deck"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Sky Tower Observation Deck Ticket\r\nDate: 23-Apr-2026\r\nTime: 12:00\r\n\r\nNumber of Passengers: 3 adults, 0 children\r\n\r\nPassenger Details:\r\nName\tPhone\r\nRavi Jasrasaria\t+91 6000680144\r\nSAIDUL ISLAM KHAN\t+91 6000680144\r\nGanesh Kachary\t+91 6000680144"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102547792",
+      "productname": " Auckland 12 hour private charter - SUV",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Waitomo and Hobbiton from Auckland"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Booking Reference #  4122240\r\nDate:  24 April 2026\r\nTour/Time:  WGC at 9.40am\r\nPassengers:   3 adults"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101433452",
+      "productname": "Hobbiton Movie Set Tour - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Tour Time: 14:30\n\nPlease report to our Ticketing office at least 20 minutes prior to your departure time for check in. Our address is 501 Buckland Road, Hinuera, Matamata, NZ.\n\nReservation Details:\nReservation Number: 3462084\nReservation Name: TURTLE DOWN UNDER\nTour Date: 24 Apr 2026\nNumber of Travellers: 3\nAgent Reference: TDU35639\n\nIf you are not going to be here by the required check in time, please ensure you ring through to our office (on 07 888 1505) so we can make alternative arrangements for you.\n\nTravelling to New Zealand? Please be aware that New Zealand has strict guidelines for serving alcohol from licensed venues. Be sure to have your current passport on you for your adventure so that we can serve you your choice of Hobbit Southfarthing Beverage at The Green Dragon Inn.\n\nAny photos and video recordings taken on set are for personal use only and not to be sold, distributed or used for commercial gain due to our contracts with the film companies.\n\nPlease note, there is ongoing maintenance and restoration work taking place at Hobbiton Movie Set. There may be machinery and maintenance equipment present in contained areas during your tour experience. Learn more here https://www.hobbitontours.com/discover/construction/\n\nPrinter copy of your confirmation or this reconfirmation is not required to check-in for your tour. Please consider the environment before printing. We have developed a range of initiatives across our business with aims to restore, protect and enhance our natural environment. To find out more about our sustainability commitment, click here https://www.hobbitontours.com/discover/our-story/sustainability/\n\nDownload the Hobbiton ™ Movie Set Tour Companion App to complement your guided tour experience if English isn’t your first language.\nhttps://www.hobbitontours.com/plan-visit/translation-app/\n\nShires Rest 2.30pm Departure (1430TSR)\n\nPlease check in at The Shire's Rest Ticketing office no later than 20 minutes before your tour is due to depart. Check-in for all tours closes 5 minutes prior to your scheduled departure time. Our tours depart on schedule and our buses cannot be held."
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547779",
+      "productname": "Auckland city to Auckland Airport - SUV",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Crowne Plaza Auckland By IHG",
+      "city": "Auckland",
+      "checkin": "2026-04-22",
+      "checkout": "2026-04-25",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Novotel Queenstown Lakeside",
+      "city": "Queensland",
+      "checkin": "2026-04-25",
+      "checkout": "2026-04-27",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Tekapo Luxury Apartments, Tekapo",
+      "city": "Lake Tekapo",
+      "checkin": "2026-04-27",
+      "checkout": "2026-04-28",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Rydges Latimer Christchurch Hotel",
+      "city": "Christchurch",
+      "checkin": "2026-04-28",
+      "checkout": "2026-04-30",
+      "source": "Self-Booked"
+    }
+  ]
+}

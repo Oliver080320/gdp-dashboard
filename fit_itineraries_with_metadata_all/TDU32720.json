@@ -1,0 +1,320 @@
+{
+  "days": "12",
+  "citys": [
+    {
+      "Auckland": "2"
+    },
+    {
+      "Franz Josef": "1"
+    },
+    {
+      "Queenstown": "6"
+    },
+    {
+      "Rotorua": "6"
+    }
+  ],
+  "states": [
+    {
+      "Bay of Plenty": "6"
+    },
+    {
+      "Otago": "6"
+    },
+    {
+      "Auckland": "2"
+    }
+  ],
+  "quote_no": "TDU32720",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548233",
+      "productname": "Auckland Airport to Auckland Hotel - 22 Seater coach",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100727845",
+      "productname": "Sky Tower Observation Deck Ticket",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100801956",
+      "productname": "Auckland Harbour Dinner Cruise",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102548239",
+      "productname": "10 Hour coach charter including sightseeing Auckland - 22 Seater",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101433452",
+      "productname": "Hobbiton Movie Set Tour - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100815941",
+      "productname": "Te Ra + Haka (Guided Tour & Cultural performance) Day Time",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102548272",
+      "productname": "10 Hour coach charter including sightseeing Rotorua - 22 Seater",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Wai o tapu and Transfer to Taupo"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100898542",
+      "productname": "Thermal Park & Lady Knox Geyser - Wai O Tapu - (Ticket)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102548272",
+      "productname": "10 Hour coach charter including sightseeing Rotorua - 22 Seater",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Taupo to New Plymouth"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102548272",
+      "productname": "10 Hour coach charter including sightseeing Rotorua - 22 Seater",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "New Plymouth to Wellington"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102548272",
+      "productname": "10 Hour coach charter including sightseeing Rotorua - 22 Seater",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Wellington City Tour (No admission ticket Incl.)"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548267",
+      "productname": "Rotorua Hotel to Rotorua Airport - 22 Seater",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Wellington Hotel to Wellington Airport"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548299",
+      "productname": "Queenstown Airport to Queenstown Hotel - 22 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100728916",
+      "productname": "Skyline Gondola & 3 Luge Rides",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102548305",
+      "productname": "10 Hour coach charter including sightseeing Queenstown - 22 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Queenstown Sightseeing's"
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "102544693",
+      "productname": "Shotover Jet Queenstown ",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "102548426",
+      "productname": "Kawarau Bungy Jump",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102548308",
+      "productname": "12 Hour coach charter queenstown including milford sound - 22 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Full Day Milford Sound Cruise trip"
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "102548123",
+      "productname": "Milford Sound Nature Cruise with Picnic lunch (no transfer)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102548306",
+      "productname": "12 Hour coach charter including sightseeing Queenstown- 22 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Queenstown to Franz Josef"
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102548047",
+      "productname": "Sprinter 14-seater 10 Hour South Island charter- Queenstown",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Franz Josef Sightseeing's"
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "101385293",
+      "productname": "HLF5- Neve Discoverer",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "101644285",
+      "productname": "Waiho Hot Tubs",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102548305",
+      "productname": "10 Hour coach charter including sightseeing Queenstown - 22 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "franz Josef to Queenstown Airport"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-11-14",
+      "checkout": "2025-11-15",
+      "category": "Hotel",
+      "productid": "100761500",
+      "productname": "VR Queen Street Hotel & Suites with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-11-15",
+      "checkout": "2025-11-16",
+      "category": "Hotel",
+      "productid": "101578408",
+      "productname": "Distinction Rotorua Hotel / Rydges Rotorua or similar with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-11-16",
+      "checkout": "2025-11-17",
+      "category": "Hotel",
+      "productid": "101843634",
+      "productname": "Millennium Hotel and Resort Manuels Taupo",
+      "city": "Taupo",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-11-17",
+      "checkout": "2025-11-18",
+      "category": "Hotel",
+      "productid": "101843634",
+      "productname": "Millennium Hotel and Resort Manuels Taupo",
+      "city": "Taupo",
+      "source": "TDU",
+      "comment": "Distinction New Plymouth Hotel or Similar"
+    },
+    {
+      "checkin": "2025-11-18",
+      "checkout": "2025-11-20",
+      "category": "Hotel",
+      "productid": "101627644",
+      "productname": "Naumi Hotel Wellington with breakfast",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-11-20",
+      "checkout": "2025-11-23",
+      "category": "Hotel",
+      "productid": "101469825",
+      "productname": "Heritage Queenstown /  Copthorne Queenstown Lakeview or similar with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-11-23",
+      "checkout": "2025-11-25",
+      "category": "Hotel",
+      "productid": "102548228",
+      "productname": "Scenic Hotel Franz Josef Glacier",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

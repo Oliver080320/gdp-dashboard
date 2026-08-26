@@ -1,0 +1,44 @@
+{
+  "days": "1",
+  "citys": [
+    {
+      "Melbourne": "1"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "1"
+    }
+  ],
+  "quote_no": "TDU35767",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "SIC",
+      "productid": "100100309",
+      "productname": "SIC - Transfer from Melbourne Airport to Melbourne CBD Hotel",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Flight Details - AI308 04MAY DEL MEL 0115 1755 \r\n\r\nPickup Time - 21:00 (09:00 PM)\r\nPickup Location - Melbourne Airport - International (Tullamarine)\r\nDrop off Location - The Victoria Hotel, 215 Little Collins St, Melbourne VIC 3000, Australia\r\n---------------------------------------\r\nMelbourne Airport Arrival Procedure\r\n1. Reminder Text:\r\n• VHA Airport Shuttle will text you a day before your arrival, reminding you to check in with us upon landing in Melbourne.\r\n2. Immediate Check-In:\r\n• Upon arrival at Melbourne Airport, please reply to our text message via WhatsApp or local texting using the mobile number we have on file.\r\n3. Estimated Pickup Times:\r\n• Your scheduled pickup times are estimates. We monitor flight arrivals in real time and often pick up earlier than scheduled based on actual arrival times.\r\n4. International Numbers:\r\n• If you have an international number, ensure you have roaming enabled or have WhatsApp downloaded. Use airport Wi-Fi to check messages and coordinate your pickup.\r\n5. Post-Luggage Collection:\r\n• Once you have collected your luggage, inform us immediately. We will then provide instructions on where to meet your driver, including photos and videos for easy identification.\r\n6. Child Restrictions:\r\n• We cannot transport children aged 0 to 7 years old in our shared shuttle service as we do not provide child restraints. If you have a child in this age range, please note we cannot complete the transfer.\r\n7. Contact Information:\r\n• WhatsApp: +61 481 952 003 (preferred method)\r\n• Local Texting: 0481 952 003 (texting purposes only)\r\n• Office Phone: 03 9975 7819 (for voice calls)\r\n8. 48-Hour Confirmation:\r\n• Please contact us 48 hours before your arrival in Melbourne via text message or WhatsApp, quoting your booking ID, reference number, or name. This ensures we have your correct mobile number on file.\r\n9. Mobile Number Importance:\r\n• A working mobile number is essential for us to pick you up. Without it, there may be delays or missed pickups.\r\n10. Melbourne Airport Navigation:\r\n• Melbourne Airport can be challenging due to changing rules and regulations. We do not have an airport desk, so it is vital to check in with us upon arrival via WhatsApp or text messages."
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102536556",
+      "productname": "Dinner at Indian Restaurant",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Packed Dinner to be given to guest. \n\nTime Slot - 08:00 PM\n\nAddress: 238 Flinders St, Melbourne VIC 3000, Australia\n\nDietary - Pure Veg\n\nPacked dinner delivery confirmed for 1 pax."
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "The Victoria Hotel Melbourne",
+      "city": "Melbourne",
+      "checkin": "2026-05-04",
+      "checkout": "2026-05-07",
+      "source": "Self-Booked"
+    }
+  ]
+}

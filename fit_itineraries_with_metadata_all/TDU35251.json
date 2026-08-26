@@ -1,0 +1,66 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Christchurch": "2"
+    },
+    {
+      "Kaikoura": "1"
+    },
+    {
+      "Queenstown": "1"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "2"
+    },
+    {
+      "Canterbury": "1"
+    },
+    {
+      "Otago": "1"
+    }
+  ],
+  "quote_no": "TDU35251",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102548386",
+      "productname": "Christchurch Airport to Christchurch city/Hotel - VAN 4 Seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47545443",
+      "productname": "Car Hire - Christchurch",
+      "city": "Christchurch",
+      "source": "Customised",
+      "comment": "Intermediate AWD (Group J) IFDR\r\n(J) Kia Sportage or similar \r\n\r\nPick-up Location  (City, State, Airport Code or US Zip Code)\r\nChristchurch Airport\r\nPickup Date & Time:\r\n15/03/2026  \r\n09:00\r\n \r\nReturn Date & Time:\r\n25/03/2026  \r\n17:00\r\n\r\nIncluded\r\nLocation Fee\r\nTotal Sales Tax\r\nMaximum Damage Waiver\r\nUnlimited Kilometers Included"
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "101359749",
+      "productname": "Coach & Cruise Tour- dep. Queenstown (includes picnic lunch)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100797379",
+      "productname": "Whale Watch Kaikoura - Ocean Cabin",
+      "city": "Kaikoura",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

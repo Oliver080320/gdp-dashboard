@@ -1,0 +1,114 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Cairns": "2"
+    },
+    {
+      "Gold Coast": "2"
+    },
+    {
+      "Melbourne": "2"
+    },
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "4"
+    },
+    {
+      "New South Wales": "3"
+    },
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU36315",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536826",
+      "productname": "VAN (up to 6 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Flights Details : MH 175  04JUL BOMKUL 1315 2115 (Mumbai to Kuala Lumpur) /// MH 123  04JUL KULSYD 2345 1000 05JUL (Kuala Lumpur to Sydney)\r\n\r\n\r\nSydney Airport to 3 St Pauls Ave, Castle Hill NSW 2154, Australia"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536827",
+      "productname": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "3 St Pauls Ave, Castle Hill NSW 2154, Australia to Shangri-La Sydney"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536827",
+      "productname": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Flight time : JQ 406 10JUL SYDOOL 1025 1140  10JUL  (Sydney to Gold Coast)"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102537017",
+      "productname": "Gold coast Airport to Surfers Paradise Hotel - 6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Flight time : JQ 406 10JUL SYDOOL 1025 1140  10JUL  (Sydney to Gold Coast)"
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102537018",
+      "productname": "Surfers Paradise Hotel to Gold coast Airport - 6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Flight time: JQ 892 13JUL OOLCNS 0630 0905  13JUL  (Gold Coast to Cairns)"
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102549507",
+      "productname": "Cairns Airport to Cairns Hotel - VAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Flight time: JQ 892 13JUL OOLCNS 0630 0905  13JUL  (Gold Coast to Cairns)"
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102549508",
+      "productname": "Cairns Hotel to Cairns Airport - VAN",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Flight time : JQ 033 16JUL CNSMEL 1100 1430 16JUL (Cairns to Melbourne)"
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102536781",
+      "productname": "Melbourne Airport to Melbourne City Hotel VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Flight time : JQ 033 16JUL CNSMEL 1100 1430 16JUL (Cairns to Melbourne)"
+    },
+    {
+      "day": "15",
+      "category": "Transfers",
+      "productid": "102536782",
+      "productname": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Flight details : MH 146  19JUL MELKUL 0745 1430 (Melbourne to Kuala Lumpur /// MH 194  19JUL KULBOM 1935 2215 (Kuala Lumpur to Mumbai)"
+    }
+  ],
+  "hotels": []
+}

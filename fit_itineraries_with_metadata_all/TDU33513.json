@@ -1,0 +1,140 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Auckland": "2"
+    },
+    {
+      "Christchurch": "1"
+    },
+    {
+      "Queenstown": "3"
+    },
+    {
+      "Rotorua": "1"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "3"
+    },
+    {
+      "Auckland": "2"
+    },
+    {
+      "Bay of Plenty": "1"
+    },
+    {
+      "Western Australia": "1"
+    }
+  ],
+  "quote_no": "TDU33513",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547776",
+      "productname": "Auckland Airport to Auckland city - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "102547908",
+      "productname": "Auckland To Rotorua via Waitomo (one way)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Pickup Time - 06:00 AM \r\nPickup Location - Mercure Hotel Auckland , 500 Queen Street \r\n\r\nYour Pickup Location is 06 mins (350m) walk from your Hotel !!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!\r\n-----------------------------------------------\r\nRETURN \r\nDrop off Time - 01:00 PM\r\nDrop off Location - Rydges Hotel Rotorua \r\n----------------------------------------------\r\nHighlights:\r\nFully guided journey through the picturesque Waikato farming region\r\nExplore the Waitomo Glowworm Caves, including a boat ride under thousands of twinkling glowworms\r\nEnjoy a scenic drive showcasing New Zealand’s stunning landscapes\r\nTravel in comfort with a small group tour for a more personalized experience\r\n\r\n\r\n\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102547682",
+      "productname": "ROT AIRPORT - ROTO CBD (Sedan 2 pax)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102548034",
+      "productname": "Queenstown Airport to Queenstown city - Sedan/SUV",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "101359749",
+      "productname": "Coach & Cruise Tour- dep. Queenstown (includes picnic lunch)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Pickup Time - 08:15 AM\r\nPick up Location - Bus Stop in front of Rydges Lakeland Resort, 38-54 Lake Esplanade\r\n\r\nYour Pickup Location is 12 mins (900m) walk from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!!\r\n\r\n02x  Picnic Lunch (Guest have to cordinate with driver for dietary)\r\n\r\nWHAT TO BRING\r\nWe recommend bringing a good raincoat, warm layered clothing, comfortable shoes, insect repellent, cash for the onboard Cafe/Bar and a camera with plenty of memory space. Youll want to remember every moment!\r\n------------------------------------------------\r\nTOUR TIME\r\nThe total round trip duration from Queenstown to Milford Sound is 12-13 hours, and 8 hours from Te Anau. Refreshment stops will be made in Te Anau on the way in and out of Milford.\r\nJacket"
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "100509165",
+      "productname": "GS83 Mount Cook Day Tour: Queenstown to Christchurch",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Pickup Time - 07:45 AM \r\nPickup Location - Athol St in the middle of the carpark (all-day parking is NOT available at this carpark)\r\n\r\nYour Pickup Location is 05 mins (1.8km) drive from your Hotel !!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!!\r\n---------------------------------------\r\nArrives \r\nChristchurch at 07:00 PM\r\nLocation - Outside Bus Interchange on Lichfield Street, near Colombo Street\r\n\r\nNo Transfers - Kindly make your own way to your Accomodation !!\r\n\r\nYour Accomodation is 10 mins (3.0km) drive from Drop off Location !!!\r\n-------------------------------------\r\nHighlights\r\nFull-day tour that operates daily​\r\nKawarau River Gorge​\r\nLake Dunstan\r\nMackenzie Basin\r\nAoraki / Mount Cook National Park\r\nLake Pukaki and Lake Tekapo\r\nChurch of the Good Shepherd - photo opportunity\r\nEntertaining driver/guide commentary\r\nFree Wi-Fi on board coaches & USB charging docks on board\r\n--------------------------------------\r\nIncludes\r\nFull tour commentary in English from your driver guide\r\nWi-Fi on board coach\r\n--------------------------------------\r\nExcludes\r\nGratuities\r\nFood"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548385",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - Sedan/SUV",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-12-23",
+      "checkout": "2025-12-24",
+      "category": "Hotel",
+      "productid": "100761500",
+      "productname": "VR Queen Street Hotel & Suites with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2025-12-24",
+      "checkout": "2025-12-26",
+      "category": "Hotel",
+      "productid": "100894470",
+      "productname": "Rydges Rotorua with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2025-12-26",
+      "checkout": "2025-12-28",
+      "category": "Hotel",
+      "productid": "100867482",
+      "productname": "Heritage Queenstown with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "deluxe room with breakfast"
+    },
+    {
+      "checkin": "2025-12-28",
+      "checkout": "2025-12-29",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    }
+  ]
+}

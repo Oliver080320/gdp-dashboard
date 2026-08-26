@@ -1,0 +1,111 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Brisbane": "3"
+    },
+    {
+      "Gold Coast": "3"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "6"
+    }
+  ],
+  "quote_no": "TDU36306",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47546173",
+      "productname": "Vehicle at Disposal for 10 hrs",
+      "city": "Brisbane",
+      "source": "Customised",
+      "comment": "Visit to South Bank Parklands,Brisbane Sign,Nepalese Peace Pagoda,Queensland Art Gallery, Gallery of Modern Art (GOMA)\r\n\r\n- NO ADMISSION TICKET INCLUDED"
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100852786",
+      "productname": "General Admission- The Wheel of Brisbane",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "47546174",
+      "productname": "Vehicle at Disposal for 10 hrs",
+      "city": "Brisbane",
+      "source": "Customised",
+      "comment": "Brisbane City Exploration\r\nVisit to Morning\r\nBrisbane City Hall\r\nClock Tower Tour\r\nQueen Street Mall\r\n\r\nAfternoon Visit to Queensland Museum (Entry to Queensland Museum Kurilpa is free.)\r\nStory Bridge, Howard Smith Wharves\r\n\r\n- NO ADMISSION TICKET INCLUDED"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102537032",
+      "productname": "Brisbane Airport to Surfers Paradise Hotel -  6 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": "Brisbane Hotel to Gold Coast Hotel "
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100004289",
+      "productname": "One Day Admission Ticket to SkyPoint Observation Deck",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "SIC",
+      "productid": "100101246",
+      "productname": "SIC - Return Transfer to Movie World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "100062480",
+      "productname": "Warner Bros. Movie World Admission Ticket",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102537025",
+      "productname": "Surfers Paradise Hotel to Currumbin wildlife Sanctuary  (RETURN) -  6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Private Transfer from Moviw world to Currumbin \r\nCurrumbin to Hotel Transfers"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "102549046",
+      "productname": "Currumbin Wildlife Sanctuary - ASTRA LUMINA",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102537033",
+      "productname": "Surfers Paradise Hotel to Brisbane Airport  - 6 SEATER VAN",
+      "city": "Gold coast",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

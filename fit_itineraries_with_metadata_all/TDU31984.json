@@ -1,0 +1,47 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Melbourne": "2"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "2"
+    }
+  ],
+  "quote_no": "TDU31984",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536795",
+      "productname": "Melbourne Airport to Melbourne City Hotel Minibus(Up to 11 pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Surcharges apply:\r\n\r\n* Transfers between 21:00 (9pm) to 07:00 (7am)\r\n* Transfers involving non-CBD areas\r\n* Baby/Booster seat (0-8yrs)"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536796",
+      "productname": "Melbourne City Hotel to Melbourne International Airport Minibus (Up to 11 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Surcharges apply:\r\n\r\n* Transfers between 21:00 (9pm) to 07:00 (7am)\r\n* Transfers involving non-CBD areas\r\n* Baby/Booster seat (0-8yrs)"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-03-02",
+      "checkout": "2026-03-05",
+      "category": "Hotel",
+      "productid": "101394776",
+      "productname": "Mercure Melbourne Southbank with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

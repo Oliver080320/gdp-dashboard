@@ -1,0 +1,36 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Sydney": "2"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "2"
+    }
+  ],
+  "quote_no": "TDU31436",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47539957",
+      "productname": "Sydney Airport to 4 bellenden close, Glenwood NSW 2768",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "47539959",
+      "productname": "4 bellenden close, Glenwood NSW 2768 to Sydney Airport ",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": null
+    }
+  ],
+  "hotels": []
+}

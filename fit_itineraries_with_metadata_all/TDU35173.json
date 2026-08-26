@@ -1,0 +1,154 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Rotorua": "3"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Bay of Plenty": "3"
+    }
+  ],
+  "quote_no": "TDU35173",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102549669",
+      "productname": "10 Hour coach charter including Auckland airport transfer - 22 Seater",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "\r\n\r\nAIRPORT TRANSFER\r\nAUCKLAND CITY SIGHTSEEING (TOUR (QUEEN STREET, KARANG-AHE ROAD, PONSONBY, HARBOUR BRIDGE, VIADUCT\r\nHARBOUR, SILO PARK WATERFRONT, UNIVERSITY OF AUCKLAND, AUCKLAND DOMAIN)\r\nBUFFET DINNER"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102549670",
+      "productname": "12 Hour coach charter Rotorua to Auckland via waitomo - 22 Seater",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "101433444",
+      "productname": "Waitomo GlowWorm Caves - Admission Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Booking Reference #: 4137471\r\nDate: 19th June 2026\r\nTour Time:  13:00 PM WGC \r\nPassengers:  10AD "
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102549671",
+      "productname": "12 Hour coach charter including sightseeing Rotorua - 22 Seater",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102547975",
+      "productname": "Agrodome Farm Show",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101551600",
+      "productname": "Skyline Rotorua - Gondola & Buffet Lunch",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Dress-Code - A smart casual standard of dress is politely requested when dining at Stratosfare Restaurant. Please click here for our full dress-code / further clarification on what is acceptable.\r\n\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "101328850",
+      "productname": "Te Pō combo (Guided experience + Indigenous Evening Experience Guided Tour + Haka Dance + Hangi Dinner)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "16:00 Guided Tour\r\n\r\n17:30 Dinner in Ptaka Kai Restaurant\r\n\r\n19:00 Cultural Performance\r\n\r\n19:45 Hot Chocolate at Geyser\r\n\r\n20:30 Ready for departure"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102549672",
+      "productname": "12 Hour coach charter Auckland to Rotorua via Hobbiton - 22 Seater",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "101377661",
+      "productname": "Hobbiton - Tour and Lunch Combo rates",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "101687363",
+      "productname": "Orbit 360° Dining - D1 set menu 3 course dinner (Monday - Thursday)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102549673",
+      "productname": "Auckland to Rotorua 10 Hour charter - 22 seater",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-06-18",
+      "checkout": "2026-06-19",
+      "category": "Hotel",
+      "productid": "102548464",
+      "productname": "Four Point By Sheraton Auckland with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Standard room with Breakfast"
+    },
+    {
+      "checkin": "2026-06-19",
+      "checkout": "2026-06-21",
+      "category": "Hotel",
+      "productid": "100813351",
+      "productname": "Distinction Rotorua Hotel & Conference Centre with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Standard room with breakfast"
+    },
+    {
+      "checkin": "2026-06-21",
+      "checkout": "2026-06-22",
+      "category": "Hotel",
+      "productid": "102548464",
+      "productname": "Four Point By Sheraton Auckland with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Standard room with breakfast"
+    }
+  ]
+}

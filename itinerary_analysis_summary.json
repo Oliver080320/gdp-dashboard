@@ -1,0 +1,3677 @@
+{
+  "dataset": {
+    "quotes": 6534,
+    "unique_quote_nos": 6534,
+    "raw_product_rows": 92116,
+    "deduplicated_product_rows": 91796,
+    "raw_hotel_rows": 16426,
+    "deduplicated_hotel_rows": 15002,
+    "quotes_with_product_duplicates": 146,
+    "quotes_with_hotel_duplicates": 237,
+    "median_itinerary_days": 9,
+    "average_itinerary_days": 8.82,
+    "median_unique_products": 14.0,
+    "average_unique_products": 14.05,
+    "median_unique_hotels": 2.0,
+    "average_unique_hotels": 2.3
+  },
+  "total_days_ranking": [
+    {
+      "rank": 1,
+      "total_days": 10,
+      "quotes": 858,
+      "share_pct": 13.13
+    },
+    {
+      "rank": 2,
+      "total_days": 9,
+      "quotes": 702,
+      "share_pct": 10.74
+    },
+    {
+      "rank": 3,
+      "total_days": 7,
+      "quotes": 644,
+      "share_pct": 9.86
+    },
+    {
+      "rank": 4,
+      "total_days": 11,
+      "quotes": 635,
+      "share_pct": 9.72
+    },
+    {
+      "rank": 5,
+      "total_days": 12,
+      "quotes": 548,
+      "share_pct": 8.39
+    },
+    {
+      "rank": 6,
+      "total_days": 8,
+      "quotes": 525,
+      "share_pct": 8.03
+    },
+    {
+      "rank": 7,
+      "total_days": 13,
+      "quotes": 499,
+      "share_pct": 7.64
+    },
+    {
+      "rank": 8,
+      "total_days": 6,
+      "quotes": 375,
+      "share_pct": 5.74
+    },
+    {
+      "rank": 9,
+      "total_days": 5,
+      "quotes": 341,
+      "share_pct": 5.22
+    },
+    {
+      "rank": 10,
+      "total_days": 4,
+      "quotes": 317,
+      "share_pct": 4.85
+    },
+    {
+      "rank": 11,
+      "total_days": 14,
+      "quotes": 255,
+      "share_pct": 3.9
+    },
+    {
+      "rank": 12,
+      "total_days": 1,
+      "quotes": 196,
+      "share_pct": 3
+    },
+    {
+      "rank": 13,
+      "total_days": 15,
+      "quotes": 150,
+      "share_pct": 2.3
+    },
+    {
+      "rank": 14,
+      "total_days": 3,
+      "quotes": 143,
+      "share_pct": 2.19
+    },
+    {
+      "rank": 15,
+      "total_days": 2,
+      "quotes": 139,
+      "share_pct": 2.13
+    },
+    {
+      "rank": 16,
+      "total_days": 0,
+      "quotes": 87,
+      "share_pct": 1.33
+    },
+    {
+      "rank": 17,
+      "total_days": 16,
+      "quotes": 59,
+      "share_pct": 0.9
+    },
+    {
+      "rank": 18,
+      "total_days": 17,
+      "quotes": 35,
+      "share_pct": 0.54
+    },
+    {
+      "rank": 19,
+      "total_days": 18,
+      "quotes": 13,
+      "share_pct": 0.2
+    },
+    {
+      "rank": 20,
+      "total_days": 19,
+      "quotes": 5,
+      "share_pct": 0.08
+    },
+    {
+      "rank": 21,
+      "total_days": 20,
+      "quotes": 3,
+      "share_pct": 0.05
+    },
+    {
+      "rank": 22,
+      "total_days": 21,
+      "quotes": 2,
+      "share_pct": 0.03
+    },
+    {
+      "rank": 23,
+      "total_days": 23,
+      "quotes": 2,
+      "share_pct": 0.03
+    },
+    {
+      "rank": 24,
+      "total_days": 22,
+      "quotes": 1,
+      "share_pct": 0.02
+    }
+  ],
+  "top_cities": [
+    {
+      "name": "Sydney",
+      "quotes": 4080,
+      "share_pct": 62.44
+    },
+    {
+      "name": "Melbourne",
+      "quotes": 3812,
+      "share_pct": 58.34
+    },
+    {
+      "name": "Gold Coast",
+      "quotes": 3006,
+      "share_pct": 46.01
+    },
+    {
+      "name": "Cairns",
+      "quotes": 2184,
+      "share_pct": 33.43
+    },
+    {
+      "name": "Queenstown",
+      "quotes": 1470,
+      "share_pct": 22.5
+    },
+    {
+      "name": "Auckland",
+      "quotes": 1297,
+      "share_pct": 19.85
+    },
+    {
+      "name": "Christchurch",
+      "quotes": 1257,
+      "share_pct": 19.24
+    },
+    {
+      "name": "Rotorua",
+      "quotes": 1205,
+      "share_pct": 18.44
+    },
+    {
+      "name": "Brisbane",
+      "quotes": 1037,
+      "share_pct": 15.87
+    },
+    {
+      "name": "Franz Josef",
+      "quotes": 706,
+      "share_pct": 10.81
+    },
+    {
+      "name": "Gold coast",
+      "quotes": 674,
+      "share_pct": 10.32
+    },
+    {
+      "name": "Lake Tekapo",
+      "quotes": 393,
+      "share_pct": 6.01
+    },
+    {
+      "name": "Greymouth",
+      "quotes": 383,
+      "share_pct": 5.86
+    },
+    {
+      "name": "Mount Cook",
+      "quotes": 200,
+      "share_pct": 3.06
+    },
+    {
+      "name": "Wanaka",
+      "quotes": 153,
+      "share_pct": 2.34
+    }
+  ],
+  "top_city_combinations": [
+    {
+      "name": "Cairns + Gold Coast + Melbourne + Sydney",
+      "quotes": 775,
+      "share_pct": 11.86
+    },
+    {
+      "name": "Gold Coast + Melbourne + Sydney",
+      "quotes": 570,
+      "share_pct": 8.72
+    },
+    {
+      "name": "Melbourne + Sydney",
+      "quotes": 501,
+      "share_pct": 7.67
+    },
+    {
+      "name": "Sydney",
+      "quotes": 336,
+      "share_pct": 5.14
+    },
+    {
+      "name": "Cairns + Melbourne + Sydney",
+      "quotes": 329,
+      "share_pct": 5.04
+    },
+    {
+      "name": "Melbourne",
+      "quotes": 243,
+      "share_pct": 3.72
+    },
+    {
+      "name": "Brisbane + Cairns + Gold Coast + Gold coast + Melbourne + Sydney",
+      "quotes": 220,
+      "share_pct": 3.37
+    },
+    {
+      "name": "Auckland + Christchurch + Queenstown + Rotorua",
+      "quotes": 202,
+      "share_pct": 3.09
+    },
+    {
+      "name": "Brisbane + Cairns + Gold Coast + Melbourne + Sydney",
+      "quotes": 154,
+      "share_pct": 2.36
+    },
+    {
+      "name": "Brisbane + Gold Coast + Gold coast + Melbourne + Sydney",
+      "quotes": 150,
+      "share_pct": 2.3
+    },
+    {
+      "name": "Auckland + Christchurch + Franz Josef + Greymouth + Queenstown + Rotorua",
+      "quotes": 148,
+      "share_pct": 2.27
+    },
+    {
+      "name": "Auckland + Christchurch + Franz Josef + Queenstown + Rotorua",
+      "quotes": 111,
+      "share_pct": 1.7
+    },
+    {
+      "name": "Brisbane + Gold Coast + Melbourne + Sydney",
+      "quotes": 111,
+      "share_pct": 1.7
+    },
+    {
+      "name": "Gold Coast",
+      "quotes": 104,
+      "share_pct": 1.59
+    },
+    {
+      "name": "Cairns + Gold Coast + Sydney",
+      "quotes": 74,
+      "share_pct": 1.13
+    }
+  ],
+  "top_states": [
+    {
+      "name": "New South Wales",
+      "quotes": 4080,
+      "share_pct": 62.44
+    },
+    {
+      "name": "Victoria",
+      "quotes": 3812,
+      "share_pct": 58.34
+    },
+    {
+      "name": "Queensland",
+      "quotes": 3652,
+      "share_pct": 55.89
+    },
+    {
+      "name": "Otago",
+      "quotes": 1474,
+      "share_pct": 22.56
+    },
+    {
+      "name": "Canterbury",
+      "quotes": 1335,
+      "share_pct": 20.43
+    },
+    {
+      "name": "Auckland",
+      "quotes": 1297,
+      "share_pct": 19.85
+    },
+    {
+      "name": "Bay of Plenty",
+      "quotes": 1205,
+      "share_pct": 18.44
+    },
+    {
+      "name": "West Coast",
+      "quotes": 723,
+      "share_pct": 11.07
+    },
+    {
+      "name": "Tasmania",
+      "quotes": 140,
+      "share_pct": 2.14
+    },
+    {
+      "name": "Western Australia",
+      "quotes": 119,
+      "share_pct": 1.82
+    },
+    {
+      "name": "South Australia",
+      "quotes": 116,
+      "share_pct": 1.78
+    },
+    {
+      "name": "Wellington",
+      "quotes": 110,
+      "share_pct": 1.68
+    },
+    {
+      "name": "Northland",
+      "quotes": 66,
+      "share_pct": 1.01
+    },
+    {
+      "name": "Waikato",
+      "quotes": 56,
+      "share_pct": 0.86
+    },
+    {
+      "name": "Northern Territory",
+      "quotes": 49,
+      "share_pct": 0.75
+    }
+  ],
+  "top_states_combinations": [
+    {
+      "name": "New South Wales + Queensland + Victoria",
+      "quotes": 2600,
+      "share_pct": 39.79
+    },
+    {
+      "name": "New South Wales + Victoria",
+      "quotes": 519,
+      "share_pct": 7.94
+    },
+    {
+      "name": "Auckland + Bay of Plenty + Canterbury + Otago + West Coast",
+      "quotes": 471,
+      "share_pct": 7.21
+    },
+    {
+      "name": "Auckland + Bay of Plenty + Canterbury + Otago",
+      "quotes": 391,
+      "share_pct": 5.98
+    },
+    {
+      "name": "New South Wales",
+      "quotes": 338,
+      "share_pct": 5.17
+    },
+    {
+      "name": "New South Wales + Queensland",
+      "quotes": 336,
+      "share_pct": 5.14
+    },
+    {
+      "name": "Queensland",
+      "quotes": 310,
+      "share_pct": 4.74
+    },
+    {
+      "name": "Victoria",
+      "quotes": 243,
+      "share_pct": 3.72
+    },
+    {
+      "name": "Queensland + Victoria",
+      "quotes": 166,
+      "share_pct": 2.54
+    },
+    {
+      "name": "Canterbury + Otago + West Coast",
+      "quotes": 108,
+      "share_pct": 1.65
+    },
+    {
+      "name": "Canterbury + Otago",
+      "quotes": 94,
+      "share_pct": 1.44
+    },
+    {
+      "name": "Auckland + Bay of Plenty + Otago",
+      "quotes": 68,
+      "share_pct": 1.04
+    },
+    {
+      "name": "New South Wales + Queensland + Tasmania + Victoria",
+      "quotes": 63,
+      "share_pct": 0.96
+    },
+    {
+      "name": "Auckland + Bay of Plenty",
+      "quotes": 40,
+      "share_pct": 0.61
+    },
+    {
+      "name": "Western Australia",
+      "quotes": 37,
+      "share_pct": 0.57
+    }
+  ],
+  "top_categories": [
+    {
+      "name": "Attraction",
+      "quotes": 5728,
+      "share_pct": 87.66
+    },
+    {
+      "name": "Tour",
+      "quotes": 5723,
+      "share_pct": 87.59
+    },
+    {
+      "name": "Transfers",
+      "quotes": 5384,
+      "share_pct": 82.4
+    },
+    {
+      "name": "SIC",
+      "quotes": 2729,
+      "share_pct": 41.77
+    },
+    {
+      "name": "Restaurant",
+      "quotes": 265,
+      "share_pct": 4.06
+    },
+    {
+      "name": "Guide",
+      "quotes": 27,
+      "share_pct": 0.41
+    },
+    {
+      "name": "Tours",
+      "quotes": 2,
+      "share_pct": 0.03
+    }
+  ],
+  "top_products": [
+    {
+      "name": "Cluster 2: 2 Attraction Pass",
+      "quotes": 1965,
+      "share_pct": 30.07
+    },
+    {
+      "name": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+      "quotes": 1692,
+      "share_pct": 25.9
+    },
+    {
+      "name": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+      "quotes": 1580,
+      "share_pct": 24.18
+    },
+    {
+      "name": "Blue Mountain Experience",
+      "quotes": 1468,
+      "share_pct": 22.47
+    },
+    {
+      "name": "Great Ocean Road Small Group Eco tour",
+      "quotes": 1462,
+      "share_pct": 22.38
+    },
+    {
+      "name": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "quotes": 1436,
+      "share_pct": 21.98
+    },
+    {
+      "name": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "quotes": 1190,
+      "share_pct": 18.21
+    },
+    {
+      "name": "Sydney Zoo Entry Tickets",
+      "quotes": 1133,
+      "share_pct": 17.34
+    },
+    {
+      "name": "Skyline Gondola & 3 Luge Rides",
+      "quotes": 1010,
+      "share_pct": 15.46
+    },
+    {
+      "name": "FULL DAY GREEN ISLAND REEF CRUISE - FDBC PAK 4 CRUISE - Admission ticket only",
+      "quotes": 988,
+      "share_pct": 15.12
+    },
+    {
+      "name": "Penguin Parade - General Viewing Entry Ticket",
+      "quotes": 968,
+      "share_pct": 14.81
+    },
+    {
+      "name": "Sky Tower Observation Deck Ticket",
+      "quotes": 954,
+      "share_pct": 14.6
+    },
+    {
+      "name": "Phillip Island Penguin Parade Small Group Eco tour",
+      "quotes": 922,
+      "share_pct": 14.11
+    },
+    {
+      "name": "SIC - Return Transfer to Movie World",
+      "quotes": 868,
+      "share_pct": 13.28
+    },
+    {
+      "name": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+      "quotes": 818,
+      "share_pct": 12.52
+    }
+  ],
+  "top_hotels": [
+    {
+      "name": "Furama Darling Harbour with Breakfast",
+      "quotes": 2137,
+      "share_pct": 32.71
+    },
+    {
+      "name": "Mercure Melbourne Southbank with Breakfast",
+      "quotes": 1976,
+      "share_pct": 30.24
+    },
+    {
+      "name": "Vibe Hotel Gold Coast with Breakfast",
+      "quotes": 1344,
+      "share_pct": 20.57
+    },
+    {
+      "name": "Pacific Hotel Cairns with Breakfast",
+      "quotes": 770,
+      "share_pct": 11.78
+    },
+    {
+      "name": "VR Queen Street Hotel & Suites with Breakfast",
+      "quotes": 665,
+      "share_pct": 10.18
+    },
+    {
+      "name": "Parkview on Hagley with Breakfast",
+      "quotes": 641,
+      "share_pct": 9.81
+    },
+    {
+      "name": "Heritage Queenstown /  Copthorne Queenstown Lakeview or similar with Breakfast",
+      "quotes": 500,
+      "share_pct": 7.65
+    },
+    {
+      "name": "Mercure Cairns with Breakfast",
+      "quotes": 467,
+      "share_pct": 7.15
+    },
+    {
+      "name": "Scenic Hotel Franz Josef Glacier",
+      "quotes": 396,
+      "share_pct": 6.06
+    },
+    {
+      "name": "Distinction Rotorua Hotel / Rydges Rotorua or similar with Breakfast",
+      "quotes": 385,
+      "share_pct": 5.89
+    },
+    {
+      "name": "Voco Gold Coast with Breakfast",
+      "quotes": 373,
+      "share_pct": 5.71
+    },
+    {
+      "name": "Ibis Styles Sydney Central with Breakfast",
+      "quotes": 319,
+      "share_pct": 4.88
+    },
+    {
+      "name": "Distinction Rotorua Hotel & Conference Centre with Breakfast",
+      "quotes": 242,
+      "share_pct": 3.7
+    },
+    {
+      "name": "Rendezvous Heritage Hotel Queenstown with Breakfast",
+      "quotes": 238,
+      "share_pct": 3.64
+    },
+    {
+      "name": "Peppers Bluewater Resort Lake Tekapo with Breakfast",
+      "quotes": 236,
+      "share_pct": 3.61
+    }
+  ],
+  "top_products_by_city": {
+    "Adelaide": [
+      {
+        "name": "HTCC - Full Day Kangaroo Island Experience Ex  Adelaide",
+        "quotes": 69,
+        "share_pct": 59.48
+      },
+      {
+        "name": "Executive sedan - Airport Transfers  ",
+        "quotes": 31,
+        "share_pct": 26.72
+      },
+      {
+        "name": "AS2 - Full Day Barossa Food & Wine Experience",
+        "quotes": 25,
+        "share_pct": 21.55
+      },
+      {
+        "name": "Van - Airport Transfers  ",
+        "quotes": 21,
+        "share_pct": 18.1
+      },
+      {
+        "name": "AS5 - Full Day McLaren Vale & The Cube Experience",
+        "quotes": 15,
+        "share_pct": 12.93
+      },
+      {
+        "name": "AS13 - Half Day Adelaide Hills and Hahndorf",
+        "quotes": 13,
+        "share_pct": 11.21
+      },
+      {
+        "name": "SUV - Airport Transfers  ",
+        "quotes": 13,
+        "share_pct": 11.21
+      },
+      {
+        "name": "12 seater bus  - Airport Transfers  ",
+        "quotes": 9,
+        "share_pct": 7.76
+      },
+      {
+        "name": "AS12 - Full Day Ultimate Adelaide & Hahndorf",
+        "quotes": 4,
+        "share_pct": 3.45
+      },
+      {
+        "name": "AS14 - Half Day Adelaide City Highlights",
+        "quotes": 4,
+        "share_pct": 3.45
+      },
+      {
+        "name": "Adelaide Airport (Domestic) to City  Executive Sedan - 03 PAX",
+        "quotes": 4,
+        "share_pct": 3.45
+      },
+      {
+        "name": "Adelaide Oval - Public Stadium Tour",
+        "quotes": 4,
+        "share_pct": 3.45
+      },
+      {
+        "name": "Airport Transfer - Adelaide Airport to City (Domestic) - 04 PAX",
+        "quotes": 3,
+        "share_pct": 2.59
+      },
+      {
+        "name": "Airport Transfer - City to Adelaide Airport (Domestic) - 04 PAX",
+        "quotes": 3,
+        "share_pct": 2.59
+      },
+      {
+        "name": "12 seater bus  6 hour charter ",
+        "quotes": 2,
+        "share_pct": 1.72
+      }
+    ],
+    "Adelaide ": [
+      {
+        "name": "Caoch for 15 Hrs (Kangaroo Island)",
+        "quotes": 1,
+        "share_pct": 50.0
+      },
+      {
+        "name": "Coach for 04 Hrs (Adelaide River Cruise)",
+        "quotes": 1,
+        "share_pct": 50.0
+      },
+      {
+        "name": "Coach for 10 Hrs (City Tour + Adelaide Zoo)",
+        "quotes": 1,
+        "share_pct": 50.0
+      },
+      {
+        "name": "Vehicle for 10 hours for Adelaide City tour VAN (Up to 6 Pax) ",
+        "quotes": 1,
+        "share_pct": 50.0
+      }
+    ],
+    "Airlie Beach": [
+      {
+        "name": "Airlie Beach Hotels to Whitsunday Coast Airport",
+        "quotes": 4,
+        "share_pct": 50.0
+      },
+      {
+        "name": "The Ultimate Whitehaven Beach & Hill Inlet Experience",
+        "quotes": 4,
+        "share_pct": 50.0
+      },
+      {
+        "name": "A Whitsunday Islands Sail, SUP & Snorkel Tour- NEW",
+        "quotes": 1,
+        "share_pct": 12.5
+      },
+      {
+        "name": "Airlie Beach Transfers - Return Shuttle Transfers from PPP to Airlie Beach (Not Valid for Shute Harb",
+        "quotes": 1,
+        "share_pct": 12.5
+      },
+      {
+        "name": "Great Barrier Reef (Full Day) Ex Airlie",
+        "quotes": 1,
+        "share_pct": 12.5
+      },
+      {
+        "name": "Hamilton Island Day trip Ex Airlie (SIC)",
+        "quotes": 1,
+        "share_pct": 12.5
+      },
+      {
+        "name": "Reef N Beyond - One Way Airport Shuttle - Airlie Beach Airport - (13 Pax)",
+        "quotes": 1,
+        "share_pct": 12.5
+      },
+      {
+        "name": "Whitsunday Coast Airport to Airlie Beach Hotels",
+        "quotes": 1,
+        "share_pct": 12.5
+      }
+    ],
+    "Akaroa": [
+      {
+        "name": "Swimming with Dolphins",
+        "quotes": 2,
+        "share_pct": 100.0
+      }
+    ],
+    "Alice Springs": [
+      {
+        "name": "Car Hire",
+        "quotes": 1,
+        "share_pct": 100.0
+      }
+    ],
+    "Auckland": [
+      {
+        "name": "Sky Tower Observation Deck Ticket",
+        "quotes": 954,
+        "share_pct": 73.55
+      },
+      {
+        "name": "Auckland Airport to Auckland city - Sedan",
+        "quotes": 371,
+        "share_pct": 28.6
+      },
+      {
+        "name": "GS11HW: Hobbiton & Waitomo Experience (Auckland to Rotorua)",
+        "quotes": 331,
+        "share_pct": 25.52
+      },
+      {
+        "name": "24RED Explorer Bus 24-hour Hop On/Hop Off Pass ",
+        "quotes": 250,
+        "share_pct": 19.28
+      },
+      {
+        "name": "Car Hire - Auckland",
+        "quotes": 202,
+        "share_pct": 15.57
+      },
+      {
+        "name": "Auckland Airport to Auckland city - VAN",
+        "quotes": 199,
+        "share_pct": 15.34
+      },
+      {
+        "name": "Auckland Airport to Auckland CBD Hotel Minibus (11-Seater)",
+        "quotes": 149,
+        "share_pct": 11.49
+      },
+      {
+        "name": "Auckland city to Auckland Airport -Sedan",
+        "quotes": 87,
+        "share_pct": 6.71
+      },
+      {
+        "name": "24H Explorer Bus 24 Hour Hop On/Hop Off Pass",
+        "quotes": 83,
+        "share_pct": 6.4
+      },
+      {
+        "name": "Auckland 8 hour charter - (Van max 10 seater)",
+        "quotes": 76,
+        "share_pct": 5.86
+      },
+      {
+        "name": "Auckland To Rotorua via Waitomo (one way)",
+        "quotes": 75,
+        "share_pct": 5.78
+      },
+      {
+        "name": "Auckland Airport to Auckland city - SUV",
+        "quotes": 71,
+        "share_pct": 5.47
+      },
+      {
+        "name": "Car Hire - Auckland ",
+        "quotes": 71,
+        "share_pct": 5.47
+      },
+      {
+        "name": "Auckland 12 hour charter - (Van max 10 seater)",
+        "quotes": 69,
+        "share_pct": 5.32
+      },
+      {
+        "name": "Auckland city to Auckland Airport - VAN",
+        "quotes": 62,
+        "share_pct": 4.78
+      }
+    ],
+    "Auckland ": [
+      {
+        "name": "Coach for 06 Hrs",
+        "quotes": 1,
+        "share_pct": 100.0
+      }
+    ],
+    "Bali": [
+      {
+        "name": "Bali Package",
+        "quotes": 1,
+        "share_pct": 100.0
+      }
+    ],
+    "Bay of Islands": [
+      {
+        "name": "DECDTB - Ultimate Cruise Combo",
+        "quotes": 1,
+        "share_pct": 33.33
+      },
+      {
+        "name": "OAC-Ocean Adventure",
+        "quotes": 1,
+        "share_pct": 33.33
+      }
+    ],
+    "Blenheim": [
+      {
+        "name": "Blenheim to Kaikoura - SIC",
+        "quotes": 1,
+        "share_pct": 100.0
+      }
+    ],
+    "Brisbane": [
+      {
+        "name": "Brisbane Airport to Surfers Paradise Hotel -  6 SEATER VAN",
+        "quotes": 500,
+        "share_pct": 48.22
+      },
+      {
+        "name": "Brisbane Airport to Surfers Paradise Hotel - SEDAN ",
+        "quotes": 296,
+        "share_pct": 28.54
+      },
+      {
+        "name": "Mirimar Cruise - Koala Cruise - Return River cruise to Lone Pine Sanctuary - ENTRY INCLUDED",
+        "quotes": 44,
+        "share_pct": 4.24
+      },
+      {
+        "name": "Tangalooma Day Tour with Lunch Ex Brisbane",
+        "quotes": 32,
+        "share_pct": 3.09
+      },
+      {
+        "name": "Brisbane Airport to Brisbane Hotel  - 6 SEATER VAN",
+        "quotes": 28,
+        "share_pct": 2.7
+      },
+      {
+        "name": "Brisbane Hotel to Brisbane Airport - 6 SEATER VAN",
+        "quotes": 28,
+        "share_pct": 2.7
+      },
+      {
+        "name": "Brisbane Airport to Surfers Paradise (8 HRS INC) -   6 SEATER VAN",
+        "quotes": 27,
+        "share_pct": 2.6
+      },
+      {
+        "name": "Croc Tours - SIC Transfer & Entry Package Ex Brisbane",
+        "quotes": 21,
+        "share_pct": 2.03
+      },
+      {
+        "name": "Brisbane Hotel to Brisbane Airport - SEDAN ",
+        "quotes": 20,
+        "share_pct": 1.93
+      },
+      {
+        "name": "Lone Pine Koala Sanctuary - General Admission",
+        "quotes": 19,
+        "share_pct": 1.83
+      },
+      {
+        "name": "Brisbane Airport to Brisbane Hotel - SEDAN",
+        "quotes": 18,
+        "share_pct": 1.74
+      },
+      {
+        "name": "SIC - 1Way Transfers from Brisbane Airport to Gold Coast Hotel",
+        "quotes": 17,
+        "share_pct": 1.64
+      },
+      {
+        "name": "Brisbane Airport to Surfers Paradise (4 HRS INC)- 10 SEATER VAN",
+        "quotes": 16,
+        "share_pct": 1.54
+      },
+      {
+        "name": "Brisbane Hotel to Mirimar Cruise Terminal return -  6 seater van",
+        "quotes": 15,
+        "share_pct": 1.45
+      },
+      {
+        "name": "Brisbane Airport to Surfers Paradise (4 HRS INC) -  6 SEATER VAN",
+        "quotes": 13,
+        "share_pct": 1.25
+      }
+    ],
+    "Brisbane/Gold Coast": [
+      {
+        "name": "Transfer from Hotel to Holt Street Wharf (24-28 Pax)",
+        "quotes": 1,
+        "share_pct": 50.0
+      }
+    ],
+    "Bundaberg": [
+      {
+        "name": "LADY MUSGRAVE ISLAND FULL DAY TOUR DEPARTING BUNDABERG",
+        "quotes": 1,
+        "share_pct": 100.0
+      }
+    ],
+    "Byron Bay": [
+      {
+        "name": "Byron Bay Adventure Tours -Waves To Waterfalls Adventure",
+        "quotes": 1,
+        "share_pct": 33.33
+      },
+      {
+        "name": "Byron Bay Airport to Surfer paradise Hotel (Upto 11 PAX)",
+        "quotes": 1,
+        "share_pct": 33.33
+      },
+      {
+        "name": "Skydive - Byron Bay 15,000 ft",
+        "quotes": 1,
+        "share_pct": 33.33
+      }
+    ],
+    "Cairns": [
+      {
+        "name": "FULL DAY GREEN ISLAND REEF CRUISE - FDBC PAK 4 CRUISE - Admission ticket only",
+        "quotes": 988,
+        "share_pct": 45.24
+      },
+      {
+        "name": "FDBC PAK 4 with Transfers from Cairns - FULL DAY GREEN ISLAND REEF CRUISE (SIC)",
+        "quotes": 572,
+        "share_pct": 26.19
+      },
+      {
+        "name": "Exemplar (4-7 pax) Cairns Airport / City to Cairns Airport / City",
+        "quotes": 338,
+        "share_pct": 15.48
+      },
+      {
+        "name": "STAR Ex. Cairns Only",
+        "quotes": 301,
+        "share_pct": 13.78
+      },
+      {
+        "name": "Exemplar (1-3 pax) Cairns Airport / City to Cairns Airport / City",
+        "quotes": 270,
+        "share_pct": 12.36
+      },
+      {
+        "name": "Exemplar SIC Cairns Airport to Cairns City",
+        "quotes": 229,
+        "share_pct": 10.49
+      },
+      {
+        "name": "Exemplar SIC Cairns City to Cairns Airport",
+        "quotes": 228,
+        "share_pct": 10.44
+      },
+      {
+        "name": "One Way Skyrail Experience & One Way Kuranda Scenic Railway (no transfers) SKYQR",
+        "quotes": 202,
+        "share_pct": 9.25
+      },
+      {
+        "name": "Exemplar (8-13 pax) Cairns Airport / City to Cairns Airport / City",
+        "quotes": 198,
+        "share_pct": 9.07
+      },
+      {
+        "name": "STAR or 414 - Skyrail & Train ex. Cairns Only (SIC)",
+        "quotes": 193,
+        "share_pct": 8.84
+      },
+      {
+        "name": "One Way  Skyrail  Experience,  One Way  Kuranda  Scenic  Railway & Entry to Rainforestation (no transfers} SKYQRRFS",
+        "quotes": 181,
+        "share_pct": 8.29
+      },
+      {
+        "name": "Private Transfer from Cairns Hotel to Airport - VAN ( 4 - 7 PAX)",
+        "quotes": 174,
+        "share_pct": 7.97
+      },
+      {
+        "name": "Classic Kuranda Ex Cairns CKB",
+        "quotes": 171,
+        "share_pct": 7.83
+      },
+      {
+        "name": "Private Transfer from Cairns Airport to Hotel - VAN ( 4 - 7 PAX)",
+        "quotes": 167,
+        "share_pct": 7.65
+      },
+      {
+        "name": "Private Transfer from Cairns Hotel to Airport - Minibus (8 - 13 Pax)",
+        "quotes": 156,
+        "share_pct": 7.14
+      }
+    ],
+    "Cairns ": [
+      {
+        "name": "Cairns Airport to  Port Douglas Peninsula Boutique Hotel",
+        "quotes": 1,
+        "share_pct": 50.0
+      },
+      {
+        "name": "Hartley&aposs Crocodile Adventures HALF DAY (PD) AM PHCPM AM",
+        "quotes": 1,
+        "share_pct": 50.0
+      }
+    ],
+    "Canberra": [
+      {
+        "name": "Transfer from Canberra to Sydney VAN (Up to 06 Pax)",
+        "quotes": 6,
+        "share_pct": 13.33
+      },
+      {
+        "name": "Vehicle for 8 hours Canberra City Tour VAN (Up to 6 Pax)",
+        "quotes": 4,
+        "share_pct": 8.89
+      },
+      {
+        "name": "Vehicle for Canberra Hotel to Canberra Airport",
+        "quotes": 3,
+        "share_pct": 6.67
+      },
+      {
+        "name": "Canberra City Hotel to Canberra Airport Sedan (Up to 2 Pax)",
+        "quotes": 2,
+        "share_pct": 4.44
+      },
+      {
+        "name": "Dinner at Dosa Hut Canberra",
+        "quotes": 2,
+        "share_pct": 4.44
+      },
+      {
+        "name": "Highlights of Canberra Tour",
+        "quotes": 2,
+        "share_pct": 4.44
+      },
+      {
+        "name": "Private transfer from Canberra Airport to Jamala Wildlife Lodge",
+        "quotes": 2,
+        "share_pct": 4.44
+      },
+      {
+        "name": "Private transfer from Canberra hotel to airport",
+        "quotes": 2,
+        "share_pct": 4.44
+      },
+      {
+        "name": "12 hrs sedan for day trip to Thredbo with entry fees for car",
+        "quotes": 1,
+        "share_pct": 2.22
+      },
+      {
+        "name": "6 HRS - SUV FOR AIRPORT TRANSFERS AND CITY TOUR",
+        "quotes": 1,
+        "share_pct": 2.22
+      },
+      {
+        "name": "8 hrs city tour Canberra",
+        "quotes": 1,
+        "share_pct": 2.22
+      },
+      {
+        "name": "Airport to Hotel (VAN) ",
+        "quotes": 1,
+        "share_pct": 2.22
+      },
+      {
+        "name": "Airport to hotel transfers - Sedan car ",
+        "quotes": 1,
+        "share_pct": 2.22
+      },
+      {
+        "name": "Asian/Western/Chinese 2 course Lunch",
+        "quotes": 1,
+        "share_pct": 2.22
+      },
+      {
+        "name": "Asian/Western/Chinese 2 course dinner",
+        "quotes": 1,
+        "share_pct": 2.22
+      }
+    ],
+    "Christchurch": [
+      {
+        "name": "International Antarctic Centre - General admission",
+        "quotes": 480,
+        "share_pct": 38.19
+      },
+      {
+        "name": "Christchurch city/Hotel to Christchurch Airport  - Sedan/SUV",
+        "quotes": 384,
+        "share_pct": 30.55
+      },
+      {
+        "name": "Christchurch Airport to Christchurch city/Hotel - Sedan/SUV",
+        "quotes": 235,
+        "share_pct": 18.7
+      },
+      {
+        "name": "Kiwirailways - TranzAlpine Train : Scenic Train Christchurch - Greymouth",
+        "quotes": 228,
+        "share_pct": 18.14
+      },
+      {
+        "name": "Christchurch city/Hotel to Christchurch Airport  - VAN 4 Seater",
+        "quotes": 210,
+        "share_pct": 16.71
+      },
+      {
+        "name": "Christchurch Tram All-Day Pass",
+        "quotes": 157,
+        "share_pct": 12.49
+      },
+      {
+        "name": "City Sightseeing - Morning tour inc International Antarctic  Centre with Hagglund (SIC)",
+        "quotes": 146,
+        "share_pct": 11.61
+      },
+      {
+        "name": "Christchurch Airport to Christchurch city/Hotel - VAN 4 Seater",
+        "quotes": 144,
+        "share_pct": 11.46
+      },
+      {
+        "name": "Car Hire - Christchurch",
+        "quotes": 119,
+        "share_pct": 9.47
+      },
+      {
+        "name": "Christchurch city/Hotel to Christchurch Airport - Sprinter 8-seater",
+        "quotes": 102,
+        "share_pct": 8.11
+      },
+      {
+        "name": "VAN 8-seater 10 Hour South Island charter - Christchurch",
+        "quotes": 87,
+        "share_pct": 6.92
+      },
+      {
+        "name": "Christchurch city/Hotel to Christchurch Airport - Sprinter 14-seater",
+        "quotes": 84,
+        "share_pct": 6.68
+      },
+      {
+        "name": "Sprinter 14 seater 10 Hour South Island charter-  - Christchurch",
+        "quotes": 74,
+        "share_pct": 5.89
+      },
+      {
+        "name": "Christchurch Airport to Christchurch city/Hotel - Sprinter 8 seater",
+        "quotes": 64,
+        "share_pct": 5.09
+      },
+      {
+        "name": "VAN 4 seater 10 Hour South Island charter - Christchurch",
+        "quotes": 45,
+        "share_pct": 3.58
+      }
+    ],
+    "Coffs Harbour": [
+      {
+        "name": "Waves to Wilderness -Rainforest & Waterfall Experience",
+        "quotes": 1,
+        "share_pct": 100.0
+      }
+    ],
+    "Coromandel": [
+      {
+        "name": "Glass Bottom Boat Cathedral Cove Cruise",
+        "quotes": 8,
+        "share_pct": 47.06
+      },
+      {
+        "name": "Driving Creek  Coromandel - Railway Tour",
+        "quotes": 1,
+        "share_pct": 5.88
+      }
+    ],
+    "Darwin": [
+      {
+        "name": "Airport - CBD Hotel (upto 03pax)",
+        "quotes": 1,
+        "share_pct": 25.0
+      },
+      {
+        "name": "Airport to Hotel - Sedan",
+        "quotes": 1,
+        "share_pct": 25.0
+      },
+      {
+        "name": "Autopia Tours - Jumping Crocodile Cruise from Darwin | Half Day Tours",
+        "quotes": 1,
+        "share_pct": 25.0
+      },
+      {
+        "name": "Autopia Tours - Litchfield National Park + Croc Cruise from Darwin | Full Day Tours",
+        "quotes": 1,
+        "share_pct": 25.0
+      },
+      {
+        "name": "Autopia Tours - Litchfield National Park from Darwin | Full Day Tours",
+        "quotes": 1,
+        "share_pct": 25.0
+      },
+      {
+        "name": "CBD Hotel - Airport (upto 3pax)",
+        "quotes": 1,
+        "share_pct": 25.0
+      },
+      {
+        "name": "D4 Kakadu National Park Explorer",
+        "quotes": 1,
+        "share_pct": 25.0
+      },
+      {
+        "name": "D5 Litchfield National Park Waterfalls",
+        "quotes": 1,
+        "share_pct": 25.0
+      },
+      {
+        "name": "Darwin City to Domestic or International Airport - 03 PAX",
+        "quotes": 1,
+        "share_pct": 25.0
+      },
+      {
+        "name": "Darwin International Airport to City or Wharf - 03 PAX",
+        "quotes": 1,
+        "share_pct": 25.0
+      },
+      {
+        "name": "Hotel to Airport - Sedan",
+        "quotes": 1,
+        "share_pct": 25.0
+      },
+      {
+        "name": "Kakadu Wildlife + Crocodile Cruise KDC-B",
+        "quotes": 1,
+        "share_pct": 25.0
+      },
+      {
+        "name": "Return Transfer Hotel - Barramundi Fishing Experience",
+        "quotes": 1,
+        "share_pct": 25.0
+      },
+      {
+        "name": "Return Transfer Hotel - Dinah Beach Boat Ramp",
+        "quotes": 1,
+        "share_pct": 25.0
+      },
+      {
+        "name": "Shared Full Day Reef & Sport Fishing Charter",
+        "quotes": 1,
+        "share_pct": 25.0
+      }
+    ],
+    "Dunedin": [
+      {
+        "name": "DUNEDIN CITY to AIRPORT Private Transfer",
+        "quotes": 3,
+        "share_pct": 20.0
+      },
+      {
+        "name": "BLUE PENGUINS PUKEKURA EXPERIENCE TOUR (1.5 Hours)",
+        "quotes": 2,
+        "share_pct": 13.33
+      },
+      {
+        "name": "Albatross Classic",
+        "quotes": 1,
+        "share_pct": 6.67
+      },
+      {
+        "name": "Discover Kororā, the Little Blue Penguin, the world's smallest penguin",
+        "quotes": 1,
+        "share_pct": 6.67
+      },
+      {
+        "name": "ICONIC WILDLIFE TOUR with Yellow Eyed Penguins",
+        "quotes": 1,
+        "share_pct": 6.67
+      },
+      {
+        "name": "Larnach Castle and Garden Access (self-guided)",
+        "quotes": 1,
+        "share_pct": 6.67
+      },
+      {
+        "name": "Triple Crown Combo",
+        "quotes": 1,
+        "share_pct": 6.67
+      }
+    ],
+    "Fox Glacier": [
+      {
+        "name": "Fox Glacier Névé Discoverer (20 Mins)",
+        "quotes": 6,
+        "share_pct": 54.55
+      },
+      {
+        "name": "GSFGLZQN Fox Glacier to Queenstown",
+        "quotes": 2,
+        "share_pct": 18.18
+      },
+      {
+        "name": "GSFGLGRM Fox Glacier to Greymouth",
+        "quotes": 1,
+        "share_pct": 9.09
+      }
+    ],
+    "Fox Glacier ": [
+      {
+        "name": "Fox Glacier Névé Discoverer (20 Mins)",
+        "quotes": 1,
+        "share_pct": 100.0
+      }
+    ],
+    "Franz Josef": [
+      {
+        "name": "HLF5- Neve Discoverer",
+        "quotes": 321,
+        "share_pct": 45.47
+      },
+      {
+        "name": "GSWHOZQN Franz Josef to Queenstown | SIC | O/W",
+        "quotes": 163,
+        "share_pct": 23.09
+      },
+      {
+        "name": "GSWHOGRM Franz Josef to Greymouth",
+        "quotes": 103,
+        "share_pct": 14.59
+      },
+      {
+        "name": "South Island Coach - Disposal",
+        "quotes": 75,
+        "share_pct": 10.62
+      },
+      {
+        "name": "Franz Josef to Christchurch",
+        "quotes": 49,
+        "share_pct": 6.94
+      },
+      {
+        "name": "Franz Josef Heli Hike",
+        "quotes": 22,
+        "share_pct": 3.12
+      },
+      {
+        "name": "Private Transfer- Franz Josef to Christchurch - One Way VV( Max 10 Pax )",
+        "quotes": 19,
+        "share_pct": 2.69
+      },
+      {
+        "name": "HLF4 -Twin Glacier",
+        "quotes": 15,
+        "share_pct": 2.12
+      },
+      {
+        "name": "Waiho Hot Tubs",
+        "quotes": 11,
+        "share_pct": 1.56
+      },
+      {
+        "name": "10 HRS Private vehicle Franz Josef - Greymouth ( Max 6 Pax)",
+        "quotes": 10,
+        "share_pct": 1.42
+      },
+      {
+        "name": "PVT Transfer - Franz Josef- Queenstown - O/W - Max 2 Pax",
+        "quotes": 9,
+        "share_pct": 1.27
+      },
+      {
+        "name": "GSWHOWKA Franz Josef to Wanaka",
+        "quotes": 6,
+        "share_pct": 0.85
+      },
+      {
+        "name": "Single Quad Bike - OFF-ROAD ADVENTURE TOUR",
+        "quotes": 6,
+        "share_pct": 0.85
+      },
+      {
+        "name": "Cruise & Nature Walk",
+        "quotes": 4,
+        "share_pct": 0.57
+      },
+      {
+        "name": "HLF3 - Mountain Scenic Spectacular",
+        "quotes": 4,
+        "share_pct": 0.57
+      }
+    ],
+    "Franz Josef ": [
+      {
+        "name": "Franz Josef to Christchurch Tour via Hokitika (One-Way)",
+        "quotes": 1,
+        "share_pct": 50.0
+      },
+      {
+        "name": "Franz Josef to Queenstown Tour via Wanaka (One-Way)",
+        "quotes": 1,
+        "share_pct": 50.0
+      }
+    ],
+    "Geraldton": [
+      {
+        "name": "Private Transfers from Geraldton airport to Kalbarri hotel - SUV",
+        "quotes": 1,
+        "share_pct": 100.0
+      }
+    ],
+    "Gold Coast": [
+      {
+        "name": "Best Of Both Worlds (Movie World + Sea World Tickets)",
+        "quotes": 1692,
+        "share_pct": 56.29
+      },
+      {
+        "name": "SIC - Return Transfer to Movie World",
+        "quotes": 868,
+        "share_pct": 28.88
+      },
+      {
+        "name": "SIC - Return Transfer to Sea World",
+        "quotes": 781,
+        "share_pct": 25.98
+      },
+      {
+        "name": "Warner Bros. Movie World Admission Ticket",
+        "quotes": 505,
+        "share_pct": 16.8
+      },
+      {
+        "name": "ROO Pass - Return Brisbane Airport Transfers with 2 Theme Park",
+        "quotes": 410,
+        "share_pct": 13.64
+      },
+      {
+        "name": "Dreamworld Admission | Dreamworld 1 Day Ticket",
+        "quotes": 349,
+        "share_pct": 11.61
+      },
+      {
+        "name": "Surfers Paradise Hotel to Brisbane Airport - SEDAN ",
+        "quotes": 323,
+        "share_pct": 10.75
+      },
+      {
+        "name": "Sea World Admission (Ticket)",
+        "quotes": 296,
+        "share_pct": 9.85
+      },
+      {
+        "name": "Surfers Paradise Hotel to Movie world (RETURN) -  6 SEATER VAN",
+        "quotes": 262,
+        "share_pct": 8.72
+      },
+      {
+        "name": "Southern Cross Tours (SIC) - Evening Rainforest & Glow Worm Experience -3.5 Hours",
+        "quotes": 245,
+        "share_pct": 8.15
+      },
+      {
+        "name": "Surfers Paradise Hotel to Seaworld (RETURN) -  6 SEATER VAN",
+        "quotes": 227,
+        "share_pct": 7.55
+      },
+      {
+        "name": "Surfers Paradise Hotel to Brisbane Airport  -10 SEATER VAN",
+        "quotes": 204,
+        "share_pct": 6.79
+      },
+      {
+        "name": "Arro Jet Experience (45 Minutes)",
+        "quotes": 193,
+        "share_pct": 6.42
+      },
+      {
+        "name": "Brisbane Airport  to Surfers Paradise Hotel - 10 SEATER VAN",
+        "quotes": 182,
+        "share_pct": 6.05
+      },
+      {
+        "name": "Private Transfer from Brisbane Airport to Gold Coast Hotel | Upto 06 PAX |",
+        "quotes": 179,
+        "share_pct": 5.95
+      }
+    ],
+    "Gold Coast ": [
+      {
+        "name": "Car Hire - Brisbane ",
+        "quotes": 1,
+        "share_pct": 100.0
+      }
+    ],
+    "Gold coast": [
+      {
+        "name": "Surfers Paradise Hotel to Brisbane Airport  - 6 SEATER VAN",
+        "quotes": 563,
+        "share_pct": 83.53
+      },
+      {
+        "name": "Gold Coast Classic Ballooning & Vineyard Breakfast",
+        "quotes": 60,
+        "share_pct": 8.9
+      },
+      {
+        "name": "Gold Coast Classic Ballooning & Vineyard Breakfast Plus FREE Arro Jet",
+        "quotes": 54,
+        "share_pct": 8.01
+      },
+      {
+        "name": "Aquaduck1 hour + Jet Boating 40 mins Combo",
+        "quotes": 2,
+        "share_pct": 0.3
+      },
+      {
+        "name": "Surf Lesson at Surfers Paradise",
+        "quotes": 2,
+        "share_pct": 0.3
+      },
+      {
+        "name": "Hopo - Day Pass",
+        "quotes": 1,
+        "share_pct": 0.15
+      },
+      {
+        "name": "Private Transfer from Movie World to Sea World - One Way (10 Seater Van)",
+        "quotes": 1,
+        "share_pct": 0.15
+      },
+      {
+        "name": "Sea World Cruises -\r\nBuffet Dinner",
+        "quotes": 1,
+        "share_pct": 0.15
+      }
+    ],
+    "Greymouth": [
+      {
+        "name": "Kiwirailways - TranzAlpine Train Ticket : Scenic Train Greymouth - Christchurch",
+        "quotes": 189,
+        "share_pct": 49.35
+      },
+      {
+        "name": "GSGRMWHO Greymouth to Franz Josef",
+        "quotes": 162,
+        "share_pct": 42.3
+      },
+      {
+        "name": "Car Hire - Greymouth",
+        "quotes": 15,
+        "share_pct": 3.92
+      },
+      {
+        "name": "Greymouth to Franz josef",
+        "quotes": 3,
+        "share_pct": 0.78
+      },
+      {
+        "name": "Car Hire - Greymouth ",
+        "quotes": 2,
+        "share_pct": 0.52
+      },
+      {
+        "name": "Kiwirailways - TranzAlpine Train : Scenic Train Greymouth - Christchurch (Scenic Plus  Upgrade)",
+        "quotes": 2,
+        "share_pct": 0.52
+      },
+      {
+        "name": "(Greymouth) Lunch Non-Veg",
+        "quotes": 1,
+        "share_pct": 0.26
+      },
+      {
+        "name": "Car Hire - South",
+        "quotes": 1,
+        "share_pct": 0.26
+      },
+      {
+        "name": "Coach for Greymouth to Franz Josef",
+        "quotes": 1,
+        "share_pct": 0.26
+      },
+      {
+        "name": "GLGRMWHO Greymouth-Franz Josef",
+        "quotes": 1,
+        "share_pct": 0.26
+      },
+      {
+        "name": "GSGRMFGL Greymouth to Fox Glacier",
+        "quotes": 1,
+        "share_pct": 0.26
+      },
+      {
+        "name": "General Admission- Shantytown Heritage Park- hantytown Heritage Park Greymouth",
+        "quotes": 1,
+        "share_pct": 0.26
+      },
+      {
+        "name": "Greymouth Station to Franz Josef Hotel",
+        "quotes": 1,
+        "share_pct": 0.26
+      },
+      {
+        "name": "Greymouth station to Queenstown Hotel (10 Hours SUV))",
+        "quotes": 1,
+        "share_pct": 0.26
+      },
+      {
+        "name": "Greymouth to Queenstown - VAN (10 hours) ",
+        "quotes": 1,
+        "share_pct": 0.26
+      }
+    ],
+    "Hamilton": [
+      {
+        "name": "Asian/Western/Chinese Lunch",
+        "quotes": 1,
+        "share_pct": 50.0
+      },
+      {
+        "name": "Asian/Western/Chinese dinner",
+        "quotes": 1,
+        "share_pct": 50.0
+      },
+      {
+        "name": "Hamilton garden Entry Ticket",
+        "quotes": 1,
+        "share_pct": 50.0
+      }
+    ],
+    "Hamilton Island": [
+      {
+        "name": "HTI Package - Transfer from Hamilton Island Airport to Hotel",
+        "quotes": 34,
+        "share_pct": 23.13
+      },
+      {
+        "name": "Great Barrier Reef (Full Day)",
+        "quotes": 32,
+        "share_pct": 21.77
+      },
+      {
+        "name": "HTI - Package - Transfer from Hotel to Hamilton Island Airport",
+        "quotes": 23,
+        "share_pct": 15.65
+      },
+      {
+        "name": "Hamilton Island Air - Reefworld Fly / Cruise OR Cruise / Fly",
+        "quotes": 16,
+        "share_pct": 10.88
+      },
+      {
+        "name": "Whiteheaven Beach Getaway",
+        "quotes": 9,
+        "share_pct": 6.12
+      },
+      {
+        "name": "Whitsunday Islands & Whitehaven Beach",
+        "quotes": 9,
+        "share_pct": 6.12
+      },
+      {
+        "name": "Great Barrier Reaf Tour SIC ",
+        "quotes": 2,
+        "share_pct": 1.36
+      },
+      {
+        "name": "HTI - Package - Cruise Whitsundays  Half Day Cruise to Whitehaven Beach",
+        "quotes": 2,
+        "share_pct": 1.36
+      },
+      {
+        "name": "HTI - Package - Cruise Whitsundays - GBR",
+        "quotes": 2,
+        "share_pct": 1.36
+      },
+      {
+        "name": "Whitsundays Islands & Whiteheaven Beach",
+        "quotes": 2,
+        "share_pct": 1.36
+      },
+      {
+        "name": "Cruise Whitsundays Great Barrier Reef Adventures",
+        "quotes": 1,
+        "share_pct": 0.68
+      },
+      {
+        "name": "Cruise Whitsundays Whitehaven Beach Half Day",
+        "quotes": 1,
+        "share_pct": 0.68
+      },
+      {
+        "name": "Great Barrier Reef (Full day)",
+        "quotes": 1,
+        "share_pct": 0.68
+      },
+      {
+        "name": "Great Barrier Reef (full day)",
+        "quotes": 1,
+        "share_pct": 0.68
+      },
+      {
+        "name": "Hamilton Island Wildlife Entry Ticket",
+        "quotes": 1,
+        "share_pct": 0.68
+      }
+    ],
+    "Hamilton Island ": [
+      {
+        "name": "Explore Dinner Cruise",
+        "quotes": 1,
+        "share_pct": 25.0
+      },
+      {
+        "name": "Heart Reef & White Heaven stopover ",
+        "quotes": 1,
+        "share_pct": 25.0
+      },
+      {
+        "name": "Journey to the Heart",
+        "quotes": 1,
+        "share_pct": 25.0
+      },
+      {
+        "name": "Reef Discovery (fly both ways)",
+        "quotes": 1,
+        "share_pct": 25.0
+      }
+    ],
+    "Hervey Bay": [
+      {
+        "name": "Boat Club Whale Watch Hervey Bay Whale Watch Tour ( Afternoon1.30 PM to 3.30 PM)",
+        "quotes": 1,
+        "share_pct": 50.0
+      },
+      {
+        "name": "Whalesong Whale Watch Tour Hervey Bay",
+        "quotes": 1,
+        "share_pct": 50.0
+      }
+    ],
+    "Hobart": [
+      {
+        "name": "Tours Tasmania - Port Arthur, Richmond & Tasman Peninsula",
+        "quotes": 64,
+        "share_pct": 47.06
+      },
+      {
+        "name": "Tours Tasmania - Wineglass Bay & Freycinet National Park",
+        "quotes": 52,
+        "share_pct": 38.24
+      },
+      {
+        "name": "Bruny Island Day Tour",
+        "quotes": 34,
+        "share_pct": 25.0
+      },
+      {
+        "name": "Bruny Island Cruises - Full Day Tour from Hobart",
+        "quotes": 29,
+        "share_pct": 21.32
+      },
+      {
+        "name": "Tours Tasmania - Mt. Field, Mt. Wellington & Wildlife",
+        "quotes": 27,
+        "share_pct": 19.85
+      },
+      {
+        "name": "Private Transfer from Hobart Airport to Hobart Hotel - 12 Seater",
+        "quotes": 14,
+        "share_pct": 10.29
+      },
+      {
+        "name": "Bruny Island Safaris - PRJUS6 - Bruny Island Foods, Sightseeing And Lighthouse Tour - Includes Lunch",
+        "quotes": 13,
+        "share_pct": 9.56
+      },
+      {
+        "name": "Private Transfer from Hobart Hotel to Hobart Airport - 12 Seater",
+        "quotes": 13,
+        "share_pct": 9.56
+      },
+      {
+        "name": "Vehicle for Hobart Airport to Hobart Hotel - Van",
+        "quotes": 8,
+        "share_pct": 5.88
+      },
+      {
+        "name": "Vehicle for Hobart Hotel to Hobart Airport - Van",
+        "quotes": 8,
+        "share_pct": 5.88
+      },
+      {
+        "name": "Private Transfer from Hobart Hotel to Hobart Airport",
+        "quotes": 5,
+        "share_pct": 3.68
+      },
+      {
+        "name": "Car Hire - Hobart (Self Drive)",
+        "quotes": 4,
+        "share_pct": 2.94
+      },
+      {
+        "name": "Private Transfer from Hobart Airport to Hobart Hotel",
+        "quotes": 4,
+        "share_pct": 2.94
+      },
+      {
+        "name": "Private Transfer from Hobart Airport to Hobart Hotel - 03 PAX",
+        "quotes": 4,
+        "share_pct": 2.94
+      },
+      {
+        "name": "Private Transfers from Hobart Hotel to Hobart Airport - 03 PAX",
+        "quotes": 4,
+        "share_pct": 2.94
+      }
+    ],
+    "Hobart ": [
+      {
+        "name": "Private Transfers from Airprt to Hotel (upto 03 Pax)",
+        "quotes": 1,
+        "share_pct": 100.0
+      }
+    ],
+    "Hunter Valley": [
+      {
+        "name": "Hunter Valley Gardens Entry",
+        "quotes": 1,
+        "share_pct": 33.33
+      }
+    ],
+    "Invercargill": [
+      {
+        "name": "Invercargill to Queenstown - SIC",
+        "quotes": 1,
+        "share_pct": 33.33
+      }
+    ],
+    "Kaikoura": [
+      {
+        "name": "Whale Watch Kaikoura - Ocean Cabin",
+        "quotes": 102,
+        "share_pct": 85.71
+      },
+      {
+        "name": "Whale Watch Kaikoura - captains cabins",
+        "quotes": 6,
+        "share_pct": 5.04
+      },
+      {
+        "name": "Private Charters",
+        "quotes": 3,
+        "share_pct": 2.52
+      },
+      {
+        "name": "Vehicle for 10 hours Kaikoura(11-Seater)",
+        "quotes": 2,
+        "share_pct": 1.68
+      },
+      {
+        "name": "Whale Watch Kaikoura",
+        "quotes": 2,
+        "share_pct": 1.68
+      },
+      {
+        "name": "Dolphin Encounter - Swim",
+        "quotes": 1,
+        "share_pct": 0.84
+      },
+      {
+        "name": "Dolphin Encounter Swim, Kaikoura",
+        "quotes": 1,
+        "share_pct": 0.84
+      },
+      {
+        "name": "Dolphin Encounter Swim, Kaikoura. ",
+        "quotes": 1,
+        "share_pct": 0.84
+      },
+      {
+        "name": "Kaik?ura Helicopters - Classic Whale Watch",
+        "quotes": 1,
+        "share_pct": 0.84
+      },
+      {
+        "name": "Kaikoura to Christchurch - SIC",
+        "quotes": 1,
+        "share_pct": 0.84
+      },
+      {
+        "name": "Kaikoura to Christchurch SIC - One way",
+        "quotes": 1,
+        "share_pct": 0.84
+      },
+      {
+        "name": "PVT Transfer - Kaikoura - Christchurch - O/W - Max 2 Pax",
+        "quotes": 1,
+        "share_pct": 0.84
+      }
+    ],
+    "Kalbarri": [
+      {
+        "name": "Morning 45minutes scenic flight over Pink Lake with return transfer",
+        "quotes": 1,
+        "share_pct": 100.0
+      },
+      {
+        "name": "Private Transfers from Kalbarri Hotel to Geraldton Airport  - SUV",
+        "quotes": 1,
+        "share_pct": 100.0
+      }
+    ],
+    "Kangaroo Island": [
+      {
+        "name": "Penneshaw  to Cape Jervis - One Way Ferry",
+        "quotes": 1,
+        "share_pct": 50.0
+      },
+      {
+        "name": "Private Tour at Kangaroo Island Wildlife Park",
+        "quotes": 1,
+        "share_pct": 50.0
+      },
+      {
+        "name": "Private Transfer from Kangaroo Island to Penneshaw ",
+        "quotes": 1,
+        "share_pct": 50.0
+      }
+    ],
+    "Kings Canyon": [
+      {
+        "name": "Y19 - Kings Canyon & Outback Panoramas (returns to Uluru)",
+        "quotes": 1,
+        "share_pct": 100.0
+      }
+    ],
+    "Lake Tekapo": [
+      {
+        "name": "Tekapo Springs - STAR GAZING TOUR  (No Transfer)",
+        "quotes": 265,
+        "share_pct": 67.43
+      },
+      {
+        "name": "Tekapo to to Queenstown SIC - One way",
+        "quotes": 107,
+        "share_pct": 27.23
+      },
+      {
+        "name": "Summit Experience (English)",
+        "quotes": 50,
+        "share_pct": 12.72
+      },
+      {
+        "name": "South Island Coach - Disposal",
+        "quotes": 31,
+        "share_pct": 7.89
+      },
+      {
+        "name": "Alpine Stargazing Experience-Lake Tekapo",
+        "quotes": 4,
+        "share_pct": 1.02
+      },
+      {
+        "name": "Dark Sky Experience (English)",
+        "quotes": 4,
+        "share_pct": 1.02
+      },
+      {
+        "name": "Lake Tekapo Petting Zoo",
+        "quotes": 4,
+        "share_pct": 1.02
+      },
+      {
+        "name": "GS73TEKZQN Tekapo to Queenstown via Mt Cook",
+        "quotes": 3,
+        "share_pct": 0.76
+      },
+      {
+        "name": "Tekapo Stargazing and Hot Pools",
+        "quotes": 3,
+        "share_pct": 0.76
+      },
+      {
+        "name": "Alpine Stargazing Experience (English)",
+        "quotes": 2,
+        "share_pct": 0.51
+      },
+      {
+        "name": "Lake view - Horse Riding",
+        "quotes": 2,
+        "share_pct": 0.51
+      },
+      {
+        "name": "SIC Transfer Lake Tekapo - Christchurch | O/W",
+        "quotes": 2,
+        "share_pct": 0.51
+      },
+      {
+        "name": "1 DAY PASS @ HOT POOLS + AQUA PLAY",
+        "quotes": 1,
+        "share_pct": 0.25
+      },
+      {
+        "name": "Alpine Stargazing Experience - Lake Tekapo",
+        "quotes": 1,
+        "share_pct": 0.25
+      },
+      {
+        "name": "Coach for 10 Hrs - Tekapo",
+        "quotes": 1,
+        "share_pct": 0.25
+      }
+    ],
+    "Launceston": [
+      {
+        "name": "Tours Tasmania - Cradle Mountain National Park",
+        "quotes": 8,
+        "share_pct": 57.14
+      },
+      {
+        "name": "Tours Tasmania - Launceston to Hobart via Wineglass Bay",
+        "quotes": 4,
+        "share_pct": 28.57
+      },
+      {
+        "name": "Private airport transfer from Grand Chancellor Launceston  ",
+        "quotes": 2,
+        "share_pct": 14.29
+      },
+      {
+        "name": "Car Hire - Launceston ",
+        "quotes": 1,
+        "share_pct": 7.14
+      },
+      {
+        "name": "Cradle Mountain world Heritage",
+        "quotes": 1,
+        "share_pct": 7.14
+      },
+      {
+        "name": "Freycinet Hotel to Hobart Airport VAN (Up to 6 Pax)",
+        "quotes": 1,
+        "share_pct": 7.14
+      },
+      {
+        "name": "Launceston City Hotel to Freycinet Hotel VAN (Up to 6 Pax)",
+        "quotes": 1,
+        "share_pct": 7.14
+      },
+      {
+        "name": "Private City to Airport Transfers - oneway",
+        "quotes": 1,
+        "share_pct": 7.14
+      },
+      {
+        "name": "Private transfer from Hotel to Airport - Sedan (2 Pax)",
+        "quotes": 1,
+        "share_pct": 7.14
+      },
+      {
+        "name": "Private transfers from CBD Hotel to Launceston Airport",
+        "quotes": 1,
+        "share_pct": 7.14
+      },
+      {
+        "name": "Sel Drive - Launceston",
+        "quotes": 1,
+        "share_pct": 7.14
+      }
+    ],
+    "Margaret River, Perth": [
+      {
+        "name": "Admission",
+        "quotes": 1,
+        "share_pct": 100.0
+      },
+      {
+        "name": "Grounds Entrance Fee",
+        "quotes": 1,
+        "share_pct": 100.0
+      },
+      {
+        "name": "Lake Cave - Fully Guided Tour (1hr)",
+        "quotes": 1,
+        "share_pct": 100.0
+      }
+    ],
+    "Melbourne": [
+      {
+        "name": "Great Ocean Road Small Group Eco tour",
+        "quotes": 1462,
+        "share_pct": 38.35
+      },
+      {
+        "name": "Penguin Parade - General Viewing Entry Ticket",
+        "quotes": 968,
+        "share_pct": 25.39
+      },
+      {
+        "name": "Phillip Island Penguin Parade Small Group Eco tour",
+        "quotes": 922,
+        "share_pct": 24.19
+      },
+      {
+        "name": "SIC - Transfer from CBD Hotel to Melbourne Airport",
+        "quotes": 779,
+        "share_pct": 20.44
+      },
+      {
+        "name": "SIC - Transfer from Melbourne Airport to Melbourne CBD Hotel",
+        "quotes": 700,
+        "share_pct": 18.36
+      },
+      {
+        "name": "Melbourne Magic: City Discovery + Penguin Parade Tour",
+        "quotes": 670,
+        "share_pct": 17.58
+      },
+      {
+        "name": "Melbourne City Hotel to Melbourne Airport VAN (Up to 6 Pax)",
+        "quotes": 622,
+        "share_pct": 16.32
+      },
+      {
+        "name": "Melbourne Airport to Melbourne City Hotel VAN (Up to 6 Pax)",
+        "quotes": 613,
+        "share_pct": 16.08
+      },
+      {
+        "name": "GOR - Great Ocean Road Small Group Eco tour (SIC)",
+        "quotes": 530,
+        "share_pct": 13.9
+      },
+      {
+        "name": "Melbourne City Hotel to Melbourne Airport Sedan (Up to 2 Pax)",
+        "quotes": 503,
+        "share_pct": 13.2
+      },
+      {
+        "name": "Melbourne Airport to Melbourne City Hotel Sedan (Up to 2 Pax)",
+        "quotes": 499,
+        "share_pct": 13.09
+      },
+      {
+        "name": "Melbourne City Hotel to Melbourne International Airport Minibus (Up to 11 Pax)",
+        "quotes": 476,
+        "share_pct": 12.49
+      },
+      {
+        "name": "Melbourne Airport to Melbourne City Hotel Minibus(Up to 11 pax)",
+        "quotes": 468,
+        "share_pct": 12.28
+      },
+      {
+        "name": "MCG Tour",
+        "quotes": 466,
+        "share_pct": 12.22
+      },
+      {
+        "name": "Melbourne City Hotel to Melbourne Airport SUV (Up to 3 Pax)",
+        "quotes": 316,
+        "share_pct": 8.29
+      }
+    ],
+    "Melbourne ": [
+      {
+        "name": "Full Day Guide",
+        "quotes": 1,
+        "share_pct": 100.0
+      }
+    ],
+    "Motueka": [
+      {
+        "name": "Motueka to Franz Josel via Arthur pass",
+        "quotes": 1,
+        "share_pct": 100.0
+      }
+    ],
+    "Mount Cook": [
+      {
+        "name": "HCL5 -Alpine Vista",
+        "quotes": 89,
+        "share_pct": 44.5
+      },
+      {
+        "name": "Big Star Gazing - Under the Stars- Admission Ticket",
+        "quotes": 63,
+        "share_pct": 31.5
+      },
+      {
+        "name": "GLACIER EXPLORER  - Mount Cook",
+        "quotes": 23,
+        "share_pct": 11.5
+      },
+      {
+        "name": "GL72 Mount Cook-Tekapo-Christchurch",
+        "quotes": 19,
+        "share_pct": 9.5
+      },
+      {
+        "name": "South Island Coach at Disposal",
+        "quotes": 13,
+        "share_pct": 6.5
+      },
+      {
+        "name": "Tasman Glacier Heli hike - Mount cook",
+        "quotes": 11,
+        "share_pct": 5.5
+      },
+      {
+        "name": "GL73 Mount Cook-Queenstown",
+        "quotes": 7,
+        "share_pct": 3.5
+      },
+      {
+        "name": "HLC2 - Mountain High",
+        "quotes": 7,
+        "share_pct": 3.5
+      },
+      {
+        "name": "SIC - Intercity Transfer Mount Cook - to Christchurch",
+        "quotes": 5,
+        "share_pct": 2.5
+      },
+      {
+        "name": "10,000ft Skydive – Mt. Cook",
+        "quotes": 2,
+        "share_pct": 1.0
+      },
+      {
+        "name": "HLC3- Alpine Explorer",
+        "quotes": 2,
+        "share_pct": 1.0
+      },
+      {
+        "name": "HLC4 - Mount Cook- Mt.Cook & The Glaciers",
+        "quotes": 2,
+        "share_pct": 1.0
+      },
+      {
+        "name": "Tasman Glacier Heli Hike",
+        "quotes": 2,
+        "share_pct": 1.0
+      },
+      {
+        "name": "Big Sky Stargazing",
+        "quotes": 1,
+        "share_pct": 0.5
+      },
+      {
+        "name": "Big Star Gazing - Mount Cook Hermitage",
+        "quotes": 1,
+        "share_pct": 0.5
+      }
+    ],
+    "Napier": [
+      {
+        "name": "Napier to Wellington SIC - One way",
+        "quotes": 3,
+        "share_pct": 27.27
+      },
+      {
+        "name": "Art Deco Trust Napier - FIT Walk Tour Products",
+        "quotes": 1,
+        "share_pct": 9.09
+      },
+      {
+        "name": "Art Deco Trust Napier - FIT Walk Tour Products - 4:30pm Walk",
+        "quotes": 1,
+        "share_pct": 9.09
+      },
+      {
+        "name": "Group Tour - Deco City Group Walk",
+        "quotes": 1,
+        "share_pct": 9.09
+      },
+      {
+        "name": "Self-Guided Cape Coast Winery Tour with Electric Bike Hire",
+        "quotes": 1,
+        "share_pct": 9.09
+      }
+    ],
+    "Nelson": [
+      {
+        "name": "Bark Bay Falls Swingbridge ",
+        "quotes": 1,
+        "share_pct": 16.67
+      },
+      {
+        "name": "Nelson to Franz Josef - SIC",
+        "quotes": 1,
+        "share_pct": 16.67
+      },
+      {
+        "name": "Nelson to Motueka, Abel Tasman - Private Transfers",
+        "quotes": 1,
+        "share_pct": 16.67
+      },
+      {
+        "name": "Self-Guided Biking Wine Tour - Full Day",
+        "quotes": 1,
+        "share_pct": 16.67
+      }
+    ],
+    "Noosa": [
+      {
+        "name": "Australia Zoo - Admission Ticket ",
+        "quotes": 2,
+        "share_pct": 40.0
+      },
+      {
+        "name": "Australia Zoo - One Day Admission Pass",
+        "quotes": 2,
+        "share_pct": 40.0
+      },
+      {
+        "name": "Private Transfer from Noosa to Australia Zoo - Return",
+        "quotes": 2,
+        "share_pct": 40.0
+      },
+      {
+        "name": "Private Transfer from Noosa to Brisbane Airport",
+        "quotes": 2,
+        "share_pct": 40.0
+      },
+      {
+        "name": "Horse Riding Adventures",
+        "quotes": 1,
+        "share_pct": 20.0
+      },
+      {
+        "name": "Jet Ski -30 Mins ",
+        "quotes": 1,
+        "share_pct": 20.0
+      },
+      {
+        "name": "Private Transfer from Noosa to Brisbane Airport (Up to 10 Pax)",
+        "quotes": 1,
+        "share_pct": 20.0
+      },
+      {
+        "name": "Private vehicle on Disposal for 10 Hrs",
+        "quotes": 1,
+        "share_pct": 20.0
+      }
+    ],
+    "Oamaru": [
+      {
+        "name": "Admission to Oamaru Blue Penguin ",
+        "quotes": 1,
+        "share_pct": 50.0
+      },
+      {
+        "name": "Ōamaru Penguins | New Zealand - Premium Entry",
+        "quotes": 1,
+        "share_pct": 50.0
+      }
+    ],
+    "Otago Peninsula": [
+      {
+        "name": "Albatross Wildlife and Harbour Cruise",
+        "quotes": 1,
+        "share_pct": 100.0
+      },
+      {
+        "name": "Wild One Tour",
+        "quotes": 1,
+        "share_pct": 100.0
+      }
+    ],
+    "Paihia": [
+      {
+        "name": "Fullers GreatSights - Hole in the Rock Dolphin Cruise Ticket",
+        "quotes": 58,
+        "share_pct": 89.23
+      },
+      {
+        "name": "Discover Scuba Diving Day Trip",
+        "quotes": 2,
+        "share_pct": 3.08
+      },
+      {
+        "name": "Paihia (Bay of Islands) to Auckland - Central",
+        "quotes": 2,
+        "share_pct": 3.08
+      },
+      {
+        "name": "Paihia (Bay of Islands) to Rotorua - SIC",
+        "quotes": 2,
+        "share_pct": 3.08
+      },
+      {
+        "name": "Cape Reinga and  Ninety Mile Beach - SIC",
+        "quotes": 1,
+        "share_pct": 1.54
+      },
+      {
+        "name": "North Island Coach at disposal (Upto 10 hours)",
+        "quotes": 1,
+        "share_pct": 1.54
+      },
+      {
+        "name": "PVT Trasfer Bay of Island (Paihia)- Auckland - Max 6-10 Pax",
+        "quotes": 1,
+        "share_pct": 1.54
+      },
+      {
+        "name": "Pahia to Auckland",
+        "quotes": 1,
+        "share_pct": 1.54
+      },
+      {
+        "name": "Paihia (Bay of Islands) to Auckland - Central - SIC",
+        "quotes": 1,
+        "share_pct": 1.54
+      },
+      {
+        "name": "Paihia to Auckland - SIC",
+        "quotes": 1,
+        "share_pct": 1.54
+      },
+      {
+        "name": "The Kauri Museum",
+        "quotes": 1,
+        "share_pct": 1.54
+      },
+      {
+        "name": "Waitangi Admission - Guided Tour",
+        "quotes": 1,
+        "share_pct": 1.54
+      },
+      {
+        "name": "Waitangi treaty grounds",
+        "quotes": 1,
+        "share_pct": 1.54
+      }
+    ],
+    "Perth": [
+      {
+        "name": "PF -  Half Day Perth & Fremantle City Explorer  (AM)",
+        "quotes": 56,
+        "share_pct": 47.06
+      },
+      {
+        "name": "The Rottnest Grand Island Package - EX Perth",
+        "quotes": 46,
+        "share_pct": 38.66
+      },
+      {
+        "name": "Perth Airport to Perth City Hotel -  Sedan (up to 2 pax)",
+        "quotes": 31,
+        "share_pct": 26.05
+      },
+      {
+        "name": "Perth City Hotel to Perth Airport -  Sedan (up to 2 pax)",
+        "quotes": 31,
+        "share_pct": 26.05
+      },
+      {
+        "name": "MR - Margaret River, Busselton Jetty & Cape Leeuwin Lighthouse Full Day Tour",
+        "quotes": 25,
+        "share_pct": 21.01
+      },
+      {
+        "name": "PSG - Full Day Pinnacles Sunset and Night time Stargazing tour with Dinner",
+        "quotes": 23,
+        "share_pct": 19.33
+      },
+      {
+        "name": "Perth Airport to Perth City Hotel -  VAN (up to 5 pax)",
+        "quotes": 20,
+        "share_pct": 16.81
+      },
+      {
+        "name": "Perth Airport to Perth City Hotel -  SUV (up to 3 pax)",
+        "quotes": 18,
+        "share_pct": 15.13
+      },
+      {
+        "name": "Perth City Hotel to Perth Airport -  SUV (up to 3 pax)",
+        "quotes": 18,
+        "share_pct": 15.13
+      },
+      {
+        "name": "Perth City Hotel to Perth Airport -  VAN (up to 5 pax)",
+        "quotes": 17,
+        "share_pct": 14.29
+      },
+      {
+        "name": "RFF-DR-GIT - Full Day Rottnest Island Grand Island Tour from Perth including lunch (via Hillarys)",
+        "quotes": 14,
+        "share_pct": 11.76
+      },
+      {
+        "name": "WR - Full Day  Wave Rock, York, Aboriginal Culture & seasonal Wildflowers including rustic lunch",
+        "quotes": 9,
+        "share_pct": 7.56
+      },
+      {
+        "name": "P3L - Full Day Pinnacles, Koalas & Sand Boarding 4WD Adventure including 1/2 grilled lobster lover l",
+        "quotes": 8,
+        "share_pct": 6.72
+      },
+      {
+        "name": "Perth Airport to Perth City Hotel -  Minibus (up to 11 pax)",
+        "quotes": 7,
+        "share_pct": 5.88
+      },
+      {
+        "name": "P3 - Full Day  Pinnacles, Koalas & Sand Boarding 4WD Adventure including fish and chip lunch",
+        "quotes": 6,
+        "share_pct": 5.04
+      }
+    ],
+    "Picton": [
+      {
+        "name": "Car Hire - Picton",
+        "quotes": 12,
+        "share_pct": 35.29
+      },
+      {
+        "name": "Interislanders Ferry from Picton - Wellington",
+        "quotes": 9,
+        "share_pct": 26.47
+      },
+      {
+        "name": "PVT - Picton to Kaikoura x (10 Pax Max )",
+        "quotes": 4,
+        "share_pct": 11.76
+      },
+      {
+        "name": "Car Hire",
+        "quotes": 2,
+        "share_pct": 5.88
+      },
+      {
+        "name": "PVT Transfer - Picton - Kaikoura - O/W - max 2 pax",
+        "quotes": 2,
+        "share_pct": 5.88
+      },
+      {
+        "name": "Car Hire ",
+        "quotes": 1,
+        "share_pct": 2.94
+      },
+      {
+        "name": "Car Hire  - Picton",
+        "quotes": 1,
+        "share_pct": 2.94
+      },
+      {
+        "name": "Coastal Pacific Southbound - Picton - Christchurch Train",
+        "quotes": 1,
+        "share_pct": 2.94
+      },
+      {
+        "name": "Picton - Christcurch = One Way Transfer - Max 16 Pax",
+        "quotes": 1,
+        "share_pct": 2.94
+      },
+      {
+        "name": "Picton to Nelson - SIC",
+        "quotes": 1,
+        "share_pct": 2.94
+      }
+    ],
+    "Port Douglas": [
+      {
+        "name": "QUICKSILVER OUTER REEF CRUISE",
+        "quotes": 19,
+        "share_pct": 70.37
+      },
+      {
+        "name": "COACH TRANSFERS (Optional) - From Cairns and Northern Beaches – pick up and drop off",
+        "quotes": 5,
+        "share_pct": 18.52
+      },
+      {
+        "name": "Daintree Tours - Full day exploring the Daintree National Park ex Port Douglas",
+        "quotes": 2,
+        "share_pct": 7.41
+      },
+      {
+        "name": "OPTIONAL EXTRAS - 10 minute scenic helicopter flight",
+        "quotes": 2,
+        "share_pct": 7.41
+      },
+      {
+        "name": "COACH TRANSFERS (Optional) - From Port Douglas, Thala Beach and Silky Oaks – pick up and drop off",
+        "quotes": 1,
+        "share_pct": 3.7
+      },
+      {
+        "name": "Certified Scuba Diving - Two 40 minute dives (includes wetsuit)",
+        "quotes": 1,
+        "share_pct": 3.7
+      },
+      {
+        "name": "Exemplar (4-7 pax) Return Port Douglas City to Marina Port Douglas",
+        "quotes": 1,
+        "share_pct": 3.7
+      },
+      {
+        "name": "OPTIONAL EXTRAS - Introductory Adventure Snorkel Tour with Marine Biologist",
+        "quotes": 1,
+        "share_pct": 3.7
+      },
+      {
+        "name": "OPTIONAL EXTRAS - Ocean Walker Helmet Diving – must be pre-booked (includes wetsuit)",
+        "quotes": 1,
+        "share_pct": 3.7
+      },
+      {
+        "name": "Quicksilver - Outer Barrier Reef from Reef Marina - Port Douglas",
+        "quotes": 1,
+        "share_pct": 3.7
+      },
+      {
+        "name": "River Drift Experience",
+        "quotes": 1,
+        "share_pct": 3.7
+      }
+    ],
+    "Port Macquarie": [
+      {
+        "name": "Transfers for Sydney to port Macquire and Port Macquire to Gold Coast - Minibus (upto 11 Pax)",
+        "quotes": 1,
+        "share_pct": 100.0
+      }
+    ],
+    "Port Stephens": [
+      {
+        "name": "Australian Reptile Park - Say G'day Package",
+        "quotes": 1,
+        "share_pct": 33.33
+      },
+      {
+        "name": "Irukandji Shark & Ray Encounters - Entry Pass in Bare Feet + Wear & keep souvenir socks",
+        "quotes": 1,
+        "share_pct": 33.33
+      },
+      {
+        "name": "Sand Dune Adventures - 1hr Quad Bike Tour",
+        "quotes": 1,
+        "share_pct": 33.33
+      }
+    ],
+    "QUEENSTOWN": [
+      {
+        "name": "Onsen Hot Pools - Tri-Bathe",
+        "quotes": 3,
+        "share_pct": 60.0
+      },
+      {
+        "name": "Queenstown Hotel to Skyline Gondola - 08 seater",
+        "quotes": 1,
+        "share_pct": 20.0
+      },
+      {
+        "name": "VAN 4-seater 5 Hours South Island charter-Queenstown",
+        "quotes": 1,
+        "share_pct": 20.0
+      }
+    ],
+    "Queensland": [
+      {
+        "name": "Car Hire - Queenstown",
+        "quotes": 3,
+        "share_pct": 50.0
+      }
+    ],
+    "Queenstown": [
+      {
+        "name": "Skyline Gondola & 3 Luge Rides",
+        "quotes": 1010,
+        "share_pct": 68.71
+      },
+      {
+        "name": "Shotover Jet Queenstown ",
+        "quotes": 600,
+        "share_pct": 40.82
+      },
+      {
+        "name": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+        "quotes": 500,
+        "share_pct": 34.01
+      },
+      {
+        "name": "60 MINUTE JET BOAT RIDE",
+        "quotes": 406,
+        "share_pct": 27.62
+      },
+      {
+        "name": "Milford Sound Nature Cruise with Picnic lunch (no transfer)",
+        "quotes": 326,
+        "share_pct": 22.18
+      },
+      {
+        "name": "Queenstown Airport to Queenstown city - Sedan/SUV",
+        "quotes": 264,
+        "share_pct": 17.96
+      },
+      {
+        "name": "Coach & Cruise Tour- dep. Queenstown (includes picnic lunch)",
+        "quotes": 262,
+        "share_pct": 17.82
+      },
+      {
+        "name": "GS83 Mount Cook Day Tour: Queenstown to Christchurch",
+        "quotes": 211,
+        "share_pct": 14.35
+      },
+      {
+        "name": "Gem of the Sound cruise + Picnic Lunch (No transfers)",
+        "quotes": 194,
+        "share_pct": 13.2
+      },
+      {
+        "name": "Queenstown Airport to Queenstown city - VAN 4 seater",
+        "quotes": 156,
+        "share_pct": 10.61
+      },
+      {
+        "name": "GSZQNWHO Queenstown to Franz Josef",
+        "quotes": 145,
+        "share_pct": 9.86
+      },
+      {
+        "name": "Skyline Gondola (Ticket only)",
+        "quotes": 142,
+        "share_pct": 9.66
+      },
+      {
+        "name": "VAN 8-seater 10 Hour South Island charter-Queenstown",
+        "quotes": 137,
+        "share_pct": 9.32
+      },
+      {
+        "name": "Onsen Hot Pools - Original Onsen",
+        "quotes": 130,
+        "share_pct": 8.84
+      },
+      {
+        "name": "Queenstown Airport to Queenstown city - VAN 8-seater",
+        "quotes": 111,
+        "share_pct": 7.55
+      }
+    ],
+    "Queenstown ": [
+      {
+        "name": "Car Hire - Queenstown ",
+        "quotes": 25,
+        "share_pct": 62.5
+      },
+      {
+        "name": "Car Hire - Queenstown",
+        "quotes": 8,
+        "share_pct": 20.0
+      },
+      {
+        "name": "Hot Air Balloon Flight",
+        "quotes": 2,
+        "share_pct": 5.0
+      },
+      {
+        "name": "45 Minute Soak + 1 Hour Treatments",
+        "quotes": 1,
+        "share_pct": 2.5
+      },
+      {
+        "name": "Coach for 10 Hrs ",
+        "quotes": 1,
+        "share_pct": 2.5
+      },
+      {
+        "name": "Gibbston Valley Wines - Ride & Wine",
+        "quotes": 1,
+        "share_pct": 2.5
+      },
+      {
+        "name": "Milford Sound Overnight Cruise - Ex Milford (Twin/Double) ",
+        "quotes": 1,
+        "share_pct": 2.5
+      },
+      {
+        "name": "Return Dinner Transfers",
+        "quotes": 1,
+        "share_pct": 2.5
+      },
+      {
+        "name": "Te Anau Glowworm Caves - Admission Ticket ",
+        "quotes": 1,
+        "share_pct": 2.5
+      },
+      {
+        "name": "Tiime Tripper",
+        "quotes": 1,
+        "share_pct": 2.5
+      },
+      {
+        "name": "Transfer from Queenstown to Mt Cook (10 Hours) - Sedan ",
+        "quotes": 1,
+        "share_pct": 2.5
+      }
+    ],
+    "Rotorua": [
+      {
+        "name": "Te Ra Guided Experience Ticket",
+        "quotes": 719,
+        "share_pct": 59.67
+      },
+      {
+        "name": "Waitomo GlowWorm Caves - Admission Ticket",
+        "quotes": 581,
+        "share_pct": 48.22
+      },
+      {
+        "name": "Hobbiton Movie Set Tour - Admission Ticket",
+        "quotes": 434,
+        "share_pct": 36.02
+      },
+      {
+        "name": "Polynesian spa - Lake View Private Pool",
+        "quotes": 347,
+        "share_pct": 28.8
+      },
+      {
+        "name": "ROT AIRPORT - ROTO CBD (Sedan 2 pax)",
+        "quotes": 280,
+        "share_pct": 23.24
+      },
+      {
+        "name": "Agrodome Farm Tour",
+        "quotes": 243,
+        "share_pct": 20.17
+      },
+      {
+        "name": "Redwood - Nightlights (Fast Pass)",
+        "quotes": 205,
+        "share_pct": 17.01
+      },
+      {
+        "name": "ROT AIRPORT - ROTO CBD (Van max 4 seater)",
+        "quotes": 175,
+        "share_pct": 14.52
+      },
+      {
+        "name": "Agrodome Farm Show",
+        "quotes": 152,
+        "share_pct": 12.61
+      },
+      {
+        "name": "Thermal Park & Lady Knox Geyser - Wai O Tapu - (Ticket)",
+        "quotes": 142,
+        "share_pct": 11.78
+      },
+      {
+        "name": "Te Ra + Haka (Guided Tour & Cultural performance) Day Time",
+        "quotes": 106,
+        "share_pct": 8.8
+      },
+      {
+        "name": "ROT AIRPORT - ROTO CBD (Van max 10 seater)",
+        "quotes": 105,
+        "share_pct": 8.71
+      },
+      {
+        "name": "The Hell's Gate Mud Bath & Spas",
+        "quotes": 102,
+        "share_pct": 8.46
+      },
+      {
+        "name": "Rotorua 10 hour charter - (Van max 10 seater)",
+        "quotes": 94,
+        "share_pct": 7.8
+      },
+      {
+        "name": "Te Pō combo (Guided experience + Indigenous Evening Experience Guided Tour + Haka Dance + Hangi Dinner)",
+        "quotes": 80,
+        "share_pct": 6.64
+      }
+    ],
+    "Rotorua ": [
+      {
+        "name": "Car Hire - Rotorua ",
+        "quotes": 1,
+        "share_pct": 100.0
+      }
+    ],
+    "Sunshine Coast": [
+      {
+        "name": "One Day Admission Pass & Australia Zoo Wildlife Hospital Sneak Peek",
+        "quotes": 4,
+        "share_pct": 66.67
+      },
+      {
+        "name": "Epic Ocean Adventures - Turtle View Kayak Tour - Rainbow Beach",
+        "quotes": 1,
+        "share_pct": 16.67
+      },
+      {
+        "name": "Segway Tour (Afternoon)",
+        "quotes": 1,
+        "share_pct": 16.67
+      }
+    ],
+    "Sydney": [
+      {
+        "name": "Cluster 2: 2 Attraction Pass",
+        "quotes": 1965,
+        "share_pct": 48.16
+      },
+      {
+        "name": "BIG BUS SYDNEY - DISCOVER: 24 HOUR TICKET",
+        "quotes": 1580,
+        "share_pct": 38.73
+      },
+      {
+        "name": "Blue Mountain Experience",
+        "quotes": 1468,
+        "share_pct": 35.98
+      },
+      {
+        "name": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+        "quotes": 1436,
+        "share_pct": 35.2
+      },
+      {
+        "name": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+        "quotes": 1190,
+        "share_pct": 29.17
+      },
+      {
+        "name": "Sydney Zoo Entry Tickets",
+        "quotes": 1133,
+        "share_pct": 27.77
+      },
+      {
+        "name": "SIC - One way Transfer - Sydney Airport to/from CBD Hotel",
+        "quotes": 818,
+        "share_pct": 20.05
+      },
+      {
+        "name": "VAN (up to 6 pax) Sydney City Hotel to Sydney Airport ",
+        "quotes": 670,
+        "share_pct": 16.42
+      },
+      {
+        "name": "VAN (up to 6 pax) Sydney Airport to Sydney City Hotel",
+        "quotes": 632,
+        "share_pct": 15.49
+      },
+      {
+        "name": "Blue Mountain Experience - Full Day Tour (SIC)",
+        "quotes": 558,
+        "share_pct": 13.68
+      },
+      {
+        "name": "Sedan (up to 2 pax) Sydney City Hotel to Sydney Airport ",
+        "quotes": 550,
+        "share_pct": 13.48
+      },
+      {
+        "name": "Sedan (up to 2 pax) Sydney Airport to Sydney City Hotel",
+        "quotes": 548,
+        "share_pct": 13.43
+      },
+      {
+        "name": "Sydney Opera House Tour - 1 hour Entry Ticket",
+        "quotes": 495,
+        "share_pct": 12.13
+      },
+      {
+        "name": "Minibus (up to 11 pax) Sydney City Hotel to Sydney Airport ",
+        "quotes": 489,
+        "share_pct": 11.99
+      },
+      {
+        "name": "SHOWBOAT DINNER CRUISE WITH 3-COURSE INDIAN SET MENU & SHOW",
+        "quotes": 489,
+        "share_pct": 11.99
+      }
+    ],
+    "Sydney ": [
+      {
+        "name": "Car Hire - Sydney ",
+        "quotes": 1,
+        "share_pct": 100.0
+      }
+    ],
+    "Tangalooma Island": [
+      {
+        "name": "Return BOAT TRANSFERS - Brisbane to Tangalooma / Tangalooma to Brisbane",
+        "quotes": 13,
+        "share_pct": 38.24
+      },
+      {
+        "name": "DESERT SAFARI DAY CRUISE",
+        "quotes": 9,
+        "share_pct": 26.47
+      },
+      {
+        "name": "Holt St Wharf to Tangalooma Island Resort Ferry Transfers",
+        "quotes": 5,
+        "share_pct": 14.71
+      },
+      {
+        "name": "Tangalooma Island Resort to Holt St Wharf Ferry Transfers",
+        "quotes": 5,
+        "share_pct": 14.71
+      },
+      {
+        "name": " Coach service from Holt Street to Gold coast",
+        "quotes": 4,
+        "share_pct": 11.76
+      },
+      {
+        "name": "Coach service from Gold Coast to Holt Street",
+        "quotes": 4,
+        "share_pct": 11.76
+      },
+      {
+        "name": "ATV Quad Bike Day Cruise with Dolphin Feeding",
+        "quotes": 3,
+        "share_pct": 8.82
+      },
+      {
+        "name": "MARINE DISCOVERY DAY CRUISE  - Wild Dolphin Feeding Package",
+        "quotes": 3,
+        "share_pct": 8.82
+      },
+      {
+        "name": "Desert Safari Tour",
+        "quotes": 2,
+        "share_pct": 5.88
+      },
+      {
+        "name": "SNORKEL THE WRECKS DAY CRUISE ",
+        "quotes": 2,
+        "share_pct": 5.88
+      },
+      {
+        "name": " Coach service from Holt Street to Brisbane City",
+        "quotes": 1,
+        "share_pct": 2.94
+      },
+      {
+        "name": "02 x Breakfast",
+        "quotes": 1,
+        "share_pct": 2.94
+      },
+      {
+        "name": "ATV Quad Bike Day Cruise",
+        "quotes": 1,
+        "share_pct": 2.94
+      },
+      {
+        "name": "ATV Quad Bike Tour",
+        "quotes": 1,
+        "share_pct": 2.94
+      },
+      {
+        "name": "BOAT TRANSFERS - Tangalooma to Brisbane",
+        "quotes": 1,
+        "share_pct": 2.94
+      }
+    ],
+    "Tasmania": [
+      {
+        "name": "774SM - Port Arthur with Salamanca Market",
+        "quotes": 2,
+        "share_pct": 33.33
+      },
+      {
+        "name": "6D5N HBA & LST Tour",
+        "quotes": 1,
+        "share_pct": 16.67
+      },
+      {
+        "name": "770 -Russell Falls with Bonorong Wildlife Sanctuary Tour",
+        "quotes": 1,
+        "share_pct": 16.67
+      },
+      {
+        "name": "9D8N Round Island Package - SIC",
+        "quotes": 1,
+        "share_pct": 16.67
+      },
+      {
+        "name": "Pennicott Wilderness Journeys - Bruny Island Cruise ",
+        "quotes": 1,
+        "share_pct": 16.67
+      },
+      {
+        "name": "Pennicott Wilderness Journeys - Full Day Tour from Hobart ",
+        "quotes": 1,
+        "share_pct": 16.67
+      }
+    ],
+    "Taupo": [
+      {
+        "name": "Hukafalls Jet Boat Ride",
+        "quotes": 12,
+        "share_pct": 40.0
+      },
+      {
+        "name": "Rapids Jet Taupō - 35-minute Jet Boat experience )",
+        "quotes": 3,
+        "share_pct": 10.0
+      },
+      {
+        "name": "Taupo Skydive - 15000 FT",
+        "quotes": 2,
+        "share_pct": 6.67
+      },
+      {
+        "name": "Taupo to Wellington - Central",
+        "quotes": 2,
+        "share_pct": 6.67
+      },
+      {
+        "name": "Half Day – Maori Rock Carvings Tour (Mine Bay)",
+        "quotes": 1,
+        "share_pct": 3.33
+      },
+      {
+        "name": "Taupo Skydive - 12000 FT",
+        "quotes": 1,
+        "share_pct": 3.33
+      },
+      {
+        "name": "Taupo to Rotorua - SIC",
+        "quotes": 1,
+        "share_pct": 3.33
+      }
+    ],
+    "Te Anau": [
+      {
+        "name": "Te Anau Glowworm Caves - Admission Ticket",
+        "quotes": 4,
+        "share_pct": 13.79
+      },
+      {
+        "name": "Te Anau Glowworm Caves",
+        "quotes": 3,
+        "share_pct": 10.34
+      },
+      {
+        "name": "COACH ONLY Te Anau to Queenstown one-way",
+        "quotes": 2,
+        "share_pct": 6.9
+      },
+      {
+        "name": "G88L QMilford Sound Day Tour ex Te Anau + Buffet Lunch",
+        "quotes": 2,
+        "share_pct": 6.9
+      }
+    ],
+    "Twizel": [
+      {
+        "name": "South Island Coach at disposal (Upto 10 hours)",
+        "quotes": 3,
+        "share_pct": 30.0
+      },
+      {
+        "name": "Indian / Western Dinner ",
+        "quotes": 1,
+        "share_pct": 10.0
+      },
+      {
+        "name": "Indian / Western Lunch",
+        "quotes": 1,
+        "share_pct": 10.0
+      },
+      {
+        "name": "Talk & Taste Experience",
+        "quotes": 1,
+        "share_pct": 10.0
+      }
+    ],
+    "Uluru": [
+      {
+        "name": "Y14* - Uluru Sunrise & Kata Tjuta",
+        "quotes": 23,
+        "share_pct": 52.27
+      },
+      {
+        "name": "National Park Fee",
+        "quotes": 19,
+        "share_pct": 43.18
+      },
+      {
+        "name": "Field of Light General Admission",
+        "quotes": 17,
+        "share_pct": 38.64
+      },
+      {
+        "name": "Inbound AAT KINGS - Uluru Sunrise & Kata Tjuta",
+        "quotes": 5,
+        "share_pct": 11.36
+      },
+      {
+        "name": "Y17* - Uluru Sacred Sites & Sunset",
+        "quotes": 3,
+        "share_pct": 6.82
+      },
+      {
+        "name": "Inbound AAT KINGS - Uluru Sunset",
+        "quotes": 2,
+        "share_pct": 4.55
+      },
+      {
+        "name": "Inbound AAT KINGS - Uluru Sunset & BBQ Dinner Under the Stars",
+        "quotes": 2,
+        "share_pct": 4.55
+      },
+      {
+        "name": "Uluru Segway Tours - Uluru Sunrise\t& Segway Tour",
+        "quotes": 2,
+        "share_pct": 4.55
+      },
+      {
+        "name": "Y11B* - Uluru Sunset with BBQ dinner",
+        "quotes": 2,
+        "share_pct": 4.55
+      },
+      {
+        "name": " Sunrise Journeys",
+        "quotes": 1,
+        "share_pct": 2.27
+      },
+      {
+        "name": "25 minute - Uluru & Kata Tjuta Helicopter Experience",
+        "quotes": 1,
+        "share_pct": 2.27
+      },
+      {
+        "name": "A Night at Field of Light",
+        "quotes": 1,
+        "share_pct": 2.27
+      },
+      {
+        "name": "Camel Farm",
+        "quotes": 1,
+        "share_pct": 2.27
+      },
+      {
+        "name": "Desert Awakenings",
+        "quotes": 1,
+        "share_pct": 2.27
+      },
+      {
+        "name": "EXPRESS CAMEL EXPERIENCE (AM)",
+        "quotes": 1,
+        "share_pct": 2.27
+      }
+    ],
+    "Waikato": [
+      {
+        "name": "TAUPO - AKL AIRPORT (Sedan 2 pax)",
+        "quotes": 1,
+        "share_pct": 50.0
+      },
+      {
+        "name": "TAUPO - AKL AIRPORT Sedan  (Van max 4 seater)",
+        "quotes": 1,
+        "share_pct": 50.0
+      }
+    ],
+    "Wanaka": [
+      {
+        "name": "Puzzling World | Entry Tickets - illusion Room+ The Great Maze",
+        "quotes": 90,
+        "share_pct": 58.82
+      },
+      {
+        "name": "Lake Wanaka Scenic  Flight  20 Min| flying a plane |  Lake Wanaka",
+        "quotes": 8,
+        "share_pct": 5.23
+      },
+      {
+        "name": "GSWKAZQN Wanaka to Queenstown",
+        "quotes": 7,
+        "share_pct": 4.58
+      },
+      {
+        "name": "Skydive Wanaka - 15000FT ",
+        "quotes": 3,
+        "share_pct": 1.96
+      },
+      {
+        "name": "Wanaka to Tekapo - SIC",
+        "quotes": 3,
+        "share_pct": 1.96
+      },
+      {
+        "name": "GSWKAWHO Wanaka to Franz Josef",
+        "quotes": 2,
+        "share_pct": 1.31
+      },
+      {
+        "name": "Lake Wanaka Scenic Trial Flight  30 Min| flying a plane |  Lake Wanaka",
+        "quotes": 2,
+        "share_pct": 1.31
+      },
+      {
+        "name": "Lavender Farm Experience Ticket",
+        "quotes": 2,
+        "share_pct": 1.31
+      },
+      {
+        "name": "River Valley Trial Flight 30 Minute Trial Flight.",
+        "quotes": 2,
+        "share_pct": 1.31
+      },
+      {
+        "name": "Skydive Wanaka - 9000FT  ",
+        "quotes": 2,
+        "share_pct": 1.31
+      },
+      {
+        "name": " Lavender Farm Experience",
+        "quotes": 1,
+        "share_pct": 0.65
+      },
+      {
+        "name": "01 Hrs -01 hrs Private sauna ",
+        "quotes": 1,
+        "share_pct": 0.65
+      },
+      {
+        "name": "Experience Ticket - Wanaka Lavender Farm",
+        "quotes": 1,
+        "share_pct": 0.65
+      },
+      {
+        "name": "FREEDOM KAYAK RENTAL",
+        "quotes": 1,
+        "share_pct": 0.65
+      },
+      {
+        "name": "FREEDOM KAYAK RENTAL 1 HOUR - WANAKA",
+        "quotes": 1,
+        "share_pct": 0.65
+      }
+    ],
+    "Wellington": [
+      {
+        "name": "Te Papa Highlights Tour (60 minutes) - Entry Ticket",
+        "quotes": 44,
+        "share_pct": 40.0
+      },
+      {
+        "name": "Interislanders Ferry from Wellington - Picton| O/W",
+        "quotes": 42,
+        "share_pct": 38.18
+      },
+      {
+        "name": "Private Transfer",
+        "quotes": 35,
+        "share_pct": 31.82
+      },
+      {
+        "name": "Wellington Airport to Wellington Hotel - Sedan",
+        "quotes": 10,
+        "share_pct": 9.09
+      },
+      {
+        "name": "Wellington Cable Car - Tickets",
+        "quotes": 7,
+        "share_pct": 6.36
+      },
+      {
+        "name": "Car Hire - Wellington",
+        "quotes": 6,
+        "share_pct": 5.45
+      },
+      {
+        "name": "One way Wellington Hotel to Interislanders Ferry",
+        "quotes": 5,
+        "share_pct": 4.55
+      },
+      {
+        "name": "Lord of the Rings - Full Day",
+        "quotes": 3,
+        "share_pct": 2.73
+      },
+      {
+        "name": "Wellington Cable Car",
+        "quotes": 3,
+        "share_pct": 2.73
+      },
+      {
+        "name": "Lord of the Rings - Half Day",
+        "quotes": 2,
+        "share_pct": 1.82
+      },
+      {
+        "name": "Vehicle for Rotorua to Wellington (11-Seater)",
+        "quotes": 2,
+        "share_pct": 1.82
+      },
+      {
+        "name": "Vehicle for Wellington Hotel to Wellington Ferry Terminal",
+        "quotes": 2,
+        "share_pct": 1.82
+      },
+      {
+        "name": "Wellington Iconic Red Cable Car",
+        "quotes": 2,
+        "share_pct": 1.82
+      },
+      {
+        "name": "Wellington\\'s Original Lord of the Rings Half Day Experience [including Weta]",
+        "quotes": 2,
+        "share_pct": 1.82
+      },
+      {
+        "name": "Weta Workshop - Admission Ticket - Wellington",
+        "quotes": 2,
+        "share_pct": 1.82
+      }
+    ],
+    "Whitsundays": [
+      {
+        "name": "Great Barrier Reef - Full Day",
+        "quotes": 90,
+        "share_pct": 78.26
+      },
+      {
+        "name": "Whitehaven & Hill Inlet Chill & Grill - Full Day",
+        "quotes": 28,
+        "share_pct": 24.35
+      },
+      {
+        "name": "Whitsunday Islands & Whitehaven Beach - AM or PM",
+        "quotes": 28,
+        "share_pct": 24.35
+      },
+      {
+        "name": "INTRODUCTORY/RESORT DIVE - FIRST DIVE",
+        "quotes": 8,
+        "share_pct": 6.96
+      },
+      {
+        "name": "Hamilton Island Air - Whitehaven Beach Funseeker",
+        "quotes": 3,
+        "share_pct": 2.61
+      },
+      {
+        "name": "INTRODUCTORY/RESORT DIVE - SECOND DIVE",
+        "quotes": 2,
+        "share_pct": 1.74
+      },
+      {
+        "name": "Hamilton Island Air - Dream Tour - Reef & Beach Explorer by seaplane",
+        "quotes": 1,
+        "share_pct": 0.87
+      },
+      {
+        "name": "Hamilton Island Air - Heart Reef & Whitehaven Beach Express (non stop)",
+        "quotes": 1,
+        "share_pct": 0.87
+      },
+      {
+        "name": "Hamilton Island Air - New Dream Tour - Cruise to Whitehaven Beach & Fly",
+        "quotes": 1,
+        "share_pct": 0.87
+      },
+      {
+        "name": "POA - HTIA One Way",
+        "quotes": 1,
+        "share_pct": 0.87
+      },
+      {
+        "name": "Port of Airlie (Airlie Beach) to Hamilton Island",
+        "quotes": 1,
+        "share_pct": 0.87
+      },
+      {
+        "name": "Ultimate Whitsundays (GBRA and WHB AM or PM)",
+        "quotes": 1,
+        "share_pct": 0.87
+      },
+      {
+        "name": "Whitsundays Airport to Airlie beach",
+        "quotes": 1,
+        "share_pct": 0.87
+      }
+    ],
+    "Yarra Valley": [
+      {
+        "name": "Global Ballooning Australia -  Flight & Wine Tour - Including breakfast (Yarra Valley)",
+        "quotes": 3,
+        "share_pct": 75.0
+      },
+      {
+        "name": "Global Ballooning Australia - Flight with Breakfast (Yarra Valley)",
+        "quotes": 1,
+        "share_pct": 25.0
+      }
+    ],
+    "auckland": [
+      {
+        "name": "Auckland Museum - entry ticket",
+        "quotes": 32,
+        "share_pct": 100.0
+      }
+    ],
+    "christchurch": [
+      {
+        "name": "Lunch at Indian restaurant",
+        "quotes": 6,
+        "share_pct": 100.0
+      }
+    ],
+    "queenstown": [
+      {
+        "name": "Lunch at Indian restaurant",
+        "quotes": 8,
+        "share_pct": 100.0
+      }
+    ],
+    "sydney": [
+      {
+        "name": "Port Stephens Tour (Up to 10 hrs) - SUV (Max 3 Pax)",
+        "quotes": 11,
+        "share_pct": 68.75
+      },
+      {
+        "name": "Total Surcharge (SYD & MEL)",
+        "quotes": 2,
+        "share_pct": 12.5
+      },
+      {
+        "name": "Magistic Buffet Dinner Cruise",
+        "quotes": 1,
+        "share_pct": 6.25
+      },
+      {
+        "name": "The Bund - Walsh Bay",
+        "quotes": 1,
+        "share_pct": 6.25
+      }
+    ],
+    "sydney ": [
+      {
+        "name": "Vehicle for 10 hours ",
+        "quotes": 1,
+        "share_pct": 100.0
+      }
+    ]
+  }
+}

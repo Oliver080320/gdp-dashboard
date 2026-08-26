@@ -1,0 +1,63 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Brisbane": "3"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "3"
+    }
+  ],
+  "quote_no": "TDU34930",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47545091",
+      "productname": "Brisbane Airport to Brisbane Hotel (04 Hours Charter)- SEDAN",
+      "city": "Brisbane",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102544954",
+      "productname": "Brisbane Hotel to Mirimar Cruise Terminal return - Sedan",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "47545084",
+      "productname": "Sunset City Lights River Cruise",
+      "city": "Brisbane",
+      "source": "Customised",
+      "comment": "This 1.5-hour scenic cruise on the Brisbane River provides the perfect backdrop for a few cold drinks as you cruise past historic landmarks. Enjoy the sunset and then the city lights reflecting on the waters of the river as you sip your wine or cold beer and relax after the rigors of the day, while listening to background music.\r\n\r\nMarvel at historic sights like the Story Bridge, Kangaroo Point Cliffs, The Powerhouse, and more—all beautifully illuminated at night. There will be no commentary, just complimentary charcuterie boards, music, and good vibes.\r\n\r\nDuration: 90 Minutes (approx.)"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100609913",
+      "productname": "Sunset Safaris - Moreton Island Get Wrecked 1-Day Tour Ex Brisbane (No park tickets included)",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102537009",
+      "productname": "Brisbane Hotel to Brisbane Airport - SEDAN ",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

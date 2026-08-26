@@ -1,0 +1,38 @@
+{
+  "days": "1",
+  "citys": [
+    {
+      "Franz Josef": "1"
+    }
+  ],
+  "states": [
+    {
+      "West Coast": "1"
+    }
+  ],
+  "quote_no": "TDU36057",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "6",
+      "category": "Restaurant",
+      "productid": "101202370",
+      "productname": "Dinner at Indian restaurant",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2027-02-13",
+      "checkout": "2027-02-14",
+      "category": "Hotel",
+      "productid": "102548228",
+      "productname": "Scenic Hotel Franz Josef Glacier",
+      "city": "Franz Josef",
+      "source": "TDU",
+      "comment": null
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "days": "3",
+  "citys": [
+    {
+      "Sydney": "3"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "3"
+    }
+  ],
+  "quote_no": "TDU33354",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536810",
+      "productname": "Sedan (up to 2 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "1",
+      "category": "Tour",
+      "productid": "102536622",
+      "productname": "SHOWBOAT DINNER CRUISE WITH 3-COURSE INDIAN SET MENU & SHOW",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "DEPARTURE DETAILS\r\nBoards: 19:00 | Departs: 19:30 | Returns: 22:00\r\nDeparture Location: King Street Wharf - 5\r\n\r\nNo Transfers Included - Kindly make your own way !!!\r\n\r\nDress Code -\r\nSemi formal – Smart Casual attire acceptable for dining in a quality restaurant during dinner.\r\nShorts are discouraged.\r\nNOT PERMITTED: Beachwear, activewear, thongs and men’s singlets.\r\nSafe shoes are always recommended. For your own safety, stilettos are discouraged as there are stairs and wet decks..\r\n\r\nCRUISE INCLUSIONS\r\nPopular 3hr cabaret dinner cruise on Sydney’s famous paddlewheeler\r\nEnjoy a spectacular cabaret show ‘Voyage of Love’ by talented Aussie cast\r\nWrap-around verandahs and cathedral windows for unrivalled harbour views\r\n3-course seated and served dinner, freshly prepared on board\r\nIndividual reserved tables with attentive waiters at your service\r\nFully licensed bar with drinks and non-alcoholic beverages for purchase"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536984",
+      "productname": "AEA - PM Panoramic Sydney Sights (P115 / PHDSS)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Pickup Time - 12:50 PM\r\nPickup Location - Ibis Sydney Darling Harbor\t\r\n\r\nPlease be waiting outside the Hotel  10 mins prior your Pickup Time !!!\r\n-----------------------------------------\r\nTour itinerary and highlights:\r\nKings Cross, Double Bay\r\nWatsons Bay Visit\r\nBondi Beach 30-Minute Stop\r\nTamarama and Bronte Beaches\r\nReturn via Centennial Park, Paddington\r\nFinal Stop at Darling Harbour\r\nOptional Harbour Lunch Cruises\r\nDepart Hotel for City Tour\r\nExplore Historic Rocks Area\r\nCBD and Macquarie Street\r\nViews at Mrs Macquaries Point\r\nEastern Suburbs Drive\r\nPhoto Stops, Sydney Skyline\r\n-------------------------------------------\r\nTour Duration - 03 Hrs"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536811",
+      "productname": "Sedan (up to 2 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Ibis Sydney Darling Harbor ",
+      "city": "Sydney",
+      "checkin": "2025-10-01",
+      "checkout": "2025-10-04",
+      "source": "Self-Booked"
+    }
+  ]
+}

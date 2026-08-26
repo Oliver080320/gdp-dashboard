@@ -1,0 +1,63 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Hobart": "5"
+    }
+  ],
+  "states": [
+    {
+      "Tasmania": "5"
+    }
+  ],
+  "quote_no": "TDU34513",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47544650",
+      "productname": "Private Transfer sfor 6 Hrs ",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": "Hobart Airport to Hobart Hotel and Coach for City Sightseeing"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100172066",
+      "productname": "Tours Tasmania - Wineglass Bay & Freycinet National Park",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100172067",
+      "productname": "Tours Tasmania - Port Arthur, Richmond & Tasman Peninsula",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102539013",
+      "productname": "Bruny Island Day Tour",
+      "city": "Hobart",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "47544618",
+      "productname": "Private Transfer from Hobart Hotel to Hobart Airport",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

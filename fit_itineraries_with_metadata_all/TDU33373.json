@@ -1,0 +1,237 @@
+{
+  "days": "9",
+  "citys": [
+    {
+      "Cairns": "3"
+    },
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "4"
+    },
+    {
+      "Queensland": "3"
+    }
+  ],
+  "quote_no": "TDU33373",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536767",
+      "productname": "Melbourne Airport to Melbourne City Hotel SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536771",
+      "productname": "Vehicle for 4 hours for Melbourne City tour SUV (up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "100004088",
+      "productname": "Melbourne Skydeck - General Admission (Entry ticket)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Opening Hours - 12:00 PM - 07:00 PM\r\n\r\nAddress: 7 Riverside Quay, Southbank VIC 3006, Australia\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536776",
+      "productname": "Vehicle for 12 hours to Melbourne City tour & Phillip Island SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100107201",
+      "productname": "Penguin Parade - Penguin Plus Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Approx Penguin Arrival - 08:15 PM - 08:30 PM\r\n\r\nAddress: 1019 Ventnor Rd, Summerlands VIC 3922, Australia\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536778",
+      "productname": "Vehicle for 12 hours to Great Ocean Road SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536768",
+      "productname": "Melbourne City Hotel to Melbourne Airport SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102544927",
+      "productname": "Exemplar Van (4–7-seater) 8-hour charter",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "102537132",
+      "productname": "One Way Skyrail Experience & One Way Kuranda Scenic Railway (no transfers) SKYQR",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Skyrail one way departing Smithfield 10:00 AM\r\n\r\nTrain one way departing Kuranda 02:00 PM\r\n\r\n**Your assigned seats will be sent by email approximately 1 hour before your scheduled train departure.** There is free wifi at all Skyrail and Train terminals.\r\n\r\nDownload the Skyrail Audio Guide App\r\nDiscover the World's Oldest Rainforest Story, an exciting collaboration between Buda:dji, the Djabugay Peoples and Skyrail Rainforest Cableway. Hear the dreamtime stories of the Djabuganjdji bama, the traditional custodians of this land. The Story to Country weaves history, language, culture, traditions, and nature. Enhance your experience with in-gondola commentary and more, download free from your preferred app store -available in English, Japanese, Chinese and German.\r\n\r\n\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536372",
+      "productname": "Private Return transfers from Hotel to Great Barrier reef Cruise terminal | (1-3 pax) ",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "47543504",
+      "productname": "Great Barrier Reef Adventure Tou",
+      "city": "Cairns",
+      "source": "Customised",
+      "comment": "Checkin Time - 09:30 AM \r\nCheckin Location - Reef Fleet Terminal \r\n\r\nYour Checkin Location is 06 mins (450m) from your Hotel !!!\r\n\r\nInclusions:\r\nReturn transfers on board Great Adventures\r\nUp to 3 hours at Outer Reef Platform\r\nHot & Cold Buffet Lunch\r\nMorning tea & coffee\r\nCheese and crackers on return trip\r\nFish Feeding Presentation with Marine Biologist\r\nSnorkel Equipment\r\nSemi Submersible Reef Tour\r\n----------------------------------------\r\nTour Duration - 10 Hrs \r\n"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536926",
+      "productname": "Exemplar (1-3 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536818",
+      "productname": "SUV (up to 3 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "102536820",
+      "productname": "SUV (up to 3 pax) Sydney Showboat return ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "102536622",
+      "productname": "SHOWBOAT DINNER CRUISE WITH 3-COURSE INDIAN SET MENU & SHOW",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "DEPARTURE DETAILS\r\nBoards: 19:00 | Departs: 19:30 | Returns: 22:00\r\nLocation: King Street Wharf - 5\r\n------------------------------------------------\r\nCRUISE INCLUSIONS\r\nPopular 3hr cabaret dinner cruise on Sydney’s famous paddlewheeler\r\nEnjoy a spectacular cabaret show ‘Voyage of Love’ by talented Aussie cast\r\nWrap-around verandahs and cathedral windows for unrivalled harbour views\r\n3-course seated and served dinner, freshly prepared on board\r\nIndividual reserved tables with attentive waiters at your service\r\nFully licensed bar with drinks and non-alcoholic beverages for purchase\r\n-------------------------------------------------\r\nDress Code -\r\nSemi formal – Smart Casual attire acceptable for dining in a quality restaurant during dinner.\r\nShorts are discouraged.\r\nNOT PERMITTED: Beachwear, activewear, thongs and men’s singlets.\r\nSafe shoes are always recommended. For your own safety, stilettos are discouraged as there are stairs and wet decks..\r\n\r\n"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536824",
+      "productname": "SUV (up to 3 pax) Sydney City Tour (Up to 8 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "102536701",
+      "productname": "Sydney Opera House - 1 HOUR GUIDED TOUR",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Checkin Time - 11:30 AM \r\nTime Slot - 12:00 PM\r\n\r\nAddress: Bennelong Point, Sydney NSW 2000, Australia\r\n\r\nMeeting Point  - Please Go to the Counter  at the Welcome Centre located on the Lower Concourse at least 15 minutes prior to the tour departure time.\r\n"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "100004190",
+      "productname": "Oz Jet Boating Sydney Thrill Ride- 30 Mins Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Chekin Time - 01:30 PM\r\nTime Slot - 02:00 PM\r\n\r\nAddress: The Eastern Pontoon, Sydney NSW 2000, Australia\r\n\r\n\r\n"
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "102537997",
+      "productname": "Sydney Tower Eye - Daily",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Operating Hours - 10:00 AM - 07:00 PM\r\n\r\nAddress: Westfield Sydney, Level 5/108 Market St, Sydney NSW 2000, Australia\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536825",
+      "productname": "SUV (up to 3 pax) Blue Mountains (up to 10 hrs) ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100539015",
+      "productname": "Sydney Zoo Entry Tickets",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Park Timings - 09:00 AM to 05:00 PM\r\n\r\n\r\nAddress: 700 Great Western Hwy, Eastern Creek NSW 2766, Australia"
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "100107714",
+      "productname": "Scenic World - Ultimate Discovery Pass Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Time Slot - 11:00 AM \r\n\r\nAddress: Violet St &, Cliff Dr, Katoomba NSW 2780, Australia\r\n\r\n\r\n"
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "102536819",
+      "productname": "SUV (up to 3 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

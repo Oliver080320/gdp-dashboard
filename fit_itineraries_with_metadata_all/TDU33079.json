@@ -1,0 +1,375 @@
+{
+  "days": "15",
+  "citys": [
+    {
+      "Brisbane": "2"
+    },
+    {
+      "Cairns": "4"
+    },
+    {
+      "Gold Coast": "2"
+    },
+    {
+      "Hobart": "5"
+    },
+    {
+      "Melbourne": "3"
+    },
+    {
+      "Sydney": "2"
+    },
+    {
+      "Tangalooma Island": "2"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "10"
+    },
+    {
+      "Tasmania": "5"
+    },
+    {
+      "Victoria": "3"
+    },
+    {
+      "New South Wales": "2"
+    }
+  ],
+  "quote_no": "TDU33079",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102536767",
+      "productname": "Melbourne Airport to Melbourne City Hotel SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102536719",
+      "productname": "12 Apostles London Bridge (45 km 16 minutes)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Checkin Time - 02:00 PM\r\nTour Time - 02:40 PM\r\n\r\nAddress: 20 Booringa Rd, Princetown VIC 3269, Australia\r\n\r\nTour Duration - 16 mins \r\n\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102536768",
+      "productname": "Melbourne City Hotel to Melbourne Airport SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47543109",
+      "productname": "SUV Transfer from Hobart Airport to Hotel (Upto 3 Pax)",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "47543275",
+      "productname": "Coach for 10 Hours- Sedan (Upto 2 Pax)",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": "Hobart highlights Hobart & Surroundings\r\n\r\n- Admission Ticket Incl for below\r\nPort Arthur\r\n-Richmond Village\r\n-Tasman Peninsula"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "47543276",
+      "productname": "Port Arthur - Entry fees",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": "Opening Oours - 09:00 AM - 05:00 PM\r\n\r\nPort Arthur Historic Site is located on a beautiful harbour at the southern tip of turrakana/Tasman Peninsula, almost 100 km south-east of Hobart."
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "47543279",
+      "productname": "Coach for 10 Hours- Sedan (Upto 2 Pax)",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": "Visit Tahun Valley"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "47543280",
+      "productname": "Tahune Airwalk Entry ticket",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": "Opening Oours - 09:00 AM - 05:00 PM\r\n\r\nAddress: Arve Rd, Geeveston TAS 7116, Australia\r\n"
+    },
+    {
+      "day": "5",
+      "category": "Attraction",
+      "productid": "47543281",
+      "productname": "Cave Tour and Tharmal Spring Tickets",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": "Opening Oours - 09:00 AM - 05:00 PM\r\n\r\n754 Hastings Caves Road, Hastings TAS 7109\r\n"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "47543282",
+      "productname": "Coach for 10 Hours- Sedan (Upto 2 Pax)",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": "-Explore Mt. Field National Park\r\n-Mt. Wellington & Wildlife"
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "47543283",
+      "productname": "Moount Field Entry ticket",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": "Opening Oours - 09:00 AM - 05:00 PM\r\n\r\nAddress: 66 Lake Dobson Rd, National Park TAS 7140, Australia\r\n\r\n\r\n"
+    },
+    {
+      "day": "6",
+      "category": "Attraction",
+      "productid": "47543284",
+      "productname": "Bonorong Wildlife Genral Admission",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": "Opening Oours - 09:00 AM - 05:00 PM\r\n\r\nAddress: 593 Briggs Rd, Brighton TAS 7030, Australia\r\n"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "47543110",
+      "productname": "SUV Tranfer from Hobart Hotel to Airport - (Upto 3 Pax)",
+      "city": "Hobart",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536926",
+      "productname": "Exemplar (1-3 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536915",
+      "productname": "Exemplar (1-2 pax) Cairns Airport / City to Freshwater",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "102547924",
+      "productname": "Kuranda Scenic Railway - Heritage Class return",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Train Time from Freshwater - 09:55 AM \r\n\r\nTrain from Kuranda - 03:30 PM"
+    },
+    {
+      "day": "8",
+      "category": "Attraction",
+      "productid": "102537147",
+      "productname": "Package A - Pamagirri Aboriginal Experience, Army Duck Rainforest Tour, Koala & Wildlife Park",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Pickup Time - 12:15 PM\r\nPickup Location - Butterfly Sanctuary \r\n\r\nPamagirri Dream Time Walk - 12:30 PM\r\nArmy Duck Tour - 01:00 PM\r\nPamagirri Dance Show - 02:00 PM\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "8",
+      "category": "Transfers",
+      "productid": "102536915",
+      "productname": "Exemplar (1-2 pax) Cairns Airport / City to Freshwater",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Transfers",
+      "productid": "101790318",
+      "productname": "Private Return transfers from Hotel to Great Barrier reef Cruise terminal | (1-2 pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "100096749",
+      "productname": "Sunlover Reef Cruises  - 10 Mins Scenic Heli + Moore Reef (No Transfers)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Checkin Time - 08:45 AM\r\nCheckin Location - Reef Fleet Terminal\r\n\r\nYour Checkin Location is 04 mins (300m) walkf from your Hotel !!\r\n\r\nCheck-in Requirements:\r\nCheck-in & collection of boarding passes required 08:45 -09:45 at the Sunlover Cruises desk inside the Reef Terminal at Cairns Marina. Boarding shall be denied without presentation of Sunlover Cruises issued pass. Passengers failing to check-in by 09:45 may miss final boarding.\r\n----------------------------------------\r\nMoore Reef 9:30am Boat Departure\r\n8:30 am Start Check In\r\n9:15 am Check In Closes\r\n9:30 am Departure from Cairns Marina\r\n11:30 am Arrive at Pontoon\r\n3:30 pm Depart Moore Reef\r\n4:15 pm Arrive Fitzroy Island\r\n5:30 pm Arrive Cairns Marina\r\n----------------------------------------\r\nEnjoy a Full Day Moore Reef Tour plus see the beauty of Moore Reef from every angle with a 10 minute scenic\r\nflight on a Nautilus Aviation helicopter. From a helipad at Moore Reef you can soar high above this natural\r\nwonder and admire its sheer size and beauty! Sightings of manta rays, turtles and other marine life are not\r\nuncommon and if you’re flying in the winter months, there is even a chance of spotting whales!\r\n------------------------------------------\r\nMoore Reef Full Day inclusions\r\n Helicopter flight departs and returns from the Moore Reef Pontoon.\r\n Nautilus Aviation operates the helicopter flights\r\n------------------------------------------\r\nTour Duration - 10 Hrs "
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102536926",
+      "productname": "Exemplar (1-3 pax) Cairns Airport / City to Cairns Airport / City",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "10",
+      "category": "Transfers",
+      "productid": "102537038",
+      "productname": "Brisbane Airport to Surfers Paradise (8 HRS INC) -   6 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "102536714",
+      "productname": "Gold Coast Classic Ballooning & Vineyard Breakfast",
+      "city": "Gold coast",
+      "source": "TDU",
+      "comment": "Pickup Time - 03:10 AM\r\nPickup Location - Novotel Surfers Paradise \r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!!\r\n\r\nReturn Transfers \r\nDrop off Location - Novotel Surfers Paradise "
+    },
+    {
+      "day": "11",
+      "category": "Attraction",
+      "productid": "100383928",
+      "productname": "Tropical Fruit World",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Checkin Time - 01:00 PM\r\nTour Time - 01:20 PM\r\n\r\nAddress: 29 Duranbah Rd, Duranbah NSW 2487, Australia\r\n\r\nPhone: +61 2 6677 7222\r\n\r\nDuration: 120 Minutes (approx.)\r\n\r\n\r\nEmbark on an Unforgettable Adventure at our Tropical Fruit Farm!\r\n\r\nTour inclusions\r\n\r\nExotic Fruit Tasting with a View: Your journey begins on the elegant lawn of our idyllic Plantation House. Absorb the stunning views of the Tweed Valley and Wollumbin (Mount Warning), while enjoying a selection of exotic fruits and a refreshing lemon myrtle iced tea.\r\n\r\nPrivate Farm Tour: Venture through our expansive property where you will hear from our professional tour guides on the history of the farm. We’ll do stop-offs along the way so you can get out and try fruit picked fresh from the vine.\r\n"
+    },
+    {
+      "day": "11",
+      "category": "Transfers",
+      "productid": "102537005",
+      "productname": "Gold coast 4 Hours charter - SEDAN ",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102537035",
+      "productname": "Holt Street Wharf to Surfers Paradise -  6 SEATER VAN",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "12",
+      "category": "SIC",
+      "productid": "102547992",
+      "productname": "Return BOAT TRANSFERS - Brisbane to Tangalooma / Tangalooma to Brisbane",
+      "city": "Tangalooma Island",
+      "source": "TDU",
+      "comment": "21st October,2025\r\nHolt St Wharf to Tangalooma - 12:30 PM\r\n\r\n23rd October, 2025\r\nTangalooma to Holt Wharf - 09:30 AM "
+    },
+    {
+      "day": "13",
+      "category": "Tour",
+      "productid": "102547997",
+      "productname": "ATV Quad Bike Tour",
+      "city": "Tangalooma Island",
+      "source": "TDU",
+      "comment": "Checkin Time - 10:30 AM \r\nTour Time - 11:00 AM\r\n\r\nWHAT TO BRING\r\nEnclosed Footwear, Sunscreen, Sunglasses, Hat\r\n\r\nFor the exact Check In location, Kindly check with the Tangalooma Island Reception\r\n\r\nTour Duration - 45 Mins \r\n\r\nNo Transfers - Kindly make your own way !!\r\n\r\n"
+    },
+    {
+      "day": "14",
+      "category": "Transfers",
+      "productid": "102537034",
+      "productname": "Holt Street Wharf to Brisbane Airport  - 6 SEATER VAN",
+      "city": "Brisbane",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "14",
+      "category": "Transfers",
+      "productid": "102536818",
+      "productname": "SUV (up to 3 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "18",
+      "category": "Transfers",
+      "productid": "102536819",
+      "productname": "SUV (up to 3 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-10-10",
+      "checkout": "2025-10-12",
+      "category": "Hotel",
+      "productid": "100866465",
+      "productname": "Oakwood Premier Melbourne with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "deluxe room with breakfast"
+    },
+    {
+      "checkin": "2025-10-16",
+      "checkout": "2025-10-19",
+      "category": "Hotel",
+      "productid": "100123995",
+      "productname": "Shangri-La The Marina Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "deluxe room with breakfast"
+    },
+    {
+      "checkin": "2025-10-19",
+      "checkout": "2025-10-21",
+      "category": "Hotel",
+      "productid": "100107275",
+      "productname": "Novotel Surfers Paradise with Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2025-10-21",
+      "checkout": "2025-10-23",
+      "category": "Hotel",
+      "productid": "102547990",
+      "productname": "TANGALOOMA ISLAND RESORT - Standard Hotel room (No breakfast)",
+      "city": "Tangalooma Island",
+      "source": "TDU",
+      "comment": "standard room only"
+    },
+    {
+      "checkin": "2025-10-23",
+      "checkout": "2025-10-27",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "superior room with breakfast"
+    }
+  ]
+}

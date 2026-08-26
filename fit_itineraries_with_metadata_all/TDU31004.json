@@ -1,0 +1,89 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Melbourne": "4"
+    }
+  ],
+  "states": [
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU31004",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100099555",
+      "productname": "Private Transfer from Melbourne Airport to Melbourne CBD Hotel - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pickup from Melbourne International Airport and drop off at Point Cook, Victoria."
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536790",
+      "productname": "Vehicle for 12 hours Melbourne City tour & Phillip Island Van (Up to 6 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pick up from Point Cook, Victoria and proceed for Melbourne city tour > Visit Philip Island > Transfer back."
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "102537169",
+      "productname": "Moonlit Sanctuary - ADMISSION",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Date - 28th April, 2025\r\n\r\nConfirmed #89355140\r\n\r\nOpening Hours - 09:30 AM - 04:00 PM\r\n\r\nAddress: 550 Tyabb-Tooradin Rd, Pearcedale VIC 3912, Australia\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100107201",
+      "productname": "Penguin Parade - Penguin Plus Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Date - 28th April, 2025\r\n\r\nPenguin Premium\r\n\r\nConfirmed #987231\r\n\r\nApprox Penguin Arrival - 05:45 PM - 06:00 PM\r\n\r\nAddress: 1019 Ventnor Rd, Summerlands VIC 3922, Australia\r\n\r\nPhone: +61 3 5951 2800"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "100189729",
+      "productname": "Great Ocean Road (12 Hours)  - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pickup from Point Cook, Victoria >Great Ocean Road Tour> Transfer back to Point Cook"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "100099563",
+      "productname": "Private Transfer from Melbourne CBD Hotel to Melbourne Airport - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pickup from Point Cook, Victoria and transfer to Tullamarine Airport."
+    },
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47539179",
+      "productname": "Additional Cost for out side Pic up / Drop",
+      "city": "Melbourne",
+      "source": "Customised",
+      "comment": "Additional cost for Puffing billy plus phillip island from outside pic up\r\n\r\nGreat ocean road out side pic up"
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Point Cook, Victoria.",
+      "city": "Melbourne",
+      "checkin": "2025-04-23",
+      "checkout": "2025-04-29",
+      "source": "Self-Booked"
+    }
+  ]
+}

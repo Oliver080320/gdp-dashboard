@@ -1,0 +1,117 @@
+{
+  "days": "6",
+  "citys": [
+    {
+      "Christchurch": "4"
+    },
+    {
+      "Wellington": "3"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "4"
+    },
+    {
+      "Wellington": "3"
+    }
+  ],
+  "quote_no": "TDU33147",
+  "quotestage": "PRE QA - pending",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47543403",
+      "productname": "Transfer from Wellington Airport to Hotel ",
+      "city": "Wellington",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100823995",
+      "productname": "Te Papa Highlights Tour (60 minutes) - Entry Ticket",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": "Checkin Time - 09:30 AM \r\nTime Slot - 10:00 AM\r\n\r\nAt Te Papa, please have your ticket ready, either printed or on your device. On Level 2, show your ticket to a Host near the Tickets queue. Then walk past the ticket queue on the right hand side and enjoy the museum!\r\n\r\nNo Transfers - Please Make Your Own Way !!\r\n\r\n**Terms and conditions for Museum Entry Tickets**\r\n\r\n- Your ticket is valid for 48 hours after the entry date printed on it and is not transferable.\r\n\r\n- Your ticket gives you access to open exhibitions – you’ll need to purchase separate tickets for paid exhibitions and experiences.\r\n\r\n- You need to keep a printed or digital copy of your ticket with you while at Te Papa.\r\n\r\nLearn about how New Zealand came to be and what the future holds for this island nation on a privately guided tour of the national museum. Explore our diverse natural environment, the continued growth of Māori culture, and what the national art collection has to say about living in New Zealand. Discover intricate details and ask in-depth questions about New Zealand with your own personal guide who will take up close to a diverse array of taonga dotted around the museum."
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47543404",
+      "productname": "Transfer from Wellinton Hotel to Airport ",
+      "city": "Wellington",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "102548384",
+      "productname": "Christchurch Airport to Christchurch city/Hotel - Sedan/SUV",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102548215",
+      "productname": "International Antarctic Centre - General admission",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Operating Hours - Between 09:00 Hrs - 16:30 Hrs\r\n\r\nAddress: 38 Orchard Road, International Antarctic Centre, Christchurch Airport 8053\r\n\r\nThe International Antarctic Centre is open from 9am till 4:30pm, your arrival can be anytime between our opening hours. We recommend 2 – 3 hours for General Admission.\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "101269262",
+      "productname": "Christchurch Tram All-Day Pass",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Address: 109 Worcester Street, Christchurch Central City, Christchurch 8011, New Zealand\r\n\r\nExplore Christchurch’s exciting new-look city center on board our beautifully restored heritage Trams, one of the city's best-loved attractions.\r\n\r\nTickets can be collected from the Booking Office based in Cathedral Junction 109 Worcester St or at any of the attractions on arrival.\r\n\r\nDuration: The full circuit is 50 minutes, with tickets valid for one day.\r\n\r\nOPEN HOURS: 9:50 am – 5 pm daily. The last tram departs stop 1 one hour before closing.\r\n\r\nNo Transfers - Please make your own way !!"
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100792256",
+      "productname": "LT08A -  Kaikoura Whale Watch including lunch - SIC",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Pickup Time - 07:30 AM \r\nPickup Location - Rydges Latimer Christchurch\r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!\r\n-------------------------------------------\r\nItinerary\r\nCollected from your accommodation.\r\nTravel by road or by train (optional extra) to Kaikoura. The additional charge for the one-way train journey is $115.00 per adult and child if required and only available between October and April.\r\nOn arrival transfer to the whale watch boat or light aircraft, the choice is yours. Just let us know at the time of booking.\r\nLunch (optional extra). Should you wish to include the cost of lunch with your tour an additional fee applies.\r\nVisit a fur seal colony on the rocky shores surrounding Kaikoura.\r\nWine tasting on the return journey to Christchurch (time permitting)\r\nCollected 7.00-8.00am Returned 6.00-6.30pm\r\n--------------------------------------------\r\nTour Duration - 10 Hrs "
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548385",
+      "productname": "Christchurch city/Hotel to Christchurch Airport  - Sedan/SUV",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-11-17",
+      "checkout": "2025-11-19",
+      "category": "Hotel",
+      "productid": "101024639",
+      "productname": "Travelodge Hotel Wellington - Standard Room + BF",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    },
+    {
+      "checkin": "2025-11-19",
+      "checkout": "2025-11-23",
+      "category": "Hotel",
+      "productid": "102548453",
+      "productname": "Rydge's Latimer Christchurch with breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "standard room with breakfast"
+    }
+  ]
+}

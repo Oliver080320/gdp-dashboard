@@ -1,0 +1,209 @@
+{
+  "days": "10",
+  "citys": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Christchurch": "2"
+    },
+    {
+      "Queenstown": "3"
+    },
+    {
+      "Rotorua": "3"
+    },
+    {
+      "Wellington": "2"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "3"
+    },
+    {
+      "Bay of Plenty": "3"
+    },
+    {
+      "Otago": "3"
+    },
+    {
+      "Wellington": "2"
+    },
+    {
+      "Western Australia": "2"
+    }
+  ],
+  "quote_no": "TDU33868",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547778",
+      "productname": "Auckland Airport to Auckland city - SUV",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "SIC",
+      "productid": "102547927",
+      "productname": "24RED Explorer Bus 24-hour Hop On/Hop Off Pass ",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Our tour departs regularly throughout the day, every 30 minutes from all stops*.\r\n\r\nFirst bus departs 9 am from Downtown Auckland stop (Stop 1)\r\nLast bus departs 4 pm from Downtown Auckland stop (Stop 1)\r\nLast tour terminates at 5 pm\r\n\r\nStaying in the CBD?\r\nThe first bus from Stop 2 is at 9.05 am, and the first bus from Stop 3 is at 9.10 am.\r\n\r\n*timings may vary due to traffic conditions\r\n\r\nStop 01 - Downtown Auckland\r\nStop B, 23 Customs Street East\r\n\r\nStop 02 - Sky City\r\nStop outside Corner Hobson Street & Victoria Street W\r\n\r\nStop 03 - Art Gallery & Queen Street\r\nWellesley Street East"
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "102548077",
+      "productname": "Auckland - Central to Rotorua SIC - One way",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Service IC6211\r\n\r\nPickup Time - 08:30 AM \r\nPickup Location - Sky City Bus Terminal, 102 Hobson St, Auckland\r\n\r\nYour Pickup Location is 09 mins (1.5km) drive from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!!\r\n--------------------------------\r\nArrives \r\nRotorua at 01:00 PM\r\nLocation - Tourism Rotorua, 1167 Fenton St\r\n\r\nNo Transfers - Kindly make your own way to Accomodation !!!\r\n\r\nYour Accomodation is 06 mins (2.8km) drive from your Arrival Location !!!\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "102547810",
+      "productname": "Polynesian spa - Lake View Private Pool",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Checkin Time - 05:00 PM\r\nTime - 05:30 PM \r\n\r\nAddress: 1000 Hinemoa Street, Lakeside, Rotorua 3010, New Zealand\r\n\r\nYou must Check in 30 minutes prior to your tour departure.\r\n\r\nNo Transfers - Kindly make your own way !!!\r\n\r\nThe Lake View Private Pool (38.5°C) offers panoramic views over Lake Rotorua to enjoy in peace\r\n\r\nPrivate pools cannot be booked for longer than 30 minutes at a time for health and safety reasons. Includes towels, changing room, drinking fountain and shower."
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "101178633",
+      "productname": "Skyline Rotorua - Gondola & 3 Luge",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Address - 178 Fairy Springs Road, Fairy Springs, Rotorua 3015, New Zealand\r\n\r\nOperating Hours -\r\nGondola - 09:30 AM to 09:00 PM\r\n\r\nGondola: The closing time above indicates latest time guests can board the Gondola allowing 1 hour at the top before returning back down.\r\n\r\nNo Transfers - Kindly make your own way !!!"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102547696",
+      "productname": "ROT AIRPORT - ROTO CBD (Van max 4 seater)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102546254",
+      "productname": "Private Transfer",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": "Pickup Location: Airport"
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102546254",
+      "productname": "Private Transfer",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102548386",
+      "productname": "Christchurch Airport to Christchurch city/Hotel - VAN 4 Seater",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Attraction",
+      "productid": "101378150",
+      "productname": "Christchurch Gondola",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Operating Hours - 10:00 AM - 05:00 PM daily (last ride down at 6pm)\r\n\r\nTickets can be collected from the Booking Office based in Cathedral Junction 109 Worcester St OR at any of the attractions on arrival.\r\n\r\nThe Gondola is located in the Heathcote Valley. It is a 15-minute drive by car or taxi or 30-minute bus ride from the central city.\r\n\r\nTo take the bus, head to the Bus Interchange and board the #8 bus to Lyttelton - this stops right outside the door of the Gondola on the bus' way to the port.\r\n\r\nAddress - Address: 10 Bridle Path Road, Heathcote Valley, Christchurch 8022, New Zealand\r\n\r\nPHONE: +64 3 384 0310\r\n\r\nNo Transfers - Please make your own way !!"
+    },
+    {
+      "day": "9",
+      "category": "Tour",
+      "productid": "100509148",
+      "productname": "Mount Cook Day Tour: Christchurch to Queenstown + Lunch",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Mount Cook Day Tour: Christchurch to Queenstown without lunch \r\n\r\nService GA9661\r\n\r\nPickup Time - 07:20 AM \r\nPickup Location - Outside Bus Interchange on Lichfield Street, near Colombo Street\r\n\r\nYour Pickup Location is 09 mins (2.5km) drive from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location 10 mins prior your Pickup Time !!\r\n---------------------------------------\r\nArrives \r\nQueenstown at 06:25 PM\r\nLocation - Athol St in the middle of the carpark (all-day parking is NOT available at this carpark)\r\n\r\nNo Transfers - Kindly make your own way to your Accomodation !!!\r\n"
+    },
+    {
+      "day": "10",
+      "category": "Attraction",
+      "productid": "100958900",
+      "productname": "Skyline Gondola & Premium Dinner",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Operating Hours -\r\nGondola - 09:30 AM to 09:00 PM\r\n\r\nGondola: The closing time above indicates latest time guests can board the Gondola allowing 1 hour at the top before returning back down.\r\n\r\nDinner Time - 07:45 PM \r\nLocation - Stratosphere Restaurant & Bar"
+    },
+    {
+      "day": "11",
+      "category": "Tour",
+      "productid": "102547822",
+      "productname": "Milford Sound Nature Coach and Cruise with Picnic Lunch (Ex Queenstown)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Milford Sound Discover Moore Cruise and Coach with Picnic Lunch (Ex Queenstown)\r\n\r\nPickup Time - 06:15 AM \r\nPickup Location - Heritage Hotel [T/SDQVC]\r\n\r\nPlease be waiting outside the Hotel 10 mins prior your Pickup Time !!!\r\n-------------------------------------\r\nPICKUP DETAILS\r\nA taxi will collect you from your accommodation and take you to the Southern Discoveries - Queenstown Visitor Centre, where you will be collected by your coach. Please be ready at reception 10 minutes before your pick up time listed above.\r\n\r\nMULTI-LANGUAGE COACH COMMENTARY\r\nWe offer a free Multi-Language commentary app for your coach journey. This is available in the following languages: English, Chinese (Simplified), French, German, Japanese, Korean (South Korea), Portuguese, Spanish.\r\n\r\nPlease download this app prior to your booking by visiting the App store or Google Play and searching for Southern Discoveries.\r\n\r\nPlease note that to use this app, you MUST use it with headphones. Our coach captains will continue to offer English commentary for those who do not wish to use the app so we must avoid disturbance to this commentary.\r\n------------------------------------\r\nImportant Information\r\nIn accordance with New Zealand Law, all infants and children aged under 7 years must be correctly secured in an approved child seat while travelling in any Southern Discoveries coach. If you need to hire an approved child seat, we recommend you contact Tots on Tour on +64 3 442 0409.\r\n\r\n\r\n"
+    },
+    {
+      "day": "12",
+      "category": "Transfers",
+      "productid": "102548037",
+      "productname": "Queenstown city  to Queenstown Airport - VAN 4 seater",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2026-01-13",
+      "checkout": "2026-01-15",
+      "category": "Hotel",
+      "productid": "100761500",
+      "productname": "VR Queen Street Hotel & Suites with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Triple Room with Breakfast"
+    },
+    {
+      "checkin": "2026-01-17",
+      "checkout": "2026-01-19",
+      "category": "Hotel",
+      "productid": "100729440",
+      "productname": "Novotel Wellington with Breakfast",
+      "city": "Wellington",
+      "source": "TDU",
+      "comment": "Superior Room 2 Double Beds with Breakfast"
+    },
+    {
+      "checkin": "2026-01-19",
+      "checkout": "2026-01-21",
+      "category": "Hotel",
+      "productid": "102528029",
+      "productname": "Parkview on Hagley with Breakfast",
+      "city": "Christchurch",
+      "source": "TDU",
+      "comment": "Triple Room with Breakfast"
+    },
+    {
+      "checkin": "2026-01-21",
+      "checkout": "2026-01-24",
+      "category": "Hotel",
+      "productid": "100867482",
+      "productname": "Heritage Queenstown with Breakfast",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": "Family Room with Breakfast"
+    }
+  ]
+}

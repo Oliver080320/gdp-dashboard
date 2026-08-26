@@ -1,0 +1,171 @@
+{
+  "days": "7",
+  "citys": [
+    {
+      "Melbourne": "4"
+    },
+    {
+      "Sydney": "4"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "4"
+    },
+    {
+      "Victoria": "4"
+    }
+  ],
+  "quote_no": "TDU31856",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100189739",
+      "productname": "City Tour (08 Hours) - Van (Upto 06 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "Pick up from Airport & proceed for City Tour.\r\n\r\n✦ St Patrick's Cathedral\r\n✦ Arts Centre Melbourne\r\n✦ Shrine of Remembrance\r\n✦ Fitzroy Garden  \r\n✦ Visit Queen Victoria Market (Close on Monday & Wednesday)"
+    },
+    {
+      "day": "1",
+      "category": "Restaurant",
+      "productid": "102536543",
+      "productname": "Asia/Western/Chinese 2 Course Dinner",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102536776",
+      "productname": "Vehicle for 12 hours to Melbourne City tour & Phillip Island SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": "✦ Photo stop at Brighton Bathing Boxes\r\n✦ Churchill Island Heritage Farm\r\n✦ Photo stop at Nobbies \r\n✦ Penguin Parade  "
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "47541047",
+      "productname": "Churchill Island Heritage Farm and Gardens",
+      "city": "Melbourne",
+      "source": "Customised",
+      "comment": "A visit to Churchill Island calms the mind, with wide-open spaces to wander and fresh air to breathe in. Explore the historical grounds and soak in the tranquil scenery.\r\n\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "100107200",
+      "productname": "Penguin Parade - General Viewing Entry Ticket",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Restaurant",
+      "productid": "102536543",
+      "productname": "Asia/Western/Chinese 2 Course Dinner",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "3",
+      "category": "Transfers",
+      "productid": "47541028",
+      "productname": " Free & Easy Day",
+      "city": "Melbourne",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536768",
+      "productname": "Melbourne City Hotel to Melbourne Airport SUV (Up to 3 Pax)",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536818",
+      "productname": "SUV (up to 3 pax) Sydney Airport to Sydney City Hotel",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102536830",
+      "productname": "VAN (up to 6 pax) Sydney City Tour (Up to 4 hrs)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Photo stop at:\r\n\r\n✦ Harbour Bridge\r\n✦ Sydney Opera House\r\n✦ The Rocks "
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102536981",
+      "productname": "VAN (up to 6 pax) Port stephen tour - 10 hour",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "100107853",
+      "productname": "WW4WL - 1 hr Sandboarding & 2.5hr Whale Watch Cruise & Lunch",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Incl. 1.5hr Hummer 4WD Safari Tours or similar"
+    },
+    {
+      "day": "6",
+      "category": "Transfers",
+      "productid": "47541046",
+      "productname": "Free & Easy Day",
+      "city": "Sydney",
+      "source": "Customised",
+      "comment": ""
+    },
+    {
+      "day": "7",
+      "category": "Transfers",
+      "productid": "102536819",
+      "productname": "SUV (up to 3 pax) Sydney City Hotel to Sydney Airport ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-09-01",
+      "checkout": "2025-09-04",
+      "category": "Hotel",
+      "productid": "100097535",
+      "productname": "Hotel Grand Chancellor / Mercure Southbank or similar with Breakfast",
+      "city": "Melbourne",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2025-09-04",
+      "checkout": "2025-09-07",
+      "category": "Hotel",
+      "productid": "100107267",
+      "productname": "Holiday Inn Potts Point with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

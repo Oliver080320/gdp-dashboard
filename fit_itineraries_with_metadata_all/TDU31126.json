@@ -1,0 +1,80 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Cairns": "5"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "5"
+    }
+  ],
+  "quote_no": "TDU31126",
+  "quotestage": "On Ground",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100421297",
+      "productname": "Private Transfer from Cairns Airport to Hotel - Minibus (Upto 8-13 Pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100096743",
+      "productname": "Sunlover - Moore Reef Full Day Tour",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Confirmed #39730941\r\n\r\nCheckin Time - 08:30 AM \r\nCheckin Location - REEF FLEET TERMINAL\r\n\r\nYour Checkin Location is 08 mins (2.9 km) drve from your Hotel !!!\r\n\r\nPlease be waiting at your Checkin Location  10 mins prior your Checkin Time !!!\r\n\r\nPlease bring the credit card used & Photo ID of cardholder for verification at check-in.\r\n\r\n"
+    },
+    {
+      "day": "2",
+      "category": "Attraction",
+      "productid": "47539271",
+      "productname": "Sunlover - Introductory Scuba Dive",
+      "city": "Cairns",
+      "source": "Customised",
+      "comment": "Confirmed #39730941\r\n\r\n4x ntroductory Scuba Dive"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100096836",
+      "productname": "CKB or 484 - Classic Kuranda ex Cairns (SIC)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Confirmed #14846002\r\n\r\nPickup Time - 07:50 AM \r\nPickup Location - CAIRNS QUEENSLANDER, 267 Lake Street, Cairns 4870\r\n\r\nYour Pickup Location is 01 mins (85m) walk from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location  10 mins prior your Checkin Time !!!\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100096865",
+      "productname": "TCT or 488 - Cape Tribulation & Daintree Wilderness ex. Cairns / Beaches / Port Douglas - [SIC]",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Confirmed #14846010\r\n\r\nPickup Time - 07:15 AM \r\nPickup Location -  CAIRNS QUEENSLANDER, 267 Lake Street, Cairns 4870\r\n\r\nYour Pickup Location is 01 mins (85m) walk from your Hotel !!!\r\n\r\nPlease be waiting at your Pickup Location  10 mins prior your Checkin Time !!!\r\n"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "100102962",
+      "productname": "Private Transfer from Cairns Hotel to Airport - Minibus (8 - 13 Pax)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Cairns Harbourside Hotel",
+      "city": "Cairns",
+      "checkin": "2025-04-13",
+      "checkout": "2025-04-17",
+      "source": "Self-Booked"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Rotorua": "1"
+    }
+  ],
+  "states": [
+    {
+      "Auckland": "4"
+    },
+    {
+      "Bay of Plenty": "1"
+    }
+  ],
+  "quote_no": "TDU36734",
+  "quotestage": "Created",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102547776",
+      "productname": "Auckland Airport to Auckland city - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102547776",
+      "productname": "Auckland Airport to Auckland city - Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Auckland Hotel to Downtown Ferry terminal"
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "102547986",
+      "productname": "Waiheke Wine & Dine",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Transfers",
+      "productid": "102547777",
+      "productname": "Auckland city to Auckland Airport -Sedan",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": "Downtown Ferry terminal to Auckland Hotel"
+    },
+    {
+      "day": "3",
+      "category": "SIC",
+      "productid": "102547908",
+      "productname": "Auckland To Rotorua via Waitomo (one way)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102549624",
+      "productname": "Private Transfer from Hotel to Te Puia - One Way (SEDAN)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "100793920",
+      "productname": "Te Ra Guided Experience Ticket",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102549625",
+      "productname": "Private Transfer from Te puia to Agrodome - One Way(SEDAN)",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Te Puia to Hells Gate"
+    },
+    {
+      "day": "4",
+      "category": "Attraction",
+      "productid": "102544856",
+      "productname": "The Hell's Gate Mud Bath & Spas",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102549626",
+      "productname": "Private Transfer from Agrodome to Hotel - One Way",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": "Hells Gate to Hotel"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102547684",
+      "productname": "AUCKLAND CBD TO ROTORUA CBD (Sedan 2 pax)",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2027-02-01",
+      "checkout": "2027-02-03",
+      "category": "Hotel",
+      "productid": "102548232",
+      "productname": "Holiday Inn Auckland Airport with Breakfast",
+      "city": "Auckland",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "checkin": "2027-02-03",
+      "checkout": "2027-02-05",
+      "category": "Hotel",
+      "productid": "102548846",
+      "productname": "Distinction Rotorua Hotel & Conference Centre with Breakfast",
+      "city": "Rotorua",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

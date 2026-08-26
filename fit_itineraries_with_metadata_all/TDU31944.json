@@ -1,0 +1,47 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Perth": "2"
+    }
+  ],
+  "states": [
+    {
+      "Western Australia": "2"
+    }
+  ],
+  "quote_no": "TDU31944",
+  "quotestage": "Auto Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102544928",
+      "productname": "Perth Airport to Perth City Hotel -  Sedan (up to 2 pax)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": "Surcharges apply:\r\n\r\n* Transfers between 21:00 (9pm) to 07:00 (7am)\r\n* Transfers involving non-CBD areas\r\n* Baby/Booster seat (0-8yrs)"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "102544929",
+      "productname": "Perth City Hotel to Perth Airport -  Sedan (up to 2 pax)",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": "Surcharges apply:\r\n\r\n* Transfers between 21:00 (9pm) to 07:00 (7am)\r\n* Transfers involving non-CBD areas\r\n* Baby/Booster seat (0-8yrs)"
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-10-27",
+      "checkout": "2025-10-30",
+      "category": "Hotel",
+      "productid": "100197682",
+      "productname": "Mercure Perth with Breakfast",
+      "city": "Perth",
+      "source": "TDU",
+      "comment": ""
+    }
+  ]
+}

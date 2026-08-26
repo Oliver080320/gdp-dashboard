@@ -1,0 +1,94 @@
+{
+  "days": "4",
+  "citys": [
+    {
+      "Cairns": "4"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "4"
+    }
+  ],
+  "quote_no": "TDU30265",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "100705676",
+      "productname": "Private Transfer from Cairns Airport / City | ( 1-3Pax ) |",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "100096743",
+      "productname": "Sunlover - Moore Reef Full Day Tour",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Check in time - 08:30 AM\r\nCheck in location - Reef Fleet terminal\r\n\r\nYour check in location is 03 min 190 m walk from your hotel !!\r\n\r\nPlease be waiting at your pickup location 10 mins prior to your pickup time !!\r\n\r\n\r\n\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "101834590",
+      "productname": "Grand Kuranda",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Pickup time - 07:25 AM\r\nPickup location -Reef hotel casino entrance, 41 Wharf Street\r\n\r\n\r\nYour pickup location is 03 min 220 m walk from your hotel !!\r\n\r\nPlease be waiting at your pickup location 10 mins prior to your pickup time !!\r\n\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "100709701",
+      "productname": "CClassic - Cairns Classic Ballooning - Weekdays",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Pickup time - 03:35 AM\r\nPickup location - Pacific Hotel Cairns\r\n\r\nPlease be waiting outside the hotel 10 mins prior to your pickup time !!\r\n\r\n\r\nDrop off location - Pacific Hotel Cairns"
+    },
+    {
+      "day": "4",
+      "category": "Transfers",
+      "productid": "100102959",
+      "productname": "Private Transfer from Cairns Hotel to Airport - SUV (Upto 3 PAX)",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-01-31",
+      "checkout": "2025-02-03",
+      "category": "Hotel",
+      "productid": "100123958",
+      "productname": "Pacific Hotel Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Room Type - Standard Room\r\n\r\n\r\nAddress - 43 Esplanade, Cairns City QLD 4870, Australia\r\nHotel Contact No - +61 7 4051 7888"
+    },
+    {
+      "checkin": "2025-01-31",
+      "checkout": "2025-02-03",
+      "category": "Hotel",
+      "productid": "100123958",
+      "productname": "Pacific Hotel Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Room Type - Standard Room\r\n\r\n\r\nAddress - 43 Esplanade, Cairns City QLD 4870, Australia\r\nHotel Contact No - +61 7 4051 7888"
+    },
+    {
+      "checkin": "2025-01-31",
+      "checkout": "2025-02-03",
+      "category": "Hotel",
+      "productid": "100123958",
+      "productname": "Pacific Hotel Cairns with Breakfast",
+      "city": "Cairns",
+      "source": "TDU",
+      "comment": "Room Type - Standard Room\r\n\r\n\r\nAddress - 43 Esplanade, Cairns City QLD 4870, Australia\r\nHotel Contact No - +61 7 4051 7888"
+    }
+  ]
+}

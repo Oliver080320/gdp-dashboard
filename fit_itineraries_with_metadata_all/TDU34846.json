@@ -1,0 +1,42 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Christchurch": "1"
+    },
+    {
+      "Queenstown": "1"
+    }
+  ],
+  "states": [
+    {
+      "Otago": "1"
+    },
+    {
+      "Western Australia": "1"
+    }
+  ],
+  "quote_no": "TDU34846",
+  "quotestage": "Rejected",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "47544987",
+      "productname": "Car Hire - Christchurch",
+      "city": "Christchurch",
+      "source": "Customised",
+      "comment": "Toyota Corolla\r\n\r\nPickup\r\nChristchurch – Airport\r\n\r\nWednesday 18 Feb 2026 @ 9:00 AM\r\n\r\nReturn\r\nQueenstown – Airport\r\n\r\nThursday 26 Feb 2026 @ 9:00 AM\r\n\r\nZERO EXCESS \r\nRELOCATION QUEENSTOWN\r\n\r\n"
+    },
+    {
+      "day": "6",
+      "category": "Tour",
+      "productid": "101814423",
+      "productname": "Gem of the Sound cruise + Picnic Lunch (No transfers)",
+      "city": "Queenstown",
+      "source": "TDU",
+      "comment": ""
+    }
+  ],
+  "hotels": []
+}

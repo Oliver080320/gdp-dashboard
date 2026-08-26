@@ -1,0 +1,92 @@
+{
+  "days": "5",
+  "citys": [
+    {
+      "Sydney": "5"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "5"
+    }
+  ],
+  "quote_no": "TDU30703",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "1",
+      "category": "Transfers",
+      "productid": "102286237",
+      "productname": "Private Transfer from Sydney Int Airport to Sydney CBD Hotel - SUV",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    },
+    {
+      "day": "2",
+      "category": "Tour",
+      "productid": "101265963",
+      "productname": "Blue Mountain Experience - Full Day Tour (SIC)",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Confirmed #274315599\r\n\r\nPick up Time - 08:00 AM \r\nPick Up Location - Furama Darling Harbour \r\n\r\nPlease be waiting outside the Hotel 10 mins before the Pickup Time !!\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Tour",
+      "productid": "100019154",
+      "productname": "Big Bus Discover - 24 hour Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Confirmed #Confirmation attached in seperate document \r\n\r\nCITY TOUR (RED ROUTE) \r\nStop No. 12 Address:-Central Station\r\nDistance - 185m\r\nFrequency - Every 30–45 minutes\r\nFirst bus - 09:00\r\nLast bus - 17:25\r\n\r\nCITY TOUR (RED ROUTE) \r\nStop No. 13 Address:- ower House Museum\r\nDistance - 401m\r\nFrequency - every 30–45 minutes\r\nFirst bus -09:05\r\nLast bus -17:30 \r\n\r\nBONDI BEACHES AND BAYS ( BLUE ROUTE) \r\nStop no. 24 Address:-Central Station\r\nDistance - 185m\r\nFrequency - every 35 minutes\r\nFirst bus - 09:30\r\nLast bus - 16:00\r\n\r\nFind a Bus Stop:\r\nhttps://www.bigbustours.com/en/sydney/find-a-bus-stop-sydney\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100004213",
+      "productname": "Cluster 3:3 Attraction Pass",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Confirmed #617437169\r\n\r\nVisit any THREE attractions in the Sydney Cluster. One visit at each attraction.\r\n\r\nMadame Tussauds Sydney\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Sea Life Aquarium\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Wildlife Zoo\r\nAddress: 1-5 Wheat Rd, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 04:00 PM\r\n\r\nSydney Tower Eye\r\nAddress: Westfield Sydney, Level 5/108 Market St, Sydney NSW 2000, Australia\r\nOperating Hours - 10:00 AM - 07:00 PM\r\n"
+    },
+    {
+      "day": "3",
+      "category": "Attraction",
+      "productid": "100004148",
+      "productname": "Sydney Opera House Tour - 1 hour Entry Ticket",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Confirmed #49145452\r\n\r\nTime Slot - 12:30 PM\r\n\r\nAddress: Bennelong Point, Sydney NSW 2000, Australia\r\n\r\nMeeting Point  - Please Go to the Counter  at the Welcome Centre located on the Lower Concourse at least 15 minutes prior to the tour departure time.\r\n\r\nNo Transfers - Kindly make your own way !!!\r\n"
+    },
+    {
+      "day": "4",
+      "category": "Tour",
+      "productid": "101223039",
+      "productname": "Port Stephens Experience - Full Day Tour",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Confirmed #274315668\r\n\r\nPick up Time - 06:45 AM \r\nPick Up Location - Furama Darling Harbour \r\n\r\nPlease be waiting outside the Hotel 10 mins before the Pickup Time !!\r\n"
+    },
+    {
+      "day": "5",
+      "category": "Transfers",
+      "productid": "102286252",
+      "productname": "Private Transfer from Sydney CBD Hotel to Sydney Airport - SUV",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": null
+    }
+  ],
+  "hotels": [
+    {
+      "checkin": "2025-04-06",
+      "checkout": "2025-04-10",
+      "category": "Hotel",
+      "productid": "102205928",
+      "productname": "Furama Darling Harbour with Breakfast",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Superior Room with Breakfast"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "days": "1",
+  "citys": [
+    {
+      "Port Douglas": "1"
+    }
+  ],
+  "states": [
+    {
+      "Queensland": "1"
+    }
+  ],
+  "quote_no": "TDU32541",
+  "quotestage": "Rejected After Confrmation QA pending",
+  "products": [
+    {
+      "day": "5",
+      "category": "Tour",
+      "productid": "101872141",
+      "productname": "OPTIONAL EXTRAS - Ocean Walker Helmet Diving – must be pre-booked (includes wetsuit)",
+      "city": "Port Douglas",
+      "source": "TDU",
+      "comment": "6x Ocean Walker Helmet Diver"
+    }
+  ],
+  "hotels": [
+    {
+      "productname": "Vibe Hotel Sydney",
+      "city": "Sydney",
+      "checkin": "2025-12-25",
+      "checkout": "2025-12-28",
+      "source": "Self-Booked"
+    },
+    {
+      "productname": "Mantra Portsea",
+      "city": "Port Douglas",
+      "checkin": "2025-12-28",
+      "checkout": "2025-12-31",
+      "source": "Self-Booked"
+    }
+  ]
+}

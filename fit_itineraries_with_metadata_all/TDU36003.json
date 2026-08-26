@@ -1,0 +1,42 @@
+{
+  "days": "2",
+  "citys": [
+    {
+      "Gold Coast": "1"
+    },
+    {
+      "Sydney": "1"
+    }
+  ],
+  "states": [
+    {
+      "New South Wales": "1"
+    },
+    {
+      "Queensland": "1"
+    }
+  ],
+  "quote_no": "TDU36003",
+  "quotestage": "Accounts - Reconciliation",
+  "products": [
+    {
+      "day": "7",
+      "category": "Tour",
+      "productid": "101865667",
+      "productname": "Gold Coast Hot Air Balloon Flight with Buffet Breakfast",
+      "city": "Gold Coast",
+      "source": "TDU",
+      "comment": "Confirmation Number: 29638\r\n--- --- ---\r\n\r\n4:00 AM sharp - (please note we will confirm final meeting time based on final numbers and weather at approximately 7pm the night before via text message)\r\n\r\nduration: 45-60 Minutes\r\nmin_age: 3\r\n\r\ndescription: Float above the Gold Coast at sunrise in Australia’s only walk-in basket with doors, enjoying serene views and a peaceful flight designed for comfort and safety. The experience culminates with a delicious post-flight feast served at the Sheraton Grand Mirage, making for a memorable morning of panoramic scenery and relaxed hospitality."
+    },
+    {
+      "day": "1",
+      "category": "Attraction",
+      "productid": "102537121",
+      "productname": "BridgeClimb Sydney SUMMIT (3 hrs) -  Night ",
+      "city": "Sydney",
+      "source": "TDU",
+      "comment": "Please note your Experience will be 3 hours door to door with 2 hours on the Bridge.\r\n\r\nWe request Climbers arrive 15 minutes prior to their departure time, bringing along with them a form of ID (eg. Drivers Licence or Passport) to be presented upon check-in.\r\n"
+    }
+  ],
+  "hotels": []
+}
